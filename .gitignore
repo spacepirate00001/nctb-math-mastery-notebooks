@@ -4,3 +4,4 @@ __pycache__/
 .DS_Store
 *.tmp
 scratch_png/
+chapters/*/output/dec/

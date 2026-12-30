@@ -74,3 +74,17 @@
   - SymPy যাচাই: **66/66 PASSED, 0 FAILED, 0 schema errors**।
   - `Class09_Ch01_RealNumbers_Student_Practice.pdf`: **১১ পৃষ্ঠা (A4, ৭৭৫ KB)**।
   - `Class09_Ch01_RealNumbers_Teacher_Master.pdf`: **১২ পৃষ্ঠা (A4, ৬১১ KB)**।
+
+---
+
+## 2026-12-30 — v1.2 Revision: Strict English Digits & Dual Editions (Normal + Different Education Center)
+- **ইংরেজি অঙ্ক নীতি (`0–9`):** পুরো `ch01_content.json` ও `scripts/build_pdf.py`-তে গ্লোবাল `bn_to_en_digits()` যুক্ত করে মোবাইল নম্বর (`01404-793202`), পৃষ্ঠা নম্বর, অধ্যায়/টাইপ নম্বর, সাল ও সব সংখ্যা ১০০% ইংরেজি অঙ্কে রূপান্তর করা হয়েছে। (SymPy যাচাই: **66/66 PASSED, 0 FAILED**)।
+- **কপি পরিমার্জন:**
+  - রোডম্যাপ থেকে `"টিয়ার ও গুরুত্বমানের অর্থ:"` ও `"গুরুত্বমান স্কোর হিসাব:"` শিরোনাম বাদ দেওয়া হয়েছে (বিস্তারিত ও ফর্মুলা সরাসরি রাখা হয়েছে)।
+  - `দেখে শেখো` থেকে `"কোনো ধাপ বাদ নেই"` ব্যাজ বাদ দেওয়া হয়েছে।
+  - মোটিভেশনাল স্ট্রিপ থেকে `"অনুশীলনের উত্তর এই শিটে নেই..."` অংশ বাদ দেওয়া হয়েছে।
+- **ডুয়াল ব্র্যান্ড সংস্করণ (`normal` + `dec`):**
+  - **Normal Edition (Public MIT GitHub):** `Class09_Ch01_RealNumbers_Student_Practice.pdf` (11 পৃ.) ও `Class09_Ch01_RealNumbers_Teacher_Master.pdf` (12 পৃ.)।
+  - **Different Education Center (`DEC`) Edition (Private Google Drive):** কাভারে `Different Education Center (ডিফারেন্ট এডুকেশন সেন্টার)`, লেখক `আব্দুল্লাহ আল মাহমুদ (01404-793202)`, প্রতিটি পেজের মাঝখানে ডায়াগোনাল ওয়াটারমার্ক, এবং প্রতিটি পেজের নিচে ও শেষ বক্সে ঠিকানা: *আরসিআরসি রোড, কোর্টপাড়া, কুষ্টিয়া (বারো শরীফ দরবারের বিপরীত পাশে)*।
+  - Google Drive ফোল্ডার **`Different Education Center Notebook`** (`1hg8fwaMPJ7ZOG18Sb-C08CfQZMhGFrFV`)-এ প্রাইভেটভাবে আপলোড সম্পন্ন; `.gitignore`-এ `chapters/*/output/dec/` যুক্ত করা হয়েছে।
+- **কাস্টম স্কিল আপডেট:** `practice-notebook-author` এবং `print-design-and-layout` দুটি স্কিলেই সব নিয়ম স্থায়ীভাবে সংরক্ষিত ও `skills/`-এ মিরর করা হয়েছে।

@@ -1,18 +1,22 @@
 #!/usr/bin/env python3
 """
-build_pdf.py (v1.1)
+build_pdf.py (v1.2)
 Renders print-ready A4 duplex 2-column vertical-split B&W photocopy-friendly
-HTML + KaTeX + Playwright PDFs for BOTH:
-  1. Student Practice Edition (NO independent practice answers, NO hints in Mixed Challenge)
-  2. Teacher Master Edition (Full board-marks-ready step-by-step CQ solutions + MCQ shortcuts)
+HTML + KaTeX + Playwright PDFs for BOTH brand editions:
+  1. Normal (Open MIT / GitHub):
+       - Class09_Ch01_RealNumbers_Student_Practice.pdf
+       - Class09_Ch01_RealNumbers_Teacher_Master.pdf
+  2. Different Education Center (DEC / Private Google Drive):
+       - dec/DEC_Class09_Ch01_RealNumbers_Student_Practice.pdf
+       - dec/DEC_Class09_Ch01_RealNumbers_Teacher_Master.pdf
 
-Design Rules (persisted in print-design-and-layout skill):
-- Strictly A4 portrait with duplex mirror gutters
-- Author branding: আব্দুল্লাহ আল মাহমুদ • মোবাইল: ০১৪০৪-৭৯৩২০২
-- Clean natural Bangladeshi teacher Bangla (zero AI slop / no pilot badge / no printing slogans)
-- Larger scannable QR codes (40-44px) + GitHub contribution QR in footer
-- Crisp KaTeX (1.07em) & generous line-height (1.58-1.68) so roots, fractions & repeating dots are clear
-- Zero awkward blank column gaps (tall Model Problem boxes break cleanly between steps)
+Strict v1.2 Rules:
+- ALL numbers everywhere are English digits (0-9). Zero Bengali digits.
+- Author: আব্দুল্লাহ আল মাহমুদ | মোবাইল: 01404-793202
+- DEC Edition includes cover branding, subtle diagonal center watermark on EVERY page,
+  and full Kushtia address on bottom footer of EVERY page & closing box.
+- Removed prefix headings in tier legend, removed 'কোনো ধাপ বাদ নেই' pill,
+  removed 'অনুশীলনের উত্তর এই শিটে নেই...' sentence.
 """
 import base64
 import html
@@ -27,9 +31,19 @@ REPO = Path("/home/antigravity/nctb-math-mastery-notebooks")
 KATEX_DIST = REPO / "scripts/assets/katex/node_modules/katex/dist"
 CONTENT_PATH = REPO / "chapters/class-09/ch-01-real-numbers/verified/ch01_content.json"
 OUT_DIR = REPO / "chapters/class-09/ch-01-real-numbers/output"
+DEC_OUT_DIR = OUT_DIR / "dec"
 OUT_DIR.mkdir(parents=True, exist_ok=True)
+DEC_OUT_DIR.mkdir(parents=True, exist_ok=True)
 
 GITHUB_REPO_URL = "https://github.com/spacepirate00001/nctb-math-mastery-notebooks"
+DEC_NAME_EN = "Different Education Center"
+DEC_NAME_BN = "ডিফারেন্ট এডুকেশন সেন্টার"
+DEC_ADDRESS_BN = "আরসিআরসি রোড, কোর্টপাড়া, কুষ্টিয়া (বারো শরীফ দরবারের বিপরীত পাশে)"
+
+BN_TO_EN_TRANS = str.maketrans("০১২৩৪৫৬৭৮৯", "0123456789")
+
+def bn_to_en_digits(text: str) -> str:
+    return text.translate(BN_TO_EN_TRANS)
 
 _QR_CACHE = {}
 
@@ -62,20 +76,26 @@ DIFF_LABELS = {
     "hard": "কঠিন"
 }
 
-CSS = f"""
+def make_css(is_dec: bool, author_name: str, author_phone: str) -> str:
+    if is_dec:
+        bottom_left = f'{DEC_NAME_EN} • ঠিকানা: {DEC_ADDRESS_BN} • {author_phone}'
+    else:
+        bottom_left = f'{author_name} • {author_phone} • 9ম শ্রেণি, অধ্যায় 1 (বাস্তব সংখ্যা)'
+
+    return f"""
 @page {{
   size: A4 portrait;
-  margin: 10mm 9mm 10.5mm 9mm;
+  margin: 10mm 9mm 11mm 9mm;
   @bottom-left {{
-    content: "আব্দুল্লাহ আল মাহমুদ • ০১৪০৪-৭৯৩২০২ • নবম শ্রেণি, অধ্যায় ১ (বাস্তব সংখ্যা)";
+    content: "{bottom_left}";
     font-family: 'Noto Sans Bengali', sans-serif;
-    font-size: 6.9pt;
+    font-size: 6.4pt;
     color: #444;
   }}
   @bottom-right {{
     content: "পৃষ্ঠা " counter(page) " / " counter(pages);
     font-family: 'Noto Sans Bengali', sans-serif;
-    font-size: 7.2pt;
+    font-size: 7pt;
     color: #222;
   }}
 }}
@@ -97,16 +117,55 @@ body {{
   margin: 0;
   padding: 0;
 }}
+.dec-watermark {{
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) rotate(-38deg);
+  font-family: 'Noto Sans Bengali', sans-serif;
+  font-size: 38pt;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: rgba(0, 0, 0, 0.065);
+  white-space: nowrap;
+  pointer-events: none;
+  z-index: 0;
+}}
+.page-content {{
+  position: relative;
+  z-index: 1;
+}}
+.dec-brand-bar {{
+  border-bottom: 1pt dashed #444;
+  padding-bottom: 3px;
+  margin-bottom: 4px;
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+}}
+.dec-brand-title {{
+  font-size: 11.5pt;
+  font-weight: 700;
+  color: #111;
+  letter-spacing: 0.3px;
+}}
+.dec-brand-sub {{
+  font-size: 7.4pt;
+  color: #333;
+}}
 .cover-banner {{
   border: 1.4pt solid #111;
   border-radius: 5px;
   padding: 8px 12px;
   margin-bottom: 6px;
+  page-break-inside: avoid;
+}}
+.cover-main {{
   display: flex;
   justify-content: space-between;
   align-items: center;
   gap: 10px;
-  page-break-inside: avoid;
 }}
 .cover-left {{ flex: 1; }}
 .badge-row {{
@@ -126,7 +185,7 @@ body {{
   padding: 0.5px 4.5px;
   font-size: 6.5pt;
   font-weight: 700;
-  background: #fff;
+  background: transparent;
 }}
 .pill.dash {{ border-style: dashed; }}
 h1.doc-title {{
@@ -444,7 +503,7 @@ h1.doc-title {{
   border-top: 0.5pt dashed #888;
   font-size: 6.7pt;
   color: #222;
-  line-height: 1.45;
+  line-height: 1.48;
 }}
 .gh-footer-box {{
   display: flex;
@@ -478,7 +537,6 @@ def esc(s: str) -> str:
     return html.escape(str(s), quote=True)
 
 def safe_rich(s: str) -> str:
-    """Escape raw < and > (e.g. inside LaTeX $2<x<3$) while preserving simple formatting tags."""
     out = str(s)
     tokens = {
         "<b>": "\x00B\x00", "</b>": "\x00/B\x00",
@@ -501,10 +559,11 @@ def clean_rule(s: str) -> str:
             r = r[len(pfx):].strip()
     return r
 
-def render_edition(data: dict, mode: str) -> str:
+def render_edition(data: dict, mode: str, variant: str = "normal") -> str:
     is_teacher = (mode == "teacher")
+    is_dec = (variant == "dec")
     author_name = data.get("author_name_bn", "আব্দুল্লাহ আল মাহমুদ")
-    author_phone = data.get("author_phone_bn", "০১৪০৪-৭৯৩২০২")
+    author_phone = bn_to_en_digits(data.get("author_phone_bn", "01404-793202"))
     repo_url = data.get("github_repo_url", GITHUB_REPO_URL)
     gh_qr = qr_data_uri(repo_url)
 
@@ -515,32 +574,48 @@ def render_edition(data: dict, mode: str) -> str:
         else "নিজে নিজে বুঝে নেওয়ার ও হাতে-কলমে চর্চার অনুশীলন খাতা"
     )
 
+    css = make_css(is_dec, author_name, author_phone)
+    watermark_html = f'<div class="dec-watermark">{DEC_NAME_EN}</div>' if is_dec else ""
+    dec_cover_bar = (
+        f'<div class="dec-brand-bar">'
+        f'<span class="dec-brand-title">{DEC_NAME_EN} ({DEC_NAME_BN})</span>'
+        f'<span class="dec-brand-sub">{DEC_ADDRESS_BN}</span>'
+        f'</div>'
+        if is_dec
+        else ""
+    )
+
     parts = [f"""<!DOCTYPE html>
 <html lang="bn">
 <head>
 <meta charset="utf-8">
-<title>{esc(data['chapter_title_bn'])} - {edition_label}</title>
+<title>{esc(data['chapter_title_bn'])} - {edition_label}{' - DEC' if is_dec else ''}</title>
 <link rel="stylesheet" href="file://{KATEX_DIST}/katex.min.css">
 <script src="file://{KATEX_DIST}/katex.min.js"></script>
 <script src="file://{KATEX_DIST}/contrib/auto-render.min.js"></script>
-<style>{CSS}</style>
+<style>{css}</style>
 </head>
 <body>
+{watermark_html}
+<div class="page-content">
 <div class="cover-banner">
-  <div class="cover-left">
-    <div class="badge-row">
-      <span class="pill">NCTB গণিত চর্চা খাতা</span>
-      <span class="pill dash">{esc(data['class_label_bn'])}</span>
-      <span class="pill">{'শিক্ষক কপি' if is_teacher else 'শিক্ষার্থী কপি'}</span>
-      {DOODLE_STAR} {DOODLE_PENCIL} {DOODLE_RULER}
+  {dec_cover_bar}
+  <div class="cover-main">
+    <div class="cover-left">
+      <div class="badge-row">
+        <span class="pill">NCTB গণিত চর্চা খাতা</span>
+        <span class="pill dash">{esc(data['class_label_bn'])}</span>
+        <span class="pill">{'শিক্ষক কপি' if is_teacher else 'শিক্ষার্থী কপি'}</span>
+        {DOODLE_STAR} {DOODLE_PENCIL} {DOODLE_RULER}
+      </div>
+      <h1 class="doc-title">{esc(data['chapter_title_bn'])}</h1>
+      <p class="doc-sub">{esc(subtitle)}</p>
     </div>
-    <h1 class="doc-title">{esc(data['chapter_title_bn'])}</h1>
-    <p class="doc-sub">{esc(subtitle)}</p>
-  </div>
-  <div class="cover-right">
-    {DOODLE_COMPASS}
-    <div class="author-name">{esc(author_name)}</div>
-    <div class="author-phone">মোবাইল: {esc(author_phone)}</div>
+    <div class="cover-right">
+      {DOODLE_COMPASS}
+      <div class="author-name">{esc(author_name)}</div>
+      <div class="author-phone">মোবাইল: {esc(author_phone)}</div>
+    </div>
   </div>
 </div>
 
@@ -549,7 +624,7 @@ def render_edition(data: dict, mode: str) -> str:
   <span><b>রোল:</b> _______</span>
   <span><b>শুরু:</b> ___/___/___</span>
   <span><b>শেষ:</b> ___/___/___</span>
-  <span><b>লক্ষ্য:</b> ৮০%+ {DOODLE_STAR}</span>
+  <span><b>লক্ষ্য:</b> 80%+ {DOODLE_STAR}</span>
 </div>
 """]
 
@@ -567,26 +642,25 @@ def render_edition(data: dict, mode: str) -> str:
         </div>""")
     parts.append('</div>')
 
-    # Compact Type & Tier Map WITH clear plain-Bangla Legend
-    parts.append('<div class="box" style="margin-bottom:6px;"><div class="box-title"><span>অধ্যায় রোডম্যাপ (পরীক্ষার গুরুত্ব অনুযায়ী ৮টি মূল টাইপ)</span>' + DOODLE_BULB + '</div><div class="toc-grid">')
+    # Compact Type & Tier Map — NO prefix headings ("টিয়ার ও গুরুত্বমানের অর্থ:" / "গুরুত্বমান স্কোর হিসাব:")
+    parts.append('<div class="box" style="margin-bottom:6px;"><div class="box-title"><span>অধ্যায় রোডম্যাপ (পরীক্ষার গুরুত্ব অনুযায়ী 8টি মূল টাইপ)</span>' + DOODLE_BULB + '</div><div class="toc-grid">')
     for t in data["types"]:
         parts.append(f'<div class="toc-row"><span><b>{esc(t["code"])}:</b> {esc(t["title_bn"])}</span><span style="white-space:nowrap;"><span class="pill">{esc(t["tier"])}</span> মান {t["weighted_score"]}</span></div>')
     parts.append("""</div>
     <div class="tier-legend">
-      <b>টিয়ার ও গুরুত্বমানের অর্থ:</b>
       <b>Tier A</b> = সর্বোচ্চ গুরুত্ব (পরীক্ষায় সবচেয়ে বেশি আসে) &nbsp;•&nbsp;
       <b>Tier B</b> = মাঝারি গুরুত্ব (বোর্ড ও ভালো স্কুলের পছন্দের টপিক) &nbsp;•&nbsp;
       <b>Tier C</b> = মৌলিক ভিত্তি (পরের টাইপ বোঝার জন্য দরকারি)।<br>
-      <i>গুরুত্বমান স্কোর হিসাব:</i> বোর্ড প্রশ্ন (×৩) + শীর্ষ স্কুল ও ক্যাডেট প্রশ্ন (×২) + মূল বইয়ের গুরুত্ব (×২) + গাইড ও অনলাইন প্রশ্নব্যাংক (×১)।
+      বোর্ড প্রশ্ন (×3) + শীর্ষ স্কুল ও ক্যাডেট প্রশ্ন (×2) + মূল বইয়ের গুরুত্ব (×2) + গাইড ও অনলাইন প্রশ্নব্যাংক (×1)।
     </div>
     </div>""")
 
+    # Motivational strip — clean, without "অনুশীলনের উত্তর এই শিটে নেই..."
     if not is_teacher:
-        parts.append('<div class="motive">“অঙ্ক মুখস্থ করার দরকার নেই—প্রতিটি লাইন কীভাবে এলো একবার বুঝে নিলে পুরো অধ্যায়টাই সহজ হয়ে যাবে।” &nbsp;•&nbsp; অনুশীলনের উত্তর এই শিটে নেই; নিজে সমাধান করে শিক্ষকের কপি দিয়ে মিলিয়ে নিও।</div>')
+        parts.append('<div class="motive">“অঙ্ক মুখস্থ করার দরকার নেই—প্রতিটি লাইন কীভাবে এলো একবার বুঝে নিলে পুরো অধ্যায়টাই সহজ হয়ে যাবে।”</div>')
     else:
         parts.append('<div class="motive">শিক্ষকের মূল সমাধানপত্র — প্রতিটি সৃজনশীল প্রশ্নের পূর্ণাঙ্গ ধাপে ধাপে সমাধান এবং MCQ দ্রুত সমাধানের কৌশল এখানে যুক্ত আছে।</div>')
 
-    # Main 2-column vertical-split body
     parts.append('<div class="two-col">')
 
     for t in data["types"]:
@@ -609,7 +683,6 @@ def render_edition(data: dict, mode: str) -> str:
         """)
 
         if not is_teacher:
-            # Prerequisite bridge strip with larger Drive QR
             if prereq:
                 parts.append(f"""
                 <div class="bridge-strip">
@@ -617,7 +690,6 @@ def render_edition(data: dict, mode: str) -> str:
                   {'<div class="bridge-qr-wrap"><img src="' + prereq_qr + '" alt="Prereq QR"><div class="qr-label">স্ক্যান করো</div></div>' if prereq_qr else ''}
                 </div>""")
 
-            # Mini concept strip
             parts.append('<div class="box">')
             parts.append(f'<div class="box-title"><span>মিনি কনসেপ্ট ও চেনার উপায়</span>{DOODLE_BULB}</div>')
             parts.append(f'<div class="concept-line"><b>চেনার উপায়:</b> {safe_rich(t["trigger_clue_bn"])}</div>')
@@ -625,10 +697,10 @@ def render_edition(data: dict, mode: str) -> str:
                 parts.append(f'<div class="concept-line">• {safe_rich(b)}</div>')
             parts.append('</div>')
 
-            # Annotated Model Problem — break-inside: auto so columns fill without huge blank gaps!
+            # Model Problem — NO "কোনো ধাপ বাদ নেই" pill!
             mp = t["model_problem"]
             parts.append('<div class="box model-box">')
-            parts.append(f'<div class="box-title"><span>দেখে শেখো (পূর্ণাঙ্গ ভেঙে দেখানো উদাহরণ)</span><span class="pill dash">কোনো ধাপ বাদ নেই</span></div>')
+            parts.append('<div class="box-title"><span>দেখে শেখো (পূর্ণাঙ্গ ভেঙে দেখানো উদাহরণ)</span></div>')
             parts.append(f'<div class="concept-line" style="margin-bottom:4px;"><b>প্রশ্ন:</b> {safe_rich(mp["question_bn"])}</div>')
             for idx, st in enumerate(mp["steps"], 1):
                 parts.append(f"""
@@ -639,7 +711,6 @@ def render_edition(data: dict, mode: str) -> str:
             parts.append(f'<div class="concept-line" style="margin-top:3px;"><b>উত্তর:</b> {safe_rich(mp["answer_bn"])}</div>')
             parts.append('</div>')
 
-            # Half-Solved Bridge Problem
             hb = t["half_solved_bridge"]
             parts.append('<div class="box dashed">')
             parts.append('<div class="box-title"><span>হাত ধরে করো (অর্ধ-সমাধানকৃত ব্রিজ অংক)</span><span class="pill">নিজে শেষ করো</span></div>')
@@ -648,13 +719,11 @@ def render_edition(data: dict, mode: str) -> str:
             parts.append('<div class="workspace">' + '<div class="wline"></div>' * hb.get("workspace_lines", 3) + '</div>')
             parts.append('</div>')
 
-            # Trap Alert
             parts.append(f'<div class="box trap"><div class="box-title"><span>সতর্কতা বক্স (যেখানে বেশি ভুল হয়)</span>{DOODLE_STAR}</div><div class="concept-line">{safe_rich(t["trap_alert_bn"])}</div></div>')
         else:
             hb = t["half_solved_bridge"]
             parts.append(f'<div class="box dashed"><div class="box-title"><span>হাত ধরে করো — সমাধান</span></div><div class="concept-line"><b>প্রশ্ন:</b> {safe_rich(hb["question_bn"])}</div><div class="ans-box"><b>সমাধান:</b> {safe_rich(hb["teacher_solution_bn"])}</div></div>')
 
-        # MCQs
         mcqs = t.get("mcqs", [])
         if mcqs:
             parts.append(f'<div class="sec-label">বহুনির্বাচনি প্রশ্ন (MCQ) — {len(mcqs)}টি</div>')
@@ -674,7 +743,6 @@ def render_edition(data: dict, mode: str) -> str:
                     parts.append(f'<div class="ans-box"><b>সঠিক উত্তর: ({q["correct_option"]})</b> — {safe_rich(q["teacher_solution_bn"])}<div class="elim"><b>অপশন বাদ দেওয়ার কৌশল:</b> {safe_rich(q["elimination_trick_bn"])}</div></div>')
                 parts.append('</div>')
 
-        # Short Questions
         shorts = t.get("short_questions", [])
         if shorts:
             parts.append(f'<div class="sec-label">সংক্ষিপ্ত প্রশ্ন (SQ) — {len(shorts)}টি</div>')
@@ -692,7 +760,6 @@ def render_edition(data: dict, mode: str) -> str:
                     parts.append(f'<div class="ans-box"><b>সমাধান:</b> {safe_rich(q["teacher_solution_bn"])}</div>')
                 parts.append('</div>')
 
-        # Creative Questions (CQ)
         cqs = t.get("cqs", [])
         if cqs:
             parts.append(f'<div class="sec-label">সৃজনশীল প্রশ্ন (CQ) — {len(cqs)}টি</div>')
@@ -751,8 +818,8 @@ def render_edition(data: dict, mode: str) -> str:
                 <th>~ হিন্টে</th>
                 <th>✗ আটকেছি</th>
                 <th>ভুলের কারণ</th>
-                <th>রিভিশন ১</th>
-                <th>রিভিশন ২</th>
+                <th>রিভিশন 1</th>
+                <th>রিভিশন 2</th>
               </tr>
             </thead>
             <tbody>
@@ -767,12 +834,18 @@ def render_edition(data: dict, mode: str) -> str:
         </div>
         """)
 
-    # Footer: Cross-Chapter Attention + MIT License + GitHub QR Code + Contribution Callout
+    # Footer box (includes DEC full address in DEC edition!)
+    dec_footer_line = (
+        f'<b>{DEC_NAME_EN}</b> • ঠিকানা: {DEC_ADDRESS_BN}<br>'
+        if is_dec
+        else ""
+    )
     parts.append(f"""
     <div class="gh-footer-box">
       <div>
+        {dec_footer_line}
         <b>পরবর্তী যে অধ্যায়গুলোতে এই অধ্যায়টি কাজে লাগবে:</b>
-        অধ্যায় ২: সেট ও ফাংশন • অধ্যায় ৩: বীজগণিতীয় রাশি • অধ্যায় ৪: সূচক ও লগারিদম • অধ্যায় ১৩: সসীম ধারা • উচ্চতর গণিত অধ্যায় ১।<br>
+        অধ্যায় 2: সেট ও ফাংশন • অধ্যায় 3: বীজগণিতীয় রাশি • অধ্যায় 4: সূচক ও লগারিদম • অধ্যায় 13: সসীম ধারা • উচ্চতর গণিত অধ্যায় 1।<br>
         <b>প্রস্তুতকারক:</b> {esc(author_name)} ({esc(author_phone)}) &nbsp;•&nbsp; <b>লাইসেন্স:</b> MIT Open Education Resource<br>
         <b>নতুন উৎস বা নতুন নিয়ম সংযোজন করে সহযোগিতা করুন।</b>
       </div>
@@ -781,6 +854,7 @@ def render_edition(data: dict, mode: str) -> str:
     """)
 
     parts.append('</div>')  # close two-col
+    parts.append('</div>')  # close page-content
 
     parts.append("""
 <script>
@@ -796,7 +870,9 @@ document.addEventListener("DOMContentLoaded", function() {
 </script>
 </body></html>
 """)
-    return "\n".join(parts)
+    # Final global guarantee: ZERO Bengali digits anywhere in the entire HTML output!
+    # (Skip CSS/data URIs? Data URIs are base64 ASCII, so translating Bengali digits ONLY affects Bengali text!)
+    return bn_to_en_digits("\n".join(parts))
 
 def build_pdf(html_str: str, pdf_path: Path):
     html_file = pdf_path.with_suffix(".html")
@@ -816,10 +892,14 @@ def main():
         print(f"Missing {CONTENT_PATH}", file=sys.stderr)
         sys.exit(1)
     data = json.loads(CONTENT_PATH.read_text(encoding="utf-8"))
-    student_html = render_edition(data, "student")
-    teacher_html = render_edition(data, "teacher")
-    build_pdf(student_html, OUT_DIR / "Class09_Ch01_RealNumbers_Student_Practice.pdf")
-    build_pdf(teacher_html, OUT_DIR / "Class09_Ch01_RealNumbers_Teacher_Master.pdf")
+
+    # 1. Normal (Open MIT / GitHub) Editions
+    build_pdf(render_edition(data, "student", "normal"), OUT_DIR / "Class09_Ch01_RealNumbers_Student_Practice.pdf")
+    build_pdf(render_edition(data, "teacher", "normal"), OUT_DIR / "Class09_Ch01_RealNumbers_Teacher_Master.pdf")
+
+    # 2. Different Education Center (DEC / Private Drive) Watermarked Editions
+    build_pdf(render_edition(data, "student", "dec"), DEC_OUT_DIR / "DEC_Class09_Ch01_RealNumbers_Student_Practice.pdf")
+    build_pdf(render_edition(data, "teacher", "dec"), DEC_OUT_DIR / "DEC_Class09_Ch01_RealNumbers_Teacher_Master.pdf")
 
 if __name__ == "__main__":
     main()
