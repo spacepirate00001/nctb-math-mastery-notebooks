@@ -1,0 +1,146 @@
+{
+  "chapter_id": "class-07/ch-01-rational-irrational",
+  "textbook": "NCTB সাধারণ গণিত — সপ্তম শ্রেণি (সর্বশেষ সংস্করণ, পরিশিষ্ট-১ সহ ২০২৬ যাচাইকৃত)",
+  "chapter_title_bn": "অধ্যায় ১: মূলদ ও অমূলদ সংখ্যা (Rational and Irrational Numbers)",
+  "exercise": "অনুশীলনী ১.১ ও অনুশীলনী ১.২",
+  "assessment_note": "Class 7 School Half-Yearly & Annual Exam audit across Bangladeshi schools, coaching sheets, and NCTB anchor: heavy focus on Ex 1.1 (prime factorization, division sqrt, mul/div/add/sub to make perfect square) and Ex 1.2 (decimal/fraction sqrt, rounding, rational/irrational ID, soldier/tree/subscription word CQs)",
+  "core_types": [
+    {
+      "type_id": "T1_SquareAndProperties",
+      "code": "টাইপ 1",
+      "title_bn": "বর্গ, বর্গমূল ও পূর্ণবর্গ সংখ্যার বৈশিষ্ট্য (এককের অঙ্ক, জোড় শূন্য, ফোঁটায় অঙ্কসংখ্যা)",
+      "nctb_refs": [
+        "পাঠ 1.1-1.2",
+        "কাজ (পূর্ণবর্গ যাচাই: 2062, 1057, 23453, 33333, 2500, 529, 300, 1068)",
+        "কাজ (বর্গের একক: 1273, 1426, 13645, 9876474, 99580)",
+        "কাজ (অঙ্কসংখ্যা: 3136, 1234321, 52900)",
+        "অনুশীলনী 1.2: 7"
+      ],
+      "nctb_item_count": 7,
+      "isomorphic_merges": 14,
+      "baseline_observations": {
+        "board_exam": 0,
+        "top_school_or_cadet": 22,
+        "guide_or_online_note": 48
+      }
+    },
+    {
+      "type_id": "T2_PrimeFactorSqrtAndMulDiv",
+      "code": "টাইপ 2",
+      "title_bn": "মৌলিক গুণনীয়কের সাহায্যে বর্গমূল এবং ক্ষুদ্রতম সংখ্যা গুণ/ভাগ (ও ল.সা.গু) করে পূর্ণবর্গ নির্ণয়",
+      "nctb_refs": [
+        "উদাহরণ 1 (3136)",
+        "উদাহরণ 6 (972 গুণ)",
+        "উদাহরণ 7 (1568 ভাগ)",
+        "কাজ (1024, 1849)",
+        "অনুশীলনী 1.1: 1(ক-ঘ), 3(ক-ঘ), 4(ক-গ)",
+        "অনুশীলনী 1.2: 8, 19"
+      ],
+      "nctb_item_count": 15,
+      "isomorphic_merges": 16,
+      "baseline_observations": {
+        "board_exam": 0,
+        "top_school_or_cadet": 16,
+        "guide_or_online_note": 42
+      }
+    },
+    {
+      "type_id": "T3_DivisionSqrtAndAddSub",
+      "code": "টাইপ 3",
+      "title_bn": "ভাগ প্রক্রিয়ায় বর্গমূল এবং ক্ষুদ্রতম সংখ্যা বিয়োগ/যোগ করে পূর্ণবর্গ নির্ণয়",
+      "nctb_refs": [
+        "পাঠ 1.3",
+        "উদাহরণ 2 (2304)",
+        "উদাহরণ 3 (31684)",
+        "উদাহরণ 4 (8655 বিয়োগ)",
+        "উদাহরণ 5 (651201 যোগ)",
+        "উদাহরণ 11 (21952 ও 5605 CQ)",
+        "কাজ (1444, 10404)",
+        "অনুশীলনী 1.1: 2(ক-ঘ), 5, 6",
+        "অনুশীলনী 1.2: 23(গ)"
+      ],
+      "nctb_item_count": 13,
+      "isomorphic_merges": 18,
+      "baseline_observations": {
+        "board_exam": 0,
+        "top_school_or_cadet": 18,
+        "guide_or_online_note": 39
+      }
+    },
+    {
+      "type_id": "T4_DecimalSqrtAndApprox",
+      "code": "টাইপ 4",
+      "title_bn": "দশমিক ভগ্নাংশের বর্গমূল ও নির্দিষ্ট দশমিক স্থান পর্যন্ত আসন্ন মান (0-4 বনাম 5-9 নিয়ম)",
+      "nctb_refs": [
+        "পাঠ 1.4",
+        "উদাহরণ 1 (26.5225)",
+        "উদাহরণ 2 (0.002916)",
+        "উদাহরণ 3 (9.253 -> 3 dec)",
+        "উদাহরণ 4 (123 -> 2 dec)",
+        "কাজ (50.6944, 7.12)",
+        "অনুশীলনী 1.2: 2, 6, 11(ক-চ), 12(ক-গ)"
+      ],
+      "nctb_item_count": 17,
+      "isomorphic_merges": 20,
+      "baseline_observations": {
+        "board_exam": 0,
+        "top_school_or_cadet": 21,
+        "guide_or_online_note": 44
+      }
+    },
+    {
+      "type_id": "T5_FractionSqrt",
+      "code": "টাইপ 5",
+      "title_bn": "পূর্ণবর্গ ও সাধারণ/মিশ্র ভগ্নাংশের বর্গমূল (লঘিষ্ঠীকরণ ও আসন্ন মান)",
+      "nctb_refs": [
+        "পাঠ 1.5-1.6",
+        "উদাহরণ 5 (64/81)",
+        "উদাহরণ 6 (52 9/16)",
+        "উদাহরণ 7 (2 8/15 -> 3 dec)",
+        "কাজ (27 46/49, 1 4/5)",
+        "অনুশীলনী 1.2: 1, 13(ক-ঘ), 14(ক-গ)"
+      ],
+      "nctb_item_count": 13,
+      "isomorphic_merges": 15,
+      "baseline_observations": {
+        "board_exam": 0,
+        "top_school_or_cadet": 19,
+        "guide_or_online_note": 32
+      }
+    },
+    {
+      "type_id": "T6_RationalIrrationalNumberLine",
+      "code": "টাইপ 6",
+      "title_bn": "মূলদ ও অমূলদ সংখ্যা শনাক্তকরণ এবং সংখ্যারেখায় স্থাপন",
+      "nctb_refs": [
+        "পাঠ 1.7-1.8",
+        "কাজ (সংখ্যারেখায় 3, 3/2, 1.455, √5)",
+        "অনুশীলনী 1.2: 3, 9, 23(ক)"
+      ],
+      "nctb_item_count": 7,
+      "isomorphic_merges": 10,
+      "baseline_observations": {
+        "board_exam": 0,
+        "top_school_or_cadet": 12,
+        "guide_or_online_note": 25
+      }
+    },
+    {
+      "type_id": "T7_WordProblemsAndConsecSquares",
+      "code": "টাইপ 7",
+      "title_bn": "বাস্তবভিত্তিক শব্দ-সমস্যা (সৈন্য/গাছের সারি, চাঁদা/মজুরি, ক্ষেত্রফল) ও ক্রমিক সংখ্যার বর্গের অন্তর",
+      "nctb_refs": [
+        "উদাহরণ 9 (1296 আমগাছ)",
+        "উদাহরণ 10 (9, 10, 12 স্কাউট দল)",
+        "অনুশীলনী 1.2: 4, 5, 10(CQ), 15, 16, 17, 18, 20, 21, 22, 24(CQ)"
+      ],
+      "nctb_item_count": 13,
+      "isomorphic_merges": 22,
+      "baseline_observations": {
+        "board_exam": 0,
+        "top_school_or_cadet": 28,
+        "guide_or_online_note": 46
+      }
+    }
+  ]
+}

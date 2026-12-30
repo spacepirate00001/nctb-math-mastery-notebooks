@@ -15,5 +15,6 @@ Use this skill ONLY for YouTube tutors explicitly selected by the user.
    - "এই লাইনটা কীভাবে আসলো / কোন নিয়ম" micro-explanations.
    - Common student mistakes highlighted by the tutor.
    - Memory hooks, mental math tricks, and MCQ shortcuts.
-   - Approximate/exact topic timestamps for print QR codes.
+   - Exact verified topic start timestamps (`?t=SECONDS`) extracted from video chapters, pinned comments, or `bn-orig` auto-captions (`yt-dlp --dump-single-json` `json3`).
 5. **Output:** Save JSON + Markdown insights in `tutor_insights/class-XX-ch-YY/`.
+6. **Mandatory Topic-Jump QR Rule (HARD GATE):** Every `types[*].tutor_qr_url` MUST jump directly to the topic's exact verified YouTube timestamp (`https://youtu.be/<id>?t=<SECONDS>`) or point to a dedicated short topic video. NEVER link to `00:00` of a multi-hour One-Shot/marathon video or use a `youtube.com/playlist?list=` URL on a per-type QR (playlists belong only on cover `selected_tutors`). Enforced automatically by `scripts/verify_math.py`.

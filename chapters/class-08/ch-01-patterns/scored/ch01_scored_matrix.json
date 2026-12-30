@@ -1,0 +1,140 @@
+{
+  "chapter": "class-08/ch-01-patterns",
+  "title_bn": "প্যাটার্ন",
+  "weighting_policy": {
+    "board_exam": 3,
+    "top_school_or_cadet": 2,
+    "guide_or_online_note": 1,
+    "telegram_preview": 1,
+    "drive_slide": 1,
+    "nctb_anchor": 2
+  },
+  "ranked_types": [
+    {
+      "type_id": "C8-CH01-T03",
+      "code": "T03",
+      "title_bn": "বীজগণিতীয় রাশি (an + b) গঠন ও যেকোনো পদ নির্ণয়",
+      "nctb_score": 10,
+      "board_count": 7,
+      "school_count": 0,
+      "guide_count": 7,
+      "weighted_score": 42,
+      "isomorphic_clusters_merged": 14,
+      "tier": "A",
+      "allocation": {
+        "label_bn": "অতি গুরুত্বপূর্ণ (Tier A)",
+        "target_mcq": 10,
+        "target_short": 5,
+        "target_cq": 2
+      }
+    },
+    {
+      "type_id": "C8-CH01-T02",
+      "code": "T02",
+      "title_bn": "পার্থক্য বিশ্লেষণ, ক্রমবর্ধমান ও ফিবোনাচ্চি সংখ্যা প্যাটার্ন",
+      "nctb_score": 12,
+      "board_count": 5,
+      "school_count": 0,
+      "guide_count": 8,
+      "weighted_score": 39,
+      "isomorphic_clusters_merged": 12,
+      "tier": "A",
+      "allocation": {
+        "label_bn": "অতি গুরুত্বপূর্ণ (Tier A)",
+        "target_mcq": 10,
+        "target_short": 5,
+        "target_cq": 2
+      }
+    },
+    {
+      "type_id": "C8-CH01-T04",
+      "code": "T04",
+      "title_bn": "স্বাভাবিক, বিজোড় ও সমান্তর প্যাটার্ন ধারার সমষ্টি নির্ণয়",
+      "nctb_score": 8,
+      "board_count": 6,
+      "school_count": 3,
+      "guide_count": 3,
+      "weighted_score": 38,
+      "isomorphic_clusters_merged": 13,
+      "tier": "B",
+      "allocation": {
+        "label_bn": "মধ্যম গুরুত্বপূর্ণ (Tier B)",
+        "target_mcq": 7,
+        "target_short": 4,
+        "target_cq": 2
+      }
+    },
+    {
+      "type_id": "C8-CH01-T07",
+      "code": "T07",
+      "title_bn": "সংখ্যাকে দুইটি স্বাভাবিক সংখ্যার বর্গের সমষ্টিরূপে (ও অন্তররূপে) প্রকাশ",
+      "nctb_score": 8,
+      "board_count": 6,
+      "school_count": 3,
+      "guide_count": 3,
+      "weighted_score": 38,
+      "isomorphic_clusters_merged": 10,
+      "tier": "B",
+      "allocation": {
+        "label_bn": "মধ্যম গুরুত্বপূর্ণ (Tier B)",
+        "target_mcq": 7,
+        "target_short": 4,
+        "target_cq": 2
+      }
+    },
+    {
+      "type_id": "C8-CH01-T05",
+      "code": "T05",
+      "title_bn": "জ্যামিতিক প্যাটার্ন অঙ্কন ও দিয়াশলাইয়ের কাঠির/রেখাংশের সংখ্যা নির্ণয়",
+      "nctb_score": 8,
+      "board_count": 5,
+      "school_count": 0,
+      "guide_count": 4,
+      "weighted_score": 31,
+      "isomorphic_clusters_merged": 11,
+      "tier": "B",
+      "allocation": {
+        "label_bn": "মধ্যম গুরুত্বপূর্ণ (Tier B)",
+        "target_mcq": 7,
+        "target_short": 4,
+        "target_cq": 2
+      }
+    },
+    {
+      "type_id": "C8-CH01-T06",
+      "code": "T06",
+      "title_bn": "3x3 ও 4x4 ম্যাজিক বর্গ গঠন ও ম্যাজিক সংখ্যা নির্ণয়",
+      "nctb_score": 6,
+      "board_count": 5,
+      "school_count": 2,
+      "guide_count": 3,
+      "weighted_score": 31,
+      "isomorphic_clusters_merged": 9,
+      "tier": "C",
+      "allocation": {
+        "label_bn": "তুলনামূলক কম গুরুত্বপূর্ণ (Tier C)",
+        "target_mcq": 5,
+        "target_short": 3,
+        "target_cq": 1
+      }
+    },
+    {
+      "type_id": "C8-CH01-T01",
+      "code": "T01",
+      "title_bn": "স্বাভাবিক ও মৌলিক সংখ্যার প্যাটার্ন (ইরাটোস্থিনিস ছাঁকনি) ও সংখ্যা নিয়ে খেলা",
+      "nctb_score": 8,
+      "board_count": 2,
+      "school_count": 3,
+      "guide_count": 2,
+      "weighted_score": 24,
+      "isomorphic_clusters_merged": 5,
+      "tier": "C",
+      "allocation": {
+        "label_bn": "তুলনামূলক কম গুরুত্বপূর্ণ (Tier C)",
+        "target_mcq": 5,
+        "target_short": 3,
+        "target_cq": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "chapter_id": "class-08/ch-01-patterns",
+  "harvest_date": "2026-12-30",
+  "sources": [
+    {
+      "source_id": "SRC-C8-001",
+      "category": "nctb_anchor",
+      "title": "NCTB Class 8 Mathematics Portal (অষ্টম শ্রেণি গণিত অধ্যায় ১: প্যাটার্ন)",
+      "url": "https://nctb.gov.bd/pages/static-pages/6922dd55933eb65569e148cc",
+      "verified_on": "2026-12-30",
+      "notes": "Official NCTB Class 8 textbook static portal linking Mathematics syllabus."
+    },
+    {
+      "source_id": "SRC-C8-002",
+      "category": "guide_or_online_note",
+      "title": "Courstika: ৮ম শ্রেণির গণিত অনুশীলনী ১ সমাধান (তত্ত্ব, ছাঁকনি, ম্যাজিক বর্গ, বিভাজ্যতা, অনুশীলনী)",
+      "url": "https://courstika.com/%E0%A7%AE%E0%A6%AE-%E0%A6%97%E0%A6%A3%E0%A6%BF%E0%A6%A4-%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%B6%E0%A7%80%E0%A6%B2%E0%A6%A8%E0%A7%80-%E0%A7%A7/",
+      "verified_on": "2026-12-30",
+      "notes": "Complete Bengali explanations of Sieve of Eratosthenes, odd-number sums, 3x3 & 4x4 magic squares, number-play (11/9/99), divisibility rules (2-10), and algebraic rule formation."
+    },
+    {
+      "source_id": "SRC-C8-003",
+      "category": "guide_or_online_note",
+      "title": "School Math BD: JSC/Class 8 Math Chapter 1 Full Exercise 1 Solution (Items 1-8)",
+      "url": "https://www.schoolmathbd.com/2020/11/blog-post.html",
+      "verified_on": "2026-12-30",
+      "notes": "Full textbook Exercise 1 items 1(a-f), 2(a-f), 3(a-d), 4(a-c), 5 (error-correction 8->7), 6-7, and 8 (triangle matchsticks)."
+    },
+    {
+      "source_id": "SRC-C8-004",
+      "category": "guide_or_online_note",
+      "title": "School Math BD (2026 Edition): প্যাটার্ন ১ম অধ্যায় MCQ 1-5, CQ 6-7, Short Qs 8(ক-ঙ)",
+      "url": "https://www.schoolmathbd.com/2026/07/pattern-class-8-math-bd-2026-1st-chapter.html",
+      "verified_on": "2026-12-30",
+      "notes": "Updated Class 8 Ch 1 exercise set including divisibility MCQs, matchstick CQ 6 (6k-2), sum & digit-reversal CQ 7, and 5 short questions 8(ক-ঙ)."
+    },
+    {
+      "source_id": "SRC-C8-005",
+      "category": "guide_or_online_note",
+      "title": "Satt Academy: অষ্টম শ্রেণি প্যাটার্ন CQ Question Bank (84 Questions)",
+      "url": "https://sattacademy.com/academy/subject=%E0%A6%AA%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%9F%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A8/written",
+      "verified_on": "2026-12-30",
+      "notes": "Verified public written CQ bank listing 84 pattern creative questions and textbook solutions."
+    },
+    {
+      "source_id": "SRC-C8-006",
+      "category": "guide_or_online_note",
+      "title": "Teachers' Portal (শিক্ষক বাতায়ন): প্যাটার্ন সৃজনশীল প্রশ্ন ও সমাধান (৮ম শ্রেণি)",
+      "url": "https://www.teachers.gov.bd/content/details/1732881",
+      "verified_on": "2026-12-30",
+      "notes": "Bangladeshi government Teachers' Portal Class 8 Ch 1 CQ resource (paired with content ID 926973)."
+    },
+    {
+      "source_id": "SRC-C8-007",
+      "category": "top_school_or_cadet",
+      "title": "Khaborer Kagoj Education: Wills Little Flower School & College (AHM Sayeduzzaman) 14 Pattern MCQs",
+      "url": "https://www.khaborerkagoj.com/education/876129",
+      "verified_on": "2026-12-30",
+      "notes": "14 Class 8 Ch 1 MCQs authored by Senior Math Teacher, Wills Little Flower School & College, Dhaka (note: Q2 prints typo key 301 where mathematical answer for 30*31/2 is 465)."
+    },
+    {
+      "source_id": "SRC-C8-008",
+      "category": "top_school_or_cadet",
+      "title": "Cadet College 8th Class Entry Test Mathematics Preparation",
+      "url": "https://www.youtube.com/watch?v=5W46Bb9hJpg",
+      "verified_on": "2026-12-30",
+      "notes": "Verified Cadet College 8th Class Entry Test math stream reference (with past paper walkthrough mqmg6DFcKwE)."
+    },
+    {
+      "source_id": "SRC-C8-009",
+      "category": "drive_slide",
+      "title": "Fahad's Tutorial (Aminul Sir): Class 8 Chapter 1 Pattern Official Smartboard PDF (44 Slides)",
+      "url": "https://drive.google.com/file/d/1lTWj8ZlPUUocgwQlLRxsFqsXfi86OMqe/view?usp=drivesdk",
+      "verified_on": "2026-12-30",
+      "notes": "44-slide annotated lecture PDF (class 8 chapter1 aminul sir.pdf) linked from xwWF2OIV7CI; visually inspected via rendered contact sheets ft_sheet_1..4.png. Contains JSC 2015-2019 Board MCQs and Sylhet/Mymensingh 2019 CQs."
+    },
+    {
+      "source_id": "SRC-C8-010",
+      "category": "drive_slide",
+      "title": "Fahad's Tutorial (@FahadsTutorialSSC): Class 8 Math Ch 1 One Shot (2:09:44, Aminul Sir)",
+      "url": "https://www.youtube.com/watch?v=xwWF2OIV7CI",
+      "verified_on": "2026-12-30",
+      "notes": "Full chapter lecture matching the 44-slide smartboard PDF."
+    },
+    {
+      "source_id": "SRC-C8-011",
+      "category": "top_school_or_cadet",
+      "title": "Fahad's Tutorial (@FahadsTutorial): Class 8 Junior Scholarship MCQ Series Ch 1 (1:04:39, Aminul Sir)",
+      "url": "https://www.youtube.com/watch?v=A5r0LTYqZFQ",
+      "verified_on": "2026-12-30",
+      "notes": "Junior Scholarship exam focused MCQ/SQ class; Bangla subtitle extracted and analyzed."
+    },
+    {
+      "source_id": "SRC-C8-012",
+      "category": "guide_or_online_note",
+      "title": "Amader School (@FahadHossainEdutubebd): Class 8 Math Chapter 1 Arithmetic (23:45)",
+      "url": "https://www.youtube.com/watch?v=5TaKiVqREQY",
+      "verified_on": "2026-12-30",
+      "notes": "Foundational Pattern arithmetic tutorial on Fahad Sir's Amader School channel."
+    },
+    {
+      "source_id": "SRC-C8-013",
+      "category": "guide_or_online_note",
+      "title": "Class 8 Rakib's Classroom (@rakibsclassroomschool): Ch 1 Pattern 100% Complete Class (5:21:40)",
+      "url": "https://www.youtube.com/watch?v=I8Z9252rN38",
+      "verified_on": "2026-12-30",
+      "notes": "5h21m full marathon class; 264k-char Bangla transcript extracted. Drive note link 1_HgruBMVBvU-edXaECmZhTPRV8oiktGR in folder 1pSLKVBXTklWQUmuNxVhAd6GkbpppcPpm was audited and found to contain Ch 7 Set slides, so only verified video transcript I8Z9252rN38 is used for Ch 1."
+    },
+    {
+      "source_id": "SRC-C8-014",
+      "category": "top_school_or_cadet",
+      "title": "Rakib's Classroom (@Rakibs_SSC): Class 8 Annual & Scholarship Full Prep (10:40:40)",
+      "url": "https://www.youtube.com/watch?v=Z8zTS9ZvEk8",
+      "verified_on": "2026-12-30",
+      "notes": "Combined annual and Class 8 scholarship preparation marathon (supplemented by Z7dm_8k4C40)."
+    },
+    {
+      "source_id": "SRC-C8-015",
+      "category": "guide_or_online_note",
+      "title": "Chamok Hasan (@ChamokHasan): Visual Intuition of Sum of First n Natural Numbers, Squares & Cubes (13:38)",
+      "url": "https://www.youtube.com/watch?v=0A_95B2XBaY",
+      "verified_on": "2026-12-30",
+      "notes": "Intuitive visual derivation of triangular numbers and sum formulas (related playlists: PLbMk9mX0JsP-LkCl61Al3fKBkhnXpbgvy, PLC7AA1977C7D18DEF)."
+    },
+    {
+      "source_id": "SRC-C8-016",
+      "category": "board_exam",
+      "title": "JSC Dhaka Board 2019 CQ (7, 13, 19, 25,...; 325 sum of 2 squares; 52nd term; 130-term sum)",
+      "url": "https://www.youtube.com/watch?v=SHYJtSUAzvw",
+      "verified_on": "2026-12-30",
+      "notes": "Non-selected channel cited strictly for verified JSC 2019 Dhaka Board CQ stem/solution (also RqDFqkgqgBk)."
+    },
+    {
+      "source_id": "SRC-C8-017",
+      "category": "board_exam",
+      "title": "JSC Mymensingh Board 2019 CQ (8, 13, 18, 23,... & 5k+2)",
+      "url": "https://www.youtube.com/watch?v=pj403bdfN1w",
+      "verified_on": "2026-12-30",
+      "notes": "Verified both via FT Slide 43 (SRC-C8-009) and YouTube TPV0DLsZdts / pj403bdfN1w."
+    },
+    {
+      "source_id": "SRC-C8-018",
+      "category": "board_exam",
+      "title": "JSC Sylhet Board 2019 CQ (38, 49, 62, 77, 94,... & 10, 17, 24, 31, 38,...)",
+      "url": "https://www.youtube.com/watch?v=0k-iJ98iAYQ",
+      "verified_on": "2026-12-30",
+      "notes": "Full CQ stem & step-by-step board solution verified on FT Slides 39-42 (SRC-C8-009) and 8Va5ymCssTc."
+    },
+    {
+      "source_id": "SRC-C8-019",
+      "category": "board_exam",
+      "title": "JSC 2019 Other Boards CQs: Cumilla, Chattogram, Rajshahi, Dinajpur, Barishal, Jashore",
+      "url": "https://www.youtube.com/watch?v=W_KMv1Oy0io",
+      "verified_on": "2026-12-30",
+      "notes": "Verified 2019 Ch 1 CQ links: Jashore (W_KMv1Oy0io), Cumilla (k-4K1_nhAUs, nyiYoHxhz5o), Chattogram (LFF6ToyHmVA, JBdBq-Biaao), Rajshahi (AMjlDCb0iAQ, jRYDH0EwZjE), Dinajpur (J13e9jjXreg, BmBetGvR5Qs), Barishal (ulgMMJUvi3Y, Cq3rS26kXWc)."
+    },
+    {
+      "source_id": "SRC-C8-020",
+      "category": "board_exam",
+      "title": "JSC 2018 Board CQs: Dhaka, Rajshahi, Chattogram",
+      "url": "https://youtu.be/SIsWfXh9eTI",
+      "verified_on": "2026-12-30",
+      "notes": "Non-selected channels cited strictly for verified JSC 2018 Ch 1 CQs: Dhaka 2018 (SIsWfXh9eTI, rha_hK4cNHE, EGKttvQP0O0), Rajshahi 2018 (xQmyu-RDdhY), Chattogram 2018 (PMWpygG8Law)."
+    },
+    {
+      "source_id": "SRC-C8-021",
+      "category": "board_exam",
+      "title": "JSC 2017 Board CQs: Dhaka, Chattogram, Jashore, Cumilla, Dinajpur",
+      "url": "https://www.youtube.com/watch?v=wVI95vKFIJg",
+      "verified_on": "2026-12-30",
+      "notes": "Verified JSC 2017 Ch 1 CQs: Dhaka (wVI95vKFIJg, jNmRFYc8kXk), Chattogram (7o77u5ObUVY), Jashore (i6VJ-D5x7A4), Cumilla (NrslqijdMnY), Dinajpur (XrSKP2WqGG8)."
+    },
+    {
+      "source_id": "SRC-C8-022",
+      "category": "board_exam",
+      "title": "JSC 2016 Cumilla Board Math MCQ (Part 4)",
+      "url": "https://www.youtube.com/watch?v=MVS3gqjhtjc",
+      "verified_on": "2026-12-30",
+      "notes": "Verified JSC 2016 MCQ source; supplemented by Dinajpur 2015, Dhaka/Jashore/Barishal 2016 MCQs in FT Slide Deck (SRC-C8-009)."
+    },
+    {
+      "source_id": "SRC-C8-023",
+      "category": "telegram_preview",
+      "title": "Public Telegram Channels Audited (abswerchat, educationblog24_official)",
+      "url": "https://t.me/s/educationblog24_official",
+      "verified_on": "2026-12-30",
+      "notes": "Audited public web previews https://t.me/s/abswerchat (0 public messages exposed) and https://t.me/s/educationblog24_official (20 recent posts, 0 Class 8 Ch 1 items)."
+    }
+  ]
+}

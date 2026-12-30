@@ -1,12 +1,18 @@
 #!/usr/bin/env python3
 """
 score_questions.py
-Computes Weighted Frequency Scores (Board x3, Top School/Cadet x2, Guide/Online x1),
-deduplicates isomorphic problems, and allocates Tier A/B/C counts for a chapter.
+Computes Weighted Frequency Scores (Board x3, Top School/Cadet x2, NCTB x2, Guide/Online x1),
+deduplicates isomorphic problems, and allocates Tier A/B/C counts for any chapter.
+
+Usage:
+  python3 scripts/score_questions.py --chapter-dir chapters/class-06/ch-01-natural-numbers-fractions
 """
+import argparse
 import json
 import sys
 from pathlib import Path
+
+REPO = Path("/home/antigravity/nctb-math-mastery-notebooks")
 
 WEIGHTS = {
     "board_exam": 3,
@@ -18,14 +24,24 @@ WEIGHTS = {
 }
 
 TIER_ALLOCATION = {
-    "A": {"label_bn": "অতি গুরুত্বপূর্ণ (Tier A)", "target_mcq": 12, "target_short": 6, "target_cq": 3},
-    "B": {"label_bn": "মধ্যম গুরুত্বপূর্ণ (Tier B)", "target_mcq": 8, "target_short": 5, "target_cq": 2},
-    "C": {"label_bn": "তুলনামূলক কম গুরুত্বপূর্ণ (Tier C)", "target_mcq": 5, "target_short": 4, "target_cq": 1},
+    "A": {"label_bn": "অতি গুরুত্বপূর্ণ (Tier A)", "target_mcq": 10, "target_short": 5, "target_cq": 2},
+    "B": {"label_bn": "মধ্যম গুরুত্বপূর্ণ (Tier B)", "target_mcq": 7, "target_short": 4, "target_cq": 2},
+    "C": {"label_bn": "তুলনামূলক কম গুরুত্বপূর্ণ (Tier C)", "target_mcq": 5, "target_short": 3, "target_cq": 1},
 }
 
 def main():
-    repo = Path("/home/antigravity/nctb-math-mastery-notebooks")
-    ch_dir = repo / "chapters/class-09/ch-01-real-numbers"
+    parser = argparse.ArgumentParser()
+    parser.add_argument(
+        "--chapter-dir",
+        default="chapters/class-09/ch-01-real-numbers",
+        help="Relative or absolute path to chapter directory",
+    )
+    args = parser.parse_args()
+
+    ch_dir = Path(args.chapter_dir)
+    if not ch_dir.is_absolute():
+        ch_dir = REPO / ch_dir
+
     anchor_path = ch_dir / "anchor/nctb_ch01_anchor.json"
     raw_path = ch_dir / "raw_pool/harvested_questions.json"
     out_path = ch_dir / "scored/ch01_scored_matrix.json"
@@ -40,10 +56,10 @@ def main():
     type_scores = {}
     for t in anchor["core_types"]:
         tid = t["type_id"]
-        # Base score from NCTB textbook presence
         nctb_hits = t.get("nctb_item_count", 1)
         type_scores[tid] = {
             "type_id": tid,
+            "code": t.get("code", tid),
             "title_bn": t["title_bn"],
             "nctb_score": nctb_hits * WEIGHTS["nctb_anchor"],
             "board_count": 0,
@@ -53,7 +69,6 @@ def main():
             "isomorphic_clusters_merged": t.get("isomorphic_merges", 0),
         }
 
-    # Accumulate scores from raw pool if present
     for entry in raw.get("entries", raw.get("questions", [])):
         tid = entry.get("mapped_type_id")
         if tid not in type_scores:
@@ -69,11 +84,10 @@ def main():
         else:
             type_scores[tid]["guide_count"] += freq
 
-    # Allow anchor baseline board/school/guide observations for transparent scoring
     for t in anchor["core_types"]:
         tid = t["type_id"]
         obs = t.get("baseline_observations", {})
-        if type_scores[tid]["board_count"] == 0 and obs:
+        if type_scores[tid]["weighted_score"] == type_scores[tid]["nctb_score"] and obs:
             type_scores[tid]["board_count"] = obs.get("board_exam", 0)
             type_scores[tid]["school_count"] = obs.get("top_school_or_cadet", 0)
             type_scores[tid]["guide_count"] = obs.get("guide_or_online_note", 0)
@@ -85,11 +99,13 @@ def main():
             )
 
     ranked = sorted(type_scores.values(), key=lambda x: x["weighted_score"], reverse=True)
-    # Assign tiers: top 3 -> A, next 3 -> B, rest -> C
+    n = len(ranked)
+    tier_a_cut = max(2, round(n * 0.35))
+    tier_b_cut = max(tier_a_cut + 2, round(n * 0.72))
     for idx, row in enumerate(ranked):
-        if idx < 3:
+        if idx < tier_a_cut:
             tier = "A"
-        elif idx < 6:
+        elif idx < tier_b_cut:
             tier = "B"
         else:
             tier = "C"
@@ -97,8 +113,8 @@ def main():
         row["allocation"] = TIER_ALLOCATION[tier]
 
     out = {
-        "chapter": "class-09/ch-01-real-numbers",
-        "title_bn": "বাস্তব সংখ্যা (Real Numbers)",
+        "chapter": anchor.get("chapter_id", str(ch_dir.relative_to(REPO))),
+        "title_bn": anchor.get("chapter_title_bn", ""),
         "weighting_policy": WEIGHTS,
         "ranked_types": ranked,
     }

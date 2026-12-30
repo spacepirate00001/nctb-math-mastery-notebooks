@@ -2,31 +2,27 @@
 name: print-design-and-layout
 description: Render ink-saving, page-saving A4 duplex 2-column vertical-split B&W photocopy-friendly HTML+KaTeX+Playwright PDFs with fun study-themed line-art SVGs, QR codes, and visual PNG audit.
 ---
-# Print Design & Layout (Ink-Saving 2-Column Duplex B&W — A4, Normal & DEC)
+# Print Design & Layout (Ink-Saving 2-Column Duplex B&W — A4, Normal & DEC, v1.3)
 
 Use this skill to compile verified chapter JSON into print-ready Student and Teacher PDFs in BOTH editions (`normal` and `dec`).
 
 ## Hard Print Constraints
-1. **Strict English Digits (`0–9`) Everywhere:** Convert every digit in rendered HTML (`bn_to_en_digits()`) so ZERO Bengali digits (`০–৯`) ever appear anywhere (phone `01404-793202`, page numbers, years, counts, ordinals).
-2. **Page Size & Duplex Margins:** Strictly **A4 (`210mm × 297mm`)**, duplex-safe mirror margins (`10mm` top/bottom, `9mm` outer, `12mm` inner gutter via `@page :left` / `@page :right`).
-3. **2-Column Vertical Split:** Two crisp vertical columns (`column-count: 2` with `column-rule: 0.75pt solid #777`).
-4. **Zero Huge Blank Column Gaps:** Tall Model Problem boxes use `break-inside: auto` (while individual `.model-step` rows use `break-inside: avoid` and `.box-title` uses `break-after: avoid`).
-5. **Ink-Saving High-Contrast B&W:** Pure `#ffffff` background, crisp `#111111` text, thin `#444444` solid/dashed borders. Never use heavy toner-wasting black fills.
-6. **Typography, Math Clarity & Repeating Dots (পৌনঃপুনিক):**
-   - Body font: `Noto Sans Bengali` / `Hind Siliguri`, `8.1–8.4pt` with generous `line-height: 1.54`–`1.68` on math-heavy lines and MCQ options (`7.8–8pt`).
-   - KaTeX scale: `.katex { font-size: 1.07em; }` so stacked roots/fractions and **পৌনঃপুনিক বিন্দু (repeating dots)** never collide or look tiny.
-   - Escape raw `<` and `>` inside math strings (`safe_rich()`), and strip duplicate `"কীভাবে আসলো:"` prefixes (`clean_rule()`).
-7. **Dual Brand Editions & Auto Drive Archiving:**
-   - **`normal` (Open MIT / GitHub + Drive):** Author `আব্দুল্লাহ আল মাহমুদ`, `মোবাইল: 01404-793202`, no watermark. Save in GitHub AND upload to private Google Drive subfolder **`NCTB Math Mastery Notebook/Normal Edition`** (`1ozye23hMzbPtAy9wLDBlbuz7us2iBrao`).
-   - **`dec` (Different Education Center / Private Google Drive):**
-     - Cover prominently displays **Different Education Center** (`ডিফারেন্ট এডুকেশন সেন্টার`) + `আব্দুল্লাহ আল মাহমুদ` + `মোবাইল: 01404-793202`.
-     - Clearly visible diagonal center watermark (`Different Education Center`) on **EVERY page** (`position: fixed`, `42pt`, `font-weight: 800`, `rgba(0,0,0,0.15)`).
-     - Full address in `@page` bottom-left footer AND bottom footer box: `আরসিআরসি রোড, কোর্টপাড়া, কুষ্টিয়া (বারো শরীফ দরবারের বিপরীত পাশে)`.
-     - Upload privately to Google Drive subfolder **`NCTB Math Mastery Notebook/Different Education Center`** (`1hg8fwaMPJ7ZOG18Sb-C08CfQZMhGFrFV`) and gitignore from the public MIT repo (`chapters/**/output/dec/`).
-   - Root Google Drive folder: **`NCTB Math Mastery Notebook`** (`1WdY8J9XwgRl0gIz99j4rMAZjsQDdxwu6`, private to owner).
-8. **Clean Copy Rules:**
-   - No `"PILOT v1.0 • MIT"`, no printing slogans in cover subtitle, no `"কোনো ধাপ বাদ নেই"` pill, no `"অনুশীলনের উত্তর এই শিটে নেই..."` quote suffix, no `"টিয়ার ও গুরুত্বমানের অর্থ:"` or `"গুরুত্বমান স্কোর হিসাব:"` prefix headings.
-   - Enforce in renderer code that `mixed_challenge` never outputs `.hint` blocks.
-9. **Scannable QR Codes:** Top tutor cards `42px`, per-Type tutor QR `40px`, prerequisite Drive QR `38px`, bottom GitHub QR `44px` next to `"নতুন উৎস বা নতুন নিয়ম সংযোজন করে সহযোগিতা করুন"`.
-10. **Fun Study-Themed Line-Art SVGs:** Minimal stroke-only SVG doodles (pencil, pen, ruler, compass, lightbulb, star).
-11. **Visual Audit Gate:** Render pages to PNG via `pdftoppm -png -r 140` and inspect both Normal and DEC editions with `view_file` before uploading/pushing.
+1. **Strict English Digits (`0–9`) Everywhere:** Convert every digit in rendered HTML (`bn_to_en_digits()`) so ZERO Bengali digits (`০–৯`) ever appear anywhere.
+2. **Page Size & Duplex Margins:** Strictly **A4 (`210mm × 297mm`)**, mirror gutters (`10mm` top/bottom, `9mm` outer, `12mm` inner gutter via `@page :left` / `@page :right`).
+3. **2-Column Vertical Split:** Two crisp vertical columns (`column-count: 2`, `column-rule: 0.75pt solid #777`).
+4. **Zero Huge Blank Column Gaps:** Tall Model Problem boxes use `break-inside: auto` (`.model-step` uses `break-inside: avoid`).
+5. **Ink-Saving High-Contrast B&W:** Pure `#ffffff` background, `#111111` text, thin `#444444` solid/dashed borders.
+6. **Typography, Math Clarity & Repeating Dots:** `Noto Sans Bengali`, `8.1–8.4pt` body, generous `line-height: 1.54–1.68`, `.katex { font-size: 1.07em; }`, `safe_rich()`, `clean_rule()`.
+7. **Visual Diagram Renderers (`visual_block`):**
+   - `tree_diagram` — Stroke-only B&W SVG hierarchy tree.
+   - `number_line` — Stroke-only B&W SVG number line with labeled ticks/interval highlight.
+   - `sqrt_division_grid` — Authentic exam-notebook long-division grid with doubled-divisor column.
+   - `repeating_column_grid` — 3-zone (`পূর্ণ ও অনাবৃত | আবৃত | অতিরিক্ত 2 ঘর`) column table with carry (`← +1`) / borrow (`-1 →`) arrow callouts.
+   - `magic_square_grid` — Clean bordered `n×n` grid for magic squares.
+8. **Proof Side Notes (`.side-note`):** Subtle dashed badge/inline pill rendering `টীকা: ...` on hard proof steps.
+9. **1-Page `"এক নজরে পুরো অধ্যায়"` Cheat Sheet:** Forced fresh page (`page-break-before: always;`) at the end of Student Edition in crisp 2-column formula + trap + quick-value layout.
+10. **Dual Brand Editions & Auto Drive Archiving:**
+    - **`normal` (Open MIT / GitHub + Drive):** `আব্দুল্লাহ আল মাহমুদ`, `01404-793202`, no watermark. Save in GitHub + Drive `NCTB Math Mastery Notebook/Normal Edition` (`1ozye23hMzbPtAy9wLDBlbuz7us2iBrao`).
+    - **`dec` (Different Education Center / Private Drive):** Cover branding, diagonal watermark (`42pt`, `font-weight: 800`, `rgba(0,0,0,0.15)`) on every page, Kushtia address footer. Save privately in Drive `NCTB Math Mastery Notebook/Different Education Center` (`1hg8fwaMPJ7ZOG18Sb-C08CfQZMhGFrFV`) and gitignore (`chapters/**/output/dec/`).
+11. **Clean Copy & Exact Topic-Jump QR Codes:** No `"PILOT v1.0 • MIT"`, no printing slogans, no `"কোনো ধাপ বাদ নেই"`, no hints in `mixed_challenge`, scannable QR codes (`38–44px`), GitHub contribution QR + `"নতুন উৎস বা নতুন নিয়ম সংযোজন করে সহযোগিতা করুন"`. Every per-type `tutor_qr_url` MUST use a verified `?t=SECONDS` YouTube deep-link (or dedicated short topic video), and `build_pdf.py` prints `▶ HH:MM:SS থেকে` (or `▶ সরাসরি টপিক`) in ASCII digits directly under the QR.
+12. **CLI Support:** `build_pdf.py --chapter-dir <path> [--dry-run-html]` (supports in-memory HTML validation without generating PDFs when requested).

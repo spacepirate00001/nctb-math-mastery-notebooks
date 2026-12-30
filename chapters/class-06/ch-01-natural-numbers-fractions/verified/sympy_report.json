@@ -1,0 +1,298 @@
+{
+  "chapter": "class-06/ch-01-natural-numbers-fractions",
+  "total_math_checks": 36,
+  "passed_checks": 36,
+  "failed_checks": 0,
+  "schema_errors": [],
+  "status": "PASS",
+  "details": [
+    {
+      "id": "C6-V01",
+      "desc": "97410 - 10479 = 86931",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "86931",
+      "expected": "86931"
+    },
+    {
+      "id": "C6-V02",
+      "desc": "1038 + 8310 = 9348",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "9348",
+      "expected": "9348"
+    },
+    {
+      "id": "C6-V03",
+      "desc": "8000 - 8 = 7992",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "7992",
+      "expected": "7992"
+    },
+    {
+      "id": "C6-V04",
+      "desc": "3000 - 900 = 2100",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "2100",
+      "expected": "2100"
+    },
+    {
+      "id": "C6-V05",
+      "desc": "gcd(16, 25) = 1",
+      "kind": "gcd_lcm",
+      "passed": true,
+      "got": "1",
+      "expected": "1"
+    },
+    {
+      "id": "C6-V06",
+      "desc": "gcd(27, 40) = 1",
+      "kind": "gcd_lcm",
+      "passed": true,
+      "got": "1",
+      "expected": "1"
+    },
+    {
+      "id": "C6-V07",
+      "desc": "gcd(48, 63) = 3",
+      "kind": "gcd_lcm",
+      "passed": true,
+      "got": "3",
+      "expected": "3"
+    },
+    {
+      "id": "C6-V08",
+      "desc": "gcd(12, 18) = 6",
+      "kind": "gcd_lcm",
+      "passed": true,
+      "got": "6",
+      "expected": "6"
+    },
+    {
+      "id": "C6-V09",
+      "desc": "lcm(12, 18) = 36",
+      "kind": "gcd_lcm",
+      "passed": true,
+      "got": "36",
+      "expected": "36"
+    },
+    {
+      "id": "C6-V10",
+      "desc": "lcm(12, 18, 24) = 72",
+      "kind": "gcd_lcm",
+      "passed": true,
+      "got": "72",
+      "expected": "72"
+    },
+    {
+      "id": "C6-V11",
+      "desc": "lcm(10, 15, 20) = 60",
+      "kind": "gcd_lcm",
+      "passed": true,
+      "got": "60",
+      "expected": "60"
+    },
+    {
+      "id": "C6-V12",
+      "desc": "gcd(24, 36) = 12",
+      "kind": "gcd_lcm",
+      "passed": true,
+      "got": "12",
+      "expected": "12"
+    },
+    {
+      "id": "C6-V13",
+      "desc": "lcm(6, 8, 12) = 24",
+      "kind": "gcd_lcm",
+      "passed": true,
+      "got": "24",
+      "expected": "24"
+    },
+    {
+      "id": "C6-V14",
+      "desc": "gcd(24, 36, 48) = 12",
+      "kind": "gcd_lcm",
+      "passed": true,
+      "got": "12",
+      "expected": "12"
+    },
+    {
+      "id": "C6-V15",
+      "desc": "lcm(24, 36, 48) = 144",
+      "kind": "gcd_lcm",
+      "passed": true,
+      "got": "144",
+      "expected": "144"
+    },
+    {
+      "id": "C6-V16",
+      "desc": "gcd(16, 24, 32) = 8",
+      "kind": "gcd_lcm",
+      "passed": true,
+      "got": "8",
+      "expected": "8"
+    },
+    {
+      "id": "C6-V17",
+      "desc": "(6*72)/18 = 24",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "24",
+      "expected": "24"
+    },
+    {
+      "id": "C6-V18",
+      "desc": "(4*48)/12 = 16",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "16",
+      "expected": "16"
+    },
+    {
+      "id": "C6-V19",
+      "desc": "2/3 + 3/4 - 5/6 = 7/12",
+      "kind": "fraction_op",
+      "passed": true,
+      "got": "7/12",
+      "expected": "7/12"
+    },
+    {
+      "id": "C6-V20",
+      "desc": "1/2 + 1/4 = 3/4",
+      "kind": "fraction_op",
+      "passed": true,
+      "got": "3/4",
+      "expected": "3/4"
+    },
+    {
+      "id": "C6-V21",
+      "desc": "7/3 - 3/2 = 5/6",
+      "kind": "fraction_op",
+      "passed": true,
+      "got": "5/6",
+      "expected": "5/6"
+    },
+    {
+      "id": "C6-V22",
+      "desc": "3/2 + 8/3 = 25/6",
+      "kind": "fraction_op",
+      "passed": true,
+      "got": "25/6",
+      "expected": "25/6"
+    },
+    {
+      "id": "C6-V23",
+      "desc": "1/4 + 2/5 = 13/20",
+      "kind": "fraction_op",
+      "passed": true,
+      "got": "13/20",
+      "expected": "13/20"
+    },
+    {
+      "id": "C6-V24",
+      "desc": "1 - 13/20 = 7/20",
+      "kind": "fraction_op",
+      "passed": true,
+      "got": "7/20",
+      "expected": "7/20"
+    },
+    {
+      "id": "C6-V25",
+      "desc": "2/3 * 3/4 = 1/2",
+      "kind": "fraction_op",
+      "passed": true,
+      "got": "1/2",
+      "expected": "1/2"
+    },
+    {
+      "id": "C6-V26",
+      "desc": "(3/4) / (3/8) = 2",
+      "kind": "fraction_op",
+      "passed": true,
+      "got": "2",
+      "expected": "2"
+    },
+    {
+      "id": "C6-V27",
+      "desc": "5/2 * 4/5 = 2",
+      "kind": "fraction_op",
+      "passed": true,
+      "got": "2",
+      "expected": "2"
+    },
+    {
+      "id": "C6-V28",
+      "desc": "(5/6) / (10/9) = 3/4",
+      "kind": "fraction_op",
+      "passed": true,
+      "got": "3/4",
+      "expected": "3/4"
+    },
+    {
+      "id": "C6-V29",
+      "desc": "3/5 * 1/2 = 3/10",
+      "kind": "fraction_op",
+      "passed": true,
+      "got": "3/10",
+      "expected": "3/10"
+    },
+    {
+      "id": "C6-V30",
+      "desc": "2/9 * 4/3 = 8/27",
+      "kind": "fraction_op",
+      "passed": true,
+      "got": "8/27",
+      "expected": "8/27"
+    },
+    {
+      "id": "C6-V31",
+      "desc": "3/20 * 9/2 = 27/40",
+      "kind": "fraction_op",
+      "passed": true,
+      "got": "27/40",
+      "expected": "27/40"
+    },
+    {
+      "id": "C6-V32",
+      "desc": "0.4 * 0.25 = 0.1",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "1/10",
+      "expected": "Rational(1,10)"
+    },
+    {
+      "id": "C6-V33",
+      "desc": "3.6 / 0.12 = 30",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "30",
+      "expected": "30"
+    },
+    {
+      "id": "C6-V34",
+      "desc": "2.5 * 60.50 = 151.25",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "605/4",
+      "expected": "Rational(605,4)"
+    },
+    {
+      "id": "C6-V35",
+      "desc": "500 - 241.25 = 258.75",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "1035/4",
+      "expected": "Rational(1035,4)"
+    },
+    {
+      "id": "C6-V36",
+      "desc": "72 * 3/4 + 6 = 60",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "60",
+      "expected": "60"
+    }
+  ]
+}

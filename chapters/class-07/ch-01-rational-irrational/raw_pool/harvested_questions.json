@@ -1,0 +1,399 @@
+{
+  "chapter": "class-07/ch-01-rational-irrational",
+  "harvested_at": "2026-12-30T06:33:00Z",
+  "nctb_syllabus_inventory": {
+    "chapter_title_bn": "প্রথম অধ্যায়: মূলদ ও অমূলদ সংখ্যা (Rational and Irrational Numbers)",
+    "exercises": "অনুশীলনী 1.1 (প্রশ্ন 1-6) ও অনুশীলনী 1.2 (প্রশ্ন 1-24)",
+    "sections_and_concepts": [
+      "1.1 বর্গ ও বর্গমূল (Square & Square Root, √ চিহ্ন, বর্গের বাহু ও ক্ষেত্রফল a²)",
+      "1.2 পূর্ণবর্গ সংখ্যা (Perfect Square m = n²; 1-20 বর্গ সারণি; এককের অঙ্ক 0,1,4,5,6,9 বনাম 2,3,7,8; জোড়/বিজোড় শূন্য; মৌলিক গুণনীয়কের সাহায্যে বর্গমূল)",
+      "1.3 ভাগের সাহায্যে বর্গমূল নির্ণয় (ডানদিক থেকে জোড়া গঠন, ফোঁটা দিয়ে বর্গমূলের অঙ্কসংখ্যা নির্ণয়, পূর্ণবর্গ করতে গুণ/ভাগ/বিয়োগ/যোগ)",
+      "1.4 দশমিক ভগ্নাংশের বর্গমূল নির্ণয় (অখণ্ড ও দশমিক অংশের জোড়া, এক জোড়া শূন্যে একটি শূন্য, ২ বা ৩ দশমিক স্থান পর্যন্ত আসন্ন মান)",
+      "1.5 পূর্ণবর্গ ভগ্নাংশ (লঘিষ্ঠ আকারে লব ও হর উভয়ই পূর্ণবর্গ হলে)",
+      "1.6 ভগ্নাংশের বর্গমূল (√লব / √হর এবং হর পূর্ণবর্গ না হলে গুণ করে পূর্ণবর্গীকরণ)",
+      "1.7 মূলদ ও অমূলদ সংখ্যা (দুটি পূর্ণসংখ্যার অনুপাত p/q বনাম অসীম দশমিক √2, √3, √5, √7)",
+      "1.8 সংখ্যারেখায় মূলদ ও অমূলদ সংখ্যাকে প্রকাশ (যেমন 2, 1 3/4, √3 ≈ 1.7)"
+    ],
+    "textbook_activities_and_examples": [
+      "কাজ (1.2): পূর্ণবর্গ যাচাই (2062, 1057, 23453, 33333, 2500, 529, 300, 1068) ও বর্গের একক অঙ্ক নির্ণয় (1273, 1426, 13645, 9876474, 99580)",
+      "উদাহরণ 1 (3136), কাজ (1024, 1849) — মৌলিক গুণনীয়কে বর্গমূল",
+      "উদাহরণ 2 (2304), উদাহরণ 3 (31684), কাজ (1444, 10404), ফোঁটায় অঙ্কসংখ্যা কাজ (3136, 1234321, 52900)",
+      "উদাহরণ 4 (8655 বিয়োগ), উদাহরণ 5 (651201 যোগ), পরিশিষ্ট উদাহরণ 6 (972 গুণ) ও উদাহরণ 7 (1568 ভাগ)",
+      "দশমিক উদাহরণ 1 (26.5225), উদাহরণ 2 (0.002916), উদাহরণ 3 (9.253), উদাহরণ 4 (123), কাজ (50.6944, 7.12)",
+      "ভগ্নাংশ উদাহরণ 5 (64/81), উদাহরণ 6 (52 9/16), উদাহরণ 7 (2 8/15), কাজ (27 46/49, 1 4/5)",
+      "সংখ্যারেখা ও শব্দ-সমস্যা: কাজ (3, 3/2, 1.455, √5), উদাহরণ 9 (1296 আমগাছ), উদাহরণ 10 (9,10,12 স্কাউট), উদাহরণ 11 (21952 ও 5605 CQ)"
+    ],
+    "exercise_1_1_summary": "1(ক-ঘ) মৌলিক গুণনীয়ক (169, 529, 1521, 11025); 2(ক-ঘ) ভাগ প্রক্রিয়া (225, 961, 3969, 10404); 3(ক-ঘ) গুণ (147, 384, 1470, 23805); 4(ক-গ) ভাগ (972, 4056, 21952); 5 বিয়োগ (4639); 6 যোগ (5605)",
+    "exercise_1_2_summary": "1-9 MCQ; 10 কৃষকের চারাগাছ CQ (595, 12 টাকা); 11(ক-চ) দশমিক বর্গমূল; 12(ক-গ) ২ দশমিক আসন্ন মান; 13(ক-ঘ) ভগ্নাংশ বর্গমূল; 14(ক-গ) ৩ দশমিক আসন্ন মান; 15-22 শব্দ-সমস্যা ও ক্রমিক বর্গ অন্তর; 23(384, 2187 CQ); 24(6, 7, 8 সৈন্য সারি CQ)"
+  },
+  "entries": [
+    {
+      "pattern_id": "C7-PAT-01",
+      "mapped_type_id": "T1_SquareAndProperties",
+      "topic_slug": "square_and_perfect_square_properties",
+      "topic_bn": "বর্গ, বর্গমূল ও পূর্ণবর্গ সংখ্যার বৈশিষ্ট্য — শীর্ষ স্কুল ও কোচিং শিট",
+      "source_category": "top_school_or_cadet",
+      "source_ids": [
+        "SRC-C7-007",
+        "SRC-C7-008"
+      ],
+      "question_format": "MCQ/Short",
+      "frequency_hits": 22,
+      "years": [
+        "2021-2026"
+      ],
+      "boards_or_schools": [
+        "Louhajang Girls' Pilot High School (Khaborer Kagoj 8 MCQs)",
+        "Faith Coaching Home Sheet (14 MCQs on unit digits, trailing zeros, dot-count)"
+      ],
+      "sample_items": [
+        "কোনো সংখ্যার একক স্থানীয় অঙ্ক 2, 3, 7 বা 8 হলে তা পূর্ণবর্গ সংখ্যা হবে না।",
+        "1234567 সংখ্যাটির বর্গমূল কত অঙ্কবিশিষ্ট? (4 অঙ্কবিশিষ্ট)",
+        "কোনো সংখ্যার একক স্থানীয় অঙ্ক 4 বা 6 হলে এর বর্গসংখ্যার একক স্থানে কত থাকবে? (6)"
+      ]
+    },
+    {
+      "pattern_id": "C7-PAT-02",
+      "mapped_type_id": "T1_SquareAndProperties",
+      "topic_slug": "square_and_perfect_square_properties",
+      "topic_bn": "বর্গ, বর্গমূল ও পূর্ণবর্গ সংখ্যার বৈশিষ্ট্য — NCTB কাজ ও গাইড ব্যাংক",
+      "source_category": "guide_or_online_note",
+      "source_ids": [
+        "SRC-C7-002",
+        "SRC-C7-005",
+        "SRC-C7-015"
+      ],
+      "question_format": "MCQ/Short",
+      "frequency_hits": 48,
+      "years": [
+        "2021-2026"
+      ],
+      "boards_or_schools": [
+        "Satt Academy (1.1 & 1.2 topic MCQs)",
+        "Rakib's Classroom Slides 5-20"
+      ],
+      "sample_items": [
+        "কাজ: 2062, 1057, 23453, 33333, 2500, 529, 300, 1068 — কোনগুলো পূর্ণবর্গ?",
+        "নিচের কোন সংখ্যার বর্গ ও বর্গমূল সমান? (1; পাশাপাশি 0)"
+      ]
+    },
+    {
+      "pattern_id": "C7-PAT-03",
+      "mapped_type_id": "T2_PrimeFactorSqrtAndMulDiv",
+      "topic_slug": "prime_factor_sqrt_mul_div",
+      "topic_bn": "মৌলিক গুণনীয়কের বর্গমূল ও ক্ষুদ্রতম গুণ/ভাগ/ল.সা.গু — স্কুল ও কোচিং",
+      "source_category": "top_school_or_cadet",
+      "source_ids": [
+        "SRC-C7-006",
+        "SRC-C7-007",
+        "SRC-C7-008"
+      ],
+      "question_format": "MCQ/CQ",
+      "frequency_hits": 16,
+      "years": [
+        "2021-2026"
+      ],
+      "boards_or_schools": [
+        "Satt Academy CQ Bank (CQ 8: সৈন্যসংখ্যা কতগুণ; Ex 1.1 variants)",
+        "Faith Coaching Home Sheet (147, 48, 23805, 972, 2205, 9-15-25 LCM)",
+        "Khaborer Kagoj (8 এর মৌলিক গুণনীয়ক)"
+      ],
+      "sample_items": [
+        "972 এর সাথে কত গুণ করলে গুণফল একটি পূর্ণবর্গ সংখ্যা হবে? (3)",
+        "কোন ক্ষুদ্রতম পূর্ণবর্গ সংখ্যা 9, 15 এবং 25 দ্বারা বিভাজ্য? (225)"
+      ]
+    },
+    {
+      "pattern_id": "C7-PAT-04",
+      "mapped_type_id": "T2_PrimeFactorSqrtAndMulDiv",
+      "topic_slug": "prime_factor_sqrt_mul_div",
+      "topic_bn": "মৌলিক গুণনীয়কের বর্গমূল ও গুণ/ভাগ — NCTB অনুশীলনী 1.1 ও গাইড",
+      "source_category": "guide_or_online_note",
+      "source_ids": [
+        "SRC-C7-002",
+        "SRC-C7-009",
+        "SRC-C7-012",
+        "SRC-C7-013",
+        "SRC-C7-015"
+      ],
+      "question_format": "MCQ/Short/CQ",
+      "frequency_hits": 42,
+      "years": [
+        "2021-2026"
+      ],
+      "boards_or_schools": [
+        "NCTB Ex 1.1 (1, 3, 4), Ex 1.2 (8, 19), Examples 1, 6, 7",
+        "School Math BD / Codehorse / BD Math / Rakib Slides 21-28, 39-40"
+      ],
+      "sample_items": [
+        "অনুশীলনী 1.1 (1): 169, 529, 1521, 11025 এর মৌলিক গুণনীয়কের সাহায্যে বর্গমূল।",
+        "অনুশীলনী 1.1 (3, 4): 147, 384, 1470, 23805 (গুণ) ও 972, 4056, 21952 (ভাগ)।"
+      ]
+    },
+    {
+      "pattern_id": "C7-PAT-05",
+      "mapped_type_id": "T3_DivisionSqrtAndAddSub",
+      "topic_slug": "division_sqrt_add_sub",
+      "topic_bn": "ভাগ প্রক্রিয়ায় বর্গমূল এবং বিয়োগ/যোগ করে পূর্ণবর্গ — স্কুল ও কোচিং CQ/MCQ",
+      "source_category": "top_school_or_cadet",
+      "source_ids": [
+        "SRC-C7-006",
+        "SRC-C7-007",
+        "SRC-C7-015"
+      ],
+      "question_format": "MCQ/CQ",
+      "frequency_hits": 18,
+      "years": [
+        "2021-2026"
+      ],
+      "boards_or_schools": [
+        "Satt Academy CQ Bank (CQs 4, 6, 7, 8)",
+        "Faith Coaching Home Sheet (2287, 7760, 1090, 683, 7428, 130)",
+        "Rakib Slides 41, 44, 46-48 (7575, 18536, 4056 CQ)"
+      ],
+      "sample_items": [
+        "7575 থেকে কত বিয়োগ করলে বিয়োগফল একটি পূর্ণবর্গ হবে? (6)",
+        "রাকিবকে বলা হলো 4056 থেকে কোন ক্ষুদ্রতম সংখ্যা বিয়োগ করলে পূর্ণবর্গ হবে ও গুণ করলে পূর্ণবর্গ হবে।"
+      ]
+    },
+    {
+      "pattern_id": "C7-PAT-06",
+      "mapped_type_id": "T3_DivisionSqrtAndAddSub",
+      "topic_slug": "division_sqrt_add_sub",
+      "topic_bn": "ভাগ প্রক্রিয়ায় বর্গমূল ও যোগ/বিয়োগ — NCTB অনুশীলনী 1.1 ও গাইড",
+      "source_category": "guide_or_online_note",
+      "source_ids": [
+        "SRC-C7-002",
+        "SRC-C7-003",
+        "SRC-C7-009",
+        "SRC-C7-010",
+        "SRC-C7-012",
+        "SRC-C7-013"
+      ],
+      "question_format": "Short/CQ",
+      "frequency_hits": 39,
+      "years": [
+        "2021-2026"
+      ],
+      "boards_or_schools": [
+        "NCTB Ex 1.1 (2, 5, 6), Examples 2-5, 11",
+        "School Math BD / Codehorse / BD Math / Courstika"
+      ],
+      "sample_items": [
+        "অনুশীলনী 1.1 (5, 6): 4639 থেকে কত বিয়োগ (15) এবং 5605 এর সাথে কত যোগ (20) করলে পূর্ণবর্গ হবে।",
+        "অনুশীলনী 1.2 (23): 384 ও 2187 (দ্বিতীয় সংখ্যার সাথে 22 যোগ করলে 47² = 2209)।"
+      ]
+    },
+    {
+      "pattern_id": "C7-PAT-07",
+      "mapped_type_id": "T4_DecimalSqrtAndApprox",
+      "topic_slug": "decimal_sqrt_and_approx",
+      "topic_bn": "দশমিক ভগ্নাংশের বর্গমূল ও আসন্ন মান — স্কুল, কোচিং ও CQ ব্যাংক",
+      "source_category": "top_school_or_cadet",
+      "source_ids": [
+        "SRC-C7-006",
+        "SRC-C7-007"
+      ],
+      "question_format": "MCQ/CQ",
+      "frequency_hits": 21,
+      "years": [
+        "2021-2026"
+      ],
+      "boards_or_schools": [
+        "Satt Academy CQ Bank (CQs 1গ, 2ক, 3ক, 3গ, 4ক, 5ক, 7ক, 10খ)",
+        "Faith Coaching Home Sheet (1.056, 12.25, 0.001936, 0.49, 1.1025, 0.09, 9.253, 1.002001)"
+      ],
+      "sample_items": [
+        "12.25 সংখ্যাটির বর্গমূলের অখণ্ড/একক স্থানীয় অঙ্ক কত? (3)",
+        "1.056 এর তিন দশমিক স্থান পর্যন্ত বর্গমূল নিচের কোনটি? (1.028)",
+        "0.0196 এর বর্গমূল নির্ণয় কর। (0.14) [Satt Academy CQ 3ক]"
+      ]
+    },
+    {
+      "pattern_id": "C7-PAT-08",
+      "mapped_type_id": "T4_DecimalSqrtAndApprox",
+      "topic_slug": "decimal_sqrt_and_approx",
+      "topic_bn": "দশমিক ভগ্নাংশের বর্গমূল ও আসন্ন মান — NCTB অনুশীলনী 1.2 ও গাইড",
+      "source_category": "guide_or_online_note",
+      "source_ids": [
+        "SRC-C7-002",
+        "SRC-C7-004",
+        "SRC-C7-010",
+        "SRC-C7-011",
+        "SRC-C7-015"
+      ],
+      "question_format": "MCQ/Short",
+      "frequency_hits": 44,
+      "years": [
+        "2021-2026"
+      ],
+      "boards_or_schools": [
+        "NCTB Ex 1.2 (2, 6, 11, 12), Examples 1-4 (decimal)",
+        "Satt Academy 29 MCQs / School Math BD / Courstika / Rakib Slides 49-53"
+      ],
+      "sample_items": [
+        "অনুশীলনী 1.2 (11): 0.36, 2.25, 0.0049, 641.1024, 0.000576, 144.841225 এর বর্গমূল।",
+        "অনুশীলনী 1.2 (12): 7, 23.24, 0.036 এর দুই দশমিক স্থান পর্যন্ত বর্গমূল।"
+      ]
+    },
+    {
+      "pattern_id": "C7-PAT-09",
+      "mapped_type_id": "T5_FractionSqrt",
+      "topic_slug": "fraction_sqrt_and_perfect_square_fraction",
+      "topic_bn": "পূর্ণবর্গ ও মিশ্র ভগ্নাংশের বর্গমূল — স্কুল, কোচিং ও CQ ব্যাংক",
+      "source_category": "top_school_or_cadet",
+      "source_ids": [
+        "SRC-C7-006",
+        "SRC-C7-007"
+      ],
+      "question_format": "MCQ/CQ",
+      "frequency_hits": 19,
+      "years": [
+        "2021-2026"
+      ],
+      "boards_or_schools": [
+        "Satt Academy CQ Bank (CQ 5গ: 25/18; CQ 10ক: 64/81)",
+        "Faith Coaching Home Sheet (112/175, 50/32, 192/363, 83 1/81, 32 241/324, 196/576, 7 1/4)"
+      ],
+      "sample_items": [
+        "112/175 ভগ্নাংশটির লঘিষ্ঠ আকার ও পূর্ণবর্গ রূপ যাচাই কর (16/25)।",
+        "192/363 এর বর্গমূল নিচের কোনটি? (8/11)",
+        "83 1/81 এর বর্গমূল কত? (9 1/9)"
+      ]
+    },
+    {
+      "pattern_id": "C7-PAT-10",
+      "mapped_type_id": "T5_FractionSqrt",
+      "topic_slug": "fraction_sqrt_and_perfect_square_fraction",
+      "topic_bn": "ভগ্নাংশের বর্গমূল ও ৩ দশমিক আসন্ন মান — NCTB অনুশীলনী 1.2 ও গাইড",
+      "source_category": "guide_or_online_note",
+      "source_ids": [
+        "SRC-C7-002",
+        "SRC-C7-004",
+        "SRC-C7-010",
+        "SRC-C7-011",
+        "SRC-C7-015"
+      ],
+      "question_format": "MCQ/Short",
+      "frequency_hits": 32,
+      "years": [
+        "2021-2026"
+      ],
+      "boards_or_schools": [
+        "NCTB Ex 1.2 (1, 13, 14), Examples 5-7 (fraction)",
+        "Satt Academy (21 MCQs in 1.5 & 1.6) / School Math BD / Rakib Slides 54-59"
+      ],
+      "sample_items": [
+        "অনুশীলনী 1.2 (13): 1/64, 49/121, 11 97/144, 32 241/324 এর বর্গমূল।",
+        "অনুশীলনী 1.2 (14): 6/7, 2 5/6, 7 9/13 এর তিন দশমিক স্থান পর্যন্ত বর্গমূল।"
+      ]
+    },
+    {
+      "pattern_id": "C7-PAT-11",
+      "mapped_type_id": "T6_RationalIrrationalNumberLine",
+      "topic_slug": "rational_irrational_and_number_line",
+      "topic_bn": "মূলদ-অমূলদ সংখ্যা ও সংখ্যারেখায় স্থাপন — স্কুল, কোচিং ও CQ ব্যাংক",
+      "source_category": "top_school_or_cadet",
+      "source_ids": [
+        "SRC-C7-006",
+        "SRC-C7-007",
+        "SRC-C7-015"
+      ],
+      "question_format": "MCQ/CQ",
+      "frequency_hits": 12,
+      "years": [
+        "2021-2026"
+      ],
+      "boards_or_schools": [
+        "Satt Academy CQ Bank (CQ 1ক: √3.3 সংখ্যারেখায়; CQ 9ক: √3 সংখ্যারেখায়)",
+        "Faith Coaching Home Sheet (0.1/1.5/2.05, 0 ও পূর্ণসংখ্যা মূলদ, √7 অমূলদ)",
+        "Rakib Slides 68-69, 75-84 (3/2, √2, √6, 2.5 সংখ্যারেখায়; 0.12 ও √72 যাচাই)"
+      ],
+      "sample_items": [
+        "সংখ্যারেখায় √3 ও √3.3 এর অবস্থান দেখাও। [Satt Academy CQ 1ক, 9ক]",
+        "√72, 0.12, √25/4 — কোনগুলো মূলদ ও কোনটি অমূলদ?"
+      ]
+    },
+    {
+      "pattern_id": "C7-PAT-12",
+      "mapped_type_id": "T6_RationalIrrationalNumberLine",
+      "topic_slug": "rational_irrational_and_number_line",
+      "topic_bn": "মূলদ-অমূলদ ও সংখ্যারেখা — NCTB পাঠ 1.7-1.8 ও অনুশীলনী 1.2",
+      "source_category": "guide_or_online_note",
+      "source_ids": [
+        "SRC-C7-002",
+        "SRC-C7-003",
+        "SRC-C7-004",
+        "SRC-C7-010"
+      ],
+      "question_format": "MCQ/Short/CQ",
+      "frequency_hits": 25,
+      "years": [
+        "2021-2026"
+      ],
+      "boards_or_schools": [
+        "NCTB Ex 1.2 (3, 9, 23ক), Section 1.8 কাজ (3, 3/2, 1.455, √5)",
+        "School Math BD / Satt Academy"
+      ],
+      "sample_items": [
+        "অনুশীলনী 1.2 (3): একটি মূলদ সংখ্যা হলো (i) 0 (ii) 5 (iii) 5/2",
+        "সংখ্যারেখায় 3, 3/2, 1.455 এবং √5 সংখ্যাগুলো প্রকাশ কর।"
+      ]
+    },
+    {
+      "pattern_id": "C7-PAT-13",
+      "mapped_type_id": "T7_WordProblemsAndConsecSquares",
+      "topic_slug": "word_problems_and_consecutive_squares",
+      "topic_bn": "বাস্তবভিত্তিক শব্দ-সমস্যা ও ক্রমিক সংখ্যার বর্গের অন্তর — শীর্ষ স্কুল ও CQ ব্যাংক",
+      "source_category": "top_school_or_cadet",
+      "source_ids": [
+        "SRC-C7-006",
+        "SRC-C7-007",
+        "SRC-C7-008"
+      ],
+      "question_format": "MCQ/CQ",
+      "frequency_hits": 28,
+      "years": [
+        "2021-2026"
+      ],
+      "boards_or_schools": [
+        "Satt Academy CQ Bank (CQs 1-10: 1880 Dhaka school parade, 7866 Bauphal trees, 42175 Tk orchard, 1369 trees/39960 Tk wage, 112500 Tk picnic, 675 orchard 3x length)",
+        "Faith Coaching Home Sheet (50+40 students subscription, 256 trees, 16/9 marbles, diff 11)",
+        "Khaborer Kagoj (225 trees)"
+      ],
+      "sample_items": [
+        "ঢাকা শহরের একটি স্কুলে 1880 জন ছাত্র-ছাত্রী আছে। কুচকাওয়াজে বর্গাকারে সাজাতে কতজন সরানো/ভর্তি করতে হবে? [Satt Academy CQ 6]",
+        "বনভোজনে যতজন শিক্ষার্থী প্রত্যেকে তত 20 টাকা চাঁদা দেওয়ায় 112500 টাকা হলো। শিক্ষার্থী সংখ্যা ও বর্গাকার সজ্জা। [Satt Academy CQ 9]",
+        "কোনো স্টোরে 8টি সারি ও 13টি কলাম আছে; বর্গাকার স্টোরের ক্ষেত্রফল 2025 বর্গমিটার। [Satt Academy 1.1 MCQ]"
+      ]
+    },
+    {
+      "pattern_id": "C7-PAT-14",
+      "mapped_type_id": "T7_WordProblemsAndConsecSquares",
+      "topic_slug": "word_problems_and_consecutive_squares",
+      "topic_bn": "বাস্তবভিত্তিক শব্দ-সমস্যা ও ক্রমিক সংখ্যার বর্গের অন্তর — NCTB অনুশীলনী 1.2 ও গাইড",
+      "source_category": "guide_or_online_note",
+      "source_ids": [
+        "SRC-C7-003",
+        "SRC-C7-004",
+        "SRC-C7-010",
+        "SRC-C7-011",
+        "SRC-C7-015"
+      ],
+      "question_format": "MCQ/Short/CQ",
+      "frequency_hits": 46,
+      "years": [
+        "2021-2026"
+      ],
+      "boards_or_schools": [
+        "NCTB Ex 1.2 (4, 5, 10, 15-22, 24), Examples 9, 10",
+        "School Math BD / Courstika / Rakib Slides 10-11, 32-38, 60-63"
+      ],
+      "sample_items": [
+        "অনুশীলনী 1.2 (15): 56728 জন সৈন্য থেকে কতজন সরালে (84) বা যোগ দিলে (393) বর্গাকারে সাজানো যাবে?",
+        "অনুশীলনী 1.2 (17, 20): সমবায় সমিতি 20480 টাকা (32 জন); শ্রমিক মজুরি 6250 টাকা (25 জন)।",
+        "অনুশীলনী 1.2 (21, 22, 24): বর্গের অন্তর 37 (18,19); ক্ষুদ্রতম পূর্ণবর্গ অন্তর (4,5); 6,7,8 সারিতে সৈন্যদল CQ।"
+      ]
+    }
+  ]
+}

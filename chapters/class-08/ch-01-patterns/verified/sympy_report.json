@@ -1,0 +1,314 @@
+{
+  "chapter": "class-08/ch-01-patterns",
+  "total_math_checks": 38,
+  "passed_checks": 38,
+  "failed_checks": 0,
+  "schema_errors": [],
+  "status": "PASS",
+  "details": [
+    {
+      "id": "C8-V01",
+      "desc": "512-215 = 297",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "297",
+      "expected": "297"
+    },
+    {
+      "id": "C8-V02",
+      "desc": "297 / 99 = 3",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "3",
+      "expected": "3"
+    },
+    {
+      "id": "C8-V03",
+      "desc": "(79+97)/11 = 16",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "16",
+      "expected": "16"
+    },
+    {
+      "id": "C8-V04",
+      "desc": "(69+96)/11 = 15",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "15",
+      "expected": "15"
+    },
+    {
+      "id": "C8-V05",
+      "desc": "61-16 = 45",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "45",
+      "expected": "45"
+    },
+    {
+      "id": "C8-V06",
+      "desc": "75-57 = 18",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "18",
+      "expected": "18"
+    },
+    {
+      "id": "C8-V07",
+      "desc": "94+19+21+23 = 157",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "157",
+      "expected": "157"
+    },
+    {
+      "id": "C8-V08",
+      "desc": "31+15+18+21 = 85",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "85",
+      "expected": "85"
+    },
+    {
+      "id": "C8-V09",
+      "desc": "22+7+8+9 = 46",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "46",
+      "expected": "46"
+    },
+    {
+      "id": "C8-V10",
+      "desc": "108*3 = 324",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "324",
+      "expected": "324"
+    },
+    {
+      "id": "C8-V11",
+      "desc": "6*52+1 = 313",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "313",
+      "expected": "313"
+    },
+    {
+      "id": "C8-V12",
+      "desc": "5*20+3 = 103",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "103",
+      "expected": "103"
+    },
+    {
+      "id": "C8-V13",
+      "desc": "3*55+2 = 167",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "167",
+      "expected": "167"
+    },
+    {
+      "id": "C8-V14",
+      "desc": "100^2+1 = 10001",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "10001",
+      "expected": "10001"
+    },
+    {
+      "id": "C8-V15",
+      "desc": "24-4*10 = -16",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "-16",
+      "expected": "-16"
+    },
+    {
+      "id": "C8-V16",
+      "desc": "15^2-1 = 224",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "224",
+      "expected": "224"
+    },
+    {
+      "id": "C8-V17",
+      "desc": "Dhaka 2019: 130 terms of 6n+1 = 51220",
+      "kind": "series_sum",
+      "passed": true,
+      "got": "51220",
+      "expected": "51220"
+    },
+    {
+      "id": "C8-V18",
+      "desc": "Sylhet 2019: 60 terms of 7n+3 = 12990",
+      "kind": "series_sum",
+      "passed": true,
+      "got": "12990",
+      "expected": "12990"
+    },
+    {
+      "id": "C8-V19",
+      "desc": "Mym 2019: 91 terms of 5n+2 = 21112",
+      "kind": "series_sum",
+      "passed": true,
+      "got": "21112",
+      "expected": "21112"
+    },
+    {
+      "id": "C8-V20",
+      "desc": "Last 12 of 15 (6n-2) = 660",
+      "kind": "series_sum",
+      "passed": true,
+      "got": "660",
+      "expected": "660"
+    },
+    {
+      "id": "C8-V21",
+      "desc": "Sum 1..30 = 465",
+      "kind": "series_sum",
+      "passed": true,
+      "got": "465",
+      "expected": "465"
+    },
+    {
+      "id": "C8-V22",
+      "desc": "Sum 1..79 = 3160",
+      "kind": "series_sum",
+      "passed": true,
+      "got": "3160",
+      "expected": "3160"
+    },
+    {
+      "id": "C8-V23",
+      "desc": "Sum 1..100 = 5050",
+      "kind": "series_sum",
+      "passed": true,
+      "got": "5050",
+      "expected": "5050"
+    },
+    {
+      "id": "C8-V24",
+      "desc": "First 20 multiples of 3 = 630",
+      "kind": "series_sum",
+      "passed": true,
+      "got": "630",
+      "expected": "630"
+    },
+    {
+      "id": "C8-V25",
+      "desc": "Sum 11..20 = 155",
+      "kind": "series_sum",
+      "passed": true,
+      "got": "155",
+      "expected": "155"
+    },
+    {
+      "id": "C8-V26",
+      "desc": "20 terms of 3n+1 = 650",
+      "kind": "series_sum",
+      "passed": true,
+      "got": "650",
+      "expected": "650"
+    },
+    {
+      "id": "C8-V27",
+      "desc": "10 terms of 2n+1 = 120",
+      "kind": "series_sum",
+      "passed": true,
+      "got": "120",
+      "expected": "120"
+    },
+    {
+      "id": "C8-V28",
+      "desc": "40 terms of 6n+1 = 4960",
+      "kind": "series_sum",
+      "passed": true,
+      "got": "4960",
+      "expected": "4960"
+    },
+    {
+      "id": "C8-V29",
+      "desc": "20 terms of 5n+1 = 1070",
+      "kind": "series_sum",
+      "passed": true,
+      "got": "1070",
+      "expected": "1070"
+    },
+    {
+      "id": "C8-V30",
+      "desc": "Order 3 magic = 15",
+      "kind": "magic_constant",
+      "passed": true,
+      "got": "15",
+      "expected": "15"
+    },
+    {
+      "id": "C8-V31",
+      "desc": "Order 4 magic = 34",
+      "kind": "magic_constant",
+      "passed": true,
+      "got": "34",
+      "expected": "34"
+    },
+    {
+      "id": "C8-V32",
+      "desc": "Order 5 magic = 65",
+      "kind": "magic_constant",
+      "passed": true,
+      "got": "65",
+      "expected": "65"
+    },
+    {
+      "id": "C8-V33",
+      "desc": "Order 6 magic = 111",
+      "kind": "magic_constant",
+      "passed": true,
+      "got": "111",
+      "expected": "111"
+    },
+    {
+      "id": "C8-V34",
+      "desc": "Order 7 magic = 175",
+      "kind": "magic_constant",
+      "passed": true,
+      "got": "175",
+      "expected": "175"
+    },
+    {
+      "id": "C8-V35",
+      "desc": "Order 8 magic = 260",
+      "kind": "magic_constant",
+      "passed": true,
+      "got": "260",
+      "expected": "260"
+    },
+    {
+      "id": "C8-V36",
+      "desc": "325 = 6^2 + 17^2",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "325",
+      "expected": "325"
+    },
+    {
+      "id": "C8-V37",
+      "desc": "425 = 13^2 + 16^2",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "425",
+      "expected": "425"
+    },
+    {
+      "id": "C8-V38",
+      "desc": "613 = 17^2 + 18^2",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "613",
+      "expected": "613"
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "chapter": "class-06/ch-01-natural-numbers-fractions",
+  "title_bn": "অধ্যায় 1: স্বাভাবিক সংখ্যা ও ভগ্নাংশ (Natural Numbers and Fractions)",
+  "weighting_policy": {
+    "board_exam": 3,
+    "top_school_or_cadet": 2,
+    "guide_or_online_note": 1,
+    "telegram_preview": 1,
+    "drive_slide": 1,
+    "nctb_anchor": 2
+  },
+  "ranked_types": [
+    {
+      "type_id": "T3_HCF_LCM_WordProblems",
+      "code": "টাইপ 3",
+      "title_bn": "স্বাভাবিক সংখ্যার গ.সা.গু., ল.সা.গু., সম্পর্ক ও ভাগশেষ-ভিত্তিক শব্দ-সমস্যা",
+      "nctb_score": 32,
+      "board_count": 0,
+      "school_count": 8,
+      "guide_count": 46,
+      "weighted_score": 94,
+      "isomorphic_clusters_merged": 15,
+      "tier": "A",
+      "allocation": {
+        "label_bn": "অতি গুরুত্বপূর্ণ (Tier A)",
+        "target_mcq": 10,
+        "target_short": 5,
+        "target_cq": 2
+      }
+    },
+    {
+      "type_id": "T7_Decimal_Operations_HCF_LCM",
+      "code": "টাইপ 7",
+      "title_bn": "দশমিক ভগ্নাংশের যোগ, বিয়োগ, গুণ, ভাগ, সরল, গ.সা.গু.-ল.সা.গু. ও সৃজনশীল",
+      "nctb_score": 28,
+      "board_count": 0,
+      "school_count": 5,
+      "guide_count": 55,
+      "weighted_score": 93,
+      "isomorphic_clusters_merged": 18,
+      "tier": "A",
+      "allocation": {
+        "label_bn": "অতি গুরুত্বপূর্ণ (Tier A)",
+        "target_mcq": 10,
+        "target_short": 5,
+        "target_cq": 2
+      }
+    },
+    {
+      "type_id": "T1_PlaceValue_NumberSystems",
+      "code": "টাইপ 1",
+      "title_bn": "অঙ্কপাতন, স্থানীয় মান এবং দেশীয় ও আন্তর্জাতিক গণনা রীতি",
+      "nctb_score": 26,
+      "board_count": 0,
+      "school_count": 5,
+      "guide_count": 51,
+      "weighted_score": 87,
+      "isomorphic_clusters_merged": 14,
+      "tier": "B",
+      "allocation": {
+        "label_bn": "মধ্যম গুরুত্বপূর্ণ (Tier B)",
+        "target_mcq": 7,
+        "target_short": 4,
+        "target_cq": 2
+      }
+    },
+    {
+      "type_id": "T2_Primes_Coprimes_Divisibility",
+      "code": "টাইপ 2",
+      "title_bn": "মৌলিক, যৌগিক, সহমৌলিক ও বিভাজ্যতার নিয়ম (2, 3, 4, 5, 6, 9)",
+      "nctb_score": 28,
+      "board_count": 0,
+      "school_count": 6,
+      "guide_count": 33,
+      "weighted_score": 73,
+      "isomorphic_clusters_merged": 10,
+      "tier": "B",
+      "allocation": {
+        "label_bn": "মধ্যম গুরুত্বপূর্ণ (Tier B)",
+        "target_mcq": 7,
+        "target_short": 4,
+        "target_cq": 2
+      }
+    },
+    {
+      "type_id": "T4_Fraction_Comparison_AddSub",
+      "code": "টাইপ 4",
+      "title_bn": "সাধারণ ভগ্নাংশের সমতুল যাচাই, তুলনা (সমহর/ক্রম) এবং যোগ-বিয়োগ-সরল",
+      "nctb_score": 26,
+      "board_count": 0,
+      "school_count": 6,
+      "guide_count": 35,
+      "weighted_score": 73,
+      "isomorphic_clusters_merged": 11,
+      "tier": "B",
+      "allocation": {
+        "label_bn": "মধ্যম গুরুত্বপূর্ণ (Tier B)",
+        "target_mcq": 7,
+        "target_short": 4,
+        "target_cq": 2
+      }
+    },
+    {
+      "type_id": "T5_Fraction_MulDiv_BODMAS",
+      "code": "টাইপ 5",
+      "title_bn": "ভগ্নাংশের গুণ, ভাগ, 'এর' ও বন্ধনীসহ জটিল সরলীকরণ (BODMAS) এবং কথার অঙ্ক",
+      "nctb_score": 24,
+      "board_count": 0,
+      "school_count": 6,
+      "guide_count": 32,
+      "weighted_score": 68,
+      "isomorphic_clusters_merged": 12,
+      "tier": "C",
+      "allocation": {
+        "label_bn": "তুলনামূলক কম গুরুত্বপূর্ণ (Tier C)",
+        "target_mcq": 5,
+        "target_short": 3,
+        "target_cq": 1
+      }
+    },
+    {
+      "type_id": "T6_Fraction_HCF_LCM",
+      "code": "টাইপ 6",
+      "title_bn": "ভগ্নাংশের গুণনীয়ক-গুণিতক, গ.সা.গু. ও ল.সা.গু. এবং সূত্র যাচাই",
+      "nctb_score": 14,
+      "board_count": 0,
+      "school_count": 2,
+      "guide_count": 24,
+      "weighted_score": 42,
+      "isomorphic_clusters_merged": 6,
+      "tier": "C",
+      "allocation": {
+        "label_bn": "তুলনামূলক কম গুরুত্বপূর্ণ (Tier C)",
+        "target_mcq": 5,
+        "target_short": 3,
+        "target_cq": 1
+      }
+    }
+  ]
+}

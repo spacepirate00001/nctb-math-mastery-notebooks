@@ -1,0 +1,322 @@
+{
+  "chapter": "class-07/ch-01-rational-irrational",
+  "total_math_checks": 39,
+  "passed_checks": 39,
+  "failed_checks": 0,
+  "schema_errors": [],
+  "status": "PASS",
+  "details": [
+    {
+      "id": "C7-V01",
+      "desc": "243 not perfect square",
+      "kind": "is_perfect_square",
+      "passed": true,
+      "got": "False",
+      "expected": "False"
+    },
+    {
+      "id": "C7-V02",
+      "desc": "1600 perfect square",
+      "kind": "is_perfect_square",
+      "passed": true,
+      "got": "True",
+      "expected": "True"
+    },
+    {
+      "id": "C7-V03",
+      "desc": "1000 not perfect square",
+      "kind": "is_perfect_square",
+      "passed": true,
+      "got": "False",
+      "expected": "False"
+    },
+    {
+      "id": "C7-V04",
+      "desc": "576 perfect square",
+      "kind": "is_perfect_square",
+      "passed": true,
+      "got": "True",
+      "expected": "True"
+    },
+    {
+      "id": "C7-V05",
+      "desc": "1024 perfect square",
+      "kind": "is_perfect_square",
+      "passed": true,
+      "got": "True",
+      "expected": "True"
+    },
+    {
+      "id": "C7-V06",
+      "desc": "2500 perfect square",
+      "kind": "is_perfect_square",
+      "passed": true,
+      "got": "True",
+      "expected": "True"
+    },
+    {
+      "id": "C7-V07",
+      "desc": "2430 not perfect square",
+      "kind": "is_perfect_square",
+      "passed": true,
+      "got": "False",
+      "expected": "False"
+    },
+    {
+      "id": "C7-V08",
+      "desc": "147 needs factor 3",
+      "kind": "perfect_square_factor",
+      "passed": true,
+      "got": "3",
+      "expected": "3"
+    },
+    {
+      "id": "C7-V09",
+      "desc": "2450 needs factor 2",
+      "kind": "perfect_square_factor",
+      "passed": true,
+      "got": "2",
+      "expected": "2"
+    },
+    {
+      "id": "C7-V10",
+      "desc": "12 needs factor 3",
+      "kind": "perfect_square_factor",
+      "passed": true,
+      "got": "3",
+      "expected": "3"
+    },
+    {
+      "id": "C7-V11",
+      "desc": "72 needs factor 2",
+      "kind": "perfect_square_factor",
+      "passed": true,
+      "got": "2",
+      "expected": "2"
+    },
+    {
+      "id": "C7-V12",
+      "desc": "180 needs factor 5",
+      "kind": "perfect_square_factor",
+      "passed": true,
+      "got": "5",
+      "expected": "5"
+    },
+    {
+      "id": "C7-V13",
+      "desc": "300 needs factor 3",
+      "kind": "perfect_square_factor",
+      "passed": true,
+      "got": "3",
+      "expected": "3"
+    },
+    {
+      "id": "C7-V14",
+      "desc": "240 needs factor 15",
+      "kind": "perfect_square_factor",
+      "passed": true,
+      "got": "15",
+      "expected": "15"
+    },
+    {
+      "id": "C7-V15",
+      "desc": "972 needs factor 3",
+      "kind": "perfect_square_factor",
+      "passed": true,
+      "got": "3",
+      "expected": "3"
+    },
+    {
+      "id": "C7-V16",
+      "desc": "162 needs factor 2",
+      "kind": "perfect_square_factor",
+      "passed": true,
+      "got": "2",
+      "expected": "2"
+    },
+    {
+      "id": "C7-V17",
+      "desc": "sqrt(2304) = 48",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "48",
+      "expected": "48"
+    },
+    {
+      "id": "C7-V18",
+      "desc": "75^2 - 5605 = 20",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "20",
+      "expected": "20"
+    },
+    {
+      "id": "C7-V19",
+      "desc": "5605 - 74^2 = 129",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "129",
+      "expected": "129"
+    },
+    {
+      "id": "C7-V20",
+      "desc": "4639 - 68^2 = 15",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "15",
+      "expected": "15"
+    },
+    {
+      "id": "C7-V21",
+      "desc": "33^2 - 1040 = 49",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "49",
+      "expected": "49"
+    },
+    {
+      "id": "C7-V22",
+      "desc": "sqrt(1225) = 35",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "35",
+      "expected": "35"
+    },
+    {
+      "id": "C7-V23",
+      "desc": "sqrt(10.24) = 3.2",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "16/5",
+      "expected": "Rational(16,5)"
+    },
+    {
+      "id": "C7-V24",
+      "desc": "sqrt(0.4) to 3 places = 0.632",
+      "kind": "sqrt_round",
+      "passed": true,
+      "got": "0.632",
+      "expected": "0.632"
+    },
+    {
+      "id": "C7-V25",
+      "desc": "sqrt(5) to 2 places = 2.24",
+      "kind": "sqrt_round",
+      "passed": true,
+      "got": "2.24",
+      "expected": "2.24"
+    },
+    {
+      "id": "C7-V26",
+      "desc": "sqrt(3) to 3 places = 1.732",
+      "kind": "sqrt_round",
+      "passed": true,
+      "got": "1.732",
+      "expected": "1.732"
+    },
+    {
+      "id": "C7-V27",
+      "desc": "sqrt(0.0081) = 0.09",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "9/100",
+      "expected": "Rational(9,100)"
+    },
+    {
+      "id": "C7-V28",
+      "desc": "sqrt(25/16) = 5/4",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "5/4",
+      "expected": "Rational(5,4)"
+    },
+    {
+      "id": "C7-V29",
+      "desc": "sqrt(18/50) = 3/5",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "3/5",
+      "expected": "Rational(3,5)"
+    },
+    {
+      "id": "C7-V30",
+      "desc": "sqrt(32/72) = 2/3",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "2/3",
+      "expected": "Rational(2,3)"
+    },
+    {
+      "id": "C7-V31",
+      "desc": "sqrt(25/4) = 5/2",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "5/2",
+      "expected": "Rational(5,2)"
+    },
+    {
+      "id": "C7-V32",
+      "desc": "sqrt(2025) = 45",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "45",
+      "expected": "45"
+    },
+    {
+      "id": "C7-V33",
+      "desc": "24^2 - 23^2 = 47",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "47",
+      "expected": "47"
+    },
+    {
+      "id": "C7-V34",
+      "desc": "4005 - 63^2 = 36",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "36",
+      "expected": "36"
+    },
+    {
+      "id": "C7-V35",
+      "desc": "64^2 - 4005 = 91",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "91",
+      "expected": "91"
+    },
+    {
+      "id": "C7-V36",
+      "desc": "71^2 - 5000 = 41",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "41",
+      "expected": "41"
+    },
+    {
+      "id": "C7-V37",
+      "desc": "sqrt(3) irrational",
+      "kind": "is_irrational",
+      "passed": true,
+      "got": "True",
+      "expected": "True"
+    },
+    {
+      "id": "C7-V38",
+      "desc": "1.25 + 0.30 = 1.55",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "31/20",
+      "expected": "Rational(31,20)"
+    },
+    {
+      "id": "C7-V39",
+      "desc": "sqrt(288/2) = 12",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "12",
+      "expected": "12"
+    }
+  ]
+}

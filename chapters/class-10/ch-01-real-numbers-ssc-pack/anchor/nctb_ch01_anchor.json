@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.0",
+  "chapter_id": "class-10/ch-01-real-numbers-ssc-pack",
+  "chapter_title_bn": "বাস্তব সংখ্যা — উচ্চতর প্রস্তুতি ও বোর্ড চ্যালেঞ্জার (দশম শ্রেণি রিভিশন প্যাক)",
+  "chapter_title_en": "Real Numbers — Class 10 Revision & SSC Challenger Pack",
+  "builds_on": "chapters/class-09/ch-01-real-numbers/anchor/nctb_ch01_anchor.json",
+  "board_frequency_note": "High-yield SSC challenger pack targeting 1-2 trap MCQs (classification, repeating decimal to fraction, surd value) and cross-chapter CQ (গ) 4-mark proofs (Ch 1 + Ch 2 Set or Ch 3 Algebra, e.g., Cumilla 2025, Rajshahi 2024, Dinajpur 2016/2024/2025, Dhaka 2020/2025, Jashore 2019/2020/2025, Chattogram 2020, Sylhet 2024/2025).",
+  "scoring_weights": {
+    "board_exam": 3,
+    "top_school_or_cadet": 2,
+    "nctb_anchor": 2,
+    "guide_or_online_note": 1,
+    "telegram_preview": 1,
+    "drive_slide": 1
+  },
+  "core_types": [
+    {
+      "type_id": "T1_BoardTrapClassification",
+      "code": "T1",
+      "title_bn": "বোর্ড ফাঁদ: মূলদ-অমূলদ যাচাই, করণী কাটাকাটি ও ঘনমূল",
+      "title_en": "Board Trap Classification (Root Cancellation, Cube Roots & 0.69-bar Trap)",
+      "nctb_refs": [
+        "Ex 1 (মূলদ/অমূলদ MCQ)",
+        "Ex 9 (সত্য-মিথ্যা / মূলদ-অমূলদ)",
+        "Example 1-4",
+        "Class 9 Ch 1 T1_Classification"
+      ],
+      "nctb_item_count": 4,
+      "isomorphic_merges": 6,
+      "ssc_challenger_focus": "Root cancellation fractions (sqrt(7)/sqrt(21), sqrt(5/80), sqrt(32)/sqrt(64)), cube-root distractors (cbrt(8)/cbrt(27) vs cbrt(6)), 0.6(9-bar) = 7/10 trap, and multi-statement (i, ii, iii) board MCQs."
+    },
+    {
+      "type_id": "T2_CompoundSurdIrrationality",
+      "code": "T2",
+      "title_bn": "যৌগিক করণী, পূর্ণবর্গ গঠন ও বীজগণিত-সেট সেতুবন্ধন অমূলদ প্রমাণ",
+      "title_en": "Compound Surd & Cross-Chapter Algebraic/Set Irrationality Proofs",
+      "nctb_refs": [
+        "Example 12 (sqrt(2) অমূলদ)",
+        "Ex 10 (sqrt(3), sqrt(5), sqrt(7), sqrt(10) অমূলদ)",
+        "Ch 2 Set & Ch 3 Algebra Bridge"
+      ],
+      "nctb_item_count": 5,
+      "isomorphic_merges": 5,
+      "ssc_challenger_focus": "Completing squares inside radicals (a = 9 + 4*sqrt(5) => sqrt(a) - 2 = sqrt(5), a = 7 + 4*sqrt(3) => 2 + sqrt(3), x = 3 + 2*sqrt(2) => sqrt(x) - 1 = sqrt(2)), plus sum-of-surds (sqrt(2) + sqrt(3)) irrational proofs and Set C = {sqrt(7)} CQ bridges."
+    },
+    {
+      "type_id": "T3_ComplexRepeatingDecimals",
+      "code": "T3",
+      "title_bn": "জটিল আবৃত্ত দশমিক সরলীকরণ, বন্ধনী ক্রম ও ভগ্নাংশ প্রমাণ",
+      "title_en": "Complex Repeating Decimal Simplification, Nested Brackets & Fraction Proofs",
+      "nctb_refs": [
+        "Ex 13-17 (ভগ্নাংশ, সদৃশ, যোগ, বিয়োগ, গুণ, ভাগ)",
+        "Ex 23(ক), Ex 23(খ)",
+        "Examples 14-20"
+      ],
+      "nctb_item_count": 6,
+      "isomorphic_merges": 6,
+      "ssc_challenger_focus": "Nested-bracket BODMAS with repeating decimals (Ex 23(খ)), multi-step CQ proofs (eNoteShare CQ-9 & CQ-10), subtraction borrowing trap across non-repeating/repeating boundary, and mixed conversion traps (2.34-bar = 211/90 vs 211/900)."
+    },
+    {
+      "type_id": "T4_MultiConstraintBetweenNumbers",
+      "code": "T4",
+      "title_bn": "বহু-শর্তযুক্ত মধ্যবর্তী মূলদ ও অমূলদ সংখ্যা নির্ণয়",
+      "title_en": "Multi-Constraint Rational & Irrational Numbers Between Two Real Values",
+      "nctb_refs": [
+        "Example 13 (1/sqrt(2) ও sqrt(2) এর মাঝে)",
+        "Ex 11 (sqrt(5) ও 4, 0.31 ও 0.12 এর মাঝে)"
+      ],
+      "nctb_item_count": 4,
+      "isomorphic_merges": 4,
+      "ssc_challenger_focus": "Constructing both rational and non-terminating non-repeating irrational numbers strictly between tight or reciprocal irrational bounds (1/sqrt(3) and sqrt(3), 1/sqrt(2) and sqrt(2), sqrt(5) and sqrt(7), sqrt(5) and 4) with strict inequality justification."
+    },
+    {
+      "type_id": "T5_NumberTheoryParityDivisibility",
+      "code": "T5",
+      "title_bn": "সংখ্যার জোড়-বিজোড়, 8 দ্বারা ভাগশেষ ও ক্রমিক গুণফল বিভাজ্যতা",
+      "title_en": "Number-Theory Parity, Mod-8 Congruence & Consecutive Divisibility CQs",
+      "nctb_refs": [
+        "Example 21",
+        "Ex 21(ক) (বিজোড় সংখ্যার বর্গ বিজোড়)",
+        "Ex 21(খ) ((2x-1)^2 = 8k + 1)",
+        "Ex 22(ক), Ex 22(খ)",
+        "Ex 23(গ)"
+      ],
+      "nctb_item_count": 5,
+      "isomorphic_merges": 5,
+      "ssc_challenger_focus": "High-weight Cadet/Test-Paper/Board CQ(গ) proofs: n = 2x - 1 => n^2 ≡ 1 (mod 8), p(p+1)(p+2)(p+3)+1 = (p^2+3p+1)^2, n(n^2+20) even/divisible by 8 for even n, product of 3 consecutive integers divisible by 6, product of 2 consecutive even integers divisible by 8, and fixing the general-p proof gap for 2p*2(p+1) = 4p(p+1)."
+    },
+    {
+      "type_id": "T6_SqrtApproxAndCalculatorHacks",
+      "code": "T6",
+      "title_bn": "4-5 দশমিক স্থান পর্যন্ত বর্গমূল, আসন্ন মান ও ক্যালকুলেটর স্পিড হ্যাক",
+      "title_en": "Multi-Decimal Square Root, Approximation & Casio Calculator MCQ Hacks",
+      "nctb_refs": [
+        "Ex 18-20 (বর্গমূল ও 3/4/5 দশমিক স্থান পর্যন্ত আসন্ন মান)",
+        "Examples 10-11"
+      ],
+      "nctb_item_count": 3,
+      "isomorphic_merges": 3,
+      "ssc_challenger_focus": "Manual long-division square roots of repeating decimals up to 5 decimal places and rounding to 4 decimal places (5.12(746-bar), 1.3(4-bar), 0.258(bar)), paired with Casio fx-991MS / fx-991ES Plus / fx-991CW rapid verification hacks for MCQs and surd-algebra checks."
+    }
+  ]
+}

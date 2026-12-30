@@ -1,0 +1,122 @@
+{
+  "chapter": "class-10/ch-01-real-numbers-ssc-pack",
+  "title_bn": "বাস্তব সংখ্যা — উচ্চতর প্রস্তুতি ও বোর্ড চ্যালেঞ্জার (দশম শ্রেণি রিভিশন প্যাক)",
+  "weighting_policy": {
+    "board_exam": 3,
+    "top_school_or_cadet": 2,
+    "guide_or_online_note": 1,
+    "telegram_preview": 1,
+    "drive_slide": 1,
+    "nctb_anchor": 2
+  },
+  "ranked_types": [
+    {
+      "type_id": "T2_CompoundSurdIrrationality",
+      "code": "T2",
+      "title_bn": "যৌগিক করণী, পূর্ণবর্গ গঠন ও বীজগণিত-সেট সেতুবন্ধন অমূলদ প্রমাণ",
+      "nctb_score": 10,
+      "board_count": 8,
+      "school_count": 3,
+      "guide_count": 2,
+      "weighted_score": 42,
+      "isomorphic_clusters_merged": 5,
+      "tier": "A",
+      "allocation": {
+        "label_bn": "অতি গুরুত্বপূর্ণ (Tier A)",
+        "target_mcq": 10,
+        "target_short": 5,
+        "target_cq": 2
+      }
+    },
+    {
+      "type_id": "T1_BoardTrapClassification",
+      "code": "T1",
+      "title_bn": "বোর্ড ফাঁদ: মূলদ-অমূলদ যাচাই, করণী কাটাকাটি ও ঘনমূল",
+      "nctb_score": 8,
+      "board_count": 9,
+      "school_count": 0,
+      "guide_count": 0,
+      "weighted_score": 35,
+      "isomorphic_clusters_merged": 6,
+      "tier": "A",
+      "allocation": {
+        "label_bn": "অতি গুরুত্বপূর্ণ (Tier A)",
+        "target_mcq": 10,
+        "target_short": 5,
+        "target_cq": 2
+      }
+    },
+    {
+      "type_id": "T3_ComplexRepeatingDecimals",
+      "code": "T3",
+      "title_bn": "জটিল আবৃত্ত দশমিক সরলীকরণ, বন্ধনী ক্রম ও ভগ্নাংশ প্রমাণ",
+      "nctb_score": 12,
+      "board_count": 4,
+      "school_count": 2,
+      "guide_count": 4,
+      "weighted_score": 34,
+      "isomorphic_clusters_merged": 6,
+      "tier": "B",
+      "allocation": {
+        "label_bn": "মধ্যম গুরুত্বপূর্ণ (Tier B)",
+        "target_mcq": 7,
+        "target_short": 4,
+        "target_cq": 2
+      }
+    },
+    {
+      "type_id": "T5_NumberTheoryParityDivisibility",
+      "code": "T5",
+      "title_bn": "সংখ্যার জোড়-বিজোড়, 8 দ্বারা ভাগশেষ ও ক্রমিক গুণফল বিভাজ্যতা",
+      "nctb_score": 10,
+      "board_count": 3,
+      "school_count": 4,
+      "guide_count": 1,
+      "weighted_score": 28,
+      "isomorphic_clusters_merged": 5,
+      "tier": "B",
+      "allocation": {
+        "label_bn": "মধ্যম গুরুত্বপূর্ণ (Tier B)",
+        "target_mcq": 7,
+        "target_short": 4,
+        "target_cq": 2
+      }
+    },
+    {
+      "type_id": "T4_MultiConstraintBetweenNumbers",
+      "code": "T4",
+      "title_bn": "বহু-শর্তযুক্ত মধ্যবর্তী মূলদ ও অমূলদ সংখ্যা নির্ণয়",
+      "nctb_score": 8,
+      "board_count": 0,
+      "school_count": 3,
+      "guide_count": 0,
+      "weighted_score": 14,
+      "isomorphic_clusters_merged": 4,
+      "tier": "C",
+      "allocation": {
+        "label_bn": "তুলনামূলক কম গুরুত্বপূর্ণ (Tier C)",
+        "target_mcq": 5,
+        "target_short": 3,
+        "target_cq": 1
+      }
+    },
+    {
+      "type_id": "T6_SqrtApproxAndCalculatorHacks",
+      "code": "T6",
+      "title_bn": "4-5 দশমিক স্থান পর্যন্ত বর্গমূল, আসন্ন মান ও ক্যালকুলেটর স্পিড হ্যাক",
+      "nctb_score": 6,
+      "board_count": 0,
+      "school_count": 0,
+      "guide_count": 4,
+      "weighted_score": 10,
+      "isomorphic_clusters_merged": 3,
+      "tier": "C",
+      "allocation": {
+        "label_bn": "তুলনামূলক কম গুরুত্বপূর্ণ (Tier C)",
+        "target_mcq": 5,
+        "target_short": 3,
+        "target_cq": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "schema_version": "1.0",
+  "chapter_id": "class-10/ch-01-real-numbers-ssc-pack",
+  "harvest_date": "2026-12-30",
+  "inherits_from": "chapters/class-09/ch-01-real-numbers/raw_pool/harvested_sources.json",
+  "sources": [
+    {
+      "source_id": "SRC-C10-001",
+      "title": "NCTB Class 9-10 General Mathematics — Chapter 1 (Real Numbers) Textbook Anchor",
+      "url": "https://nctb.portal.gov.bd/",
+      "source_category": "nctb_anchor",
+      "verified": true,
+      "notes": "Baseline NCTB Examples 1-21 and Exercise 1-23, anchoring Ex 23(খ), Ex 21-22, Ex 10-13, Ex 18-20."
+    },
+    {
+      "source_id": "SRC-C10-002",
+      "title": "Satt Academy — SSC Cumilla Board 2025 Math Written (CQ #1) & Chapter 1 CQ Question Bank",
+      "url": "https://sattacademy.com/board-exams/%E0%A6%97%E0%A6%A3%E0%A6%BF%E0%A6%A4-%E0%A6%A8%E0%A6%AC%E0%A6%AE%E0%A6%A6%E0%A6%B6%E0%A6%AE-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A3%E0%A6%BF-%E0%A6%AE%E0%A6%BE%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A6%AE%E0%A6%BF%E0%A6%95-%E0%A6%95%E0%A7%81%E0%A6%AE%E0%A6%BF%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BE-%E0%A6%AC%E0%A7%8B%E0%A6%B0%E0%A7%8D%E0%A6%A1-2025/written",
+      "archive_url": "https://sattacademy.com/all-written/%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%AC-%E0%A6%B8%E0%A6%82%E0%A6%96%E0%A7%8D%E0%A6%AF%E0%A6%BE",
+      "source_category": "board_exam",
+      "verified": true,
+      "notes": "Directly browsed Cumilla Board 2025 CQ #1 (x^2 + 1/x^2 = 322, a = 9 + 4*sqrt(5), prove sqrt(a) - 2 irrational) plus 35 short questions."
+    },
+    {
+      "source_id": "SRC-C10-003",
+      "title": "Projonmo Care YouTube — SSC Cumilla Board 2025 Math CQ #1 Full Walkthrough",
+      "url": "https://www.youtube.com/watch?v=wuZqF6B0c_Q",
+      "source_category": "board_exam",
+      "verified": true,
+      "duration_sec": 1729,
+      "chapters": [
+        "00:00 Intro",
+        "00:25 Part (ক): x - 1/x",
+        "05:04 Part (খ): x*sqrt(x) - 1/(x*sqrt(x)) = 76",
+        "15:47 Part (গ): (sqrt(a) - 2) irrational proof"
+      ],
+      "notes": "Verified via yt-dlp --dump-json; confirms exact Cumilla Board 2025 CQ #1 video breakdown."
+    },
+    {
+      "source_id": "SRC-C10-004",
+      "title": "Satt Academy — SSC Rajshahi Board 2024 Math Written (CQ #1 Set + Real Numbers) & MCQ",
+      "url": "https://sattacademy.com/board-exams/%E0%A6%97%E0%A6%A3%E0%A6%BF%E0%A6%A4-%E0%A6%86%E0%A6%AC%E0%A6%B6%E0%A7%8D%E0%A6%AF%E0%A6%BF%E0%A6%95-%E0%A6%A8%E0%A6%AC%E0%A6%AE%E0%A6%A6%E0%A6%B6%E0%A6%AE-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A3%E0%A6%BF-%E0%A6%AE%E0%A6%BE%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A6%AE%E0%A6%BF%E0%A6%95-%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%B6%E0%A6%BE%E0%A6%B9%E0%A7%80-%E0%A6%AC%E0%A7%8B%E0%A6%B0%E0%A7%8D%E0%A6%A1-2024/written",
+      "archive_url": "https://sattacademy.com/board-exams/%E0%A6%97%E0%A6%A3%E0%A6%BF%E0%A6%A4-%E0%A6%86%E0%A6%AC%E0%A6%B6%E0%A7%8D%E0%A6%AF%E0%A6%BF%E0%A6%95-%E0%A6%A8%E0%A6%AC%E0%A6%AE%E0%A6%A6%E0%A6%B6%E0%A6%AE-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A3%E0%A6%BF-%E0%A6%AE%E0%A6%BE%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A6%AE%E0%A6%BF%E0%A6%95-%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%B6%E0%A6%BE%E0%A6%B9%E0%A7%80-%E0%A6%AC%E0%A7%8B%E0%A6%B0%E0%A7%8D%E0%A6%A1-2024/mcq",
+      "source_category": "board_exam",
+      "verified": true,
+      "notes": "Verified Rajshahi 2024 CQ #1 (C = {sqrt(7)} irrational proof) and Rajshahi 2024 MCQ #1 (2.34-bar = 211/90)."
+    },
+    {
+      "source_id": "SRC-C10-005",
+      "title": "BD Math — SSC Dhaka Board 2025 Math Question & MCQ Solutions",
+      "url": "https://bdmath.com/dhaka-board-2025-math-question/",
+      "source_category": "board_exam",
+      "verified": true,
+      "notes": "Directly observed Dhaka 2025 MCQ #6 (0.69-bar = 7/10 trap), MCQ #11 (sqrt(49) odd & 0 integer), MCQ #13-14 (P = 3 + 2*sqrt(2) algebra bridge)."
+    },
+    {
+      "source_id": "SRC-C10-006",
+      "title": "Satt Academy — SSC Board MCQ Archive (Dinajpur 2024/2025, Jashore 2025, Cumilla 2024, Sylhet 2024)",
+      "url": "https://sattacademy.com/board-exams/%E0%A6%97%E0%A6%A3%E0%A6%BF%E0%A6%A4-%E0%A6%86%E0%A6%AC%E0%A6%B6%E0%A7%8D%E0%A6%AF%E0%A6%BF%E0%A6%95-%E0%A6%A8%E0%A6%AC%E0%A6%AE%E0%A6%A6%E0%A6%B6%E0%A6%AE-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A3%E0%A6%BF-%E0%A6%AE%E0%A6%BE%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A6%AE%E0%A6%BF%E0%A6%95-%E0%A6%A6%E0%A6%BF%E0%A6%A8%E0%A6%BE%E0%A6%9C%E0%A6%AA%E0%A7%81%E0%A6%B0-%E0%A6%AC%E0%A7%8B%E0%A6%B0%E0%A7%8D%E0%A6%A1-2024/mcq",
+      "archive_url": "https://sattacademy.com/board-exams/%E0%A6%97%E0%A6%A3%E0%A6%BF%E0%A6%A4-%E0%A6%A8%E0%A6%AC%E0%A6%AE%E0%A6%A6%E0%A6%B6%E0%A6%AE-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A3%E0%A6%BF-%E0%A6%AE%E0%A6%BE%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A6%AE%E0%A6%BF%E0%A6%95-%E0%A6%A6%E0%A6%BF%E0%A6%A8%E0%A6%BE%E0%A6%9C%E0%A6%AA%E0%A7%81%E0%A6%B0-%E0%A6%AC%E0%A7%8B%E0%A6%B0%E0%A7%8D%E0%A6%A1-2025/mcq",
+      "source_category": "board_exam",
+      "verified": true,
+      "notes": "Verified Dinajpur 2024 MCQ #6 (sqrt(32)/sqrt(64)), Dinajpur 2025 MCQ #1 (sqrt(7)/sqrt(21)), Jashore 2025 MCQ #2 (consecutive even -> a^2+1 odd), Cumilla 2024 & Sylhet 2024 MCQs."
+    },
+    {
+      "source_id": "SRC-C10-007",
+      "title": "Smart Sohay — Sylhet Board 2025 MCQ & Top School Index (Viqarunnisa Noon 2020)",
+      "url": "https://smartsohay.com/question-bank/q/42699",
+      "source_category": "board_exam",
+      "verified": true,
+      "notes": "Verified Sylhet Board 2025 irrational number trap MCQ and Smart Sohay examSourceId=978 index for Viqarunnisa Noon School & College Dhaka 2020."
+    },
+    {
+      "source_id": "SRC-C10-008",
+      "title": "eNoteShare — Chapter 1 Hard Creative Questions Set (real-numbers-1 to real-numbers-14)",
+      "url": "https://enoteshare.com/2026/12/real-numbers-9.html",
+      "archive_url": "https://enoteshare.com/2026/12/real-numbers-10.html",
+      "additional_urls": [
+        "https://enoteshare.com/2026/12/real-numbers-1.html",
+        "https://enoteshare.com/2026/12/real-numbers-14.html"
+      ],
+      "source_category": "guide_or_online_note",
+      "verified": true,
+      "notes": "Harvested all 14 CQ stems; CQ-9 (t = (x/z) + (p*y), prove 4*sqrt(5t+23) = 4p - 7), CQ-10 (R = 4.50629-bar nested decimal proof), and CQ-14 (surd rational product + repeating decimals)."
+    },
+    {
+      "source_id": "SRC-C10-009",
+      "title": "Pathgriho — SSC Chapter 1 Creative Questions 1-7",
+      "url": "https://www.pathgriho.com/2021/12/real-numbers-creative-question-with-answer.html",
+      "source_category": "guide_or_online_note",
+      "verified": true,
+      "notes": "Directly browsed 7 full CQs including CQ-3 n(n^2+20) even proof, CQ-4 four consecutive natural numbers + 1 square proof, CQ-5 5.12746-bar 5-decimal sqrt, CQ-6 (2x-1)^2 mod 8 = 1."
+    },
+    {
+      "source_id": "SRC-C10-010",
+      "title": "Courstika — Top School Test Paper Short Questions (Pages 10-11)",
+      "url": "https://courstika.com/%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%AC-%E0%A6%B8%E0%A6%82%E0%A6%96%E0%A7%8D%E0%A6%AF%E0%A6%BE-%E0%A6%97%E0%A6%A3%E0%A6%BF%E0%A6%A4-%E0%A7%A7/",
+      "source_category": "top_school_or_cadet",
+      "verified": true,
+      "notes": "Verified top school items: Govt Lab Dhaka, Cantt Public Mymensingh, Rajuk Uttara, Rangpur Zilla, Dinajpur Zilla, Cumilla Modern, Rajshahi Collegiate, Sylhet Pilot, Govt Muslim Ctg."
+    },
+    {
+      "source_id": "SRC-C10-011",
+      "title": "Cadet College Test Paper CQ Walkthroughs (Mymensingh, Jhenaidah, Pabna Cadet Colleges)",
+      "url": "https://www.youtube.com/watch?v=oL3L0mZXKfE",
+      "additional_urls": [
+        "https://www.youtube.com/watch?v=ItIaAUqsIcA",
+        "https://www.youtube.com/watch?v=Wro2J1-4xXo"
+      ],
+      "source_category": "top_school_or_cadet",
+      "verified": true,
+      "notes": "Metadata verified via yt-dlp --dump-json for Mymensingh Cadet (oL3L0mZXKfE), Jhenaidah Cadet (ItIaAUqsIcA), and Pabna Cadet (Wro2J1-4xXo)."
+    },
+    {
+      "source_id": "SRC-C10-012",
+      "title": "Rakib Bhai (Math & Science) — Casio Calculator MCQ Hacks & 120-Slide Zero-to-Hero PDF",
+      "url": "https://youtu.be/4OlgX3-iMrQ",
+      "additional_urls": [
+        "https://youtu.be/ufCizoFpCZs",
+        "https://youtu.be/92AoXvTET6w",
+        "https://youtu.be/YpX87BmgtC0",
+        "https://drive.google.com/file/d/1azeunzYk9ev-jRmyZNkVDT1LxTTG2to0/view"
+      ],
+      "source_category": "drive_slide",
+      "verified": true,
+      "notes": "Verified Rakib Bhai calculator hack video (4OlgX3-iMrQ), full one-shot (ufCizoFpCZs), live revision (92AoXvTET6w), and 120-slide annotated Drive PDF (1azeunzYk9ev-jRmyZNkVDT1LxTTG2to0)."
+    },
+    {
+      "source_id": "SRC-C10-013",
+      "title": "Fahad's Tutorial (FT) — Chapter 1 Masterclass & 35-Slide Annotated Board PDF",
+      "url": "https://youtu.be/QgxwYO7YNXQ",
+      "additional_urls": [
+        "https://youtu.be/oWWJgqEidmU",
+        "https://youtu.be/Y1NWUpqk0t4",
+        "https://youtu.be/EoRaCthvtms",
+        "https://drive.google.com/file/d/1J1vP_-vi5i6RuFhAd8bg0OvRK65I7uwi/view"
+      ],
+      "source_category": "drive_slide",
+      "verified": true,
+      "notes": "Downloaded and visually audited slides 4, 11, 12, 20, 24, 25, 29, 32 of GM chapter-01.pdf; directly observed Dhaka 2020, Dinajpur 2016/2017, Chattogram 2020, Sylhet 2024, Jashore 2019/2020, Cumilla 2025, Rajshahi 2024 tags and Slide 32 general-p flaw."
+    },
+    {
+      "source_id": "SRC-C10-014",
+      "title": "Chamok Hasan — Conceptual Real-Number Intuition Series (0.9-bar = 1 & Irrational Foundations)",
+      "url": "https://youtu.be/p1A6iMvTetE",
+      "additional_urls": [
+        "https://youtu.be/XYhBKa5Cegk",
+        "https://youtu.be/ddJlIng4Kts",
+        "https://youtu.be/2zcuoEjuVCs",
+        "https://youtu.be/4NAqwuM-28w"
+      ],
+      "source_category": "guide_or_online_note",
+      "verified": true,
+      "notes": "Verified conceptual playlists explaining 0.999... = 1 (directly resolves Dhaka 2025 0.69-bar = 7/10 trap) and irrational proof intuition."
+    },
+    {
+      "source_id": "SRC-C10-015",
+      "title": "Algebra-Surd Bridge & Testbook — (7 - 4*sqrt(3)) Square Root & x^2 - 3 = 2*sqrt(2)",
+      "url": "https://www.youtube.com/watch?v=KereWwvX2fo",
+      "additional_urls": [
+        "https://testbook.com/question-answer/bn/square-root-of-7-43-is-equal-to--634aed8064509abf7ba7aea6"
+      ],
+      "source_category": "guide_or_online_note",
+      "verified": true,
+      "notes": "Observed x^2 - 3 = 2*sqrt(2) Class 9-10 algebra bridge and (7 - 4*sqrt(3)) square-root identity reference."
+    }
+  ]
+}

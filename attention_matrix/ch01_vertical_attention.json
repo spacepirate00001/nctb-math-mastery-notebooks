@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "inspired_by": "Attention Is All You Need (Vaswani et al., 2017) — Multi-Grade Vertical Self-Attention",
+  "series": "NCTB Class 6–10 Chapter 1 Series (Numbers, Rational/Irrational, Patterns & Real Numbers)",
+  "weight_scale": "0.0 (no link) to 1.0 (direct prerequisite / heavy conceptual reuse)",
+  "nodes": [
+    {
+      "node_id": "C6-Ch01",
+      "chapter_dir": "chapters/class-06/ch-01-natural-numbers-fractions",
+      "title_bn": "6ষ্ঠ শ্রেণি, অধ্যায় 1: স্বাভাবিক সংখ্যা ও ভগ্নাংশ"
+    },
+    {
+      "node_id": "C7-Ch01",
+      "chapter_dir": "chapters/class-07/ch-01-rational-irrational",
+      "title_bn": "7ম শ্রেণি, অধ্যায় 1: মূলদ ও অমূলদ সংখ্যা"
+    },
+    {
+      "node_id": "C8-Ch01",
+      "chapter_dir": "chapters/class-08/ch-01-patterns",
+      "title_bn": "8ম শ্রেণি, অধ্যায় 1: প্যাটার্ন"
+    },
+    {
+      "node_id": "C9-Ch01",
+      "chapter_dir": "chapters/class-09/ch-01-real-numbers",
+      "title_bn": "9ম শ্রেণি, অধ্যায় 1: বাস্তব সংখ্যা"
+    },
+    {
+      "node_id": "C10-Ch01",
+      "chapter_dir": "chapters/class-10/ch-01-real-numbers-ssc-pack",
+      "title_bn": "10ম শ্রেণি, অধ্যায় 1: বাস্তব সংখ্যা (SSC চ্যালেঞ্জার প্যাক)"
+    }
+  ],
+  "attention_matrix": {
+    "C6-Ch01": {"C6-Ch01": 1.0, "C7-Ch01": 0.86, "C8-Ch01": 0.64, "C9-Ch01": 0.72, "C10-Ch01": 0.58},
+    "C7-Ch01": {"C6-Ch01": 0.78, "C7-Ch01": 1.0, "C8-Ch01": 0.71, "C9-Ch01": 0.94, "C10-Ch01": 0.85},
+    "C8-Ch01": {"C6-Ch01": 0.55, "C7-Ch01": 0.66, "C8-Ch01": 1.0, "C9-Ch01": 0.62, "C10-Ch01": 0.68},
+    "C9-Ch01": {"C6-Ch01": 0.72, "C7-Ch01": 0.94, "C8-Ch01": 0.45, "C9-Ch01": 1.0, "C10-Ch01": 0.98},
+    "C10-Ch01": {"C6-Ch01": 0.58, "C7-Ch01": 0.85, "C8-Ch01": 0.68, "C9-Ch01": 0.98, "C10-Ch01": 1.0}
+  },
+  "directed_bridges": [
+    {
+      "from": "C6-Ch01",
+      "to": "C7-Ch01",
+      "weight": 0.86,
+      "concepts_bn": "মৌলিক উৎপাদক, সহমৌলিক, সাধারণ ও দশমিক ভগ্নাংশের লঘিষ্ঠ রূপ ও গুণ-ভাগ → বর্গমূল ও মূলদ-অমূলদ যাচাই।"
+    },
+    {
+      "from": "C6-Ch01",
+      "to": "C8-Ch01",
+      "weight": 0.64,
+      "concepts_bn": "মৌলিক সংখ্যা ও বিভাজ্যতা → ইরাটোস্থিনিস ছাঁকনি ও সংখ্যার প্যাটার্ন।"
+    },
+    {
+      "from": "C7-Ch01",
+      "to": "C9-Ch01",
+      "weight": 0.94,
+      "concepts_bn": "ভাগ প্রক্রিয়ায় বর্গমূল, পূর্ণবর্গ সংখ্যা ও মূলদ-অমূলদের ভিত্তি → অমূলদ প্রমাণ, আসন্ন মান ও মধ্যবর্তী সংখ্যা।"
+    },
+    {
+      "from": "C8-Ch01",
+      "to": "C9-Ch01",
+      "weight": 0.45,
+      "concepts_bn": "বিজোড় সংখ্যার বীজগণিতীয় রূপ (2n-1) ও ধারার প্যাটার্ন → বিজোড় বর্গ ও বিভাজ্যতা প্রমাণ (mod 8)।"
+    },
+    {
+      "from": "C9-Ch01",
+      "to": "C10-Ch01",
+      "weight": 0.98,
+      "concepts_bn": "মূল অধ্যায় 1-এর 8টি টাইপ → SSC বোর্ডের যৌগিক করণী, জটিল আবৃত সরল ও ক্যাডেট-লেভেল সংখ্যাতাত্ত্বিক প্রমাণ।"
+    }
+  ]
+}

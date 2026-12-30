@@ -1,0 +1,398 @@
+{
+  "chapter": "class-06/ch-01-natural-numbers-fractions",
+  "harvested_at": "2026-12-30T06:35:00Z",
+  "nctb_syllabus_inventory": {
+    "chapter_title_bn": "অধ্যায় 1: স্বাভাবিক সংখ্যা ও ভগ্নাংশ (Natural Numbers and Fractions)",
+    "exercises": [
+      "অনুশীলনী 1.1",
+      "অনুশীলনী 1.2",
+      "অনুশীলনী 1.3",
+      "অনুশীলনী 1.4",
+      "অনুশীলনী 1.5",
+      "অনুশীলনী 1.6"
+    ],
+    "definitions_and_concepts": [
+      "স্বাভাবিক সংখ্যা (Natural Numbers, ℕ = {1, 2, 3, ...}); 0 স্বাভাবিক সংখ্যা নয়",
+      "অঙ্কপাতন: 10টি প্রতীক (1–9 সার্থক অঙ্ক, 0 শূন্য), স্বকীয় মান ও স্থানীয় মান, দশ-গুণোত্তর রীতি",
+      "দেশীয় গণনা রীতি (একক, দশক, শতক, হাজার, অযুত, লক্ষ, নিযুত, কোটি; ডান থেকে 3, 2, 2... ঘর পর কমা)",
+      "আন্তর্জাতিক গণনা রীতি (একক-শতক, হাজার, মিলিয়ন, বিলিয়ন; ডান থেকে 3, 3, 3... ঘর পর কমা)",
+      "পারস্পরিক সম্পর্ক: 1 মিলিয়ন = 10 লক্ষ; 1 বিলিয়ন = 100 কোটি",
+      "মৌলিক সংখ্যা (কেবল 2টি গুণনীয়ক: 1 ও ঐ সংখ্যা) ও যৌগিক সংখ্যা (2টির বেশি গুণনীয়ক); 1 মৌলিক বা যৌগিক নয়",
+      "সহমৌলিক সংখ্যা (গ.সা.গু. = 1; যেমন 8 ও 15, 19 ও 25)",
+      "বিভাজ্যতার নিয়ম: 2 (একক অঙ্ক 0,2,4,6,8), 3 (অঙ্কগুলোর যোগফল 3 দ্বারা বিভাজ্য), 4 (শেষ দুই অঙ্ক 4 দ্বারা বিভাজ্য বা 00), 5 (একক অঙ্ক 0 বা 5), 6 (2 ও 3 উভয় দ্বারা বিভাজ্য), 9 (অঙ্কগুলোর যোগফল 9 দ্বারা বিভাজ্য)",
+      "গ.সা.গু. (মৌলিক গুণনীয়ক ও ইউক্লিডীয় ভাগ প্রক্রিয়া) এবং ল.সা.গু. (মৌলিক গুণনীয়ক ও সংক্ষিপ্ত ইউক্লিডীয় পদ্ধতি)",
+      "সম্পর্ক: দুইটি সংখ্যার গুণফল = সংখ্যাদ্বয়ের গ.সা.গু. × ল.সা.গু.",
+      "সাধারণ ভগ্নাংশ: প্রকৃত (লব < হর), অপ্রকৃত (লব > হর), মিশ্র (পূর্ণ অংশ + প্রকৃত ভগ্নাংশ) ও সমতুল ভগ্নাংশ",
+      "ভগ্নাংশের তুলনা: সমহর বিশিষ্টকরণ, মানের ঊর্ধ্বক্রম (<) ও অধঃক্রম (>)",
+      "ভগ্নাংশের যোগ, বিয়োগ, গুণ, ভাগ ও সরলীকরণ ('এর'/of ও বন্ধনীসহ BODMAS ক্রম)",
+      "ভগ্নাংশের গ.সা.গু. = (লবগুলোর গ.সা.গু.) / (হরগুলোর ল.সা.গু.) এবং ল.সা.গু. = (লবগুলোর ল.সা.গু.) / (হরগুলোর গ.সা.গু.)",
+      "দশমিক ভগ্নাংশের যোগ, বিয়োগ, গুণ, ভাগ, সরল, গ.সা.গু. ও ল.সা.গু."
+    ],
+    "textbook_exercise_counts": {
+      "ex_1_1": 7,
+      "ex_1_2": 7,
+      "ex_1_3": 13,
+      "ex_1_4": 11,
+      "ex_1_5": 15,
+      "ex_1_6": 24,
+      "total_numbered_items": 77,
+      "worked_examples_and_works": 14
+    }
+  },
+  "assessment_benchmark": {
+    "source_id": "SRC-C6-011",
+    "scope": "NCTB Class 6 Annual Assessment Structure (2026-2027) & Cadet College Admission Test 2027",
+    "school_exam_arithmetic_cq": "Section ক (Arithmetic): 2 out of 3 CQs (20 marks), covering Ch 1 & Ch 2",
+    "cadet_2027_ch1_coverage": "7 direct sub-questions across Q1(ক,খ,গ), Q2(ক), Q3(ক), Q5(ক), Q6"
+  },
+  "satt_academy_bank_summary": {
+    "source_id": "SRC-C6-002",
+    "total_mcqs_indexed": 373,
+    "total_cqs_indexed": 478
+  },
+  "entries": [
+    {
+      "pattern_id": "PAT-C6-01",
+      "mapped_type_id": "T1_PlaceValue_NumberSystems",
+      "topic_bn": "অঙ্কপাতন, স্থানীয় মান ও দেশীয়-আন্তর্জাতিক রূপান্তর — মডেল টেস্ট (Ex 1.1)",
+      "source_category": "top_school_or_cadet",
+      "source_ids": [
+        "SRC-C6-006"
+      ],
+      "question_format": "CQ",
+      "frequency_hits": 5,
+      "years": [
+        "2021-2026"
+      ],
+      "boards_or_schools": [
+        "90 DEGREE Education Model Test 1 (Q1, Q2, Q3)",
+        "90 DEGREE Education Model Test 2 (Q5ক)"
+      ],
+      "sample_items": [
+        "4, 0, 5, 2, 9, 8, 7 অঙ্কগুলো দ্বারা গঠিত বৃহত্তম ও ক্ষুদ্রতম সংখ্যা যার প্রথমে 2 ও শেষে 8 আছে এবং সার্থক অঙ্কগুলোর স্থানীয় মান নির্ণয়।",
+        "'নয় লক্ষ সাতাত্তর হাজার একশ পঁচাশি' কে বিপরীতভাবে সাজিয়ে দেশীয় ও আন্তর্জাতিক পদ্ধতিতে কথায় প্রকাশ।",
+        "304240436004 ও 12322025706 সংখ্যা দুইটিকে আন্তর্জাতিক পদ্ধতিতে কথায় লেখা ও সার্থক অঙ্কের স্থানীয় মান নির্ণয়।"
+      ]
+    },
+    {
+      "pattern_id": "PAT-C6-02",
+      "mapped_type_id": "T1_PlaceValue_NumberSystems",
+      "topic_bn": "অঙ্কপাতন ও দেশীয়-আন্তর্জাতিক গণনা রীতি — NCTB ও গাইড প্রশ্নব্যাংক",
+      "source_category": "guide_or_online_note",
+      "source_ids": [
+        "SRC-C6-002",
+        "SRC-C6-007",
+        "SRC-C6-009"
+      ],
+      "question_format": "MCQ/Short",
+      "frequency_hits": 51,
+      "years": [
+        "2021-2026"
+      ],
+      "boards_or_schools": [
+        "Satt Academy (23 অঙ্কপাতন + 16 দেশীয় + 3 আন্তর্জাতিক + 5 সম্পর্ক = 47 MCQs)",
+        "Courstika (7 Short Qs on Ex 1.1)",
+        "NCTB Ex 1.1 (1-7) & Examples 1-6"
+      ],
+      "sample_items": [
+        "100 কোটিতে কত মিলিয়ন? (1000) / 1 বিলিয়ন = কত কোটি? (100 কোটি) [Satt Academy]",
+        "73455 এর অঙ্কগুলোকে বিপরীতভাবে সাজালে যে সংখ্যা হয় তা কথায় প্রকাশ কর। [NCTB Ex 1.1 Q7]",
+        "সাত অঙ্ক বিশিষ্ট কোন বৃহত্তম ও ক্ষুদ্রতম সংখ্যার প্রথমে 7 এবং শেষে 6 আছে? [NCTB Ex 1.1 Q6]"
+      ]
+    },
+    {
+      "pattern_id": "PAT-C6-03",
+      "mapped_type_id": "T2_Primes_Coprimes_Divisibility",
+      "topic_bn": "মৌলিক, যৌগিক, সহমৌলিক ও বিভাজ্যতা — ক্যাডেট ও মডেল টেস্ট (Ex 1.2)",
+      "source_category": "top_school_or_cadet",
+      "source_category_note": "Cadet College Admission Test 2027 (26 Dec 2026) + 90 DEGREE Model Tests",
+      "source_ids": [
+        "SRC-C6-004",
+        "SRC-C6-006"
+      ],
+      "question_format": "Short/TF/CQ",
+      "frequency_hits": 6,
+      "years": [
+        "2021-2026"
+      ],
+      "boards_or_schools": [
+        "Cadet College Admission Test 2027 (Q1ক, Q1খ, Q2ক, Q3ক)",
+        "90 DEGREE Education Model Test 1 (Q4, Q5)"
+      ],
+      "sample_items": [
+        "27, 81 এবং 19, 25-এর মধ্যে কোন জোড়াটি সহমৌলিক? (19, 25) [Cadet Admission 2027 Q1ক]",
+        "18□4 ফাঁকা ঘরে কোন অঙ্ক বসালে সংখ্যাটি 9 দ্বারা বিভাজ্য হবে? (5) [Cadet Admission 2027 Q1খ]",
+        "শূন্য একটি স্বাভাবিক সংখ্যা — সত্য না মিথ্যা? (মিথ্যা) [Cadet Admission 2027 Q2ক]",
+        "7 অঙ্কের কোন ক্ষুদ্রতম সংখ্যাটি 9 দ্বারা বিভাজ্য? (1000008) [Cadet Admission 2027 Q3ক]",
+        "122 ও 225 সহমৌলিক কি-না যাচাই এবং 122□ ও 225□ এ কোন অঙ্ক বসালে 9 দ্বারা বিভাজ্য হবে? [90DEGREE MT-1 Q4]"
+      ]
+    },
+    {
+      "pattern_id": "PAT-C6-04",
+      "mapped_type_id": "T2_Primes_Coprimes_Divisibility",
+      "topic_bn": "মৌলিক, সহমৌলিক ও বিভাজ্যতা (2, 3, 4, 5, 6, 9) — NCTB ও গাইড প্রশ্নব্যাংক",
+      "source_category": "guide_or_online_note",
+      "source_ids": [
+        "SRC-C6-002",
+        "SRC-C6-003",
+        "SRC-C6-007"
+      ],
+      "question_format": "MCQ/Short",
+      "frequency_hits": 33,
+      "years": [
+        "2021-2026"
+      ],
+      "boards_or_schools": [
+        "Satt Academy (12 মৌলিক/যৌগিক + 9 সহমৌলিক MCQs)",
+        "Courstika (7 Short Qs on Ex 1.2)",
+        "School Math BD Ex 1.2 (7 items) & Ex 1.6 MCQs (1, 2, 6, 7)"
+      ],
+      "sample_items": [
+        "NCTB Ex 1.2 Q4: 5□4723, 812□74, □41578, 5742□ স্থানে কোন অঙ্ক বসালে সংখ্যাটি 9 দ্বারা বিভাজ্য হবে?",
+        "NCTB Ex 1.2 Q5-6: পাঁচ অঙ্কের ক্ষুদ্রতম সংখ্যা যা 3 দ্বারা বিভাজ্য (10002) ও সাত অঙ্কের বৃহত্তম সংখ্যা যা 6 দ্বারা বিভাজ্য (9999996)।",
+        "NCTB Ex 1.6 MCQ 7: 6435 সংখ্যাটি বিভাজ্য — i. 3 দ্বারা, ii. 5 দ্বারা, iii. 9 দ্বারা (সঠিক: i, ii ও iii)।"
+      ]
+    },
+    {
+      "pattern_id": "PAT-C6-05",
+      "mapped_type_id": "T3_HCF_LCM_WordProblems",
+      "topic_bn": "স্বাভাবিক সংখ্যার গ.সা.গু., ল.সা.গু. ও শব্দ-সমস্যা — ক্যাডেট ও মডেল টেস্ট (Ex 1.3)",
+      "source_category": "top_school_or_cadet",
+      "source_ids": [
+        "SRC-C6-004",
+        "SRC-C6-005",
+        "SRC-C6-006",
+        "SRC-C6-012"
+      ],
+      "question_format": "Descriptive/CQ",
+      "frequency_hits": 8,
+      "years": [
+        "2022-2026"
+      ],
+      "boards_or_schools": [
+        "Cadet College Admission Test 2027 (Q5ক)",
+        "Prothom Alo Cadet Math Series",
+        "90 DEGREE Education Model Test 2 (Q1–Q5)",
+        "Khaborer Kagoj Cadet Model Test"
+      ],
+      "sample_items": [
+        "তামা, লোহা, অ্যালুমিনিয়াম ও রুপার পাতের দৈর্ঘ্য যথাক্রমে 286, 385, 418 ও 990 সেমি। সমান মাপের সবচেয়ে বড় টুকরার দৈর্ঘ্য কত (11 সেমি) এবং প্রতিটি পাত থেকে কতটি টুকরা পাওয়া যাবে? [Cadet 2027 Q5ক]",
+        "তিনটি ড্রামে যথাক্রমে 225, 375 ও 525 লিটার পানি আছে। সর্বাধিক কত লিটারের বালতি দিয়ে ড্রাম তিনটি পূর্ণ করা যাবে? [90DEGREE MT-2 Q3]",
+        "365 ও 463 কে কোন বৃহত্তম সংখ্যা দ্বারা ভাগ করলে ভাগশেষ যথাক্রমে 5 ও 7 থাকে? [90DEGREE MT-2 Q2]"
+      ]
+    },
+    {
+      "pattern_id": "PAT-C6-06",
+      "mapped_type_id": "T3_HCF_LCM_WordProblems",
+      "topic_bn": "গ.সা.গু., ল.সা.গু., গুণফল সম্পর্ক ও বৃহত্তম-ক্ষুদ্রতম সংখ্যা — NCTB ও গাইড",
+      "source_category": "guide_or_online_note",
+      "source_ids": [
+        "SRC-C6-002",
+        "SRC-C6-003",
+        "SRC-C6-007"
+      ],
+      "question_format": "MCQ/Short/Descriptive",
+      "frequency_hits": 46,
+      "years": [
+        "2021-2026"
+      ],
+      "boards_or_schools": [
+        "School Math BD Ex 1.3 (13 items) & Ex 1.6 MCQs (3, 8, 9)",
+        "Courstika (6 Short Qs on Ex 1.3)",
+        "Satt Academy (HCF/LCM MCQ Bank)"
+      ],
+      "sample_items": [
+        "NCTB Ex 1.3 Q6 & Q8: নির্দিষ্ট ভাগশেষ (27, 40, 65 -> 3, 4, 5) বনাম অভিন্ন পার্থক্য ল.সা.গু. সমস্যা (20, 25, 30, 36, 48 -> 3600 - 5 = 3595)।",
+        "NCTB Ex 1.3 Q10-11: চার অঙ্কের ক্ষুদ্রতম সংখ্যা (12, 15, 20, 35 দ্বারা বিভাজ্য = 1260) ও পাঁচ অঙ্কের বৃহত্তম সংখ্যা (16, 24, 30, 36 দ্বারা ভাগ করলে ভাগশেষ 10 = 99370)।",
+        "NCTB Ex 1.3 Q13: দুইটি সংখ্যার গুণফল 3380 এবং গ.সা.গু. 13 হলে ল.সা.গু. = 260।"
+      ]
+    },
+    {
+      "pattern_id": "PAT-C6-07",
+      "mapped_type_id": "T4_Fraction_Comparison_AddSub",
+      "topic_bn": "ভগ্নাংশের তুলনা, যোগ ও বিয়োগ — ক্যাডেট ও মডেল টেস্ট (Ex 1.4)",
+      "source_category": "top_school_or_cadet",
+      "source_ids": [
+        "SRC-C6-004",
+        "SRC-C6-006"
+      ],
+      "question_format": "CQ",
+      "frequency_hits": 6,
+      "years": [
+        "2021-2026"
+      ],
+      "boards_or_schools": [
+        "Cadet College Admission Test 2027 (Q6 জমি চাষ)",
+        "90 DEGREE Education Model Test 3 (Q1–Q5)"
+      ],
+      "sample_items": [
+        "একটি জমির 2/5 অংশে মরিচ, 1/4 অংশে টমেটো, 16.5% অংশে পুদিনা ও বাকি অংশে আলু চাষ করা হলো। [Cadet 2027 Q6]",
+        "ঢাকা থেকে আরিচার দূরত্ব 85 কিমি; রিকশা, বাস ও ট্যাক্সিতে ভ্রমণের পর অবশিষ্ট হেঁটে যাওয়া পথ নির্ণয়। [90DEGREE MT-3 Q1]"
+      ]
+    },
+    {
+      "pattern_id": "PAT-C6-08",
+      "mapped_type_id": "T4_Fraction_Comparison_AddSub",
+      "topic_bn": "সমতুল ভগ্নাংশ, সমহর, ঊর্ধ্বক্রম-অধঃক্রম ও যোগ-বিয়োগ — NCTB ও গাইড",
+      "source_category": "guide_or_online_note",
+      "source_ids": [
+        "SRC-C6-002",
+        "SRC-C6-003",
+        "SRC-C6-007"
+      ],
+      "question_format": "MCQ/Short/Descriptive",
+      "frequency_hits": 35,
+      "years": [
+        "2021-2026"
+      ],
+      "boards_or_schools": [
+        "School Math BD Ex 1.4 (11 items) & Ex 1.6 MCQs (10, 11)",
+        "Satt Academy Ex 1.4",
+        "Courstika Short Qs (Q21-24)"
+      ],
+      "sample_items": [
+        "NCTB Ex 1.4 Q1-4: আড়াআড়ি গুণনে সমতুল যাচাই; সমহর বিশিষ্টকরণ; 6/7, 7/9, 16/21, 50/63 কে ঊর্ধ্বক্রমে ও 3/4, 6/7, 7/8, 5/12 কে অধঃক্রমে সাজানো।",
+        "NCTB Ex 1.4 Q9-11: 25 মিটার বাঁশে রং করার পর বাকি অংশ নির্ণয় ও জাবিদের মোট পথের 3/10 রিকশায়, 2/5 সাইকেলে, বাকি 2 কিমি ঘোড়ার গাড়িতে।"
+      ]
+    },
+    {
+      "pattern_id": "PAT-C6-09",
+      "mapped_type_id": "T5_Fraction_MulDiv_BODMAS",
+      "topic_bn": "ভগ্নাংশের গুণ, ভাগ, BODMAS সরলীকরণ ও কথার অঙ্ক — ক্যাডেট ও মডেল টেস্ট (Ex 1.5)",
+      "source_category": "top_school_or_cadet",
+      "source_ids": [
+        "SRC-C6-004",
+        "SRC-C6-005",
+        "SRC-C6-006"
+      ],
+      "question_format": "Short/CQ",
+      "frequency_hits": 6,
+      "years": [
+        "2022-2026"
+      ],
+      "boards_or_schools": [
+        "Cadet College Admission Test 2027 (Q1গ)",
+        "Prothom Alo Cadet Series",
+        "90 DEGREE Education Model Test 4 (Q1, Q2, Q4, Q5)"
+      ],
+      "sample_items": [
+        "একজন শ্রমিক কাজের 3/5 অংশ 3 দিনে করেন। সম্পূর্ণ কাজ করতে কত দিন লাগবে? (5 দিন) [Cadet 2027 Q1গ]",
+        "একটি পানি ভর্তি বালতির ওজন 16(1/2) কেজি। 1/4 অংশ পানি ভর্তি থাকলে ওজন 5(1/4) কেজি হয়; খালি বালতির ওজন ও পানির ওজন নির্ণয়। [90DEGREE MT-4 Q1, Q4]"
+      ]
+    },
+    {
+      "pattern_id": "PAT-C6-10",
+      "mapped_type_id": "T5_Fraction_MulDiv_BODMAS",
+      "topic_bn": "ভগ্নাংশের গুণ, ভাগ, 'এর' ও বন্ধনী সরল — NCTB ও গাইড",
+      "source_category": "guide_or_online_note",
+      "source_ids": [
+        "SRC-C6-002",
+        "SRC-C6-003"
+      ],
+      "question_format": "Descriptive/CQ",
+      "frequency_hits": 32,
+      "years": [
+        "2021-2026"
+      ],
+      "boards_or_schools": [
+        "School Math BD Ex 1.5 (12 items: Q1-3, 6-8, 10-15)",
+        "Satt Academy Ex 1.5"
+      ],
+      "sample_items": [
+        "NCTB Ex 1.5 Q6: জামাল সাহেব তাঁর বাবার সম্পত্তির 7/18 অংশের মালিক; তিনি তাঁর সম্পত্তির 5/6 অংশ 3 সন্তানকে সমানভাবে ভাগ করে দিলেন।",
+        "NCTB Ex 1.5 Q12-15: প্রথম, দ্বিতীয়, তৃতীয় বন্ধনী এবং 'এর' সহ জটিল ভগ্নাংশ সরলীকরণ।"
+      ]
+    },
+    {
+      "pattern_id": "PAT-C6-11",
+      "mapped_type_id": "T6_Fraction_HCF_LCM",
+      "topic_bn": "ভগ্নাংশের গ.সা.গু. ও ল.সা.গু. — মডেল টেস্ট (Ex 1.5 Q4, 5, 9)",
+      "source_category": "top_school_or_cadet",
+      "source_ids": [
+        "SRC-C6-006"
+      ],
+      "question_format": "CQ",
+      "frequency_hits": 2,
+      "years": [
+        "2021-2026"
+      ],
+      "boards_or_schools": [
+        "90 DEGREE Education Model Test 4 (Q1ক, Q3)"
+      ],
+      "sample_items": [
+        "5(1/6) ও 23/4 ভগ্নাংশদ্বয়ের গ.সা.গু. বের করো এবং দেখাও যে ভগ্নাংশগুলোর গুণফল এদের গ.সা.গু. ও ল.সা.গু.-এর গুণফলের সমান। [90DEGREE MT-4 Q3]"
+      ]
+    },
+    {
+      "pattern_id": "PAT-C6-12",
+      "mapped_type_id": "T6_Fraction_HCF_LCM",
+      "topic_bn": "ভগ্নাংশের গুণনীয়ক, গুণিতক, গ.সা.গু. ও ল.সা.গু. — NCTB ও গাইড",
+      "source_category": "guide_or_online_note",
+      "source_ids": [
+        "SRC-C6-002",
+        "SRC-C6-003"
+      ],
+      "question_format": "MCQ/Descriptive",
+      "frequency_hits": 24,
+      "years": [
+        "2021-2026"
+      ],
+      "boards_or_schools": [
+        "Satt Academy (17 ভগ্নাংশের ল.সা.গু. MCQs + ভগ্নাংশের গ.সা.গু. Bank)",
+        "School Math BD Ex 1.5 (Q4, Q5, Q9)"
+      ],
+      "sample_items": [
+        "NCTB Ex 1.5 Q4: 2(1/2), 3(1/3); 8, 2(2/5), 8/10; 9(1/3), 5(2/5), 15(3/4) এর গ.সা.গু. নির্ণয়।",
+        "NCTB Ex 1.5 Q5: 5(1/4), 1(1/8); 3, 24/38, 15/34; 2(2/5), 7(1/5), 2(22/25) এর ল.সা.গু. নির্ণয়।",
+        "NCTB Ex 1.5 Q9: 5(1/4) ও 2(1/8) এর গুণফল এদের গ.সা.গু. ও ল.সা.গু.-এর গুণফলের সমান দেখাও।"
+      ]
+    },
+    {
+      "pattern_id": "PAT-C6-13",
+      "mapped_type_id": "T7_Decimal_Operations_HCF_LCM",
+      "topic_bn": "দশমিক ভগ্নাংশের চার প্রক্রিয়া ও সৃজনশীল — মডেল টেস্ট (Ex 1.6)",
+      "source_category": "top_school_or_cadet",
+      "source_ids": [
+        "SRC-C6-006"
+      ],
+      "question_format": "CQ",
+      "frequency_hits": 5,
+      "years": [
+        "2021-2026"
+      ],
+      "boards_or_schools": [
+        "90 DEGREE Education Model Test 5 (Q1–Q5)"
+      ],
+      "sample_items": [
+        "একটি বাঁশের 0.25 অংশ কাদায় ও 0.65 অংশ পানিতে; পানির উপরে দৈর্ঘ্য 4 মিটার হলে সম্পূর্ণ বাঁশের দৈর্ঘ্য কত? [90DEGREE MT-5 Q2]",
+        "কামাল সাহেব সম্পত্তির 0.125 অংশ স্ত্রীকে, বাকি সম্পত্তির 0.45 অংশ পুত্রকে ও 0.25 অংশ কন্যাকে দেওয়ার পর অবশিষ্ট মূল্য 3100 টাকা হলে মোট মূল্য কত? [90DEGREE MT-5 Q5]"
+      ]
+    },
+    {
+      "pattern_id": "PAT-C6-14",
+      "mapped_type_id": "T7_Decimal_Operations_HCF_LCM",
+      "topic_bn": "দশমিক ভগ্নাংশের যোগ, বিয়োগ, গুণ, ভাগ, সরল, গ.সা.গু.-ল.সা.গু. — NCTB ও গাইড",
+      "source_category": "guide_or_online_note",
+      "source_ids": [
+        "SRC-C6-002",
+        "SRC-C6-003",
+        "SRC-C6-008"
+      ],
+      "question_format": "MCQ/Descriptive/CQ",
+      "frequency_hits": 55,
+      "years": [
+        "2021-2026"
+      ],
+      "boards_or_schools": [
+        "School Math BD Ex 1.6 (Q4 + Q12–Q24)",
+        "BD Math (21 Decimal Creative Questions)",
+        "Satt Academy (Decimal HCF/LCM & Operations MCQs)"
+      ],
+      "sample_items": [
+        "NCTB Ex 1.6 MCQ 4: 0.01 × 0.002 × □ = 0.000000006 গাণিতিক বাক্যে □ এ কোন সংখ্যা হবে? (0.0003)",
+        "NCTB Ex 1.6 Q15-16: 97.17 ÷ 0.123, 0.168 ÷ 0.0125 এবং [3.5{7.8 - 2.3 - (12.75 - 9.25)}] ÷ 0.5",
+        "NCTB Ex 1.6 Q21-24: কমলা ডজন-দর ঐকিক হিসাব, বাঁশের কাদা-পানি-দৈর্ঘ্য, আব্দুর রহমানের সম্পত্তি ও 250 শতাংশ জমির সৃজনশীল।"
+      ]
+    }
+  ]
+}

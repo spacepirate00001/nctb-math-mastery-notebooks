@@ -1,0 +1,346 @@
+{
+  "chapter": "class-10/ch-01-real-numbers-ssc-pack",
+  "total_math_checks": 42,
+  "passed_checks": 42,
+  "failed_checks": 0,
+  "schema_errors": [],
+  "status": "PASS",
+  "details": [
+    {
+      "id": "C10-V01",
+      "desc": "Dhaka 2025: 0.6(9) = 7/10",
+      "kind": "repeating_to_fraction",
+      "passed": true,
+      "got": "7/10",
+      "expected": "7/10"
+    },
+    {
+      "id": "C10-V02",
+      "desc": "Rajshahi 2024: 2.3(4) = 211/90",
+      "kind": "repeating_to_fraction",
+      "passed": true,
+      "got": "211/90",
+      "expected": "211/90"
+    },
+    {
+      "id": "C10-V03",
+      "desc": "Dhaka 2020: 0.(45) = 5/11",
+      "kind": "repeating_to_fraction",
+      "passed": true,
+      "got": "5/11",
+      "expected": "5/11"
+    },
+    {
+      "id": "C10-V04",
+      "desc": "Jashore 2019: 0.2(7) / 0.(5) = 1/2",
+      "kind": "repeating_op",
+      "passed": true,
+      "got": "1/2",
+      "expected": "1/2"
+    },
+    {
+      "id": "C10-V05",
+      "desc": "2.0(5) - 0.8(7) = 53/45",
+      "kind": "repeating_op",
+      "passed": true,
+      "got": "53/45",
+      "expected": "53/45"
+    },
+    {
+      "id": "C10-V06",
+      "desc": "2.4(2) / 12.(1) = 1/5",
+      "kind": "repeating_op",
+      "passed": true,
+      "got": "1/5",
+      "expected": "1/5"
+    },
+    {
+      "id": "C10-V07",
+      "desc": "Cumilla Modern: 2.0(5)+8.0(4)+7.018 = 8559/500",
+      "kind": "repeating_op",
+      "passed": true,
+      "got": "8559/500",
+      "expected": "8559/500"
+    },
+    {
+      "id": "C10-V08",
+      "desc": "eNoteShare CQ-9: t = 506/5, 4*sqrt(5t+23)=92",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "92",
+      "expected": "92"
+    },
+    {
+      "id": "C10-V09",
+      "desc": "eNoteShare CQ-9 RHS: 4*24.75-7 = 92",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "92",
+      "expected": "92"
+    },
+    {
+      "id": "C10-V10",
+      "desc": "eNoteShare CQ-10: R = 12167/2700",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "12167/2700",
+      "expected": "Rational(12167,2700)"
+    },
+    {
+      "id": "C10-V11",
+      "desc": "eNoteShare CQ-10 target 4.50(629) = 12167/2700",
+      "kind": "repeating_to_fraction",
+      "passed": true,
+      "got": "12167/2700",
+      "expected": "12167/2700"
+    },
+    {
+      "id": "C10-V12",
+      "desc": "NCTB 23kh sample = 2825/306",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "2825/306",
+      "expected": "Rational(2825,306)"
+    },
+    {
+      "id": "C10-V13",
+      "desc": "Dinajpur 2025: sqrt(7)/sqrt(21) irrational",
+      "kind": "is_irrational",
+      "passed": true,
+      "got": "True",
+      "expected": "True"
+    },
+    {
+      "id": "C10-V14",
+      "desc": "Dinajpur 2025: sqrt(5)/sqrt(125) rational",
+      "kind": "is_irrational",
+      "passed": true,
+      "got": "False",
+      "expected": "False"
+    },
+    {
+      "id": "C10-V15",
+      "desc": "Dinajpur 2024: sqrt(32)/sqrt(64) irrational",
+      "kind": "is_irrational",
+      "passed": true,
+      "got": "True",
+      "expected": "True"
+    },
+    {
+      "id": "C10-V16",
+      "desc": "Sylhet 2024: sqrt(5/80) rational",
+      "kind": "is_irrational",
+      "passed": true,
+      "got": "False",
+      "expected": "False"
+    },
+    {
+      "id": "C10-V17",
+      "desc": "Chattogram 2020: cbrt(8) rational",
+      "kind": "is_irrational",
+      "passed": true,
+      "got": "False",
+      "expected": "False"
+    },
+    {
+      "id": "C10-V18",
+      "desc": "Chattogram 2020: cbrt(6) irrational",
+      "kind": "is_irrational",
+      "passed": true,
+      "got": "True",
+      "expected": "True"
+    },
+    {
+      "id": "C10-V19",
+      "desc": "Cumilla 2025: (sqrt(5)+2)^2 = 9+4*sqrt(5)",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "0",
+      "expected": "0"
+    },
+    {
+      "id": "C10-V20",
+      "desc": "Cumilla 2025: x-1/x = 8*sqrt(5)",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "0",
+      "expected": "0"
+    },
+    {
+      "id": "C10-V21",
+      "desc": "Cumilla 2025: u^3+3u = 76",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "76",
+      "expected": "76"
+    },
+    {
+      "id": "C10-V22",
+      "desc": "Dhaka 2025: P = 3+2*sqrt(2), P+1/P = 6",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "6",
+      "expected": "6"
+    },
+    {
+      "id": "C10-V23",
+      "desc": "Dhaka 2025: P^3-1/P^3 = 140*sqrt(2)",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "0",
+      "expected": "0"
+    },
+    {
+      "id": "C10-V24",
+      "desc": "(2+sqrt(3))^2 = 7+4*sqrt(3)",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "0",
+      "expected": "0"
+    },
+    {
+      "id": "C10-V25",
+      "desc": "(sqrt(2)+1)^2 = 3+2*sqrt(2)",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "0",
+      "expected": "0"
+    },
+    {
+      "id": "C10-V26",
+      "desc": "sqrt(18/50)+sqrt(12/27) = 19/15",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "19/15",
+      "expected": "Rational(19,15)"
+    },
+    {
+      "id": "C10-V27",
+      "desc": "0.6(9) + 2 = 2.7",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "27/10",
+      "expected": "Rational(27,10)"
+    },
+    {
+      "id": "C10-V28",
+      "desc": "1*2*3*4 + 1 = 25",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "25",
+      "expected": "25"
+    },
+    {
+      "id": "C10-V29",
+      "desc": "p=3 => 3*4*5*6+1 = 19^2",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "361",
+      "expected": "361"
+    },
+    {
+      "id": "C10-V30",
+      "desc": "n=2k => n(n^2+20) div by 16 for k=1..20",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "0",
+      "expected": "0"
+    },
+    {
+      "id": "C10-V31",
+      "desc": "Odd square mod 8 == 1",
+      "kind": "odd_sq_mod8",
+      "passed": true,
+      "got": "all mod 8 == 1 for n in [-50..50]",
+      "expected": "1"
+    },
+    {
+      "id": "C10-V32",
+      "desc": "3 consec integers div by 6",
+      "kind": "consec_prod_div",
+      "passed": true,
+      "got": "all divisible by 6",
+      "expected": "0 mod divisor"
+    },
+    {
+      "id": "C10-V33",
+      "desc": "2 consec even integers div by 8",
+      "kind": "consec_even_prod_div8",
+      "passed": true,
+      "got": "all divisible by 8",
+      "expected": "0 mod 8"
+    },
+    {
+      "id": "C10-V34",
+      "desc": "1.1 between 1/sqrt(2) and sqrt(2) rational",
+      "kind": "between_check",
+      "passed": true,
+      "got": "in_range=True, rational=True",
+      "expected": "expected_rational=True"
+    },
+    {
+      "id": "C10-V35",
+      "desc": "2.5 between sqrt(5) and sqrt(7) rational",
+      "kind": "between_check",
+      "passed": true,
+      "got": "in_range=True, rational=True",
+      "expected": "expected_rational=True"
+    },
+    {
+      "id": "C10-V36",
+      "desc": "1 between 1/sqrt(3) and sqrt(3) rational",
+      "kind": "between_check",
+      "passed": true,
+      "got": "in_range=True, rational=True",
+      "expected": "expected_rational=True"
+    },
+    {
+      "id": "C10-V37",
+      "desc": "sqrt(13) to 4 dp = 3.6056",
+      "kind": "sqrt_round",
+      "passed": true,
+      "got": "3.6056",
+      "expected": "3.6056"
+    },
+    {
+      "id": "C10-V38",
+      "desc": "sqrt(29) to 2 dp = 5.39",
+      "kind": "sqrt_round",
+      "passed": true,
+      "got": "5.39",
+      "expected": "5.39"
+    },
+    {
+      "id": "C10-V39",
+      "desc": "sqrt(5.12(746)) to 4 dp = 2.2644",
+      "kind": "sqrt_round",
+      "passed": true,
+      "got": "2.2644",
+      "expected": "2.2644"
+    },
+    {
+      "id": "C10-V40",
+      "desc": "sqrt(1.3(4)) to 3 dp = 1.160",
+      "kind": "sqrt_round",
+      "passed": true,
+      "got": "1.160",
+      "expected": "1.160"
+    },
+    {
+      "id": "C10-V41",
+      "desc": "sqrt(1.3(4)) to 2 dp = 1.16",
+      "kind": "sqrt_round",
+      "passed": true,
+      "got": "1.16",
+      "expected": "1.16"
+    },
+    {
+      "id": "C10-V42",
+      "desc": "7/12 is NOT terminating",
+      "kind": "is_terminating_fraction",
+      "passed": true,
+      "got": "False",
+      "expected": "False"
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "chapter": "class-07/ch-01-rational-irrational",
+  "title_bn": "অধ্যায় ১: মূলদ ও অমূলদ সংখ্যা (Rational and Irrational Numbers)",
+  "weighting_policy": {
+    "board_exam": 3,
+    "top_school_or_cadet": 2,
+    "guide_or_online_note": 1,
+    "telegram_preview": 1,
+    "drive_slide": 1,
+    "nctb_anchor": 2
+  },
+  "ranked_types": [
+    {
+      "type_id": "T7_WordProblemsAndConsecSquares",
+      "code": "টাইপ 7",
+      "title_bn": "বাস্তবভিত্তিক শব্দ-সমস্যা (সৈন্য/গাছের সারি, চাঁদা/মজুরি, ক্ষেত্রফল) ও ক্রমিক সংখ্যার বর্গের অন্তর",
+      "nctb_score": 26,
+      "board_count": 0,
+      "school_count": 28,
+      "guide_count": 46,
+      "weighted_score": 128,
+      "isomorphic_clusters_merged": 22,
+      "tier": "A",
+      "allocation": {
+        "label_bn": "অতি গুরুত্বপূর্ণ (Tier A)",
+        "target_mcq": 10,
+        "target_short": 5,
+        "target_cq": 2
+      }
+    },
+    {
+      "type_id": "T4_DecimalSqrtAndApprox",
+      "code": "টাইপ 4",
+      "title_bn": "দশমিক ভগ্নাংশের বর্গমূল ও নির্দিষ্ট দশমিক স্থান পর্যন্ত আসন্ন মান (0-4 বনাম 5-9 নিয়ম)",
+      "nctb_score": 34,
+      "board_count": 0,
+      "school_count": 21,
+      "guide_count": 44,
+      "weighted_score": 120,
+      "isomorphic_clusters_merged": 20,
+      "tier": "A",
+      "allocation": {
+        "label_bn": "অতি গুরুত্বপূর্ণ (Tier A)",
+        "target_mcq": 10,
+        "target_short": 5,
+        "target_cq": 2
+      }
+    },
+    {
+      "type_id": "T1_SquareAndProperties",
+      "code": "টাইপ 1",
+      "title_bn": "বর্গ, বর্গমূল ও পূর্ণবর্গ সংখ্যার বৈশিষ্ট্য (এককের অঙ্ক, জোড় শূন্য, ফোঁটায় অঙ্কসংখ্যা)",
+      "nctb_score": 14,
+      "board_count": 0,
+      "school_count": 22,
+      "guide_count": 48,
+      "weighted_score": 106,
+      "isomorphic_clusters_merged": 14,
+      "tier": "B",
+      "allocation": {
+        "label_bn": "মধ্যম গুরুত্বপূর্ণ (Tier B)",
+        "target_mcq": 7,
+        "target_short": 4,
+        "target_cq": 2
+      }
+    },
+    {
+      "type_id": "T2_PrimeFactorSqrtAndMulDiv",
+      "code": "টাইপ 2",
+      "title_bn": "মৌলিক গুণনীয়কের সাহায্যে বর্গমূল এবং ক্ষুদ্রতম সংখ্যা গুণ/ভাগ (ও ল.সা.গু) করে পূর্ণবর্গ নির্ণয়",
+      "nctb_score": 30,
+      "board_count": 0,
+      "school_count": 16,
+      "guide_count": 42,
+      "weighted_score": 104,
+      "isomorphic_clusters_merged": 16,
+      "tier": "B",
+      "allocation": {
+        "label_bn": "মধ্যম গুরুত্বপূর্ণ (Tier B)",
+        "target_mcq": 7,
+        "target_short": 4,
+        "target_cq": 2
+      }
+    },
+    {
+      "type_id": "T3_DivisionSqrtAndAddSub",
+      "code": "টাইপ 3",
+      "title_bn": "ভাগ প্রক্রিয়ায় বর্গমূল এবং ক্ষুদ্রতম সংখ্যা বিয়োগ/যোগ করে পূর্ণবর্গ নির্ণয়",
+      "nctb_score": 26,
+      "board_count": 0,
+      "school_count": 18,
+      "guide_count": 39,
+      "weighted_score": 101,
+      "isomorphic_clusters_merged": 18,
+      "tier": "B",
+      "allocation": {
+        "label_bn": "মধ্যম গুরুত্বপূর্ণ (Tier B)",
+        "target_mcq": 7,
+        "target_short": 4,
+        "target_cq": 2
+      }
+    },
+    {
+      "type_id": "T5_FractionSqrt",
+      "code": "টাইপ 5",
+      "title_bn": "পূর্ণবর্গ ও সাধারণ/মিশ্র ভগ্নাংশের বর্গমূল (লঘিষ্ঠীকরণ ও আসন্ন মান)",
+      "nctb_score": 26,
+      "board_count": 0,
+      "school_count": 19,
+      "guide_count": 32,
+      "weighted_score": 96,
+      "isomorphic_clusters_merged": 15,
+      "tier": "C",
+      "allocation": {
+        "label_bn": "তুলনামূলক কম গুরুত্বপূর্ণ (Tier C)",
+        "target_mcq": 5,
+        "target_short": 3,
+        "target_cq": 1
+      }
+    },
+    {
+      "type_id": "T6_RationalIrrationalNumberLine",
+      "code": "টাইপ 6",
+      "title_bn": "মূলদ ও অমূলদ সংখ্যা শনাক্তকরণ এবং সংখ্যারেখায় স্থাপন",
+      "nctb_score": 14,
+      "board_count": 0,
+      "school_count": 12,
+      "guide_count": 25,
+      "weighted_score": 63,
+      "isomorphic_clusters_merged": 10,
+      "tier": "C",
+      "allocation": {
+        "label_bn": "তুলনামূলক কম গুরুত্বপূর্ণ (Tier C)",
+        "target_mcq": 5,
+        "target_short": 3,
+        "target_cq": 1
+      }
+    }
+  ]
+}

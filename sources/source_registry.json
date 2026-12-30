@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "project": "nctb-math-mastery-notebooks",
-  "updated_at": "2026-12-30T04:11:00Z",
+  "updated_at": "2026-12-30T06:46:00Z",
   "weighting_policy": {
     "board_exam": 3,
     "top_school_or_cadet": 2,
@@ -175,6 +175,590 @@
       "url": "https://t.me/s/educationblog24_official",
       "notes": "Public web preview inspected via curl -sL (122,297 bytes). Publicly accessible with 20 recent posts, including SSC General Math Suggestion 2027-28 link (https://www.educationblog24.com/2026/12/ssc-general-math-suggestion-2027-28-pdf.html -> Bondi Pathshala PDF via educationalpdf.com/?p=4400, password Educationblog24.com). No standalone Chapter 1 math sheet in the 20 visible posts.",
       "accessible": "publicly_accessible"
+    },
+    {
+      "source_id": "SRC-C6-001",
+      "category": "nctb_anchor",
+      "title": "NCTB 2026 Class 6 Mathematics Textbook Portal (Bangla & English Version Links)",
+      "url": "https://nctb.gov.bd/pages/static-pages/695b987ac4774958d7b7040b",
+      "notes": "Official NCTB portal listing 2026 Class 6 Math PDF links: Bangla Drive (https://drive.google.com/file/d/1oqu8SmpC5WmAOy4kT4ETViYJCq02Oojm/view?usp=drive_link), Bangla eGovCloud (https://drive.egovcloud.gov.bd/index.php/s/8DLCm943XS8vu3L), English Drive (https://drive.google.com/file/d/1fj63KVxmVoaAOQ8IpbOCp8nJ2ewwkwi3/view?usp=drive_link), English eGovCloud (https://drive.egovcloud.gov.bd/index.php/s/cki7TWa2jYikkJq). Drive API returned 403 rateLimitExceeded on download.",
+      "accessible": "partially_accessible"
+    },
+    {
+      "source_id": "SRC-C6-002",
+      "category": "nctb_anchor",
+      "title": "Satt Academy — Class 6 Math Chapter 1 Full Textbook Sections (1.1-1.24), Ex 1.1, Ex 1.4, Ex 1.5 & Topic MCQs",
+      "url": "https://sattacademy.com/guide/%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%AD%E0%A6%BE%E0%A6%AC%E0%A6%BF%E0%A6%95-%E0%A6%B8%E0%A6%82%E0%A6%96%E0%A7%8D%E0%A6%AF%E0%A6%BE-%E0%A6%93-%E0%A6%AD%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BE%E0%A6%82%E0%A6%B6",
+      "notes": "Publicly accessible textbook guide reproducing NCTB Chapter 1 learning outcomes, sections 1.1-1.6, Examples 1-6, Ex 1.1 (items 1-7), plus linked pages for Ex 1.4 (https://sattacademy.com/guide/%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%B6%E0%A7%80%E0%A6%B2%E0%A6%A8%E0%A7%80-70865), Ex 1.5 (https://sattacademy.com/guide/%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%B6%E0%A7%80%E0%A6%B2%E0%A6%A8%E0%A7%80-38437), Fraction LCM (https://sattacademy.com/guide/%E0%A6%AD%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BE%E0%A6%82%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%B2%E0%A6%B8%E0%A6%BE%E0%A6%97%E0%A7%81), Fraction HCF (https://sattacademy.com/guide/%E0%A6%AD%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BE%E0%A6%82%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A6%B8%E0%A6%BE%E0%A6%97%E0%A7%81), and Decimal HCF/LCM (https://sattacademy.com/guide/%E0%A6%A6%E0%A6%B6%E0%A6%AE%E0%A6%BF%E0%A6%95-%E0%A6%AD%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BE%E0%A6%82%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%97%E0%A6%B8%E0%A6%BE%E0%A6%97%E0%A7%81-%E0%A6%93-%E0%A6%B2%E0%A6%B8%E0%A6%BE%E0%A6%97%E0%A7%81). Portal indexes 373 MCQs and 478 CQs for Chapter 1.",
+      "accessible": "publicly_accessible"
+    },
+    {
+      "source_id": "SRC-C6-003",
+      "category": "nctb_anchor",
+      "title": "School Math BD — Class 6 Math Index and Full Exercise 1.2–1.6 Solutions",
+      "url": "https://www.schoolmathbd.com/p/class-six-6-math-solution.html",
+      "notes": "Publicly accessible complete textbook exercise solutions: Ex 1.2 (https://www.schoolmathbd.com/2021/01/class-6-math-bd.html, items 1-7), Ex 1.3 (https://www.schoolmathbd.com/2021/01/class-6-math-bd_11.html, items 1-13), Ex 1.4 (https://www.schoolmathbd.com/2021/01/class-6-math-bd_12.html, items 1-11), Ex 1.5 (https://www.schoolmathbd.com/2021/01/Class%206%20Math%20BD-%20%20%20%20%20.-%20%20%20%20%20%20.html, items 1-15), Ex 1.6 (https://www.schoolmathbd.com/2021/01/class-6-math-bd_13.html, items 1-24 incl. 11 MCQs). Note: minor site transcription typos spotted (e.g., Ex 1.2 Q3(ঘ) concluding 2193 instead of 1737; Ex 1.6 Q18 writing 18.55 instead of 28.55)—flagged for SymPy/Fraction verification.",
+      "accessible": "publicly_accessible"
+    },
+    {
+      "source_id": "SRC-C6-004",
+      "category": "top_school_or_cadet",
+      "title": "Suggestion BD — Cadet College Admission Question 2027 Solution (Held 26 Dec 2026)",
+      "url": "https://suggestion.bd/cadet-college-question-2027/",
+      "notes": "Publicly accessible full 200-mark Cadet College Admission Test 2027 paper (Class 7 admission based on Class 6 NCTB syllabus; Math 70 marks). Directly tests Ch 1 in Q1(ক) co-prime pair (19, 25 vs 27, 81), Q1(খ) divisibility by 9 (18□4), Q1(গ) fraction work, Q2(ক) 0 as natural number (False), Q3(ক) smallest 7-digit number divisible by 9 (1000008), Q5(ক) 4-metal rod HCF cut (286, 385, 418, 990 cm -> HCF 11 cm), and Q6 fraction crop cultivation CQ.",
+      "accessible": "publicly_accessible"
+    },
+    {
+      "source_id": "SRC-C6-005",
+      "category": "top_school_or_cadet",
+      "title": "Prothom Alo — Cadet College Admission Math Series & Class 6 Math Topic Archive",
+      "url": "https://www.prothomalo.com/education/study/5mggcgpyc1",
+      "notes": "Publicly indexed Cadet College math preparation series authored by Cadet College faculty/alumni covering co-primes, fractions, decimals, and HCF/LCM: Part 4 (https://www.prothomalo.com/education/study/0jz9rgaio3), Part 5 (https://www.prothomalo.com/education/study/5mggcgpyc1), Part 7 (https://www.prothomalo.com/education/study/u3wpt9x6tj), and Class 6 topic archive (https://www.prothomalo.com/topic/%E0%A6%B7%E0%A6%B7%E0%A7%8D%E0%A6%A0-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A3%E0%A6%BF-%E0%A6%97%E0%A6%A3%E0%A6%BF%E0%A6%A4).",
+      "accessible": "partially_accessible"
+    },
+    {
+      "source_id": "SRC-C6-006",
+      "category": "top_school_or_cadet",
+      "title": "90 DEGREE Education — Class 6 Math Chapter 1 Creative Model Tests 1 to 5 (Ex 1.1–1.6)",
+      "url": "https://90degreeeducation.com/category/model-test/class-6/",
+      "notes": "Publicly accessible 25 structured creative questions (5 CQs per exercise) across 5 model test pages: Model Test 1 Ex 1.1-1.2 (https://90degreeeducation.com/767/model-test/), Model Test 2 Ex 1.3 (https://90degreeeducation.com/772/model-test/), Model Test 3 Ex 1.4 (https://90degreeeducation.com/787/model-test/), Model Test 4 Ex 1.5 (https://90degreeeducation.com/793/model-test/), Model Test 5 Ex 1.6 (https://90degreeeducation.com/796/model-test/).",
+      "accessible": "publicly_accessible"
+    },
+    {
+      "source_id": "SRC-C6-007",
+      "category": "guide_or_online_note",
+      "title": "Courstika — Class 6 Math Chapter 1 Short Questions & Answers (Ex 1.1–1.6)",
+      "url": "https://courstika.com/class-6-math-chapter-1-short-question-answer/",
+      "notes": "Publicly accessible short question bank covering Ex 1.1–1.6 (writing in digits/words, place value, prime lists, co-primes, divisibility by 3/4, Euclidean HCF, prime-factor LCM, product=HCF*LCM, equivalent fractions, ascending order). Note: editorial typo spotted in Q14 listing 21 as prime (21 = 3*7 is composite). Companion note at https://pro.courstika.com/class-6-math-ch-1/ is PRO-gated.",
+      "accessible": "publicly_accessible"
+    },
+    {
+      "source_id": "SRC-C6-008",
+      "category": "guide_or_online_note",
+      "title": "BD Math — Class 6 Math Exercise 1.6 Creative Questions & Solutions",
+      "url": "https://bdmath.com/class-6-math-exercise-1-6-creative-questions/",
+      "notes": "Publicly accessible 21 decimal fraction creative questions (4 fully worked CQs + 17 practice CQs) covering decimal addition, subtraction, multiplication, division, unit conversion, and fraction-to-decimal links.",
+      "accessible": "publicly_accessible"
+    },
+    {
+      "source_id": "SRC-C6-009",
+      "category": "guide_or_online_note",
+      "title": "Teachers Portal (শিক্ষক বাতায়ন) — Class 6 Math Chapter 1 Lesson Uploads",
+      "url": "https://www.teachers.gov.bd/content/details/1727541",
+      "notes": "Publicly accessible govt teacher portal pages for Class 6 Math Ch 1 Ex 1.1: Example 5 (https://www.teachers.gov.bd/content/details/1727541) and Number Naming Part 3 (https://teachers.gov.bd/content/details/916156).",
+      "accessible": "publicly_accessible"
+    },
+    {
+      "source_id": "SRC-C6-010",
+      "category": "guide_or_online_note",
+      "title": "Edutrack BD — Class 6 Math Notes & Chapter Overview 2026",
+      "url": "https://edutrackbd.com/class-6-math-notes/",
+      "notes": "Publicly accessible study guide overview indexing Class 6 Chapters 1–8 including Natural Numbers & Fractions (মূল বই সমাধান, সৃজনশীল, MCQ).",
+      "accessible": "publicly_accessible"
+    },
+    {
+      "source_id": "SRC-C6-011",
+      "category": "guide_or_online_note",
+      "title": "Abswer.com — Class 6 Math Solution Book 2027 & Official Marks Distribution",
+      "url": "https://www.abswer.com/class-6-math-solution-book/",
+      "notes": "Publicly accessible 2027 Class 6 Math assessment blueprint (100 marks = 70 CQ + 30 MCQ; 'ক' বিভাগ পাটিগণিত covers Ch 1 & Ch 2 with 2 out of 3 CQs = 20 marks) and chapter-wise Drive PDF index.",
+      "accessible": "publicly_accessible"
+    },
+    {
+      "source_id": "SRC-C6-012",
+      "category": "top_school_or_cadet",
+      "title": "Khaborer Kagoj & Shaheen Education — Cadet College Admission Math Model Tests",
+      "url": "https://www.khaborerkagoj.com/education/824713",
+      "notes": "Publicly accessible Cadet College Math model test questions (https://www.khaborerkagoj.com/education/824713) and Shaheen Education past-paper syllabus strategy confirming NCTB Class 6 Ch 1 mastery as primary foundation (https://shaheen.edu.bd/blog/cadet-college-admission-questions-solutions/).",
+      "accessible": "publicly_accessible"
+    },
+    {
+      "source_id": "SRC-C6-013",
+      "category": "drive_slide",
+      "title": "NCTB-Math-Mastery Prerequisites Drive — Fractions & Decimals Basics PDF",
+      "url": "https://drive.google.com/file/d/1wc98aP56f06lo637Ta1oiHvgA2oYNZA0/view?usp=drivesdk",
+      "notes": "Project prerequisite bridge PDF (Prereq_Class06_07_Fractions_Decimals_Basics.pdf) indexed in sources/drive_qr_links.json linking Class 6 Ch 1 fractions/decimals to Class 7-9.",
+      "accessible": "publicly_accessible"
+    },
+    {
+      "source_id": "SRC-C6-014",
+      "category": "guide_or_online_note",
+      "title": "Selected YouTube Tutors — Amader School (Fahad Sir/Touhid Sir), Rakib's Classroom & Chamok Hasan",
+      "url": "https://www.youtube.com/playlist?list=PLCreR8YWEKTzFFdrQFNRt4p-UuJppm5GL",
+      "notes": "Verified via yt-dlp: Amader School Class 6 Mathematics playlist (incl. Ex 1.5 https://youtu.be/07JeGd1OXEA, Syllabus https://youtu.be/yH9lEWrRZ04), Amader School LCM Magic (https://youtu.be/1o9k1ELDylU), Rakib's Classroom Class 5 & Class 7/9 bridges (https://youtu.be/zCjNUUdljRI, https://youtu.be/YpX87BmgtC0), and Chamok Hasan Zero/Base-10 intuition (https://youtu.be/4NAqwuM-28w, https://youtu.be/XYhBKa5Cegk, https://youtu.be/ddJlIng4Kts).",
+      "accessible": "publicly_accessible"
+    },
+    {
+      "source_id": "SRC-C7-001",
+      "category": "nctb_anchor",
+      "title": "NCTB 2026 Class 7 Secondary Textbooks Official Portal (Bangla & English Math Links)",
+      "url": "https://nctb.gov.bd/pages/static-pages/695b9aeec4774958d7b70908",
+      "notes": "Official NCTB portal for 2026 Class 7 Bangla & English Version Mathematics textbook download links.",
+      "accessible": "publicly_accessible"
+    },
+    {
+      "source_id": "SRC-C7-002",
+      "category": "nctb_anchor",
+      "title": "Satt Academy — NCTB Class 7 Math Chapter 1 Full Text (Sections 1.1-1.7, Ex 1.1 & Topic MCQs)",
+      "url": "https://sattacademy.com/guide/%E0%A6%AE%E0%A7%82%E0%A6%B2%E0%A6%A6-%E0%A6%93-%E0%A6%85%E0%A6%AE%E0%A7%82%E0%A6%B2%E0%A6%A6-%E0%A6%B8%E0%A6%82%E0%A6%96%E0%A7%8D%E0%A6%AF%E0%A6%BE",
+      "notes": "Publicly accessible via google:browse. Contains complete NCTB text for Sections 1.1-1.7, Worked Examples 1-7 (decimal/fraction/integer), 'কাজ' activities, Exercise 1.1 (items 1-6), and 95+ topic MCQs (45 in 1.1, 29 in 1.2, 10 in 1.5, 11 in 1.6; total 114 MCQ / 181 CQ indexed).",
+      "accessible": "publicly_accessible"
+    },
+    {
+      "source_id": "SRC-C7-003",
+      "category": "nctb_anchor",
+      "title": "Satt Academy — NCTB Class 7 Ch 1 Section 1.8 (Number Line Plotting & Examples 9-11)",
+      "url": "https://sattacademy.com/guide/%E0%A6%B8%E0%A6%82%E0%A6%96%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%96%E0%A6%BE%E0%A7%9F-%E0%A6%AE%E0%A7%82%E0%A6%B2%E0%A6%A6-%E0%A6%93-%E0%A6%85%E0%A6%AE%E0%A7%82%E0%A6%B2%E0%A6%A6-%E0%A6%B8%E0%A6%82%E0%A6%96%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%95%E0%A7%87-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B6",
+      "notes": "Publicly accessible via google:browse. Contains Section 1.8 number line representation of rational (3, 1 3/4) and irrational (√3 ≈ 1.7) numbers, কাজ (3, 3/2, 1.455, √5), and Examples 9 (1296 mango trees), 10 (9,10,12 scouts), 11 (21952 & 5605 CQ).",
+      "accessible": "publicly_accessible"
+    },
+    {
+      "source_id": "SRC-C7-004",
+      "category": "nctb_anchor",
+      "title": "Satt Academy — NCTB Class 7 Exercise 1.2 Complete Questions (Items 1-22)",
+      "url": "https://sattacademy.com/guide/%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%B6%E0%A7%80%E0%A6%B2%E0%A6%A8%E0%A7%80-36057",
+      "notes": "Publicly accessible via google:browse. Reproduces Exercise 1.2 items 1-9 (MCQs) and 10-22 (descriptive & CQ).",
+      "accessible": "publicly_accessible"
+    },
+    {
+      "source_id": "SRC-C7-005",
+      "category": "nctb_anchor",
+      "title": "Satt Academy — NCTB Class 7 Chapter 1 Appendix (প্রথম অধ্যায়ের সংযুক্তি)",
+      "url": "https://sattacademy.com/guide/%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A5%E0%A6%AE-%E0%A6%85%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A7%9F-%E0%A6%8F%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%AF%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BF",
+      "notes": "Publicly accessible via google:browse. Contains restored Class 7 prerequisite definitions (square, perfect square, unit digit rules 1-4, Example 6: 972, Example 7: 1568).",
+      "accessible": "publicly_accessible"
+    },
+    {
+      "source_id": "SRC-C7-006",
+      "category": "top_school_or_cadet",
+      "title": "Satt Academy — Class 7 Math Ch 1 CQ Question Bank (104 CQs Indexed, Page 1 Public)",
+      "url": "https://sattacademy.com/all-written/%E0%A6%AE%E0%A7%82%E0%A6%B2%E0%A6%A6-%E0%A6%93-%E0%A6%85%E0%A6%AE%E0%A7%82%E0%A6%B2%E0%A6%A6-%E0%A6%B8%E0%A6%82%E0%A6%96%E0%A7%8D%E0%A6%AF%E0%A6%BE-30288",
+      "notes": "Publicly displays 10 full school-exam CQs (104 total CQs & 19 MCQs in bank) covering Dhaka school parade (1880 students), UN peacekeeping soldiers (8758), Bauphal tree plantation (7866, 70 damaged), orchard cost (42175 Tk @ 35 Tk), daily wage (1369 trees / 39960 Tk), picnic subscription (112500 Tk @ 20x), and consecutive square difference (91).",
+      "accessible": "partially_accessible"
+    },
+    {
+      "source_id": "SRC-C7-007",
+      "category": "top_school_or_cadet",
+      "title": "Faith Coaching Home — Class 7 Math Chapter 1 Practice MCQ Sheet (95+ MCQs)",
+      "url": "https://www.scribd.com/document/1000073442/%E0%A6%85%E0%A6%A7-%E0%A6%AF%E0%A6%BE%E0%A7%9F-%E0%A7%A6%E0%A7%A7-sheet",
+      "notes": "Publicly readable 9-page Bangladeshi coaching MCQ sheet on Scribd covering 95+ school-style MCQs (multi-statement i/ii/iii, abridging fractions like 112/175 and 192/363, subscription variations 50 students + 40 new, unit digit traps, square root digit counts).",
+      "accessible": "publicly_accessible"
+    },
+    {
+      "source_id": "SRC-C7-008",
+      "category": "top_school_or_cadet",
+      "title": "Khaborer Kagoj — Class 7 Math Ex 1.1 11 MCQs (Louhajang Girls' Pilot High School Teacher)",
+      "url": "https://www.khaborerkagoj.com/education/855663",
+      "notes": "Publicly accessible national newspaper education column (15 March 2025) by Assistant Teacher Sadhan Sarkar, Louhajang Girls' Pilot High School, Munshiganj, with 11 solved Ex 1.1 MCQs.",
+      "accessible": "publicly_accessible"
+    },
+    {
+      "source_id": "SRC-C7-009",
+      "category": "guide_or_online_note",
+      "title": "School Math BD — Class 7 Math Exercise 1.1 Full Solutions (Items 1-6)",
+      "url": "https://www.schoolmathbd.com/2021/01/Class%207%20Math%20BD-%20%20%20%20-.-%20%20%20%20-%20%20%20%20%20.html",
+      "notes": "Publicly accessible step-by-step solutions for Ex 1.1 items 1-6. Note: site typo spotted in 1(গ) listing '39)529' instead of prime factors 3x3x13x13 and in 3(গ) dividing 1470/2=375 instead of 735—verified mathematically.",
+      "accessible": "publicly_accessible"
+    },
+    {
+      "source_id": "SRC-C7-010",
+      "category": "guide_or_online_note",
+      "title": "School Math BD — Class 7 Math Exercise 1.2 Full Solutions (Items 1-24)",
+      "url": "https://www.schoolmathbd.com/2021/01/Class%207%20Math%20BD-%20%20%20%20-.%20%20%20%20-.html",
+      "notes": "Publicly accessible solutions for Ex 1.2 items 1-22, paired with CQ 23-24 post at https://www.schoolmathbd.com/2021/11/class-7-23-24.html.",
+      "accessible": "publicly_accessible"
+    },
+    {
+      "source_id": "SRC-C7-011",
+      "category": "guide_or_online_note",
+      "title": "Courstika — Class 7 Math Chapter 1 Solution & Creative Questions (Ex 1.2 Items 10-24)",
+      "url": "https://courstika.com/%E0%A7%AD%E0%A6%AE-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A3%E0%A6%BF-%E0%A6%97%E0%A6%A3%E0%A6%BF%E0%A6%A4-%E0%A7%A7%E0%A6%AE-%E0%A6%85%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%AF/",
+      "notes": "Publicly accessible guide indexing Ex 1.2 descriptive items 10-22 plus CQs 23 (384, 2187) and 24 (6, 7, 8 soldier rows).",
+      "accessible": "publicly_accessible"
+    },
+    {
+      "source_id": "SRC-C7-012",
+      "category": "guide_or_online_note",
+      "title": "Codehorse BD — Class 7 Math Exercise 1.1 Guide",
+      "url": "https://codehorsebd.com/%E0%A7%AD%E0%A6%AE-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A3%E0%A6%BF%E0%A6%B0-%E0%A6%97%E0%A6%A3%E0%A6%BF%E0%A6%A4-%E0%A7%A7%E0%A6%AE-%E0%A6%85%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%AF/",
+      "notes": "Publicly accessible Ex 1.1 worked guide with step-by-step explanations.",
+      "accessible": "publicly_accessible"
+    },
+    {
+      "source_id": "SRC-C7-013",
+      "category": "guide_or_online_note",
+      "title": "BD Math — Class 7 Math Exercise 1.1 Solution (by Md. Shah Alam, M.Sc. Mathematics)",
+      "url": "https://bdmath.com/%E0%A6%B8%E0%A6%AA%E0%A7%8D%E0%A6%A4%E0%A6%AE-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A3%E0%A6%BF-class-7-math-%E0%A6%97%E0%A6%A3%E0%A6%BF%E0%A6%A4-%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%B6%E0%A7%80/",
+      "notes": "Publicly accessible Ex 1.1 guide.",
+      "accessible": "publicly_accessible"
+    },
+    {
+      "source_id": "SRC-C7-014",
+      "category": "guide_or_online_note",
+      "title": "Teachers Portal (শিক্ষক বাতায়ন) — Class 7 Ch 1 Teacher Presentations & Video Lessons",
+      "url": "https://teachers.gov.bd/content/details/449885",
+      "notes": "Publicly accessible Govt. Teachers Portal presentation (Headmaster Ashish Kumar Pal) and Ex 1.2 video lesson (https://www.teachers.gov.bd/content/details/1713765?7m-srenir-gnit-onuseelnee-12-muuld-oo-omuuld-sngkhza).",
+      "accessible": "publicly_accessible"
+    },
+    {
+      "source_id": "SRC-C7-015",
+      "category": "drive_slide",
+      "title": "Rakib's Classroom — Class 7 Math Ch 1 Smartboard Class Note PDF (84 Slides)",
+      "url": "https://drive.google.com/file/d/1qUGA0kKV5FK9VsItI9qzFqxtSod0yoda/view?usp=sharing",
+      "notes": "Downloaded via gdrive (18.3 MB, 84 slides) from Rakib's Classroom video YpX87BmgtC0 and visually audited page-by-page. Includes 4-type roadmap, Ex 1.1-1.2 walkthroughs, school CQs (4056, 2273/2325, 384/2187), unit-digit tricks, and number-line plotting.",
+      "accessible": "publicly_accessible"
+    },
+    {
+      "source_id": "SRC-C7-016",
+      "category": "guide_or_online_note",
+      "title": "Selected Tutor YouTube Classes — Rakib's Classroom, Amader School & Chamok Hasan",
+      "url": "https://youtu.be/YpX87BmgtC0",
+      "notes": "Verified via yt-dlp & google_search: Rakib Bhai Ch 1 one-shot (https://youtu.be/YpX87BmgtC0, 3:27:44), Amader School / Fahad Hossain Edutube Class 7 Ch 1 by Towhid Sir (https://youtu.be/ibL3OMaJa5g, 25:00), and Chamok Hasan irrational/decimal series (https://youtu.be/XYhBKa5Cegk, https://youtu.be/ddJlIng4Kts, https://youtu.be/p1A6iMvTetE).",
+      "accessible": "publicly_accessible"
+    },
+    {
+      "source_id": "SRC-C8-001",
+      "category": "nctb_anchor",
+      "title": "NCTB Class 8 Mathematics Portal (অষ্টম শ্রেণি গণিত অধ্যায় ১: প্যাটার্ন)",
+      "url": "https://nctb.gov.bd/pages/static-pages/6922dd55933eb65569e148cc",
+      "verified_on": "2026-12-30",
+      "notes": "Official NCTB Class 8 textbook static portal linking Mathematics syllabus."
+    },
+    {
+      "source_id": "SRC-C8-002",
+      "category": "guide_or_online_note",
+      "title": "Courstika: ৮ম শ্রেণির গণিত অনুশীলনী ১ সমাধান (তত্ত্ব, ছাঁকনি, ম্যাজিক বর্গ, বিভাজ্যতা, অনুশীলনী)",
+      "url": "https://courstika.com/%E0%A7%AE%E0%A6%AE-%E0%A6%97%E0%A6%A3%E0%A6%BF%E0%A6%A4-%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%B6%E0%A7%80%E0%A6%B2%E0%A6%A8%E0%A7%80-%E0%A7%A7/",
+      "verified_on": "2026-12-30",
+      "notes": "Complete Bengali explanations of Sieve of Eratosthenes, odd-number sums, 3x3 & 4x4 magic squares, number-play (11/9/99), divisibility rules (2-10), and algebraic rule formation."
+    },
+    {
+      "source_id": "SRC-C8-003",
+      "category": "guide_or_online_note",
+      "title": "School Math BD: JSC/Class 8 Math Chapter 1 Full Exercise 1 Solution (Items 1-8)",
+      "url": "https://www.schoolmathbd.com/2020/11/blog-post.html",
+      "verified_on": "2026-12-30",
+      "notes": "Full textbook Exercise 1 items 1(a-f), 2(a-f), 3(a-d), 4(a-c), 5 (error-correction 8->7), 6-7, and 8 (triangle matchsticks)."
+    },
+    {
+      "source_id": "SRC-C8-004",
+      "category": "guide_or_online_note",
+      "title": "School Math BD (2026 Edition): প্যাটার্ন ১ম অধ্যায় MCQ 1-5, CQ 6-7, Short Qs 8(ক-ঙ)",
+      "url": "https://www.schoolmathbd.com/2026/07/pattern-class-8-math-bd-2026-1st-chapter.html",
+      "verified_on": "2026-12-30",
+      "notes": "Updated Class 8 Ch 1 exercise set including divisibility MCQs, matchstick CQ 6 (6k-2), sum & digit-reversal CQ 7, and 5 short questions 8(ক-ঙ)."
+    },
+    {
+      "source_id": "SRC-C8-005",
+      "category": "guide_or_online_note",
+      "title": "Satt Academy: অষ্টম শ্রেণি প্যাটার্ন CQ Question Bank (84 Questions)",
+      "url": "https://sattacademy.com/academy/subject=%E0%A6%AA%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%9F%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A8/written",
+      "verified_on": "2026-12-30",
+      "notes": "Verified public written CQ bank listing 84 pattern creative questions and textbook solutions."
+    },
+    {
+      "source_id": "SRC-C8-006",
+      "category": "guide_or_online_note",
+      "title": "Teachers' Portal (শিক্ষক বাতায়ন): প্যাটার্ন সৃজনশীল প্রশ্ন ও সমাধান (৮ম শ্রেণি)",
+      "url": "https://www.teachers.gov.bd/content/details/1732881",
+      "verified_on": "2026-12-30",
+      "notes": "Bangladeshi government Teachers' Portal Class 8 Ch 1 CQ resource (paired with content ID 926973)."
+    },
+    {
+      "source_id": "SRC-C8-007",
+      "category": "top_school_or_cadet",
+      "title": "Khaborer Kagoj Education: Wills Little Flower School & College (AHM Sayeduzzaman) 14 Pattern MCQs",
+      "url": "https://www.khaborerkagoj.com/education/876129",
+      "verified_on": "2026-12-30",
+      "notes": "14 Class 8 Ch 1 MCQs authored by Senior Math Teacher, Wills Little Flower School & College, Dhaka (note: Q2 prints typo key 301 where mathematical answer for 30*31/2 is 465)."
+    },
+    {
+      "source_id": "SRC-C8-008",
+      "category": "top_school_or_cadet",
+      "title": "Cadet College 8th Class Entry Test Mathematics Preparation",
+      "url": "https://www.youtube.com/watch?v=5W46Bb9hJpg",
+      "verified_on": "2026-12-30",
+      "notes": "Verified Cadet College 8th Class Entry Test math stream reference (with past paper walkthrough mqmg6DFcKwE)."
+    },
+    {
+      "source_id": "SRC-C8-009",
+      "category": "drive_slide",
+      "title": "Fahad's Tutorial (Aminul Sir): Class 8 Chapter 1 Pattern Official Smartboard PDF (44 Slides)",
+      "url": "https://drive.google.com/file/d/1lTWj8ZlPUUocgwQlLRxsFqsXfi86OMqe/view?usp=drivesdk",
+      "verified_on": "2026-12-30",
+      "notes": "44-slide annotated lecture PDF (class 8 chapter1 aminul sir.pdf) linked from xwWF2OIV7CI; visually inspected via rendered contact sheets ft_sheet_1..4.png. Contains JSC 2015-2019 Board MCQs and Sylhet/Mymensingh 2019 CQs."
+    },
+    {
+      "source_id": "SRC-C8-010",
+      "category": "drive_slide",
+      "title": "Fahad's Tutorial (@FahadsTutorialSSC): Class 8 Math Ch 1 One Shot (2:09:44, Aminul Sir)",
+      "url": "https://www.youtube.com/watch?v=xwWF2OIV7CI",
+      "verified_on": "2026-12-30",
+      "notes": "Full chapter lecture matching the 44-slide smartboard PDF."
+    },
+    {
+      "source_id": "SRC-C8-011",
+      "category": "top_school_or_cadet",
+      "title": "Fahad's Tutorial (@FahadsTutorial): Class 8 Junior Scholarship MCQ Series Ch 1 (1:04:39, Aminul Sir)",
+      "url": "https://www.youtube.com/watch?v=A5r0LTYqZFQ",
+      "verified_on": "2026-12-30",
+      "notes": "Junior Scholarship exam focused MCQ/SQ class; Bangla subtitle extracted and analyzed."
+    },
+    {
+      "source_id": "SRC-C8-012",
+      "category": "guide_or_online_note",
+      "title": "Amader School (@FahadHossainEdutubebd): Class 8 Math Chapter 1 Arithmetic (23:45)",
+      "url": "https://www.youtube.com/watch?v=5TaKiVqREQY",
+      "verified_on": "2026-12-30",
+      "notes": "Foundational Pattern arithmetic tutorial on Fahad Sir's Amader School channel."
+    },
+    {
+      "source_id": "SRC-C8-013",
+      "category": "guide_or_online_note",
+      "title": "Class 8 Rakib's Classroom (@rakibsclassroomschool): Ch 1 Pattern 100% Complete Class (5:21:40)",
+      "url": "https://www.youtube.com/watch?v=I8Z9252rN38",
+      "verified_on": "2026-12-30",
+      "notes": "5h21m full marathon class; 264k-char Bangla transcript extracted. Drive note link 1_HgruBMVBvU-edXaECmZhTPRV8oiktGR in folder 1pSLKVBXTklWQUmuNxVhAd6GkbpppcPpm was audited and found to contain Ch 7 Set slides, so only verified video transcript I8Z9252rN38 is used for Ch 1."
+    },
+    {
+      "source_id": "SRC-C8-014",
+      "category": "top_school_or_cadet",
+      "title": "Rakib's Classroom (@Rakibs_SSC): Class 8 Annual & Scholarship Full Prep (10:40:40)",
+      "url": "https://www.youtube.com/watch?v=Z8zTS9ZvEk8",
+      "verified_on": "2026-12-30",
+      "notes": "Combined annual and Class 8 scholarship preparation marathon (supplemented by Z7dm_8k4C40)."
+    },
+    {
+      "source_id": "SRC-C8-015",
+      "category": "guide_or_online_note",
+      "title": "Chamok Hasan (@ChamokHasan): Visual Intuition of Sum of First n Natural Numbers, Squares & Cubes (13:38)",
+      "url": "https://www.youtube.com/watch?v=0A_95B2XBaY",
+      "verified_on": "2026-12-30",
+      "notes": "Intuitive visual derivation of triangular numbers and sum formulas (related playlists: PLbMk9mX0JsP-LkCl61Al3fKBkhnXpbgvy, PLC7AA1977C7D18DEF)."
+    },
+    {
+      "source_id": "SRC-C8-016",
+      "category": "board_exam",
+      "title": "JSC Dhaka Board 2019 CQ (7, 13, 19, 25,...; 325 sum of 2 squares; 52nd term; 130-term sum)",
+      "url": "https://www.youtube.com/watch?v=SHYJtSUAzvw",
+      "verified_on": "2026-12-30",
+      "notes": "Non-selected channel cited strictly for verified JSC 2019 Dhaka Board CQ stem/solution (also RqDFqkgqgBk)."
+    },
+    {
+      "source_id": "SRC-C8-017",
+      "category": "board_exam",
+      "title": "JSC Mymensingh Board 2019 CQ (8, 13, 18, 23,... & 5k+2)",
+      "url": "https://www.youtube.com/watch?v=pj403bdfN1w",
+      "verified_on": "2026-12-30",
+      "notes": "Verified both via FT Slide 43 (SRC-C8-009) and YouTube TPV0DLsZdts / pj403bdfN1w."
+    },
+    {
+      "source_id": "SRC-C8-018",
+      "category": "board_exam",
+      "title": "JSC Sylhet Board 2019 CQ (38, 49, 62, 77, 94,... & 10, 17, 24, 31, 38,...)",
+      "url": "https://www.youtube.com/watch?v=0k-iJ98iAYQ",
+      "verified_on": "2026-12-30",
+      "notes": "Full CQ stem & step-by-step board solution verified on FT Slides 39-42 (SRC-C8-009) and 8Va5ymCssTc."
+    },
+    {
+      "source_id": "SRC-C8-019",
+      "category": "board_exam",
+      "title": "JSC 2019 Other Boards CQs: Cumilla, Chattogram, Rajshahi, Dinajpur, Barishal, Jashore",
+      "url": "https://www.youtube.com/watch?v=W_KMv1Oy0io",
+      "verified_on": "2026-12-30",
+      "notes": "Verified 2019 Ch 1 CQ links: Jashore (W_KMv1Oy0io), Cumilla (k-4K1_nhAUs, nyiYoHxhz5o), Chattogram (LFF6ToyHmVA, JBdBq-Biaao), Rajshahi (AMjlDCb0iAQ, jRYDH0EwZjE), Dinajpur (J13e9jjXreg, BmBetGvR5Qs), Barishal (ulgMMJUvi3Y, Cq3rS26kXWc)."
+    },
+    {
+      "source_id": "SRC-C8-020",
+      "category": "board_exam",
+      "title": "JSC 2018 Board CQs: Dhaka, Rajshahi, Chattogram",
+      "url": "https://youtu.be/SIsWfXh9eTI",
+      "verified_on": "2026-12-30",
+      "notes": "Non-selected channels cited strictly for verified JSC 2018 Ch 1 CQs: Dhaka 2018 (SIsWfXh9eTI, rha_hK4cNHE, EGKttvQP0O0), Rajshahi 2018 (xQmyu-RDdhY), Chattogram 2018 (PMWpygG8Law)."
+    },
+    {
+      "source_id": "SRC-C8-021",
+      "category": "board_exam",
+      "title": "JSC 2017 Board CQs: Dhaka, Chattogram, Jashore, Cumilla, Dinajpur",
+      "url": "https://www.youtube.com/watch?v=wVI95vKFIJg",
+      "verified_on": "2026-12-30",
+      "notes": "Verified JSC 2017 Ch 1 CQs: Dhaka (wVI95vKFIJg, jNmRFYc8kXk), Chattogram (7o77u5ObUVY), Jashore (i6VJ-D5x7A4), Cumilla (NrslqijdMnY), Dinajpur (XrSKP2WqGG8)."
+    },
+    {
+      "source_id": "SRC-C8-022",
+      "category": "board_exam",
+      "title": "JSC 2016 Cumilla Board Math MCQ (Part 4)",
+      "url": "https://www.youtube.com/watch?v=MVS3gqjhtjc",
+      "verified_on": "2026-12-30",
+      "notes": "Verified JSC 2016 MCQ source; supplemented by Dinajpur 2015, Dhaka/Jashore/Barishal 2016 MCQs in FT Slide Deck (SRC-C8-009)."
+    },
+    {
+      "source_id": "SRC-C8-023",
+      "category": "telegram_preview",
+      "title": "Public Telegram Channels Audited (abswerchat, educationblog24_official)",
+      "url": "https://t.me/s/educationblog24_official",
+      "verified_on": "2026-12-30",
+      "notes": "Audited public web previews https://t.me/s/abswerchat (0 public messages exposed) and https://t.me/s/educationblog24_official (20 recent posts, 0 Class 8 Ch 1 items)."
+    },
+    {
+      "source_id": "SRC-C10-001",
+      "title": "NCTB Class 9-10 General Mathematics — Chapter 1 (Real Numbers) Textbook Anchor",
+      "url": "https://nctb.portal.gov.bd/",
+      "source_category": "nctb_anchor",
+      "verified": true,
+      "notes": "Baseline NCTB Examples 1-21 and Exercise 1-23, anchoring Ex 23(খ), Ex 21-22, Ex 10-13, Ex 18-20."
+    },
+    {
+      "source_id": "SRC-C10-002",
+      "title": "Satt Academy — SSC Cumilla Board 2025 Math Written (CQ #1) & Chapter 1 CQ Question Bank",
+      "url": "https://sattacademy.com/board-exams/%E0%A6%97%E0%A6%A3%E0%A6%BF%E0%A6%A4-%E0%A6%A8%E0%A6%AC%E0%A6%AE%E0%A6%A6%E0%A6%B6%E0%A6%AE-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A3%E0%A6%BF-%E0%A6%AE%E0%A6%BE%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A6%AE%E0%A6%BF%E0%A6%95-%E0%A6%95%E0%A7%81%E0%A6%AE%E0%A6%BF%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BE-%E0%A6%AC%E0%A7%8B%E0%A6%B0%E0%A7%8D%E0%A6%A1-2025/written",
+      "archive_url": "https://sattacademy.com/all-written/%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%AC-%E0%A6%B8%E0%A6%82%E0%A6%96%E0%A7%8D%E0%A6%AF%E0%A6%BE",
+      "source_category": "board_exam",
+      "verified": true,
+      "notes": "Directly browsed Cumilla Board 2025 CQ #1 (x^2 + 1/x^2 = 322, a = 9 + 4*sqrt(5), prove sqrt(a) - 2 irrational) plus 35 short questions."
+    },
+    {
+      "source_id": "SRC-C10-003",
+      "title": "Projonmo Care YouTube — SSC Cumilla Board 2025 Math CQ #1 Full Walkthrough",
+      "url": "https://www.youtube.com/watch?v=wuZqF6B0c_Q",
+      "source_category": "board_exam",
+      "verified": true,
+      "duration_sec": 1729,
+      "chapters": [
+        "00:00 Intro",
+        "00:25 Part (ক): x - 1/x",
+        "05:04 Part (খ): x*sqrt(x) - 1/(x*sqrt(x)) = 76",
+        "15:47 Part (গ): (sqrt(a) - 2) irrational proof"
+      ],
+      "notes": "Verified via yt-dlp --dump-json; confirms exact Cumilla Board 2025 CQ #1 video breakdown."
+    },
+    {
+      "source_id": "SRC-C10-004",
+      "title": "Satt Academy — SSC Rajshahi Board 2024 Math Written (CQ #1 Set + Real Numbers) & MCQ",
+      "url": "https://sattacademy.com/board-exams/%E0%A6%97%E0%A6%A3%E0%A6%BF%E0%A6%A4-%E0%A6%86%E0%A6%AC%E0%A6%B6%E0%A7%8D%E0%A6%AF%E0%A6%BF%E0%A6%95-%E0%A6%A8%E0%A6%AC%E0%A6%AE%E0%A6%A6%E0%A6%B6%E0%A6%AE-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A3%E0%A6%BF-%E0%A6%AE%E0%A6%BE%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A6%AE%E0%A6%BF%E0%A6%95-%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%B6%E0%A6%BE%E0%A6%B9%E0%A7%80-%E0%A6%AC%E0%A7%8B%E0%A6%B0%E0%A7%8D%E0%A6%A1-2024/written",
+      "archive_url": "https://sattacademy.com/board-exams/%E0%A6%97%E0%A6%A3%E0%A6%BF%E0%A6%A4-%E0%A6%86%E0%A6%AC%E0%A6%B6%E0%A7%8D%E0%A6%AF%E0%A6%BF%E0%A6%95-%E0%A6%A8%E0%A6%AC%E0%A6%AE%E0%A6%A6%E0%A6%B6%E0%A6%AE-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A3%E0%A6%BF-%E0%A6%AE%E0%A6%BE%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A6%AE%E0%A6%BF%E0%A6%95-%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%B6%E0%A6%BE%E0%A6%B9%E0%A7%80-%E0%A6%AC%E0%A7%8B%E0%A6%B0%E0%A7%8D%E0%A6%A1-2024/mcq",
+      "source_category": "board_exam",
+      "verified": true,
+      "notes": "Verified Rajshahi 2024 CQ #1 (C = {sqrt(7)} irrational proof) and Rajshahi 2024 MCQ #1 (2.34-bar = 211/90)."
+    },
+    {
+      "source_id": "SRC-C10-005",
+      "title": "BD Math — SSC Dhaka Board 2025 Math Question & MCQ Solutions",
+      "url": "https://bdmath.com/dhaka-board-2025-math-question/",
+      "source_category": "board_exam",
+      "verified": true,
+      "notes": "Directly observed Dhaka 2025 MCQ #6 (0.69-bar = 7/10 trap), MCQ #11 (sqrt(49) odd & 0 integer), MCQ #13-14 (P = 3 + 2*sqrt(2) algebra bridge)."
+    },
+    {
+      "source_id": "SRC-C10-006",
+      "title": "Satt Academy — SSC Board MCQ Archive (Dinajpur 2024/2025, Jashore 2025, Cumilla 2024, Sylhet 2024)",
+      "url": "https://sattacademy.com/board-exams/%E0%A6%97%E0%A6%A3%E0%A6%BF%E0%A6%A4-%E0%A6%86%E0%A6%AC%E0%A6%B6%E0%A7%8D%E0%A6%AF%E0%A6%BF%E0%A6%95-%E0%A6%A8%E0%A6%AC%E0%A6%AE%E0%A6%A6%E0%A6%B6%E0%A6%AE-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A3%E0%A6%BF-%E0%A6%AE%E0%A6%BE%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A6%AE%E0%A6%BF%E0%A6%95-%E0%A6%A6%E0%A6%BF%E0%A6%A8%E0%A6%BE%E0%A6%9C%E0%A6%AA%E0%A7%81%E0%A6%B0-%E0%A6%AC%E0%A7%8B%E0%A6%B0%E0%A7%8D%E0%A6%A1-2024/mcq",
+      "archive_url": "https://sattacademy.com/board-exams/%E0%A6%97%E0%A6%A3%E0%A6%BF%E0%A6%A4-%E0%A6%A8%E0%A6%AC%E0%A6%AE%E0%A6%A6%E0%A6%B6%E0%A6%AE-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A3%E0%A6%BF-%E0%A6%AE%E0%A6%BE%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A6%AE%E0%A6%BF%E0%A6%95-%E0%A6%A6%E0%A6%BF%E0%A6%A8%E0%A6%BE%E0%A6%9C%E0%A6%AA%E0%A7%81%E0%A6%B0-%E0%A6%AC%E0%A7%8B%E0%A6%B0%E0%A7%8D%E0%A6%A1-2025/mcq",
+      "source_category": "board_exam",
+      "verified": true,
+      "notes": "Verified Dinajpur 2024 MCQ #6 (sqrt(32)/sqrt(64)), Dinajpur 2025 MCQ #1 (sqrt(7)/sqrt(21)), Jashore 2025 MCQ #2 (consecutive even -> a^2+1 odd), Cumilla 2024 & Sylhet 2024 MCQs."
+    },
+    {
+      "source_id": "SRC-C10-007",
+      "title": "Smart Sohay — Sylhet Board 2025 MCQ & Top School Index (Viqarunnisa Noon 2020)",
+      "url": "https://smartsohay.com/question-bank/q/42699",
+      "source_category": "board_exam",
+      "verified": true,
+      "notes": "Verified Sylhet Board 2025 irrational number trap MCQ and Smart Sohay examSourceId=978 index for Viqarunnisa Noon School & College Dhaka 2020."
+    },
+    {
+      "source_id": "SRC-C10-008",
+      "title": "eNoteShare — Chapter 1 Hard Creative Questions Set (real-numbers-1 to real-numbers-14)",
+      "url": "https://enoteshare.com/2026/12/real-numbers-9.html",
+      "archive_url": "https://enoteshare.com/2026/12/real-numbers-10.html",
+      "additional_urls": [
+        "https://enoteshare.com/2026/12/real-numbers-1.html",
+        "https://enoteshare.com/2026/12/real-numbers-14.html"
+      ],
+      "source_category": "guide_or_online_note",
+      "verified": true,
+      "notes": "Harvested all 14 CQ stems; CQ-9 (t = (x/z) + (p*y), prove 4*sqrt(5t+23) = 4p - 7), CQ-10 (R = 4.50629-bar nested decimal proof), and CQ-14 (surd rational product + repeating decimals)."
+    },
+    {
+      "source_id": "SRC-C10-009",
+      "title": "Pathgriho — SSC Chapter 1 Creative Questions 1-7",
+      "url": "https://www.pathgriho.com/2021/12/real-numbers-creative-question-with-answer.html",
+      "source_category": "guide_or_online_note",
+      "verified": true,
+      "notes": "Directly browsed 7 full CQs including CQ-3 n(n^2+20) even proof, CQ-4 four consecutive natural numbers + 1 square proof, CQ-5 5.12746-bar 5-decimal sqrt, CQ-6 (2x-1)^2 mod 8 = 1."
+    },
+    {
+      "source_id": "SRC-C10-010",
+      "title": "Courstika — Top School Test Paper Short Questions (Pages 10-11)",
+      "url": "https://courstika.com/%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%AC-%E0%A6%B8%E0%A6%82%E0%A6%96%E0%A7%8D%E0%A6%AF%E0%A6%BE-%E0%A6%97%E0%A6%A3%E0%A6%BF%E0%A6%A4-%E0%A7%A7/",
+      "source_category": "top_school_or_cadet",
+      "verified": true,
+      "notes": "Verified top school items: Govt Lab Dhaka, Cantt Public Mymensingh, Rajuk Uttara, Rangpur Zilla, Dinajpur Zilla, Cumilla Modern, Rajshahi Collegiate, Sylhet Pilot, Govt Muslim Ctg."
+    },
+    {
+      "source_id": "SRC-C10-011",
+      "title": "Cadet College Test Paper CQ Walkthroughs (Mymensingh, Jhenaidah, Pabna Cadet Colleges)",
+      "url": "https://www.youtube.com/watch?v=oL3L0mZXKfE",
+      "additional_urls": [
+        "https://www.youtube.com/watch?v=ItIaAUqsIcA",
+        "https://www.youtube.com/watch?v=Wro2J1-4xXo"
+      ],
+      "source_category": "top_school_or_cadet",
+      "verified": true,
+      "notes": "Metadata verified via yt-dlp --dump-json for Mymensingh Cadet (oL3L0mZXKfE), Jhenaidah Cadet (ItIaAUqsIcA), and Pabna Cadet (Wro2J1-4xXo)."
+    },
+    {
+      "source_id": "SRC-C10-012",
+      "title": "Rakib Bhai (Math & Science) — Casio Calculator MCQ Hacks & 120-Slide Zero-to-Hero PDF",
+      "url": "https://youtu.be/4OlgX3-iMrQ",
+      "additional_urls": [
+        "https://youtu.be/ufCizoFpCZs",
+        "https://youtu.be/92AoXvTET6w",
+        "https://youtu.be/YpX87BmgtC0",
+        "https://drive.google.com/file/d/1azeunzYk9ev-jRmyZNkVDT1LxTTG2to0/view"
+      ],
+      "source_category": "drive_slide",
+      "verified": true,
+      "notes": "Verified Rakib Bhai calculator hack video (4OlgX3-iMrQ), full one-shot (ufCizoFpCZs), live revision (92AoXvTET6w), and 120-slide annotated Drive PDF (1azeunzYk9ev-jRmyZNkVDT1LxTTG2to0)."
+    },
+    {
+      "source_id": "SRC-C10-013",
+      "title": "Fahad's Tutorial (FT) — Chapter 1 Masterclass & 35-Slide Annotated Board PDF",
+      "url": "https://youtu.be/QgxwYO7YNXQ",
+      "additional_urls": [
+        "https://youtu.be/oWWJgqEidmU",
+        "https://youtu.be/Y1NWUpqk0t4",
+        "https://youtu.be/EoRaCthvtms",
+        "https://drive.google.com/file/d/1J1vP_-vi5i6RuFhAd8bg0OvRK65I7uwi/view"
+      ],
+      "source_category": "drive_slide",
+      "verified": true,
+      "notes": "Downloaded and visually audited slides 4, 11, 12, 20, 24, 25, 29, 32 of GM chapter-01.pdf; directly observed Dhaka 2020, Dinajpur 2016/2017, Chattogram 2020, Sylhet 2024, Jashore 2019/2020, Cumilla 2025, Rajshahi 2024 tags and Slide 32 general-p flaw."
+    },
+    {
+      "source_id": "SRC-C10-014",
+      "title": "Chamok Hasan — Conceptual Real-Number Intuition Series (0.9-bar = 1 & Irrational Foundations)",
+      "url": "https://youtu.be/p1A6iMvTetE",
+      "additional_urls": [
+        "https://youtu.be/XYhBKa5Cegk",
+        "https://youtu.be/ddJlIng4Kts",
+        "https://youtu.be/2zcuoEjuVCs",
+        "https://youtu.be/4NAqwuM-28w"
+      ],
+      "source_category": "guide_or_online_note",
+      "verified": true,
+      "notes": "Verified conceptual playlists explaining 0.999... = 1 (directly resolves Dhaka 2025 0.69-bar = 7/10 trap) and irrational proof intuition."
+    },
+    {
+      "source_id": "SRC-C10-015",
+      "title": "Algebra-Surd Bridge & Testbook — (7 - 4*sqrt(3)) Square Root & x^2 - 3 = 2*sqrt(2)",
+      "url": "https://www.youtube.com/watch?v=KereWwvX2fo",
+      "additional_urls": [
+        "https://testbook.com/question-answer/bn/square-root-of-7-43-is-equal-to--634aed8064509abf7ba7aea6"
+      ],
+      "source_category": "guide_or_online_note",
+      "verified": true,
+      "notes": "Observed x^2 - 3 = 2*sqrt(2) Class 9-10 algebra bridge and (7 - 4*sqrt(3)) square-root identity reference."
     }
   ]
 }
