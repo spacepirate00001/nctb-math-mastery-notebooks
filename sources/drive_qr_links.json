@@ -16,5 +16,23 @@
       "url": "https://drive.google.com/file/d/1wc98aP56f06lo637Ta1oiHvgA2oYNZA0/view?usp=drivesdk",
       "title_bn": "৬ষ্ঠ–৭ম শ্রেণি: সাধারণ ও দশমিক ভগ্নাংশের মৌলিক নিয়ম"
     }
+  },
+  "private_notebook_archive": {
+    "root_folder_name": "NCTB Math Mastery Notebook",
+    "root_folder_id": "1WdY8J9XwgRl0gIz99j4rMAZjsQDdxwu6",
+    "root_folder_url": "https://drive.google.com/drive/folders/1WdY8J9XwgRl0gIz99j4rMAZjsQDdxwu6",
+    "access_policy": "private (owner only)",
+    "subfolders": {
+      "normal_edition": {
+        "name": "Normal Edition",
+        "folder_id": "1ozye23hMzbPtAy9wLDBlbuz7us2iBrao",
+        "url": "https://drive.google.com/drive/folders/1ozye23hMzbPtAy9wLDBlbuz7us2iBrao"
+      },
+      "different_education_center": {
+        "name": "Different Education Center",
+        "folder_id": "1hg8fwaMPJ7ZOG18Sb-C08CfQZMhGFrFV",
+        "url": "https://drive.google.com/drive/folders/1hg8fwaMPJ7ZOG18Sb-C08CfQZMhGFrFV"
+      }
+    }
   }
 }

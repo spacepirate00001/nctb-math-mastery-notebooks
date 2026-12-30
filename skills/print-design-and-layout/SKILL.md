@@ -16,13 +16,14 @@ Use this skill to compile verified chapter JSON into print-ready Student and Tea
    - Body font: `Noto Sans Bengali` / `Hind Siliguri`, `8.1–8.4pt` with generous `line-height: 1.54`–`1.68` on math-heavy lines and MCQ options (`7.8–8pt`).
    - KaTeX scale: `.katex { font-size: 1.07em; }` so stacked roots/fractions and **পৌনঃপুনিক বিন্দু (repeating dots)** never collide or look tiny.
    - Escape raw `<` and `>` inside math strings (`safe_rich()`), and strip duplicate `"কীভাবে আসলো:"` prefixes (`clean_rule()`).
-7. **Dual Brand Editions:**
-   - **`normal` (Open MIT / GitHub):** Author `আব্দুল্লাহ আল মাহমুদ`, `মোবাইল: 01404-793202`, no watermark.
-   - **`dec` (Different Education Center / Google Drive):**
+7. **Dual Brand Editions & Auto Drive Archiving:**
+   - **`normal` (Open MIT / GitHub + Drive):** Author `আব্দুল্লাহ আল মাহমুদ`, `মোবাইল: 01404-793202`, no watermark. Save in GitHub AND upload to private Google Drive subfolder **`NCTB Math Mastery Notebook/Normal Edition`** (`1ozye23hMzbPtAy9wLDBlbuz7us2iBrao`).
+   - **`dec` (Different Education Center / Private Google Drive):**
      - Cover prominently displays **Different Education Center** (`ডিফারেন্ট এডুকেশন সেন্টার`) + `আব্দুল্লাহ আল মাহমুদ` + `মোবাইল: 01404-793202`.
      - Light-gray diagonal center watermark (`Different Education Center`) on **EVERY page** (`position: fixed`, `rgba(0,0,0,0.065)`).
      - Full address in `@page` bottom-left footer AND bottom footer box: `আরসিআরসি রোড, কোর্টপাড়া, কুষ্টিয়া (বারো শরীফ দরবারের বিপরীত পাশে)`.
-     - Uploaded privately to Google Drive folder **`Different Education Center Notebook`** and gitignored from the public MIT repo (`chapters/*/output/dec/`).
+     - Upload privately to Google Drive subfolder **`NCTB Math Mastery Notebook/Different Education Center`** (`1hg8fwaMPJ7ZOG18Sb-C08CfQZMhGFrFV`) and gitignore from the public MIT repo (`chapters/**/output/dec/`).
+   - Root Google Drive folder: **`NCTB Math Mastery Notebook`** (`1WdY8J9XwgRl0gIz99j4rMAZjsQDdxwu6`, private to owner).
 8. **Clean Copy Rules:**
    - No `"PILOT v1.0 • MIT"`, no printing slogans in cover subtitle, no `"কোনো ধাপ বাদ নেই"` pill, no `"অনুশীলনের উত্তর এই শিটে নেই..."` quote suffix, no `"টিয়ার ও গুরুত্বমানের অর্থ:"` or `"গুরুত্বমান স্কোর হিসাব:"` prefix headings.
    - Enforce in renderer code that `mixed_challenge` never outputs `.hint` blocks.

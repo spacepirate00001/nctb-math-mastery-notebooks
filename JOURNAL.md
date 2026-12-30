@@ -88,3 +88,11 @@
   - **Different Education Center (`DEC`) Edition (Private Google Drive):** কাভারে `Different Education Center (ডিফারেন্ট এডুকেশন সেন্টার)`, লেখক `আব্দুল্লাহ আল মাহমুদ (01404-793202)`, প্রতিটি পেজের মাঝখানে ডায়াগোনাল ওয়াটারমার্ক, এবং প্রতিটি পেজের নিচে ও শেষ বক্সে ঠিকানা: *আরসিআরসি রোড, কোর্টপাড়া, কুষ্টিয়া (বারো শরীফ দরবারের বিপরীত পাশে)*।
   - Google Drive ফোল্ডার **`Different Education Center Notebook`** (`1hg8fwaMPJ7ZOG18Sb-C08CfQZMhGFrFV`)-এ প্রাইভেটভাবে আপলোড সম্পন্ন; `.gitignore`-এ `chapters/*/output/dec/` যুক্ত করা হয়েছে।
 - **কাস্টম স্কিল আপডেট:** `practice-notebook-author` এবং `print-design-and-layout` দুটি স্কিলেই সব নিয়ম স্থায়ীভাবে সংরক্ষিত ও `skills/`-এ মিরর করা হয়েছে।
+
+---
+
+## 2026-12-30 — Unified Google Drive Folder Hierarchy
+- প্রাইভেট রুট ফোল্ডার তৈরি: **`NCTB Math Mastery Notebook`** (`1WdY8J9XwgRl0gIz99j4rMAZjsQDdxwu6`)
+  - **`Different Education Center`** (`1hg8fwaMPJ7ZOG18Sb-C08CfQZMhGFrFV`) — 2টি DEC ওয়াটারমার্কযুক্ত PDF (`DEC_Class09_Ch01_RealNumbers_Student_Practice.pdf`, `DEC_Class09_Ch01_RealNumbers_Teacher_Master.pdf`)
+  - **`Normal Edition`** (`1ozye23hMzbPtAy9wLDBlbuz7us2iBrao`) — 2টি Normal PDF (`Class09_Ch01_RealNumbers_Student_Practice.pdf`, `Class09_Ch01_RealNumbers_Teacher_Master.pdf`)
+- `sources/drive_qr_links.json` এবং `print-design-and-layout` স্কিলে এই ফোল্ডার কাঠামো সংরক্ষিত, যাতে ভবিষ্যতের সব অধ্যায় স্বয়ংক্রিয়ভাবে দুই সাবফোল্ডারেই আপলোড হয়।
