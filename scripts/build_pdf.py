@@ -692,6 +692,24 @@ def build_pdf(html_str: str, pdf_path: Path):
     html_file.unlink(missing_ok=True)
     print(f"Built {pdf_path} ({pdf_path.stat().st_size:,} bytes)")
 
+def build_pdf_filenames(data: dict, ch_dir: Path) -> dict[str, str]:
+    rel = str(ch_dir.resolve())
+    m_cls = re.search(r"class-(\d{2})", rel)
+    cls_num = int(m_cls.group(1)) if m_cls else 9
+    c_tag = f"C{cls_num:02d}"
+
+    m_ch = re.search(r"ch-(\d{2})", rel)
+    ch_tag = f"Ch{m_ch.group(1)}" if m_ch else ("Ch99" if "mixed" in rel.lower() else "Ch00")
+
+    subj_code = data.get("subject_code") or ("MATH" if cls_num <= 8 else "GM")
+    short_title = data.get("short_title") or data.get("output_prefix", ch_dir.name)
+    return {
+        "student_normal": f"STU_{c_tag}_{subj_code}_{ch_tag}_{short_title}.pdf",
+        "teacher_normal": f"TCH_{c_tag}_{subj_code}_{ch_tag}_{short_title}.pdf",
+        "student_dec": f"STU_{c_tag}_{subj_code}_{ch_tag}_DEC_{short_title}.pdf",
+        "teacher_dec": f"TCH_{c_tag}_{subj_code}_{ch_tag}_DEC_{short_title}.pdf",
+    }
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--chapter-dir", default="chapters/class-09/ch-01-real-numbers")
@@ -708,7 +726,7 @@ def main():
         sys.exit(1)
 
     data = json.loads(content_path.read_text(encoding="utf-8"))
-    slug = data.get("output_prefix", ch_dir.name)
+    fnames = build_pdf_filenames(data, ch_dir)
     out_dir = ch_dir / "output"
     dec_dir = out_dir / "dec"
 
@@ -724,16 +742,17 @@ def main():
         print(
             f"[DRY-RUN OK] {data['chapter_id']} | "
             f"student={len(s_norm):,}B, teacher={len(t_norm):,}B, "
-            f"dec_s={len(s_dec):,}B, dec_t={len(t_dec):,}B | 0 Bengali digits | 0 PDFs written"
+            f"dec_s={len(s_dec):,}B, dec_t={len(t_dec):,}B | "
+            f"names={fnames['student_normal']}, {fnames['student_dec']} | 0 Bengali digits | 0 PDFs written"
         )
         return
 
     out_dir.mkdir(parents=True, exist_ok=True)
     dec_dir.mkdir(parents=True, exist_ok=True)
-    build_pdf(s_norm, out_dir / f"{slug}_Student_Practice.pdf")
-    build_pdf(t_norm, out_dir / f"{slug}_Teacher_Master.pdf")
-    build_pdf(s_dec, dec_dir / f"DEC_{slug}_Student_Practice.pdf")
-    build_pdf(t_dec, dec_dir / f"DEC_{slug}_Teacher_Master.pdf")
+    build_pdf(s_norm, out_dir / fnames["student_normal"])
+    build_pdf(t_norm, out_dir / fnames["teacher_normal"])
+    build_pdf(s_dec, dec_dir / fnames["student_dec"])
+    build_pdf(t_dec, dec_dir / fnames["teacher_dec"])
 
 if __name__ == "__main__":
     main()

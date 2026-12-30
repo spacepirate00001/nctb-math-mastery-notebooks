@@ -1910,5 +1910,8 @@
       "expr": "sqrt(288/2)",
       "expected": "12"
     }
-  ]
+  ],
+  "subject_code": "MATH",
+  "subject_folder": "Math",
+  "short_title": "RationalIrrational"
 }

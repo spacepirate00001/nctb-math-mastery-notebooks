@@ -2284,5 +2284,8 @@
       "expr": "17**2 + 18**2",
       "expected": "613"
     }
-  ]
+  ],
+  "subject_code": "MATH",
+  "subject_folder": "Math",
+  "short_title": "Patterns"
 }

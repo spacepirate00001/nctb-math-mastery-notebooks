@@ -26,13 +26,229 @@
       "normal_edition": {
         "name": "Normal Edition",
         "folder_id": "1ozye23hMzbPtAy9wLDBlbuz7us2iBrao",
-        "url": "https://drive.google.com/drive/folders/1ozye23hMzbPtAy9wLDBlbuz7us2iBrao"
+        "url": "https://drive.google.com/drive/folders/1ozye23hMzbPtAy9wLDBlbuz7us2iBrao",
+        "classes": {
+          "Class 06": {
+            "folder_id": "1S-zWWwdStcX11s-4g6DSWbL9xUFtoyay",
+            "url": "https://drive.google.com/drive/folders/1S-zWWwdStcX11s-4g6DSWbL9xUFtoyay",
+            "subjects": {
+              "Math": {
+                "subject_code": "MATH",
+                "folder_id": "1dZRftN2plNy927tw73WOgIyFeSInhN-x",
+                "url": "https://drive.google.com/drive/folders/1dZRftN2plNy927tw73WOgIyFeSInhN-x",
+                "chapters": {
+                  "Ch 01 - Natural Numbers & Fractions": {
+                    "folder_id": "1Ck-NctglJ1v4OkFYo97BjGM0Uf10ai0w",
+                    "url": "https://drive.google.com/drive/folders/1Ck-NctglJ1v4OkFYo97BjGM0Uf10ai0w",
+                    "files": {
+                      "STU_C06_MATH_Ch01_NaturalNumbers.pdf": "1PlM8WBUoBY6XxH0vy2X7lt9uY8bWZkYK",
+                      "TCH_C06_MATH_Ch01_NaturalNumbers.pdf": "1HD_Op7pcw74q1VYxxVgkzJVDMF673vgM"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "Class 07": {
+            "folder_id": "1xulmfI2qVHpa5tZm6zB9uc9hUZw76GFu",
+            "url": "https://drive.google.com/drive/folders/1xulmfI2qVHpa5tZm6zB9uc9hUZw76GFu",
+            "subjects": {
+              "Math": {
+                "subject_code": "MATH",
+                "folder_id": "1W4D6_aT84X-HDMsGOZB-Ck3m1tvfTs52",
+                "url": "https://drive.google.com/drive/folders/1W4D6_aT84X-HDMsGOZB-Ck3m1tvfTs52",
+                "chapters": {
+                  "Ch 01 - Rational & Irrational Numbers": {
+                    "folder_id": "1xQMdD1VxLmKhsSRokeml9RY-fH1SFmQk",
+                    "url": "https://drive.google.com/drive/folders/1xQMdD1VxLmKhsSRokeml9RY-fH1SFmQk",
+                    "files": {
+                      "STU_C07_MATH_Ch01_RationalIrrational.pdf": "1ZflsNes-wrYJnxLM8HY6AZTx9qF-Rchg",
+                      "TCH_C07_MATH_Ch01_RationalIrrational.pdf": "15gSorag0vXMUs7AHCl0PlEL6TReFLyKi"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "Class 08": {
+            "folder_id": "1HnNGyQVuayuqBftAt7y1HWPtbkVx3uQ7",
+            "url": "https://drive.google.com/drive/folders/1HnNGyQVuayuqBftAt7y1HWPtbkVx3uQ7",
+            "subjects": {
+              "Math": {
+                "subject_code": "MATH",
+                "folder_id": "1R8a1v_dQbcCgQfLbt5s9XSlRbu1LesJw",
+                "url": "https://drive.google.com/drive/folders/1R8a1v_dQbcCgQfLbt5s9XSlRbu1LesJw",
+                "chapters": {
+                  "Ch 01 - Patterns": {
+                    "folder_id": "16UrfjxEksnvbpJ6UqyjwiIxNw8rzXuJm",
+                    "url": "https://drive.google.com/drive/folders/16UrfjxEksnvbpJ6UqyjwiIxNw8rzXuJm",
+                    "files": {
+                      "STU_C08_MATH_Ch01_Patterns.pdf": "1clJceBHVqa1MpQjplLxd-WljD_5_h02Q",
+                      "TCH_C08_MATH_Ch01_Patterns.pdf": "1Mak9RLwK5cu87S9Zxg-I-tIZGxD0ZwMg"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "Class 09": {
+            "folder_id": "1giSnovKp_OX0Z0SS_PvUPXdK8HdQklay",
+            "url": "https://drive.google.com/drive/folders/1giSnovKp_OX0Z0SS_PvUPXdK8HdQklay",
+            "subjects": {
+              "General Math": {
+                "subject_code": "GM",
+                "folder_id": "1GYiF3vE9x9UxkcLtsLDRuGskz2zp55oB",
+                "url": "https://drive.google.com/drive/folders/1GYiF3vE9x9UxkcLtsLDRuGskz2zp55oB",
+                "chapters": {
+                  "Ch 01 - Real Numbers": {
+                    "folder_id": "1hI8FWMY9cxt77cNrPTHjEHp6YszV3S4H",
+                    "url": "https://drive.google.com/drive/folders/1hI8FWMY9cxt77cNrPTHjEHp6YszV3S4H",
+                    "files": {
+                      "STU_C09_GM_Ch01_RealNumbers.pdf": "1SdrA-4yVUSFl7_p6yvdtNpUH-rIsBc2_",
+                      "TCH_C09_GM_Ch01_RealNumbers.pdf": "1LRzoSgYnPHaoGWdtpmcr_HEGRrmH8GTv"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "Class 10": {
+            "folder_id": "1aAmVPUP1GOSbgtBmSg0pr5iWydmpcSIc",
+            "url": "https://drive.google.com/drive/folders/1aAmVPUP1GOSbgtBmSg0pr5iWydmpcSIc",
+            "subjects": {
+              "General Math": {
+                "subject_code": "GM",
+                "folder_id": "10morkEBTmnYGq7Apqv1cpXLr_z1TBFCJ",
+                "url": "https://drive.google.com/drive/folders/10morkEBTmnYGq7Apqv1cpXLr_z1TBFCJ",
+                "chapters": {
+                  "Ch 01 - Real Numbers (SSC Pack)": {
+                    "folder_id": "1UjlJL0gWMYMmDQJrOoEoLf1XZwOchJDr",
+                    "url": "https://drive.google.com/drive/folders/1UjlJL0gWMYMmDQJrOoEoLf1XZwOchJDr",
+                    "files": {
+                      "STU_C10_GM_Ch01_RealNumbers_SSC.pdf": "10XgiR-a4R4rTA-uoGsHrgP2oXMDof303",
+                      "TCH_C10_GM_Ch01_RealNumbers_SSC.pdf": "15SuJefWl4XfHkci8DkD6wgyMj1dAzj79"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
       },
       "different_education_center": {
         "name": "Different Education Center",
         "folder_id": "1hg8fwaMPJ7ZOG18Sb-C08CfQZMhGFrFV",
-        "url": "https://drive.google.com/drive/folders/1hg8fwaMPJ7ZOG18Sb-C08CfQZMhGFrFV"
+        "url": "https://drive.google.com/drive/folders/1hg8fwaMPJ7ZOG18Sb-C08CfQZMhGFrFV",
+        "classes": {
+          "Class 06": {
+            "folder_id": "1M39MZa77k934v0aGxlmm85FL2XjyHDtw",
+            "url": "https://drive.google.com/drive/folders/1M39MZa77k934v0aGxlmm85FL2XjyHDtw",
+            "subjects": {
+              "Math": {
+                "subject_code": "MATH",
+                "folder_id": "1tpy4xV7rXd3jhJXmSciow7F73uP3KLav",
+                "url": "https://drive.google.com/drive/folders/1tpy4xV7rXd3jhJXmSciow7F73uP3KLav",
+                "chapters": {
+                  "Ch 01 - Natural Numbers & Fractions": {
+                    "folder_id": "1_i3JXu_hGuUWFdotg5FeJjhy_JdMF_TF",
+                    "url": "https://drive.google.com/drive/folders/1_i3JXu_hGuUWFdotg5FeJjhy_JdMF_TF",
+                    "files": {
+                      "STU_C06_MATH_Ch01_DEC_NaturalNumbers.pdf": "1LvUJ9BA7FdFirhbpdyfbYHtJvM_IyRDd",
+                      "TCH_C06_MATH_Ch01_DEC_NaturalNumbers.pdf": "1rR-CADYlNTZVe21s8DExBde0Zm91jGiq"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "Class 07": {
+            "folder_id": "1I6RJ2NJpjzzaxojFGIuvBdmgOtj2ZW5v",
+            "url": "https://drive.google.com/drive/folders/1I6RJ2NJpjzzaxojFGIuvBdmgOtj2ZW5v",
+            "subjects": {
+              "Math": {
+                "subject_code": "MATH",
+                "folder_id": "1tR5p_31anqJ27bVRKVQNb8QrXRnbLQrQ",
+                "url": "https://drive.google.com/drive/folders/1tR5p_31anqJ27bVRKVQNb8QrXRnbLQrQ",
+                "chapters": {
+                  "Ch 01 - Rational & Irrational Numbers": {
+                    "folder_id": "1VnGtgAv7vlzn2cOTijquTg4i1wWVlNnC",
+                    "url": "https://drive.google.com/drive/folders/1VnGtgAv7vlzn2cOTijquTg4i1wWVlNnC",
+                    "files": {
+                      "STU_C07_MATH_Ch01_DEC_RationalIrrational.pdf": "1tcJoGWpJz169Ee3yHN_58xMjbBJXAsiU",
+                      "TCH_C07_MATH_Ch01_DEC_RationalIrrational.pdf": "1xXgMuU5R5ufLcrluenz17q4ev2-OPv18"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "Class 08": {
+            "folder_id": "1j-dWimX-ogjCUqYCWv22aYhTPvxAP2Re",
+            "url": "https://drive.google.com/drive/folders/1j-dWimX-ogjCUqYCWv22aYhTPvxAP2Re",
+            "subjects": {
+              "Math": {
+                "subject_code": "MATH",
+                "folder_id": "1bbyJcX0-dANf0vxd8arWQrEVRl2bDdx6",
+                "url": "https://drive.google.com/drive/folders/1bbyJcX0-dANf0vxd8arWQrEVRl2bDdx6",
+                "chapters": {
+                  "Ch 01 - Patterns": {
+                    "folder_id": "1r4K6JBRywumc5565Tej93qhSle0TxmuS",
+                    "url": "https://drive.google.com/drive/folders/1r4K6JBRywumc5565Tej93qhSle0TxmuS",
+                    "files": {
+                      "STU_C08_MATH_Ch01_DEC_Patterns.pdf": "1ZKYUp4BKhxYFCIxzvfSFj0G7W4rPX31M",
+                      "TCH_C08_MATH_Ch01_DEC_Patterns.pdf": "1_kdiXnjWy0-cYf3sRvR1BLf8l9MUhN_X"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "Class 09": {
+            "folder_id": "1qzZ1XcwL7crSzXVUYg9nb9__7RsCctMN",
+            "url": "https://drive.google.com/drive/folders/1qzZ1XcwL7crSzXVUYg9nb9__7RsCctMN",
+            "subjects": {
+              "General Math": {
+                "subject_code": "GM",
+                "folder_id": "1jQV1aF5tiMoL87GY_h7pflGq60VTxhOp",
+                "url": "https://drive.google.com/drive/folders/1jQV1aF5tiMoL87GY_h7pflGq60VTxhOp",
+                "chapters": {
+                  "Ch 01 - Real Numbers": {
+                    "folder_id": "1de7yZwWoJrp0WNjA8nq_L1SaGEsU-NXA",
+                    "url": "https://drive.google.com/drive/folders/1de7yZwWoJrp0WNjA8nq_L1SaGEsU-NXA",
+                    "files": {
+                      "STU_C09_GM_Ch01_DEC_RealNumbers.pdf": "16ivbmjY2DVvZOeaHlzNMkktWosKA8jgd",
+                      "TCH_C09_GM_Ch01_DEC_RealNumbers.pdf": "1mdggAEg2rhUbKNSAlZJ-Zwv0S8Hnp-Dq"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "Class 10": {
+            "folder_id": "16_2qJxjeNF3Rrd8T4grJSyIKb6SRCYro",
+            "url": "https://drive.google.com/drive/folders/16_2qJxjeNF3Rrd8T4grJSyIKb6SRCYro",
+            "subjects": {
+              "General Math": {
+                "subject_code": "GM",
+                "folder_id": "12gsc9UYdFAADgLapeCH91f_MjUmCWR1o",
+                "url": "https://drive.google.com/drive/folders/12gsc9UYdFAADgLapeCH91f_MjUmCWR1o",
+                "chapters": {
+                  "Ch 01 - Real Numbers (SSC Pack)": {
+                    "folder_id": "1ccW8NtTMCe18r2A1yd4Vrjc6ij0fC_Xh",
+                    "url": "https://drive.google.com/drive/folders/1ccW8NtTMCe18r2A1yd4Vrjc6ij0fC_Xh",
+                    "files": {
+                      "STU_C10_GM_Ch01_DEC_RealNumbers_SSC.pdf": "1RyYfVmb0A_1VnsQk9WJ9GENL0D8LXDIv",
+                      "TCH_C10_GM_Ch01_DEC_RealNumbers_SSC.pdf": "1TNU4DJXTwGcLJC_x7ReTQNjTF1lE50Fj"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
       }
-    }
+    },
+    "hierarchy_policy": "Edition -> Class XX -> Subject (Math / General Math / Higher Math / ...) -> Ch YY - <Title>",
+    "filename_policy": "<STU|TCH>_C<XX>_<SUBJ>_Ch<YY>[_DEC]_<ShortTitle>.pdf"
   }
 }

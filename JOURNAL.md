@@ -138,4 +138,20 @@
   - `Different Education Center` (`1hg8fwaMPJ7ZOG18Sb-C08CfQZMhGFrFV`): ঠিক **10টি DEC PDF** (কোনো ডুপ্লিকেট নেই; `.gitignore`-এ প্রাইভেট রাখা হয়েছে)।
 - **GitHub:** কেবল 10টি `Normal` PDF ও ডকুমেন্টেশন `origin main`-এ পুশ করা হয়েছে।
 
+---
+
+## 2026-12-30 — ফিউচার-প্রুফ Drive কাঠামো (`Edition → Class → Subject → Chapter`) ও `STU`/`TCH` ফাইল রিনেমিং ✅
+- **4-স্তর Google Drive ফোল্ডার কাঠামো:** `NCTB Math Mastery Notebook / <Edition> / Class XX / <Subject> / Ch YY - <Title> /`
+  - **Class 06–08:** `Math` (`MATH`)
+  - **Class 09–10:** `General Math` (`GM`) — ভবিষ্যতে `Higher Math` (`HM`), `Physics` (`PHY`), ইত্যাদি সরাসরি একই স্তরে যোগ হবে।
+  - সব 10টি `Class XX` ফোল্ডারে যাচাইকৃত: প্রতিটি ক্লাসে কেবল তার নির্ধারিত `Subject` ফোল্ডার এবং তার ভেতর `Ch 01` ফোল্ডার (0 লুজ ফাইল)।
+- **রোল-ফার্স্ট + সাবজেক্ট-কোড ফাইল নামকরণ (`<STU|TCH>_C<XX>_<SUBJ>_Ch<YY>[_DEC]_<ShortTitle>.pdf`):**
+  - Drive-এর সব **20টি PDF** ইন-প্লেস রিনেম (`gdrive mutate rename`, কোনো ID/লিংক নষ্ট হয়নি) এবং GitHub-এর 10টি Normal PDF `git mv` করা হয়েছে।
+  - সব ID [sources/drive_qr_links.json](file:///home/antigravity/nctb-math-mastery-notebooks/sources/drive_qr_links.json)-এ সংরক্ষিত।
+- **অটোমেশন ও স্কিল আপডেট:**
+  - `scripts/build_pdf.py` (`build_pdf_filenames()`) এবং নতুন `scripts/sync_drive.py` স্থায়ীভাবে এই 4-স্তর ট্রি ও `STU`/`TCH` নামকরণ ব্যবহার করে।
+  - সব 5টি `ch01_content.json`-এ `subject_code`, `subject_folder`, ও `short_title` যুক্ত করা হয়েছে (`221/221 SymPy PASS`)।
+  - `print-design-and-layout` স্কিলে এই নিয়ম স্থায়ীভাবে সংরক্ষিত।
+
+
 

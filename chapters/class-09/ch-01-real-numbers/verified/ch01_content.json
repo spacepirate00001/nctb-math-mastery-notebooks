@@ -3386,5 +3386,8 @@
       }
     ],
     "quick_values_bn": "$\\sqrt{2}\\approx 1.414$ &nbsp;•&nbsp; $\\sqrt{3}\\approx 1.732$ &nbsp;•&nbsp; $\\sqrt{5}\\approx 2.236$ &nbsp;•&nbsp; $\\sqrt{7}\\approx 2.646$ &nbsp;•&nbsp; $\\sqrt{12}\\approx 3.464$ &nbsp;•&nbsp; $\\sqrt{13}\\approx 3.606$ &nbsp;•&nbsp; $\\pi\\approx 3.14159...$ &nbsp;•&nbsp; পূর্ণবর্গ (1–100): $1, 4, 9, 16, 25, 36, 49, 64, 81, 100$। (একক অঙ্ক $2,3,7,8$ হলে পূর্ণবর্গ নয়!)"
-  }
+  },
+  "subject_code": "GM",
+  "subject_folder": "General Math",
+  "short_title": "RealNumbers"
 }

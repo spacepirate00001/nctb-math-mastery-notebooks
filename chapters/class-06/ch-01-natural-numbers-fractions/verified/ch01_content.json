@@ -2023,5 +2023,8 @@
       "expr": "72*Rational(3,4)+6",
       "expected": "60"
     }
-  ]
+  ],
+  "subject_code": "MATH",
+  "subject_folder": "Math",
+  "short_title": "NaturalNumbers"
 }

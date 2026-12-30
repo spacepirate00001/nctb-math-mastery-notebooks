@@ -21,8 +21,12 @@ Use this skill to compile verified chapter JSON into print-ready Student and Tea
    - `magic_square_grid` — Clean bordered `n×n` grid for magic squares.
 8. **Proof Side Notes (`.side-note`):** Subtle dashed badge/inline pill rendering `টীকা: ...` on hard proof steps.
 9. **1-Page `"এক নজরে পুরো অধ্যায়"` Cheat Sheet:** Forced fresh page (`page-break-before: always;`) at the end of Student Edition in crisp 2-column formula + trap + quick-value layout.
-10. **Dual Brand Editions & Auto Drive Archiving:**
-    - **`normal` (Open MIT / GitHub + Drive):** `আব্দুল্লাহ আল মাহমুদ`, `01404-793202`, no watermark. Save in GitHub + Drive `NCTB Math Mastery Notebook/Normal Edition` (`1ozye23hMzbPtAy9wLDBlbuz7us2iBrao`).
-    - **`dec` (Different Education Center / Private Drive):** Cover branding, diagonal watermark (`42pt`, `font-weight: 800`, `rgba(0,0,0,0.15)`) on every page, Kushtia address footer. Save privately in Drive `NCTB Math Mastery Notebook/Different Education Center` (`1hg8fwaMPJ7ZOG18Sb-C08CfQZMhGFrFV`) and gitignore (`chapters/**/output/dec/`).
+10. **Dual Brand Editions, 4-Level Drive Tree & Role-First Naming:**
+    - **Drive Hierarchy:** `NCTB Math Mastery Notebook / <Edition> / Class XX / <Subject> / Ch YY - <Title> /` (Class 06–08: `Math`, Class 09–10: `General Math`; ready for `Higher Math`, `Physics`, etc. Zero-padded `Ch 01`–`Ch 17`, `Ch 99 - Full Book Mixed`).
+    - **Canonical PDF Filenames:**
+      - `normal` (Open MIT / GitHub + Drive): `STU_C<XX>_<SUBJ>_Ch<YY>_<ShortTitle>.pdf` & `TCH_C<XX>_<SUBJ>_Ch<YY>_<ShortTitle>.pdf`
+      - `dec` (Different Education Center / Private Drive, `42pt` `rgba(0,0,0,0.15)` watermark + Kushtia footer, gitignored): `STU_C<XX>_<SUBJ>_Ch<YY>_DEC_<ShortTitle>.pdf` & `TCH_C<XX>_<SUBJ>_Ch<YY>_DEC_<ShortTitle>.pdf`
+      - Subject codes: Class 06–08 = `MATH`, Class 09–10 = `GM` (`HM`, `PHY`, `CHEM`, `SCI` for future subjects).
+    - **Automation:** Sync via `python3 scripts/sync_drive.py --chapter-dir <path>` (idempotent lookup, in-place PDF updates preserving links, cached IDs in `sources/drive_qr_links.json`).
 11. **Clean Copy & Exact Topic-Jump QR Codes:** No `"PILOT v1.0 • MIT"`, no printing slogans, no `"কোনো ধাপ বাদ নেই"`, no hints in `mixed_challenge`, scannable QR codes (`38–44px`), GitHub contribution QR + `"নতুন উৎস বা নতুন নিয়ম সংযোজন করে সহযোগিতা করুন"`. Every per-type `tutor_qr_url` MUST use a verified `?t=SECONDS` YouTube deep-link (or dedicated short topic video), and `build_pdf.py` prints `▶ HH:MM:SS থেকে` (or `▶ সরাসরি টপিক`) in ASCII digits directly under the QR.
 12. **CLI Support:** `build_pdf.py --chapter-dir <path> [--dry-run-html]` (supports in-memory HTML validation without generating PDFs when requested).
