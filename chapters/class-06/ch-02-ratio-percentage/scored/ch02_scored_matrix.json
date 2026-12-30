@@ -1,0 +1,122 @@
+{
+  "chapter": "class-06/ch-02-ratio-percentage",
+  "title_bn": "অধ্যায় 2: অনুপাত ও শতকরা (Ratio and Percentage)",
+  "weighting_policy": {
+    "board_exam": 3,
+    "top_school_or_cadet": 2,
+    "guide_or_online_note": 1,
+    "telegram_preview": 1,
+    "drive_slide": 1,
+    "nctb_anchor": 2
+  },
+  "ranked_types": [
+    {
+      "type_id": "T6_Unitary_Method_Work_Food_Speed",
+      "code": "টাইপ 6",
+      "title_bn": "ঐকিক নিয়ম (সরল ও ব্যস্ত সম্পর্ক): মূল্য, খাদ্য-দিন, শ্রমিক-কাজ, পুরুষ-বালক রূপান্তর ও গতিবেগ",
+      "nctb_score": 52,
+      "board_count": 0,
+      "school_count": 12,
+      "guide_count": 26,
+      "weighted_score": 128,
+      "isomorphic_clusters_merged": 20,
+      "tier": "A",
+      "allocation": {
+        "label_bn": "অতি গুরুত্বপূর্ণ (Tier A)",
+        "target_mcq": 10,
+        "target_short": 5,
+        "target_cq": 2
+      }
+    },
+    {
+      "type_id": "T5_Percent_WordProblems_Commission_ProfitLoss",
+      "code": "টাইপ 5",
+      "title_bn": "শতকরা বাস্তব সমস্যা: কমিশন (ছাড়), লাভ-ক্ষতি, আয়-ব্যয়, পরীক্ষায় নম্বর ও জনসংখ্যা হ্রাস-বৃদ্ধি",
+      "nctb_score": 26,
+      "board_count": 6,
+      "school_count": 12,
+      "guide_count": 45,
+      "weighted_score": 113,
+      "isomorphic_clusters_merged": 18,
+      "tier": "A",
+      "allocation": {
+        "label_bn": "অতি গুরুত্বপূর্ণ (Tier A)",
+        "target_mcq": 10,
+        "target_short": 5,
+        "target_cq": 2
+      }
+    },
+    {
+      "type_id": "T4_Percent_Fraction_Decimal_Ratio_Conv",
+      "code": "টাইপ 4",
+      "title_bn": "শতকরা ↔ সাধারণ ভগ্নাংশ ↔ দশমিক ভগ্নাংশ ↔ অনুপাত পারস্পরিক রূপান্তর ও রাশির শতকরা নির্ণয়",
+      "nctb_score": 28,
+      "board_count": 0,
+      "school_count": 6,
+      "guide_count": 14,
+      "weighted_score": 68,
+      "isomorphic_clusters_merged": 16,
+      "tier": "B",
+      "allocation": {
+        "label_bn": "মধ্যম গুরুত্বপূর্ণ (Tier B)",
+        "target_mcq": 7,
+        "target_short": 4,
+        "target_cq": 2
+      }
+    },
+    {
+      "type_id": "T3_Proportional_Division_Missing_Qty",
+      "code": "টাইপ 3",
+      "title_bn": "অনুপাতে রাশি বিভাজন, মিশ্রণ ও একটি রাশি থেকে অপর রাশি নির্ণয় (বয়স, মূল্য, উপাদান)",
+      "nctb_score": 26,
+      "board_count": 0,
+      "school_count": 0,
+      "guide_count": 20,
+      "weighted_score": 59,
+      "isomorphic_clusters_merged": 14,
+      "tier": "B",
+      "allocation": {
+        "label_bn": "মধ্যম গুরুত্বপূর্ণ (Tier B)",
+        "target_mcq": 7,
+        "target_short": 4,
+        "target_cq": 2
+      }
+    },
+    {
+      "type_id": "T2_Ratio_Types_Inverse_Mixed",
+      "code": "টাইপ 2",
+      "title_bn": "বিভিন্ন প্রকার অনুপাত (সরল, লঘু, গুরু, একক, ব্যস্ত ও মিশ্র অনুপাত নির্ণয়)",
+      "nctb_score": 24,
+      "board_count": 0,
+      "school_count": 5,
+      "guide_count": 12,
+      "weighted_score": 58,
+      "isomorphic_clusters_merged": 10,
+      "tier": "C",
+      "allocation": {
+        "label_bn": "তুলনামূলক কম গুরুত্বপূর্ণ (Tier C)",
+        "target_mcq": 5,
+        "target_short": 3,
+        "target_cq": 1
+      }
+    },
+    {
+      "type_id": "T1_Ratio_Units_Simplification",
+      "code": "টাইপ 1",
+      "title_bn": "সমজাতীয় রাশির অনুপাত গঠন (একক রূপান্তর), লঘিষ্ঠকরণ ও সমতুল অনুপাত (খালিঘর পূরণ)",
+      "nctb_score": 20,
+      "board_count": 0,
+      "school_count": 6,
+      "guide_count": 10,
+      "weighted_score": 52,
+      "isomorphic_clusters_merged": 12,
+      "tier": "C",
+      "allocation": {
+        "label_bn": "তুলনামূলক কম গুরুত্বপূর্ণ (Tier C)",
+        "target_mcq": 5,
+        "target_short": 3,
+        "target_cq": 1
+      }
+    }
+  ]
+}

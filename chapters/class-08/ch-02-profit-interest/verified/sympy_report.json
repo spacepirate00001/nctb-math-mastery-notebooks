@@ -1,0 +1,394 @@
+{
+  "chapter": "class-08/ch-02-profit-interest",
+  "total_math_checks": 48,
+  "passed_checks": 48,
+  "failed_checks": 0,
+  "schema_errors": [],
+  "status": "PASS",
+  "details": [
+    {
+      "id": "C8-2-V01",
+      "desc": "SI 1250, 8%, 6y = 600",
+      "kind": "interest_calc",
+      "passed": true,
+      "got": "600",
+      "expected": "600"
+    },
+    {
+      "id": "C8-2-V02",
+      "desc": "A 13000, 9%, 5y = 18850",
+      "kind": "interest_calc",
+      "passed": true,
+      "got": "18850",
+      "expected": "18850"
+    },
+    {
+      "id": "C8-2-V03",
+      "desc": "SI 14000, 8.5%, 4y = 4760",
+      "kind": "interest_calc",
+      "passed": true,
+      "got": "4760",
+      "expected": "4760"
+    },
+    {
+      "id": "C8-2-V04",
+      "desc": "SI 7000, 5%, 3y = 1050",
+      "kind": "interest_calc",
+      "passed": true,
+      "got": "1050",
+      "expected": "1050"
+    },
+    {
+      "id": "C8-2-V05",
+      "desc": "SI 6000, 10%, 2y = 1200",
+      "kind": "interest_calc",
+      "passed": true,
+      "got": "1200",
+      "expected": "1200"
+    },
+    {
+      "id": "C8-2-V06",
+      "desc": "960 at 5% for 2.5y = 120",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "120",
+      "expected": "120"
+    },
+    {
+      "id": "C8-2-V07",
+      "desc": "A 4000, 8%, 5y = 5600",
+      "kind": "interest_calc",
+      "passed": true,
+      "got": "5600",
+      "expected": "5600"
+    },
+    {
+      "id": "C8-2-V08",
+      "desc": "Mangoes 2500 kg",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "2500",
+      "expected": "2500"
+    },
+    {
+      "id": "C8-2-V09",
+      "desc": "440 at -12% to +15% = 575",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "575",
+      "expected": "575"
+    },
+    {
+      "id": "C8-2-V10",
+      "desc": "Ex 2.1 Q13: 3y = 1578",
+      "kind": "interest_calc",
+      "passed": true,
+      "got": "1578",
+      "expected": "1578"
+    },
+    {
+      "id": "C8-2-V11",
+      "desc": "Ex 2.1 Q13: 5y = 1830",
+      "kind": "interest_calc",
+      "passed": true,
+      "got": "1830",
+      "expected": "1830"
+    },
+    {
+      "id": "C8-2-V12",
+      "desc": "Avg rate = 9.2%",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "46/5",
+      "expected": "46/5"
+    },
+    {
+      "id": "C8-2-V13",
+      "desc": "Ex 2.1 Q15 Rodrick rate = 11%",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "11",
+      "expected": "11"
+    },
+    {
+      "id": "C8-2-V14",
+      "desc": "Ex 2.1 Q8: 6500 at 9% 4y = 8840",
+      "kind": "interest_calc",
+      "passed": true,
+      "got": "8840",
+      "expected": "8840"
+    },
+    {
+      "id": "C8-2-V15",
+      "desc": "Ex 2.1 Q8: 7500 at 9% 4y = 10200",
+      "kind": "interest_calc",
+      "passed": true,
+      "got": "10200",
+      "expected": "10200"
+    },
+    {
+      "id": "C8-2-V16",
+      "desc": "3750 at 10% 2y = 4500",
+      "kind": "interest_calc",
+      "passed": true,
+      "got": "4500",
+      "expected": "4500"
+    },
+    {
+      "id": "C8-2-V17",
+      "desc": "3750 at 10% 5y = 5625",
+      "kind": "interest_calc",
+      "passed": true,
+      "got": "5625",
+      "expected": "5625"
+    },
+    {
+      "id": "C8-2-V18",
+      "desc": "C 10000, 10%, 2y = 12100",
+      "kind": "interest_calc",
+      "passed": true,
+      "got": "12100",
+      "expected": "12100"
+    },
+    {
+      "id": "C8-2-V19",
+      "desc": "C 10000, 10%, 3y = 13310",
+      "kind": "interest_calc",
+      "passed": true,
+      "got": "13310",
+      "expected": "13310"
+    },
+    {
+      "id": "C8-2-V20",
+      "desc": "Ex 2.2 Q7: C = 10648",
+      "kind": "interest_calc",
+      "passed": true,
+      "got": "10648",
+      "expected": "10648"
+    },
+    {
+      "id": "C8-2-V21",
+      "desc": "Ex 2.2 Q7: CI = 2648",
+      "kind": "interest_calc",
+      "passed": true,
+      "got": "2648",
+      "expected": "2648"
+    },
+    {
+      "id": "C8-2-V22",
+      "desc": "Ex 2.2 Q10: C = 11772.25",
+      "kind": "interest_calc",
+      "passed": true,
+      "got": "11772.25",
+      "expected": "11772.25"
+    },
+    {
+      "id": "C8-2-V23",
+      "desc": "Ex 2.2 Q10: CI = 1772.25",
+      "kind": "interest_calc",
+      "passed": true,
+      "got": "1772.25",
+      "expected": "1772.25"
+    },
+    {
+      "id": "C8-2-V24",
+      "desc": "CI-SI 10000, 8.5%, 2y = 72.25",
+      "kind": "interest_calc",
+      "passed": true,
+      "got": "72.25",
+      "expected": "72.25"
+    },
+    {
+      "id": "C8-2-V25",
+      "desc": "CI 4000, 5%, 2y = 410",
+      "kind": "interest_calc",
+      "passed": true,
+      "got": "410",
+      "expected": "410"
+    },
+    {
+      "id": "C8-2-V26",
+      "desc": "CI 8000, 5%, 2y = 820",
+      "kind": "interest_calc",
+      "passed": true,
+      "got": "820",
+      "expected": "820"
+    },
+    {
+      "id": "C8-2-V27",
+      "desc": "C 5000, 10%, 3y = 6655",
+      "kind": "interest_calc",
+      "passed": true,
+      "got": "6655",
+      "expected": "6655"
+    },
+    {
+      "id": "C8-2-V28",
+      "desc": "Ex 2.2 Q8: CI-SI = 155",
+      "kind": "interest_calc",
+      "passed": true,
+      "got": "155",
+      "expected": "155"
+    },
+    {
+      "id": "C8-2-V29",
+      "desc": "CI-SI 1875, 4%, 2y = 3",
+      "kind": "interest_calc",
+      "passed": true,
+      "got": "3",
+      "expected": "3"
+    },
+    {
+      "id": "C8-2-V30",
+      "desc": "C 1875, 4%, 2y = 2028",
+      "kind": "interest_calc",
+      "passed": true,
+      "got": "2028",
+      "expected": "2028"
+    },
+    {
+      "id": "C8-2-V31",
+      "desc": "Ex 2.2 Q12 loan = 1672",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "1672",
+      "expected": "1672"
+    },
+    {
+      "id": "C8-2-V32",
+      "desc": "Population 10000, 5%, 2y = 11025",
+      "kind": "interest_calc",
+      "passed": true,
+      "got": "11025",
+      "expected": "11025"
+    },
+    {
+      "id": "C8-2-V33",
+      "desc": "Ex 2.2 Q13: C1 = 19500",
+      "kind": "interest_calc",
+      "passed": true,
+      "got": "19500",
+      "expected": "19500"
+    },
+    {
+      "id": "C8-2-V34",
+      "desc": "Ex 2.2 Q13: C2 = 20280",
+      "kind": "interest_calc",
+      "passed": true,
+      "got": "20280",
+      "expected": "20280"
+    },
+    {
+      "id": "C8-2-V35",
+      "desc": "Ex 2.2 Q13: 3y CI-SI = 91.20",
+      "kind": "interest_calc",
+      "passed": true,
+      "got": "91.20",
+      "expected": "91.20"
+    },
+    {
+      "id": "C8-2-V36",
+      "desc": "Ex 2.2 Q14: 2y A = 3600",
+      "kind": "interest_calc",
+      "passed": true,
+      "got": "3600",
+      "expected": "3600"
+    },
+    {
+      "id": "C8-2-V37",
+      "desc": "Ex 2.2 Q14: 5y A = 4500",
+      "kind": "interest_calc",
+      "passed": true,
+      "got": "4500",
+      "expected": "4500"
+    },
+    {
+      "id": "C8-2-V38",
+      "desc": "Ex 2.2 Q14: 2y C = 3630",
+      "kind": "interest_calc",
+      "passed": true,
+      "got": "3630",
+      "expected": "3630"
+    },
+    {
+      "id": "C8-2-V39",
+      "desc": "500, 5%, 1y = 525",
+      "kind": "interest_calc",
+      "passed": true,
+      "got": "525",
+      "expected": "525"
+    },
+    {
+      "id": "C8-2-V40",
+      "desc": "500, 5%, 2y = 551.25",
+      "kind": "interest_calc",
+      "passed": true,
+      "got": "551.25",
+      "expected": "551.25"
+    },
+    {
+      "id": "C8-2-V41",
+      "desc": "650^2/676 = 625",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "625",
+      "expected": "625"
+    },
+    {
+      "id": "C8-2-V42",
+      "desc": "4000, 10%, 3y CI-SI = 124",
+      "kind": "interest_calc",
+      "passed": true,
+      "got": "124",
+      "expected": "124"
+    },
+    {
+      "id": "C8-2-V43",
+      "desc": "10000, 10%, 3y CI-SI = 310",
+      "kind": "interest_calc",
+      "passed": true,
+      "got": "310",
+      "expected": "310"
+    },
+    {
+      "id": "C8-2-V44",
+      "desc": "3750, 10%, 2y CI-SI = 37.50",
+      "kind": "interest_calc",
+      "passed": true,
+      "got": "37.50",
+      "expected": "37.50"
+    },
+    {
+      "id": "C8-2-V45",
+      "desc": "6000, 10%, 3y C = 7986",
+      "kind": "interest_calc",
+      "passed": true,
+      "got": "7986",
+      "expected": "7986"
+    },
+    {
+      "id": "C8-2-V46",
+      "desc": "4000, 5%, 2y CI-SI = 10",
+      "kind": "interest_calc",
+      "passed": true,
+      "got": "10",
+      "expected": "10"
+    },
+    {
+      "id": "C8-2-V47",
+      "desc": "10000, 10%, 2y CI-SI = 100",
+      "kind": "interest_calc",
+      "passed": true,
+      "got": "100",
+      "expected": "100"
+    },
+    {
+      "id": "C8-2-V48",
+      "desc": "2000, 10%, 2y CI = 420",
+      "kind": "interest_calc",
+      "passed": true,
+      "got": "420",
+      "expected": "420"
+    }
+  ]
+}

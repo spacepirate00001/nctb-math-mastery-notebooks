@@ -1,0 +1,447 @@
+{
+  "chapter": "class-07-ch-02",
+  "harvested_at": "2026-12-30",
+  "nctb_syllabus_inventory": {
+    "chapter_title": "দ্বিতীয় অধ্যায়: সমানুপাত ও লাভ-ক্ষতি",
+    "sections": [
+      "২.১ বহুরাশিক ও ধারাবাহিক অনুপাত (উদাহরণ ১, কাজ ৪টি)",
+      "২.২ সমানুপাত, ত্রৈরাশিক, ক্রমিক সমানুপাত ও সমানুপাতিক ভাগ (উদাহরণ ২–৮, কাজ ৫টি)",
+      "অনুশীলনী ২.১ (প্রশ্ন ১–১৬)",
+      "২.৩ লাভ-ক্ষতি, শতকরা লাভ-ক্ষতি, ভ্যাট, কর ও মুদ্রা বিনিময় (উদাহরণ ৯–১৭, কাজ ২টি)",
+      "অনুশীলনী ২.২ (প্রশ্ন ১–১৫)",
+      "২.৪ গতি বিষয়ক সমস্যা: নৌকা-স্রোত ও ট্রেন-সেতু/খুঁটি (উদাহরণ ১৮–২১)",
+      "অনুশীলনী ২.৩ (MCQ ১–৯, মিলকরণ ১০, সমস্যা ১১–২৪, সৃজনশীল ২৫–২৬)"
+    ]
+  },
+  "entries": [
+    {
+      "pattern_id": "PAT-C7-CH02-001",
+      "mapped_type_id": "T1_MultiSerialRatioAndProportion",
+      "topic_slug": "serial-ratio-and-rule-of-three-guide",
+      "topic_bn": "ধারাবাহিক অনুপাত রূপান্তর, চতুর্থ সমানুপাতী ও ত্রৈরাশিক (গাইড ও অনলাইন)",
+      "source_category": "guide_or_online_note",
+      "source_ids": ["SRC-C7-CH02-001", "SRC-C7-CH02-002", "SRC-C7-CH02-004", "SRC-C7-CH02-006", "SRC-C7-CH02-007"],
+      "question_format": "MCQ + Short + Descriptive",
+      "frequency_hits": 9,
+      "years": [2021, 2023, 2025, 2026],
+      "boards_or_schools": ["NCTB অনুশীলনী ২.১", "Satt Academy", "Khan Academy BN", "Codehorse BD", "Courstika"],
+      "sample_items": [
+        {
+          "stem_bn": "৭ : ৫ এবং ৮ : ৯ দুটি অনুপাতকে ধারাবাহিক অনুপাতে প্রকাশ করো।",
+          "solution_bn": "প্রথম অনুপাতের উত্তর রাশি ৫ এবং দ্বিতীয় অনুপাতের পূর্ব রাশি ৮। উভয় সাধারণ রাশিকে ল.সা.গু. ৪০-এ সমান করতে ৭:৫ = (৭×৮):(৫×৮) = ৫৬:৪০ এবং ৮:৯ = (৮×৫):(৯×৫) = ৪০:৪৫। অতএব ধারাবাহিক অনুপাত = ৫৬ : ৪০ : ৪৫।",
+          "answer_bn": "৫৬ : ৪০ : ৪৫"
+        },
+        {
+          "stem_bn": "৩, ৫, ১৫ এর চতুর্থ সমানুপাতী কত?",
+          "solution_bn": "আমরা জানি, ১ম রাশি × ৪র্থ রাশি = ২য় রাশি × ৩য় রাশি। সুতরাং ৩ × ৪র্থ রাশি = ৫ × ১৫ => ৪র্থ রাশি = ৭৫ ÷ ৩ = ২৫।",
+          "answer_bn": "২৫"
+        }
+      ]
+    },
+    {
+      "pattern_id": "PAT-C7-CH02-002",
+      "mapped_type_id": "T1_MultiSerialRatioAndProportion",
+      "topic_slug": "serial-ratio-reverse-and-proportion-forming-school",
+      "topic_bn": "উল্টো ধারাবাহিক অনুপাত (গ:খ:ক) ও সমানুপাত গঠন (স্কুল ও ক্যাডেট)",
+      "source_category": "top_school_or_cadet",
+      "source_ids": ["SRC-C7-CH02-008", "SRC-C7-CH02-009", "SRC-C7-CH02-010", "SRC-C7-CH02-011"],
+      "question_format": "MCQ + CQ(ক)",
+      "frequency_hits": 4,
+      "years": [2025, 2026],
+      "boards_or_schools": ["খবরের কাগজ (সাধন সরকার MCQ)", "শিক্ষক বাতায়ন মূল্যায়ন", "মেধাবী CQ-1(ক)", "ক্যাডেট প্রস্তুতি"],
+      "sample_items": [
+        {
+          "stem_bn": "ক : খ = ৪ : ৭ এবং খ : গ = ১০ : ৭ হলে গ : খ : ক কত?",
+          "solution_bn": "ক : খ = (৪×১০):(৭×১০) = ৪০ : ৭০ এবং খ : গ = (১০×৭):(৭×৭) = ৭০ : ৪৯। সুতরাং ক : খ : গ = ৪০ : ৭০ : ৪৯। বিপরীতক্রমে গ : খ : ক = ৪৯ : ৭০ : ৪০।",
+          "answer_bn": "৪৯ : ৭০ : ৪০"
+        },
+        {
+          "stem_bn": "৫ সেমি, ৭ সেমি, ১৪ সেমি এবং ১০ সেমি রাশি চারটি দ্বারা একটি সমানুপাত তৈরি করো।",
+          "solution_bn": "ক্ষুদ্রতম ও বৃহত্তম রাশির গুণফল = ৫ × ১৪ = ৭০ এবং অপর দুই রাশির গুণফল = ৭ × ১০ = ৭০। অতএব সমানুপাতটি হলো ৫ : ৭ :: ১০ : ১৪।",
+          "answer_bn": "৫ : ৭ :: ১০ : ১৪"
+        }
+      ]
+    },
+    {
+      "pattern_id": "PAT-C7-CH02-003",
+      "mapped_type_id": "T1_MultiSerialRatioAndProportion",
+      "topic_slug": "rakib-type1-ratio-proportion-slides",
+      "topic_bn": "রাকিব ভাই টাইপ ১ — বহুরাশিক অনুপাত, ধারাবাহিক অনুপাত ও ত্রৈরাশিক",
+      "source_category": "drive_slide",
+      "source_ids": ["SRC-C7-CH02-013", "SRC-C7-CH02-014"],
+      "question_format": "Smartboard Worked Example",
+      "frequency_hits": 2,
+      "years": [2025, 2026],
+      "boards_or_schools": ["Rakib's Classroom Slides 1-16"],
+      "sample_items": [
+        {
+          "stem_bn": "দুটি কম্পিউটারের দামের অনুপাত ৫ : ৬। প্রথমটির দাম ২৫,০০০ টাকা হলে দ্বিতীয়টির দাম কত?",
+          "solution_bn": "১ম : ২য় = ৫ : ৬ => ২৫০০০ : ২য় = ৫ : ৬। ত্রৈরাশিক সূত্রানুসারে ২য় কম্পিউটারের দাম = (২৫০০০ × ৬) ÷ ৫ = ৩০,০০০ টাকা।",
+          "answer_bn": "৩০,০০০ টাকা"
+        }
+      ]
+    },
+    {
+      "pattern_id": "PAT-C7-CH02-004",
+      "mapped_type_id": "T2_ContinuedProportionAndDivision",
+      "topic_slug": "continued-proportion-and-alloy-division-guide",
+      "topic_bn": "ক্রমিক সমানুপাত, মধ্য সমানুপাতী ও তামা-দস্তা-রূপা/টাকা ভাগ (গাইড)",
+      "source_category": "guide_or_online_note",
+      "source_ids": ["SRC-C7-CH02-002", "SRC-C7-CH02-005", "SRC-C7-CH02-006", "SRC-C7-CH02-007"],
+      "question_format": "MCQ + Descriptive",
+      "frequency_hits": 11,
+      "years": [2021, 2023, 2025, 2026],
+      "boards_or_schools": ["NCTB অনুশীলনী ২.১ (৭-১৫)", "Satt Academy", "School Math BD", "Codehorse BD"],
+      "sample_items": [
+        {
+          "stem_bn": "৪ ও ১৬ এর মধ্য সমানুপাতী কত?",
+          "solution_bn": "ক্রমিক সমানুপাতে (মধ্য রাশি)² = ১ম রাশি × ৩য় রাশি = ৪ × ১৬ = ৬৪। অতএব মধ্য সমানুপাতী = √৬৪ = ৮।",
+          "answer_bn": "৮"
+        },
+        {
+          "stem_bn": "৯,৬০০ টাকা সারা, মাইমুনা ও রাইসার মধ্যে ৪ : ৩ : ৫ অনুপাতে ভাগ করে দিলে কে কত টাকা পাবে?",
+          "solution_bn": "অনুপাতের রাশিগুলোর যোগফল = ৪ + ৩ + ৫ = ১২। সারা পাবে = ৯৬০০ × (৪/১২) = ৩,২০০ টাকা; মাইমুনা পাবে = ৯৬০০ × (৩/১২) = ২,৪০০ টাকা; রাইসা পাবে = ৯৬০০ × (৫/১২) = ৪,০০০ টাকা।",
+          "answer_bn": "৩২০০ টাকা, ২৪০০ টাকা ও ৪০০০ টাকা"
+        }
+      ]
+    },
+    {
+      "pattern_id": "PAT-C7-CH02-005",
+      "mapped_type_id": "T2_ContinuedProportionAndDivision",
+      "topic_slug": "alloy-mixing-and-subduplicate-cq-school-cadet",
+      "topic_bn": "১৯০ গ্রাম গহনায় দস্তা মেশানো সৃজনশীল ও দ্বিভাজিত অনুপাত (স্কুল/ক্যাডেট)",
+      "source_category": "top_school_or_cadet",
+      "source_ids": ["SRC-C7-CH02-008", "SRC-C7-CH02-009", "SRC-C7-CH02-011", "SRC-C7-CH02-012"],
+      "question_format": "CQ + Cadet MCQ",
+      "frequency_hits": 5,
+      "years": [2025, 2026],
+      "boards_or_schools": ["NCTB ২.৩ CQ-২৫", "মেধাবী CQ-2", "ক্যাডেট পরীক্ষা ২০২৬ প্রস্তুতি", "শিক্ষক বাতায়ন"],
+      "sample_items": [
+        {
+          "stem_bn": "তামা, দস্তা ও রূপা মিশিয়ে ১৯০ গ্রাম ওজনের গহনায় তামা : দস্তা = ১ : ২ এবং দস্তা : রূপা = ৩ : ৫। (খ) গহনায় তামা, দস্তা ও রূপার ওজন বের করো। (গ) ঐ গহনায় আর কত গ্রাম দস্তা মেশালে তামা ও দস্তার অনুপাত ১ : ৩ হবে?",
+          "solution_bn": "ধারাবাহিক অনুপাত তামা : দস্তা : রূপা = ৩ : ৬ : ১০, যোগফল = ১৯। (খ) তামা = ১৯০×(৩/১৯) = ৩০ গ্রাম, দস্তা = ১৯০×(৬/১৯) = ৬০ গ্রাম, রূপা = ১৯০×(১০/১৯) = ১০০ গ্রাম। (গ) ধরি ক গ্রাম দস্তা মেশাতে হবে। তবে ৩০ : (৬০ + ক) = ১ : ৩ => ৬০ + ক = ৯০ => ক = ৩০ গ্রাম।",
+          "answer_bn": "তামা ৩০ গ্রাম, দস্তা ৬০ গ্রাম, রূপা ১০০ গ্রাম; অতিরিক্ত দস্তা ৩০ গ্রাম"
+        }
+      ]
+    },
+    {
+      "pattern_id": "PAT-C7-CH02-006",
+      "mapped_type_id": "T2_ContinuedProportionAndDivision",
+      "topic_slug": "rakib-type2-3-kramik-and-division-slides",
+      "topic_bn": "রাকিব ভাই টাইপ ২ ও ৩ — ক্রমিক সমানুপাত ও সমানুপাতিক ভাগ",
+      "source_category": "drive_slide",
+      "source_ids": ["SRC-C7-CH02-013", "SRC-C7-CH02-014"],
+      "question_format": "Smartboard Worked Example",
+      "frequency_hits": 2,
+      "years": [2025, 2026],
+      "boards_or_schools": ["Rakib's Classroom Slides 17-29"],
+      "sample_items": [
+        {
+          "stem_bn": "সবুজ, ডালিম ও লিংকনের মোট টাকা এমনভাবে ভাগ করা হলো যাতে সবুজ : ডালিম = ৫ : ৩ এবং ডালিম : লিংকন = ৬ : ৫; মোট ২,৭০০ টাকা হলে কে কত পাবে?",
+          "solution_bn": "ধারাবাহিক অনুপাত = ১০ : ৬ : ৫, যোগফল = ২১। (এখানে ৭ের গুণিতক বা ২৩১০০ উদাহরণে ২,১০০ ধরে সমানুপাতিক ভাগের মাধ্যমে নির্ণয় করা যায়; ২,৭০০ এর ক্ষেত্রে সবুজ = ১২৮৫ ৫/৭, ডালিম = ৭৭১ ৩/৭, লিংকন = ৬৪২ ৬/৭ টাকা)।",
+          "answer_bn": "ধারাবাহিক অনুপাত ১০ : ৬ : ৫"
+        }
+      ]
+    },
+    {
+      "pattern_id": "PAT-C7-CH02-007",
+      "mapped_type_id": "T3_ProfitLossPercentVatCurrency",
+      "topic_slug": "profit-loss-percentage-quantity-trick-guide",
+      "topic_bn": "শতকরা লাভ-ক্ষতি, ক্রয়-বিক্রয় পরিমাণের পার্থক্য ও মুদ্রা/ভ্যাট/কর (গাইড)",
+      "source_category": "guide_or_online_note",
+      "source_ids": ["SRC-C7-CH02-003", "SRC-C7-CH02-004", "SRC-C7-CH02-005", "SRC-C7-CH02-007"],
+      "question_format": "MCQ + Descriptive",
+      "frequency_hits": 12,
+      "years": [2021, 2023, 2025, 2026],
+      "boards_or_schools": ["NCTB অনুশীলনী ২.২ (১-১০, ১৩-১৫)", "Satt Academy", "School Math BD", "Khan Academy BN"],
+      "sample_items": [
+        {
+          "stem_bn": "২৫ মিটার কাপড় যে মূল্যে ক্রয় করে, সেই মূল্যে ২০ মিটার কাপড় বিক্রয় করলে শতকরা কত লাভ হবে?",
+          "solution_bn": "২০ মিটার কাপড়ের বিক্রয়মূল্য = ২৫ মিটার কাপড়ের ক্রয়মূল্য। সুতরাং ২০ মিটার কাপড়ে লাভ হয় (২৫ - ২০) = ৫ মিটার কাপড়ের ক্রয়মূল্যের সমান। শতকরা লাভ = (৫ ÷ ২০) × ১০০% = ২৫%।",
+          "answer_bn": "২৫%"
+        },
+        {
+          "stem_bn": "নীলিম সাহেবের মাসিক মূল বেতন ২২,২৫০ টাকা। বার্ষিক মোট আয়ের প্রথম ২,৫০,০০০ টাকার আয়কর ০ টাকা এবং পরবর্তী টাকার ওপর আয়করের হার ১০ টাকা (%) হলে তিনি কর বাবদ কত টাকা পরিশোধ করেন?",
+          "solution_bn": "বার্ষিক বেতন = ২২,২৫০ × ১২ = ২,৬৭,০০০ টাকা। করযোগ্য আয় = ২,৬৭,০০০ - ২,৫০,০০০ = ১৭,০০০ টাকা। করের পরিমাণ = ১৭,০০০ এর ১০% = ১,৭০০ টাকা।",
+          "answer_bn": "১,৭০০ টাকা"
+        }
+      ]
+    },
+    {
+      "pattern_id": "PAT-C7-CH02-008",
+      "mapped_type_id": "T3_ProfitLossPercentVatCurrency",
+      "topic_slug": "import-tariff-vat-lemon-mcq-school-cadet",
+      "topic_bn": "আমদানি শুল্ক + ভ্যাট + মুদ্রা বিনিময় সৃজনশীল এবং ৫ টাকায় ৮টি লেবু MCQ (স্কুল/ক্যাডেট)",
+      "source_category": "top_school_or_cadet",
+      "source_ids": ["SRC-C7-CH02-008", "SRC-C7-CH02-010", "SRC-C7-CH02-011", "SRC-C7-CH02-012"],
+      "question_format": "CQ + Cadet MCQ",
+      "frequency_hits": 5,
+      "years": [2025, 2026],
+      "boards_or_schools": ["মেধাবী CQ-4", "খবরের কাগজ (সাধন সরকার MCQ)", "ক্যাডেট পরীক্ষা ২০২৬-২০২৭ প্রস্তুতি"],
+      "sample_items": [
+        {
+          "stem_bn": "৫ টাকায় ৮টি লেবু ক্রয় করে ৫ টাকায় ৬টি দরে বিক্রয় করলে শতকরা কত লাভ হবে?",
+          "solution_bn": "৮ ও ৬ এর ল.সা.গু. ২৪। ২৪টি লেবুর ক্রয়মূল্য = ৫ × ৩ = ১৫ টাকা এবং বিক্রয়মূল্য = ৫ × ৪ = ২০ টাকা। লাভ = ২০ - ১৫ = ৫ টাকা। শতকরা লাভ = (৫/১৫) × ১০০% = ৩৩ ১/৩%।",
+          "answer_bn": "৩৩ ১/৩%"
+        },
+        {
+          "stem_bn": "১ মার্কিন ডলার = ১২০ টাকা হারে ৫০ ডলার মূল্যের ঘড়িতে ১০% আমদানি শুল্ক দিয়ে ২০% লাভে বিক্রয় করলে এবং ক্রেতা ৫টি ঘড়িতে ৪% ভ্যাট দিলে মোট কত টাকা পরিশোধ করতে হবে?",
+          "solution_bn": "শুল্কছাড়া মূল্য = ৫০×১২০ = ৬,০০০ টাকা। ১০% শুল্কসহ প্রকৃত ক্রয়মূল্য = ৬,০০০ + ৬০০ = ৬,৬০০ টাকা। ২০% লাভে প্রতিটি ঘড়ির বিক্রয়মূল্য = ৬,৬০০ × (১২০/১০০) = ৭,৯২০ টাকা। ৫টি ঘড়ির দাম = ৭,৯২০ × ৫ = ৩৯,৬০০ টাকা। ৪% ভ্যাটসহ মোট = ৩৯,৬০০ × (১০৪/১০০) = ৪১,১৮৪ টাকা।",
+          "answer_bn": "৪১,১৮৪ টাকা"
+        }
+      ]
+    },
+    {
+      "pattern_id": "PAT-C7-CH02-009",
+      "mapped_type_id": "T3_ProfitLossPercentVatCurrency",
+      "topic_slug": "rakib-ex22-currency-tax-slides",
+      "topic_bn": "রাকিব ভাই এক্স-২.২ — লাভ-ক্ষতি, ৪২৫০০ রুপি বিনিময় ও আয়কর",
+      "source_category": "drive_slide",
+      "source_ids": ["SRC-C7-CH02-013", "SRC-C7-CH02-014"],
+      "question_format": "Smartboard Worked Example",
+      "frequency_hits": 2,
+      "years": [2025, 2026],
+      "boards_or_schools": ["Rakib's Classroom Slides 30-33, 43-44"],
+      "sample_items": [
+        {
+          "stem_bn": "যদি বাংলাদেশের ১ টাকা সমান ভারতীয় ০.৮৫ রুপি হয়, তবে ভারতীয় ৪২,৫০০ রুপির জন্য বাংলাদেশের কত টাকা প্রয়োজন হবে?",
+          "solution_bn": "০.৮৫ রুপি = ১ টাকা => ১ রুপি = ১/০.৮৫ টাকা => ৪২,৫০০ রুপি = ৪২,৫০০ ÷ ০.৮৫ = ৫০,০০০ টাকা।",
+          "answer_bn": "৫০,০০০ টাকা"
+        }
+      ]
+    },
+    {
+      "pattern_id": "PAT-C7-CH02-010",
+      "mapped_type_id": "T4_CostSellingPriceEquations",
+      "topic_slug": "conditional-profit-loss-reversal-guide",
+      "topic_bn": "১০% ক্ষতি থেকে ১০% বা ২০% লাভে বিক্রয়মূল্য নির্ণয় (গাইড)",
+      "source_category": "guide_or_online_note",
+      "source_ids": ["SRC-C7-CH02-003", "SRC-C7-CH02-005", "SRC-C7-CH02-007"],
+      "question_format": "Descriptive + CQ",
+      "frequency_hits": 8,
+      "years": [2021, 2023, 2025, 2026],
+      "boards_or_schools": ["NCTB অনুশীলনী ২.২ (১১, ১২)", "NCTB ২.৩ CQ-২৬", "School Math BD", "Satt Academy"],
+      "sample_items": [
+        {
+          "stem_bn": "একটি ঘড়ি ৬২৫ টাকায় বিক্রয় করলে ১০% ক্ষতি হয়। কত টাকায় বিক্রয় করলে ১০% লাভ হবে?",
+          "solution_bn": "১০% ক্ষতিতে বিক্রয়মূল্য ৯০ টাকা হলে ক্রয়মূল্য ১০০ টাকা। সুতরাং ৬২৫ টাকা বিক্রয়মূল্যে ক্রয়মূল্য = (১০০ × ৬২৫)/৯০ = ৬,২৫০/৯ টাকা। আবার ১০% লাভে বিক্রয়মূল্য = (৬,২৫০/৯) × (১১০/১০০) = ৬,৮৭৫/৯ = ৭৬৩ ৮/৯ টাকা (প্রায় ৭৬৩.৮৯ টাকা)।",
+          "answer_bn": "৭৬৩ সমস্ত ৮/৯ টাকা"
+        }
+      ]
+    },
+    {
+      "pattern_id": "PAT-C7-CH02-011",
+      "mapped_type_id": "T4_CostSellingPriceEquations",
+      "topic_slug": "two-price-loss-triple-profit-cq-school-cadet",
+      "topic_bn": "৮০০ টাকায় ক্ষতি ও ১২০০ টাকায় ৩ গুণ লাভ — সৃজনশীল (স্কুল ও ক্যাডেট)",
+      "source_category": "top_school_or_cadet",
+      "source_ids": ["SRC-C7-CH02-008", "SRC-C7-CH02-009", "SRC-C7-CH02-011", "SRC-C7-CH02-012"],
+      "question_format": "CQ(খ, গ, ঘ)",
+      "frequency_hits": 5,
+      "years": [2025, 2026],
+      "boards_or_schools": ["মেধাবী CQ-1", "ক্যাডেট পরীক্ষা ২০২৬-২০২৭ প্রস্তুতি", "শিক্ষক বাতায়ন"],
+      "sample_items": [
+        {
+          "stem_bn": "একজন ব্যবসায়ী ২৫% লাভে ১,৬০০ টাকায় একটি ক্যালকুলেটর বিক্রয় করলেন। অপর একটি ঘড়ি ৮০০ টাকায় বিক্রয় করায় তার কিছু ক্ষতি হলো; ঘড়িটি ১,২০০ টাকায় বিক্রয় করলে পূর্বের ক্ষতির তিনগুণ টাকা লাভ হতো। ঘড়িটির ক্রয়মূল্য ও শতকরা ক্ষতি নির্ণয় করো এবং উভয়টি একত্রে ২,৪৫০ টাকায় বিক্রয় করলে শতকরা কত লাভ বা ক্ষতি হবে?",
+          "solution_bn": "ক্যালকুলেটরের ক্রয়মূল্য = ১৬০০ × (১০০/১২৫) = ১,২৮০ টাকা। ঘড়ির ক্ষতি ক টাকা হলে ক্রয়মূল্য = (৮০০ + ক) এবং (১২০০ - ক্রয়মূল্য) = ৩ক => ১২০০ - ৮০০ = ৪ক => ক = ১০০ টাকা। সুতরাং ঘড়ির ক্রয়মূল্য = ৯০০ টাকা এবং শতকরা ক্ষতি = (১০০/৯০০) × ১০০% = ১১ ১/৯%। উভয়ের মোট ক্রয়মূল্য = ১২৮০ + ৯০০ = ২,১৮০ টাকা। ২,৪৫০ টাকায় বিক্রয়ে লাভ = ২৭০ টাকা, শতকরা লাভ = (২৭০/২১৮০) × ১০০% ≈ ১২.৩৯%।",
+          "answer_bn": "ঘড়ির ক্রয়মূল্য ৯০০ টাকা (ক্ষতি ১১ ১/৯%); মোটের ওপর ১২.৩৯% লাভ"
+        }
+      ]
+    },
+    {
+      "pattern_id": "PAT-C7-CH02-012",
+      "mapped_type_id": "T4_CostSellingPriceEquations",
+      "topic_slug": "rakib-ex22-11-12-slides",
+      "topic_bn": "রাকিব ভাই এক্স-২.২ #১১ ও #১২ (ক্রয়-বিক্রয় সমীকরণ)",
+      "source_category": "drive_slide",
+      "source_ids": ["SRC-C7-CH02-013", "SRC-C7-CH02-014"],
+      "question_format": "Smartboard Worked Example",
+      "frequency_hits": 2,
+      "years": [2025, 2026],
+      "boards_or_schools": ["Rakib's Classroom Slides 34-42"],
+      "sample_items": [
+        {
+          "stem_bn": "একটি দ্রব্য ১০% ক্ষতিতে বিক্রয় করা হলো। বিক্রয়মূল্য ৪৫ টাকা বেশি হলে ৫% লাভ হতো। দ্রব্যটির ক্রয়মূল্য কত?",
+          "solution_bn": "১০% ক্ষতিতে বিক্রয়মূল্য ৯০ টাকা এবং ৫% লাভে ১০৫ টাকা; পার্থক্য ১০৫ - ৯০ = ১৫ টাকা। বিক্রয়মূল্যের পার্থক্য ১৫ টাকা হলে ক্রয়মূল্য ১০০ টাকা, অতএব ৪৫ টাকা বেশি হলে ক্রয়মূল্য = (১০০ × ৪৫) ÷ ১৫ = ৩০০ টাকা।",
+          "answer_bn": "৩০০ টাকা"
+        }
+      ]
+    },
+    {
+      "pattern_id": "PAT-C7-CH02-013",
+      "mapped_type_id": "T5_UnitaryWorkTimeWorkers",
+      "topic_slug": "unitary-combined-work-pairwise-guide",
+      "topic_bn": "ঐকিক নিয়ম — জোড়ায় কাজ (ক+খ, খ+গ, ক+গ) ও শ্রমিক-দিন ব্যস্তানুপাত (গাইড)",
+      "source_category": "guide_or_online_note",
+      "source_ids": ["SRC-C7-CH02-003", "SRC-C7-CH02-005", "SRC-C7-CH02-007"],
+      "question_format": "Descriptive",
+      "frequency_hits": 8,
+      "years": [2021, 2023, 2025, 2026],
+      "boards_or_schools": ["NCTB অনুশীলনী ২.৩ (১১-১৫, ২০-২১)", "Satt Academy", "School Math BD"],
+      "sample_items": [
+        {
+          "stem_bn": "একটি কাজ ক ও খ একত্রে ১৬ দিনে, খ ও গ একত্রে ১২ দিনে এবং ক ও গ একত্রে ২০ দিনে করতে পারে। ক, খ ও গ একত্রে কাজটি কত দিনে করতে পারবে?",
+          "solution_bn": "ক ও খ ১ দিনে করে ১/১৬ অংশ, খ ও গ ১ দিনে করে ১/১২ অংশ এবং ক ও গ ১ দিনে করে ১/২০ অংশ। যোগ করে ২(ক+খ+গ) ১ দিনে করে = ১/১৬ + ১/১২ + ১/২০ = (১৫+২০+১২)/২৪০ = ৪৭/২৪০ অংশ। অতএব (ক+খ+গ) ১ দিনে করে ৪৭/৪৮০ অংশ। সম্পূর্ণ কাজ করতে সময় লাগবে = ৪৮০/৪৭ = ১০ ১০/৪৭ দিন।",
+          "answer_bn": "১০ সমস্ত ১০/৪৭ দিন"
+        }
+      ]
+    },
+    {
+      "pattern_id": "PAT-C7-CH02-014",
+      "mapped_type_id": "T5_UnitaryWorkTimeWorkers",
+      "topic_slug": "worker-leaves-midway-and-cadet-unitary-school",
+      "topic_bn": "মাঝপথে শ্রমিক চলে যাওয়া ও দ্বিগুণ/অর্ধেক শ্রমিক ঐকিক (স্কুল/ক্যাডেট)",
+      "source_category": "top_school_or_cadet",
+      "source_ids": ["SRC-C7-CH02-009", "SRC-C7-CH02-010", "SRC-C7-CH02-011", "SRC-C7-CH02-012"],
+      "question_format": "CQ + Cadet Exam",
+      "frequency_hits": 4,
+      "years": [2025, 2026],
+      "boards_or_schools": ["ক্যাডেট ভর্তি প্রস্তুতি ২০২৬-২০২৭", "শিক্ষক বাতায়ন", "খবরের কাগজ MCQ"],
+      "sample_items": [
+        {
+          "stem_bn": "স্বপন একটি কাজ ২৪ দিনে এবং রতন উক্ত কাজ ১৬ দিনে করতে পারে। স্বপন ও রতন একত্রে কাজ শুরু করার কত দিন পর স্বপন চলে গেলে রতন বাকি কাজ ৪ দিনে শেষ করবে?",
+          "solution_bn": "রতন ৪ দিনে করে ৪ × (১/১৬) = ১/৪ অংশ। বাকি ৩/৪ অংশ কাজ উভয়ে একত্রে করে। স্বপন ও রতন একত্রে ১ দিনে করে ১/২৪ + ১/১৬ = ৫/৪৮ অংশ। সুতরাং ৩/৪ অংশ করতে সময় লাগে = (৩/৪) ÷ (৫/৪৮) = ৩৬/৫ = ৭ ১/৫ দিন।",
+          "answer_bn": "৭ সমস্ত ১/৫ দিন পর"
+        }
+      ]
+    },
+    {
+      "pattern_id": "PAT-C7-CH02-015",
+      "mapped_type_id": "T5_UnitaryWorkTimeWorkers",
+      "topic_slug": "rakib-ex23-swapon-raton-slides",
+      "topic_bn": "রাকিব ভাই — স্বপন ও রতনের একত্রে কাজ ও মাঝপথে চলে যাওয়ার টাইপ",
+      "source_category": "drive_slide",
+      "source_ids": ["SRC-C7-CH02-013", "SRC-C7-CH02-014"],
+      "question_format": "Smartboard Worked Example",
+      "frequency_hits": 2,
+      "years": [2025, 2026],
+      "boards_or_schools": ["Rakib's Classroom Slides 54-61"],
+      "sample_items": [
+        {
+          "stem_bn": "স্বপন ২৪ দিনে ও রতন ১৬ দিনে একটি কাজ করতে পারে। দুজনে একত্রে কাজটি করলে কত দিনে শেষ হবে?",
+          "solution_bn": "স্বপন ১ দিনে করে ১/২৪ অংশ এবং রতন ১ দিনে করে ১/১৬ অংশ। একত্রে ১ দিনে করে = (২ + ৩)/৪৮ = ৫/৪৮ অংশ। সম্পূর্ণ কাজ = ৪৮/৫ = ৯ ৩/৫ দিন (বা ৯.৬ দিন)।",
+          "answer_bn": "৯ সমস্ত ৩/৫ দিন"
+        }
+      ]
+    },
+    {
+      "pattern_id": "PAT-C7-CH02-016",
+      "mapped_type_id": "T6_PipesAndCisterns",
+      "topic_slug": "pipes-and-cisterns-fill-empty-guide",
+      "topic_bn": "দুই বা তিন নল ও চৌবাচ্চা পূর্ণ-খালি হওয়া (গাইড)",
+      "source_category": "guide_or_online_note",
+      "source_ids": ["SRC-C7-CH02-003", "SRC-C7-CH02-005", "SRC-C7-CH02-007"],
+      "question_format": "Descriptive",
+      "frequency_hits": 7,
+      "years": [2021, 2023, 2025, 2026],
+      "boards_or_schools": ["NCTB অনুশীলনী ২.৩ (১৬, ২২)", "Satt Academy", "School Math BD"],
+      "sample_items": [
+        {
+          "stem_bn": "একটি চৌবাচ্চায় দুটি নল আছে। প্রথম ও দ্বিতীয় নল দ্বারা যথাক্রমে ১২ ঘণ্টা ও ১৮ ঘণ্টায় চৌবাচ্চাটি পূর্ণ হয়। নল দুটি একসঙ্গে খুলে দিলে কত ঘণ্টায় চৌবাচ্চাটি পূর্ণ হবে?",
+          "solution_bn": "১ম নল ১ ঘণ্টায় ১/১২ অংশ এবং ২য় নল ১ ঘণ্টায় ১/১৮ অংশ পূর্ণ করে। একত্রে ১ ঘণ্টায় পূর্ণ হয় = (৩ + ২)/৩৬ = ৫/৩৬ অংশ। সম্পূর্ণ চৌবাচ্চা পূর্ণ হতে সময় = ৩৬/৫ = ৭ ১/৫ ঘণ্টা (৭ ঘণ্টা ১২ মিনিট)।",
+          "answer_bn": "৭ ঘণ্টা ১২ মিনিট"
+        }
+      ]
+    },
+    {
+      "pattern_id": "PAT-C7-CH02-017",
+      "mapped_type_id": "T6_PipesAndCisterns",
+      "topic_slug": "three-pipes-and-stop-first-pipe-cq-school-cadet",
+      "topic_bn": "তিন নলের চৌবাচ্চা ও মাঝপথে ১ম নল বন্ধ করা সৃজনশীল (স্কুল ও ক্যাডেট)",
+      "source_category": "top_school_or_cadet",
+      "source_ids": ["SRC-C7-CH02-008", "SRC-C7-CH02-011", "SRC-C7-CH02-012"],
+      "question_format": "CQ(খ, গ)",
+      "frequency_hits": 4,
+      "years": [2025, 2026],
+      "boards_or_schools": ["মেধাবী CQ-3", "ক্যাডেট প্রস্তুতি ২০২৬", "NCTB ২.৩ অনুশীলনী ১৬/২২"],
+      "sample_items": [
+        {
+          "stem_bn": "প্রথম ও দ্বিতীয় প্রবেশ নল দ্বারা খালি চৌবাচ্চা যথাক্রমে ২০ মিনিট ও ৩০ মিনিটে পূর্ণ হয় এবং তৃতীয় নল দ্বারা ৬০ মিনিটে খালি হয়। (খ) তিনটি নল একসাথে খুলে দিলে কত মিনিটে পূর্ণ হবে? (গ) প্রথম ও দ্বিতীয় প্রবেশ নল একসঙ্গে খুলে দেওয়ার কত মিনিট পর প্রথম নল বন্ধ করলে ১৮ মিনিটে চৌবাচ্চাটি পূর্ণ হবে?",
+          "solution_bn": "(খ) তিন নলে ১ মিনিটে পূর্ণ = ১/২০ + ১/৩০ - ১/৬০ = (৩+২-১)/৬০ = ৪/৬০ = ১/১৫ অংশ => ১৫ মিনিট। (গ) দ্বিতীয় নল পুরো ১৮ মিনিট খোলা ছিল, তাই ১৮ × (১/৩০) = ৩/৫ অংশ পূর্ণ করে। বাকি ১ - ৩/৫ = ২/৫ অংশ প্রথম নল পূর্ণ করে (২/৫) ÷ (১/২০) = ৮ মিনিটে।",
+          "answer_bn": "(খ) ১৫ মিনিটে; (গ) ৮ মিনিট পর"
+        }
+      ]
+    },
+    {
+      "pattern_id": "PAT-C7-CH02-018",
+      "mapped_type_id": "T6_PipesAndCisterns",
+      "topic_slug": "rakib-type8-cistern-slides",
+      "topic_bn": "রাকিব ভাই লাস্ট টাইপ — নল ও চৌবাচ্চা (+ পূর্ণ, − খালি)",
+      "source_category": "drive_slide",
+      "source_ids": ["SRC-C7-CH02-013", "SRC-C7-CH02-014"],
+      "question_format": "Smartboard Worked Example",
+      "frequency_hits": 2,
+      "years": [2025, 2026],
+      "boards_or_schools": ["Rakib's Classroom Slides 62-71"],
+      "sample_items": [
+        {
+          "stem_bn": "একটি চৌবাচ্চায় ৩০ ও ২০ মিনিটে দুটি প্রবেশ নল পূর্ণ করে এবং ৬০ মিনিটে তৃতীয় নল খালি করে। তিনটি একত্রে খুলে দিলে কত সময় লাগবে?",
+          "solution_bn": "১ মিনিটে কার্যকর পূর্ণ অংশ = ১/৩০ + ১/২০ - ১/৬০ = (২+৩-১)/৬০ = ৪/৬০ = ১/১৫ অংশ। অতএব ১৫ মিনিটে চৌবাচ্চাটি পূর্ণ হবে।",
+          "answer_bn": "১৫ মিনিট"
+        }
+      ]
+    },
+    {
+      "pattern_id": "PAT-C7-CH02-019",
+      "mapped_type_id": "T7_BoatStreamAndTrainSpeed",
+      "topic_slug": "boat-stream-and-train-bridge-guide",
+      "topic_bn": "স্রোতের অনুকূল-প্রতিকূল বেগ ও ট্রেনের সেতু/খুঁটি অতিক্রম (গাইড)",
+      "source_category": "guide_or_online_note",
+      "source_ids": ["SRC-C7-CH02-003", "SRC-C7-CH02-005", "SRC-C7-CH02-007"],
+      "question_format": "MCQ + Descriptive",
+      "frequency_hits": 9,
+      "years": [2021, 2023, 2025, 2026],
+      "boards_or_schools": ["NCTB ২.৪ উদাহরণ ১৮-২১", "NCTB অনুশীলনী ২.৩ (১৭-১৯, ২৩-২৪)", "Satt Academy", "School Math BD"],
+      "sample_items": [
+        {
+          "stem_bn": "১০০ মিটার দীর্ঘ একটি ট্রেনের গতিবেগ ঘণ্টায় ৪৮ কিমি। ঐ ট্রেনটি ৩০ সেকেন্ডে একটি সেতু অতিক্রম করে। সেতুটির দৈর্ঘ্য কত?",
+          "solution_bn": "৪৮ কিমি/ঘণ্টা = ৪৮,০০০ ÷ ৩,৬০০ = ৪০/৩ মিটার/সেকেন্ড। ৩০ সেকেন্ডে ট্রেনটি অতিক্রম করে = (৪০/৩) × ৩০ = ৪০০ মিটার। সেতুর দৈর্ঘ্য = মোট অতিক্রান্ত দূরত্ব - ট্রেনের দৈর্ঘ্য = ৪০০ - ১০০ = ৩০০ মিটার।",
+          "answer_bn": "৩০০ মিটার"
+        },
+        {
+          "stem_bn": "একটি নৌকা স্রোতের অনুকূলে ১৫ মিনিটে ৩ কিমি এবং প্রতিকূলে ১৫ মিনিটে ১ কিমি যায়। স্থির পানিতে নৌকার বেগ ও স্রোতের বেগ নির্ণয় করো।",
+          "solution_bn": "অনুকূলে ঘণ্টায় বেগ = (৩/১৫)×৬০ = ১২ কিমি/ঘণ্টা এবং প্রতিকূলে ঘণ্টায় বেগ = (১/১৫)×৬০ = ৪ কিমি/ঘণ্টা। নৌকার বেগ = (১২ + ৪)/২ = ৮ কিমি/ঘণ্টা এবং স্রোতের বেগ = (১২ - ৪)/২ = ৪ কিমি/ঘণ্টা।",
+          "answer_bn": "নৌকার বেগ ৮ কিমি/ঘণ্টা, স্রোতের বেগ ৪ কিমি/ঘণ্টা"
+        }
+      ]
+    },
+    {
+      "pattern_id": "PAT-C7-CH02-020",
+      "mapped_type_id": "T7_BoatStreamAndTrainSpeed",
+      "topic_slug": "train-platform-and-boat-stream-school-cadet",
+      "topic_bn": "ট্রেন-প্ল্যাটফর্ম গতিবেগ রূপান্তর ও নৌকা-স্রোত (স্কুল/ক্যাডেট)",
+      "source_category": "top_school_or_cadet",
+      "source_ids": ["SRC-C7-CH02-008", "SRC-C7-CH02-010", "SRC-C7-CH02-011", "SRC-C7-CH02-012"],
+      "question_format": "CQ(ক, ঘ) + Cadet MCQ",
+      "frequency_hits": 5,
+      "years": [2025, 2026],
+      "boards_or_schools": ["মেধাবী CQ-3(ক,ঘ)", "খবরের কাগজ MCQ", "ক্যাডেট পরীক্ষা ২০২৬-২০২৭ প্রস্তুতি"],
+      "sample_items": [
+        {
+          "stem_bn": "১২০ মিটার দীর্ঘ একটি ট্রেন ঘণ্টায় ৫৪ কিমি বেগে ১৮০ মিটার দীর্ঘ একটি প্ল্যাটফর্ম অতিক্রম করতে কত সময় নেবে?",
+          "solution_bn": "৫৪ কিমি/ঘণ্টা = ৫৪ × (৫/১৮) = ১৫ মিটার/সেকেন্ড। মোট অতিক্রান্ত দূরত্ব = ১২০ + ১৮০ = ৩০০ মিটার। প্রয়োজনীয় সময় = ৩০০ ÷ ১৫ = ২০ সেকেন্ড।",
+          "answer_bn": "২০ সেকেন্ড"
+        }
+      ]
+    },
+    {
+      "pattern_id": "PAT-C7-CH02-021",
+      "mapped_type_id": "T7_BoatStreamAndTrainSpeed",
+      "topic_slug": "rakib-ex23-boat-train-pole-slides",
+      "topic_bn": "রাকিব ভাই — নৌকা-স্রোত ও ট্রেন-খুঁটি (খুঁটির দৈর্ঘ্য ০ মিটার) ভিজ্যুয়াল",
+      "source_category": "drive_slide",
+      "source_ids": ["SRC-C7-CH02-013", "SRC-C7-CH02-014"],
+      "question_format": "Smartboard Visual Example",
+      "frequency_hits": 2,
+      "years": [2025, 2026],
+      "boards_or_schools": ["Rakib's Classroom Slides 45-53"],
+      "sample_items": [
+        {
+          "stem_bn": "৬০ মিটার দীর্ঘ একটি ট্রেন ঘণ্টায় ৪৮ কিমি বেগে একটি খুঁটি অতিক্রম করতে কত সময় নেবে?",
+          "solution_bn": "খুঁটির দৈর্ঘ্য ০ মিটার হওয়ায় মোট দূরত্ব = ট্রেনের নিজের দৈর্ঘ্য = ৬০ মিটার। বেগ = ৪৮ কিমি/ঘণ্টা = ৪০/৩ মিটার/সেকেন্ড। সময় = ৬০ ÷ (৪০/৩) = ১৮০/৪০ = ৪.৫ সেকেন্ড।",
+          "answer_bn": "৪.৫ সেকেন্ড"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "matrix_id": "ch02_vertical_attention",
+  "title_bn": "অধ্যায় 2 ক্রস-ক্লাস ভার্টিক্যাল অ্যাটেনশন ম্যাট্রিক্স (Class 6 → 10)",
+  "generated_at": "2026-12-30",
+  "tracks": {
+    "arithmetic_profit_track": {
+      "classes": ["Class 6 Ch 2 (অনুপাত ও শতকরা)", "Class 7 Ch 2 (সমানুপাত ও লাভ-ক্ষতি)", "Class 8 Ch 2 (মুনাফা)"],
+      "prerequisite_flow": [
+        {"from": "Class 6 Ch 2 T1-T3 (একক রূপান্তর, অনুপাতে ভাগ)", "to": "Class 7 Ch 2 T1-T2 (ধারাবাহিক অনুপাত, ক্রমিক সমানুপাত, মিশ্রণ)", "attention_weight": 0.95},
+        {"from": "Class 6 Ch 2 T4-T5 (শতকরা ↔ ভগ্নাংশ, কমিশন, লাভ-ক্ষতি)", "to": "Class 7 Ch 2 T3-T4 (100-বেস ক্রয়-বিক্রয়, ভ্যাট, কর, মুদ্রা)", "attention_weight": 0.98},
+        {"from": "Class 6 Ch 2 T6 (ঐকিক নিয়ম: সরল ও ব্যস্ত)", "to": "Class 7 Ch 2 T5-T7 (একত্রে কাজ, নল-চৌবাচ্চা, নৌকা-ট্রেন)", "attention_weight": 0.92},
+        {"from": "Class 7 Ch 2 T3-T4 (শতকরা লাভ-ক্ষতি ও 100-বেস)", "to": "Class 8 Ch 2 T1-T6 (সরল মুনাফা I=Prn, চক্রবৃদ্ধি C=P(1+r)^n, CI−SI)", "attention_weight": 0.96},
+        {"from": "Class 8 Ch 2 T3-T6 (সরল ও চক্রবৃদ্ধি মুনাফা)", "to": "Class 9-10 Ex 3.5 (বীজগাণিতিক সমস্যাবলি — SSC)", "attention_weight": 0.88}
+      ],
+      "prerequisite_pdf": "Prereq_Class06_07_Ratio_Percent_Profit_Basics.pdf"
+    },
+    "sets_functions_track": {
+      "classes": ["Class 9 Ch 2 (সেট ও ফাংশন)", "Class 10 Ch 2 (SSC চ্যালেঞ্জার প্যাক)"],
+      "prerequisite_flow": [
+        {"from": "Class 6-8 Ch 1 (মৌলিক, পূর্ণ, স্বাভাবিক সংখ্যা ও উৎপাদক)", "to": "Class 9 Ch 2 T1 (তালিকা ↔ সেট গঠন, x²−5x+6=0)", "attention_weight": 0.90},
+        {"from": "Class 9 Ch 2 T2-T3 (উপসেট 2^n, ডি মরগান বিধি)", "to": "Class 10 Ch 2 T2-T3 (SSC বোর্ড P(A) 4-নম্বর প্রমাণ ও অভেদ)", "attention_weight": 0.99},
+        {"from": "Class 9 Ch 2 T5-T7 (ক্রমজোড়, অন্বয়, মূলদ ফাংশন)", "to": "Class 10 Ch 2 T4-T6 (যোজন-বিয়োজন, ঘাত প্রমাণ ও Casio MCQ হ্যাক্স)", "attention_weight": 0.97}
+      ],
+      "prerequisite_pdf": "Prereq_Class08_09_Sets_Factors_Functions_Basics.pdf"
+    }
+  }
+}

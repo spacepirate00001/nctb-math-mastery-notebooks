@@ -1,0 +1,371 @@
+{
+  "chapter": "class-06/ch-02-ratio-percentage",
+  "harvested_at": "2026-12-30T15:21:00Z",
+  "nctb_syllabus_inventory": {
+    "chapter_title_bn": "অধ্যায় 2: অনুপাত ও শতকরা (Ratio and Percentage)",
+    "exercises": [
+      "অনুশীলনী 2.1",
+      "অনুশীলনী 2.2",
+      "অনুশীলনী 2.3"
+    ],
+    "definitions_and_concepts": [
+      "অনুপাত: দুইটি সমজাতীয় রাশির একটি অপরটির তুলনায় কতগুণ বা কত অংশ তা একটি ভগ্নাংশ দ্বারা প্রকাশ করা যায়; প্রতীক ':' (পূর্ব রাশি : উত্তর রাশি)। অনুপাতের কোনো একক নেই; ভিন্ন একক থাকলে সমজাতীয় এককে রূপান্তর করতে হয়।",
+      "সমতুল অনুপাত: পূর্ব ও উত্তর রাশিকে 0 ব্যতীত একই সংখ্যা দিয়ে গুণ বা ভাগ করলে মান অপরিবর্তিত থাকে। গ.সা.গু. দ্বারা ভাগ করে সরলীকরণ করা হয়।",
+      "অনুপাতের প্রকারভেদ: সরল অনুপাত (2টি রাশি), লঘু অনুপাত (পূর্ব < উত্তর), গুরু অনুপাত (পূর্ব > উত্তর), একক অনুপাত (পূর্ব = উত্তর, যেমন 1:1), ব্যস্ত অনুপাত (পূর্ব ও উত্তর বদল), মিশ্র অনুপাত (পূর্বগুলোর গুণফল : উত্তরগুলোর গুণফল)।",
+      "শতকরা: এমন একটি ভগ্নাংশ যার হর 100 (প্রতীক %)। অনুপাত ও ভগ্নাংশকে 100 দ্বারা গুণ করে শতকরায় এবং শতকরাকে 100 দ্বারা ভাগ করে ভগ্নাংশ, দশমিক ও অনুপাতে প্রকাশ করা হয়।",
+      "কমিশন ও লাভ-ক্ষতি: কমিশন/ছাড় ধার্যমূল্য বা কভার মূল্যের ওপর এবং লাভ-ক্ষতি ক্রয়মূল্যের ওপর হিসাব করা হয়।",
+      "ঐকিক নিয়ম: প্রথমে একটির (একক পরিমাণ) মান বের করে তারপর নির্দিষ্ট সংখ্যকের মান নির্ণয়। সরল সম্পর্ক (বাড়লে বাড়ে/কমলে কমে -> ভাগ then গুণ) বনাম ব্যস্ত সম্পর্ক (লোক বাড়লে দিন কমে -> গুণ then ভাগ)।"
+    ],
+    "textbook_exercise_counts": {
+      "ex_2_1": 16,
+      "ex_2_2": 13,
+      "ex_2_3": 29,
+      "total_numbered_items": 58,
+      "worked_examples_and_works": 28
+    }
+  },
+  "assessment_benchmark": {
+    "source_id": "SRC-C6-CH02-013",
+    "scope": "NCTB Class 6 Annual Assessment Structure (2026-2027), PECE 2018-2019 Q9 & Cadet College Admission Test 2027",
+    "school_exam_arithmetic_cq": "Section ক (Arithmetic): 2 out of 3 CQs (20 marks), covering Ch 1 & Ch 2",
+    "cadet_2027_ch2_coverage": "6 direct items across Q1(ঘ), Q2(ঘ), Q3(খ), Q3(গ), Q5(খ), Q6 CQ"
+  },
+  "satt_academy_bank_summary": {
+    "source_id": "SRC-C6-CH02-002",
+    "total_mcqs_indexed": 198,
+    "total_cqs_indexed": 260
+  },
+  "entries": [
+    {
+      "pattern_id": "PAT-C6-CH02-01",
+      "mapped_type_id": "T1_Ratio_Units_Simplification",
+      "topic_bn": "সমজাতীয় এককে রূপান্তর করে অনুপাত গঠন ও সমতুল অনুপাতের খালিঘর পূরণ — NCTB (Ex 2.1 Q1-5)",
+      "source_category": "nctb_anchor",
+      "source_ids": [
+        "SRC-C6-CH02-002",
+        "SRC-C6-CH02-003"
+      ],
+      "question_format": "Short/Descriptive",
+      "frequency_hits": 10,
+      "years": [
+        "2021-2026"
+      ],
+      "boards_or_schools": [
+        "NCTB Ex 2.1 Q1(ক-ঙ), Q2(ক-ঘ), Q3(ক-ঘ), Q4, Q5"
+      ],
+      "sample_items": [
+        "1 বছর 2 মাস ও 7 মাসকে অনুপাতে প্রকাশ করো। সমাধান: 1 বছর 2 মাস = 14 মাস; 14:7 = 2:1। [NCTB Ex 2.1 Q1গ]",
+        "7 কেজি ও 2 কেজি 300 গ্রাম এবং 2 টাকা ও 40 পয়সার অনুপাত: 7000:2300 = 70:23; 200:40 = 5:1। [NCTB Ex 2.1 Q1ঘ-ঙ]",
+        "সমতুল অনুপাতের খালিঘর পূরণ: 2:3 = 8:□ (12); 5:6 = □:36 (30); 7:□ = 42:54 (9); □:9 = 63:81 (7)। [NCTB Ex 2.1 Q3]"
+      ]
+    },
+    {
+      "pattern_id": "PAT-C6-CH02-02",
+      "mapped_type_id": "T1_Ratio_Units_Simplification",
+      "topic_bn": "সমতুল অনুপাত, ভগ্নাংশ-ভিত্তিক অনুপাত ও লঘিষ্ঠকরণ — ক্যাডেট ও গাইড",
+      "source_category": "top_school_or_cadet",
+      "source_ids": [
+        "SRC-C6-CH02-005",
+        "SRC-C6-CH02-009",
+        "SRC-C6-CH02-013"
+      ],
+      "question_format": "Short/MCQ",
+      "frequency_hits": 6,
+      "years": [
+        "2022-2026"
+      ],
+      "boards_or_schools": [
+        "Cadet College Admission Test 2027 (Q1ঘ, Q3খ)",
+        "Sattar365 & BD Math Ex 2.1 MCQ Banks"
+      ],
+      "sample_items": [
+        "52 : 60 = x : 15 হলে x-এর মান কত? সমাধান: x = (52 × 15) ÷ 60 = 13। [Cadet 2027 Q1ঘ]",
+        "7 : 4 অনুপাতের উত্তর রাশির সঙ্গে কত যোগ করলে অনুপাতটি 4 : 5 হবে? সমাধান: 7/(4+x) = 4/5 -> 16+4x = 35 -> x = 19/4 = 4(3/4)। [Cadet 2027 Q3খ]",
+        "7(1/3) ও 9(2/5)-এর অনুপাত নির্ণয়: 22/3 : 47/5 = (22×5) : (47×3) = 110 : 141। [NCTB Ex 2.1 Q1খ]"
+      ]
+    },
+    {
+      "pattern_id": "PAT-C6-CH02-03",
+      "mapped_type_id": "T2_Ratio_Types_Inverse_Mixed",
+      "topic_bn": "সরল, লঘু, গুরু, একক, ব্যস্ত ও মিশ্র অনুপাত চিহ্নিতকরণ — NCTB ও গাইড",
+      "source_category": "nctb_anchor",
+      "source_ids": [
+        "SRC-C6-CH02-002",
+        "SRC-C6-CH02-003",
+        "SRC-C6-CH02-010"
+      ],
+      "question_format": "Matching/MCQ/Short",
+      "frequency_hits": 12,
+      "years": [
+        "2021-2026"
+      ],
+      "boards_or_schools": [
+        "NCTB Ex 2.1 Q6-8, Ex 2.3 Q1, Q4, Q7",
+        "Courstika Short Q1-5",
+        "Satt Academy Various Ratios Bank (37 MCQs)"
+      ],
+      "sample_items": [
+        "3:5, 5:7 ও 7:9 সরল অনুপাতগুলোর মিশ্র অনুপাত নির্ণয়: (3×5×7) : (5×7×9) = 105:315 = 1:3। [NCTB Ex 2.1 Q6ক]",
+        "9:16-এর ব্যস্ত অনুপাত = 16:9; 21:21 একটি একক অনুপাত (পূর্ব = উত্তর রাশি)। [NCTB Ex 2.1 Q7-8]",
+        "1:5 অনুপাতের পূর্বরাশি 1, উত্তর রাশি 5, ব্যস্ত অনুপাত 5:1 এবং এটি লঘু অনুপাত। [NCTB Ex 2.3 MCQ 7]"
+      ]
+    },
+    {
+      "pattern_id": "PAT-C6-CH02-04",
+      "mapped_type_id": "T2_Ratio_Types_Inverse_Mixed",
+      "topic_bn": "সরল ও ব্যস্ত অনুপাতের মিশ্রণ ও অনুপাতের প্রকারভেদ — ক্যাডেট ও গাইড",
+      "source_category": "top_school_or_cadet",
+      "source_ids": [
+        "SRC-C6-CH02-006",
+        "SRC-C6-CH02-013"
+      ],
+      "question_format": "Short/MCQ",
+      "frequency_hits": 5,
+      "years": [
+        "2024-2026"
+      ],
+      "boards_or_schools": [
+        "BD Math Cadet Special Model Test 2025 Part 2 (Q6, Q19)",
+        "Sattar365 Ex 2.1 MCQ Bank"
+      ],
+      "sample_items": [
+        "কোনো সরল অনুপাত (a:b) এবং এর ব্যস্ত অনুপাত (b:a)-এর মিশ্র অনুপাত কী ধরনের অনুপাত? উত্তর: ab:ba = 1:1 (একক অনুপাত)। [Cadet Model 2025 Q6]",
+        "যে অনুপাতের পূর্বরাশি উত্তর রাশি থেকে বড় তাকে কী অনুপাত বলে? উত্তর: গুরু অনুপাত। [Cadet Model 2025 Q19]"
+      ]
+    },
+    {
+      "pattern_id": "PAT-C6-CH02-05",
+      "mapped_type_id": "T3_Proportional_Division_Missing_Qty",
+      "topic_bn": "অনুপাতে ভাগ, বয়স, বই, সোনা-খাদ, পায়েস ও কম্পিউটারের মূল্য নির্ণয় — NCTB (Ex 2.1 Q9-16)",
+      "source_category": "nctb_anchor",
+      "source_ids": [
+        "SRC-C6-CH02-002",
+        "SRC-C6-CH02-003",
+        "SRC-C6-CH02-011"
+      ],
+      "question_format": "Descriptive/CQ",
+      "frequency_hits": 13,
+      "years": [
+        "2021-2026"
+      ],
+      "boards_or_schools": [
+        "NCTB Ex 2.1 Q9-16 & Examples 1-6",
+        "Teachers Portal (Ch 2 Ex 2.1 Q9-16 + CQ)"
+      ],
+      "sample_items": [
+        "550 টাকাকে 5:6 অনুপাতে ভাগ: যোগফল 11 -> 1ম অংশ 250 টাকা, 2য় অংশ 300 টাকা; 4:7 অনুপাতে -> 200 ও 350 টাকা। [NCTB Ex 2.1 Q9]",
+        "18 ক্যারেটের 20 গ্রাম সোনার গহনায় সোনা ও খাদের অনুপাত 3:1 হলে সোনা = 15 গ্রাম ও খাদ = 5 গ্রাম। [NCTB Ex 2.1 Q13]",
+        "দুইটি কম্পিউটারের দামের অনুপাত 5:6; প্রথমটির দাম 25000 টাকা হলে দ্বিতীয়টি 30000 টাকা। প্রথমটির দাম 5000 টাকা বাড়লে নতুন অনুপাত 30000:30000 = 1:1 (একক অনুপাত)। [NCTB Ex 2.1 Q16]"
+      ]
+    },
+    {
+      "pattern_id": "PAT-C6-CH02-06",
+      "mapped_type_id": "T3_Proportional_Division_Missing_Qty",
+      "topic_bn": "ধারাবাহিক/বহুরাশিক বয়স ও গড় অনুপাতের সৃজনশীল — ক্যাডেট ও টিউটর ড্রাইভ নোট",
+      "source_category": "drive_slide",
+      "source_ids": [
+        "SRC-C6-CH02-006",
+        "SRC-C6-CH02-014",
+        "SRC-C6-CH02-015"
+      ],
+      "question_format": "CQ/Short",
+      "frequency_hits": 7,
+      "years": [
+        "2024-2026"
+      ],
+      "boards_or_schools": [
+        "Rakib's Classroom Class 7 Ch 2 Note (Drive)",
+        "Fahad's Tutorial Rubaiet Sir Ch 11 Slide (Drive)",
+        "BD Math Cadet Model Test 2025 Q22"
+      ],
+      "sample_items": [
+        "তিনটি সংখ্যার অনুপাত 4:5:6 এবং তাদের গড় 25 হলে বৃহত্তম সংখ্যাটি কত? সমাধান: সমষ্টি = 25×3 = 75; বৃহত্তম = 75 × 6/15 = 30। [Cadet Model 2025 Q22]",
+        "জেসমিন ও আবিদার বয়সের অনুপাত 3:2 এবং আবিদা ও আনিকার বয়সের অনুপাত 5:1; আনিকার বয়স 3 বছর 6 মাস (42 মাস) হলে আবিদা = 17.5 বছর (5 বছর পর 22.5 বছর), জেসমিন = 26.25 বছর। [NCTB Ex 2.2 উদাহরণ 1]",
+        "পিতা ও পুত্রের বর্তমান বয়সের সমষ্টি 60 বছর; 5 বছর পর অনুপাত 11:3 হলে তখন সমষ্টি 70 বছর, পিতা = 55 বছর -> বর্তমানে 50 বছর। [FT Rubaiet Slide]"
+      ]
+    },
+    {
+      "pattern_id": "PAT-C6-CH02-07",
+      "mapped_type_id": "T4_Percent_Fraction_Decimal_Ratio_Conv",
+      "topic_bn": "ভগ্নাংশ, দশমিক ও অনুপাতকে শতকরায় এবং শতকরাকে ভগ্নাংশ-দশমিক-অনুপাতে রূপান্তর — NCTB (Ex 2.2 Q1-4)",
+      "source_category": "nctb_anchor",
+      "source_ids": [
+        "SRC-C6-CH02-002",
+        "SRC-C6-CH02-003",
+        "SRC-C6-CH02-012"
+      ],
+      "question_format": "Short/MCQ",
+      "frequency_hits": 14,
+      "years": [
+        "2021-2026"
+      ],
+      "boards_or_schools": [
+        "NCTB Ex 2.2 Q1-4, Examples 7-9, Ex 2.3 MCQ 5, 6, 8-10",
+        "ValoResult & Teachers Portal"
+      ],
+      "sample_items": [
+        "শতকরায় প্রকাশ: 7/15 = (700/15)% = 46(2/3)%; 2(6/25) = 56/25 = 224%; 0.25 = 25%; 3:10 = 30%; 12:25 = 48%। [NCTB Ex 2.2 Q1]",
+        "ভগ্নাংশ ও দশমিকে প্রকাশ: 12(1/2)% = 25/200 = 1/8 = 0.125; 8(1/10)% = 81/1000 = 81:1000 = 0.081। [NCTB Ex 2.2 Q2খ & উদাহরণ 7ঙ]",
+        "75 টাকা 120 টাকার শতকরা কত? সমাধান: (75/120)×100% = 62(1/2)%। 200 সেমি-এর 40% = 80 সেমি। [NCTB Ex 2.2 Q3ঘ, Q4খ]"
+      ]
+    },
+    {
+      "pattern_id": "PAT-C6-CH02-08",
+      "mapped_type_id": "T4_Percent_Fraction_Decimal_Ratio_Conv",
+      "topic_bn": "ভগ্নাংশ-অনুপাত-শতকরা রূপান্তর — ক্যাডেট, PECE ও গাইড",
+      "source_category": "top_school_or_cadet",
+      "source_ids": [
+        "SRC-C6-CH02-005",
+        "SRC-C6-CH02-006",
+        "SRC-C6-CH02-008"
+      ],
+      "question_format": "Short/TF/MCQ",
+      "frequency_hits": 6,
+      "years": [
+        "2022-2026"
+      ],
+      "boards_or_schools": [
+        "Cadet College Admission Test 2027 (Q2ঘ)",
+        "BD Math Cadet Model Test 2025 (Q9, Q11)",
+        "Khan Academy Bangla Ch 2.3"
+      ],
+      "sample_items": [
+        "11 পূর্ণ 3/10-কে শতকরায় প্রকাশ করলে 1130% হয় — সত্য না মিথ্যা? উত্তর: সত্য (11.3 × 100% = 1130%)। [Cadet 2027 Q2ঘ]",
+        "কোনো সংখ্যার 50% যদি 20 হয় তবে সংখ্যাটির 75% কত? সমাধান: সংখ্যা = 40, 40-এর 75% = 30। [Cadet Model 2025 Q11]",
+        "একটি রাশি অপর রাশির 50% হলে রাশি দুইটির অনুপাত 50:100 = 1:2। [NCTB উদাহরণ 9 / ValoResult]"
+      ]
+    },
+    {
+      "pattern_id": "PAT-C6-CH02-09",
+      "mapped_type_id": "T5_Percent_WordProblems_Commission_ProfitLoss",
+      "topic_bn": "কমিশন, ক্রয়মূল্য-বিক্রয়মূল্য, লাভ-ক্ষতি ও জনসংখ্যা হ্রাস-বৃদ্ধি — PECE বোর্ড প্রশ্ন",
+      "source_category": "board_exam",
+      "source_ids": [
+        "SRC-C6-CH02-004"
+      ],
+      "question_format": "CQ",
+      "frequency_hits": 6,
+      "years": [
+        "2018-2019"
+      ],
+      "boards_or_schools": [
+        "PECE Exam 2019 Dhaka Zilla Set 648 Q9(a)-(b)",
+        "PECE 2018-2019 Ch 9 National Board Archive"
+      ],
+      "sample_items": [
+        "শ্যামপুর গ্রামের 1800 জন লোকের মধ্যে 52% মহিলা। (ক) মহিলার সংখ্যা কত? (936 জন) (খ) মহিলার সংখ্যা 126 জন বেশি হলে পুরুষের শতকরা হার কত হতো? (1062 মহিলা -> 738 পুরুষ = 41%) [PECE 2019]",
+        "একজন বিক্রেতা ক্রয়মূল্যের চেয়ে 20% কমে 1280 টাকায় একটি ফ্যান বিক্রয় করলেন; ক্রয়মূল্য কত (1600 টাকা) এবং 1520 টাকায় বিক্রি করলে শতকরা কত লাভ বা ক্ষতি হতো? (5% ক্ষতি) [PECE Board Archive]"
+      ]
+    },
+    {
+      "pattern_id": "PAT-C6-CH02-10",
+      "mapped_type_id": "T5_Percent_WordProblems_Commission_ProfitLoss",
+      "topic_bn": "শতকরা নম্বর, কমিশন, কলার দাম হ্রাস-বৃদ্ধি ও জমির ফসল — NCTB (Ex 2.2 Q5-13) ও ক্যাডেট",
+      "source_category": "top_school_or_cadet",
+      "source_ids": [
+        "SRC-C6-CH02-003",
+        "SRC-C6-CH02-005",
+        "SRC-C6-CH02-006",
+        "SRC-C6-CH02-007"
+      ],
+      "question_format": "CQ/Descriptive",
+      "frequency_hits": 12,
+      "years": [
+        "2021-2026"
+      ],
+      "boards_or_schools": [
+        "Cadet College Admission Test 2027 (Q3গ, Q5খ, Q6)",
+        "BD Math Cadet Model Test 2025 (Q25, Q27)",
+        "LessonKits Set 2 CQ2",
+        "NCTB Ex 2.2 Q5-13"
+      ],
+      "sample_items": [
+        "একটি বই 95 টাকায় কেনা হলো, কভার মূল্য 125 টাকা; শতকরা কমিশন = (30/125)×100% = 24%। [Cadet 2027 Q3গ]",
+        "জানুয়ারিতে 7% ভর্তি ও 3% চলে যাওয়ায় বর্তমানে 676 জন শিক্ষার্থী; পূর্বের ও বর্তমানের অনুপাত 650:676 = 25:26। [Cadet 2027 Q5খ]",
+        "জমির 2/5 অংশ মরিচ, 1/4 অংশ টমেটো, 16.5% পুদিনা ও বাকি 18.5% অংশে 740 কেজি আলু (মোট 4000 কেজি, খরচ 60000 টাকা); 15% ও 10% লাভে বিক্রয়মূল্যের অনুপাত 69:110। [Cadet 2027 Q6]",
+        "কলার দাম 14(2/7)% কমে যাওয়ায় 420 টাকায় 10টি কলা বেশি পাওয়া যায়; প্রতি ডজন বর্তমান দাম 72 টাকা এবং 33(1/3)% লাভে বিক্রয়মূল্য 96 টাকা। [NCTB Ex 2.2 Q13]",
+        "তেলের দাম 25% বৃদ্ধি পেলে ব্যবহার শতকরা কত কমালে খরচ বাড়বে না? সমাধান: 25/125 × 100% = 20%। [Cadet Model 2025 Q25]"
+      ]
+    },
+    {
+      "pattern_id": "PAT-C6-CH02-11",
+      "mapped_type_id": "T5_Percent_WordProblems_Commission_ProfitLoss",
+      "topic_bn": "শতকরা আয়-ব্যয়, ভর্তি-অনুপস্থিতি ও কমিশন — গাইড ও অনুশীলনী ব্যাংক",
+      "source_category": "guide_or_online_note",
+      "source_ids": [
+        "SRC-C6-CH02-002",
+        "SRC-C6-CH02-009",
+        "SRC-C6-CH02-012"
+      ],
+      "question_format": "CQ/Short",
+      "frequency_hits": 45,
+      "years": [
+        "2021-2026"
+      ],
+      "boards_or_schools": [
+        "BD Math Ex 2.2 (41 CQs)",
+        "Satt Academy Ch 2 Bank",
+        "ValoResult Percentage Short Answers"
+      ],
+      "sample_items": [
+        "জাহেদ 10% কমিশনে একটি বই ক্রয় করে 180 টাকা দিল; প্রকৃত মূল্য = 180 × 100/90 = 200 টাকা। [NCTB Ex 2.2 Q12]",
+        "ডেভিড 900 নম্বরের মধ্যে 600 পেল; শতকরা = 66(2/3)%, মোট:প্রাপ্ত = 3:2। [NCTB Ex 2.2 Q6]",
+        "504 টাকায় বিক্রয়ে 16% ক্ষতি হলে ক্রয়মূল্য 600 টাকা; 624 টাকায় বিক্রি করলে 4% লাভ। [BD Math Ex 2.2 CQ3]"
+      ]
+    },
+    {
+      "pattern_id": "PAT-C6-CH02-12",
+      "mapped_type_id": "T6_Unitary_Method_Work_Food_Speed",
+      "topic_bn": "ঐকিক নিয়মে মূল্য, খাদ্য-দিন, শ্রমিক-বাঁধ, পুরুষ-বালক ও যৌথ কাজ — NCTB (Ex 2.3)",
+      "source_category": "nctb_anchor",
+      "source_ids": [
+        "SRC-C6-CH02-003",
+        "SRC-C6-CH02-009",
+        "SRC-C6-CH02-012"
+      ],
+      "question_format": "MCQ/Descriptive/CQ",
+      "frequency_hits": 26,
+      "years": [
+        "2021-2026"
+      ],
+      "boards_or_schools": [
+        "NCTB Ex 2.3 (MCQ 11-14, Descriptive 15-28, CQ 29) & Examples 13-20"
+      ],
+      "sample_items": [
+        "ছাত্রাবাসে 50 জনের 15 দিনের খাদ্য আছে; 25 জনের চলবে (50×15)/25 = 30 দিন। [NCTB Ex 2.3 Q16]",
+        "360 জন শ্রমিক 25 দিনে বাঁধ তৈরি করে; 18 দিনে শেষ করতে অতিরিক্ত (500 - 360) = 140 জন লাগবে। [NCTB Ex 2.3 Q22]",
+        "রবিন দৈনিক 10 ঘণ্টা হেঁটে 12 দিনে 480 কিমি যায়; দৈনিক 9 ঘণ্টায় 360 কিমি যেতে লাগবে (10×12×360)/(480×9) = 10 দিন। [NCTB Ex 2.3 Q25]",
+        "2 জন পুরুষ = 3 জন বালক; 4 পুরুষ + 10 বালক (=16 বালক) 21 দিনে করলে 6 পুরুষ + 15 বালক (=24 বালক) করবে 14 দিনে। [NCTB Ex 2.3 Q28]",
+        "আলিফ 20 দিনে ও খালিদ 30 দিনে কাজ করে (মজুরি 500 ও 400 টাকা); একত্রে 3 দিন কাজ করার পর বাকি 3/4 অংশ খালিদ 22.5 দিনে করে (মোট 25.5 দিন); 5/16 অংশের মজুরির অনুপাত 3125:3750 = 5:6। [NCTB Ex 2.3 Q29 CQ]"
+      ]
+    },
+    {
+      "pattern_id": "PAT-C6-CH02-13",
+      "mapped_type_id": "T6_Unitary_Method_Work_Food_Speed",
+      "topic_bn": "ঐকিক নিয়মের সৃজনশীল (রাস্তা-দিন, সৈন্য-খাদ্য, গতিবেগ, কর্মী-মজুরি) — ক্যাডেট, PECE ও মডেল টেস্ট",
+      "source_category": "top_school_or_cadet",
+      "source_ids": [
+        "SRC-C6-CH02-004",
+        "SRC-C6-CH02-006",
+        "SRC-C6-CH02-007",
+        "SRC-C6-CH02-009"
+      ],
+      "question_format": "CQ/Descriptive",
+      "frequency_hits": 12,
+      "years": [
+        "2019-2026"
+      ],
+      "boards_or_schools": [
+        "LessonKits Annual CQ Set 1 (CQ2) & Set 3 (CQ2)",
+        "BD Math Cadet Model Test 2025 (Q23, Q30)",
+        "BD Math Ex 2.3 CQs (1-8 + 11 Practice CQs)"
+      ],
+      "sample_items": [
+        "12 জন শ্রমিক 15 দিনে রাস্তা মেরামত করে; 5 দিন পর 4 জন চলে গেলে বাকি কাজ 8 জনে করবে (12×10)/8 = 15 দিনে (মোট 20 দিন)। [LessonKits Set 1 CQ2]",
+        "8 জন লোক 12 দিনে কাজ করে; 2 জন কমালে (6 জন) 16 দিন লাগে -> শতকরা বেশি সময় = 4/12 × 100% = 33(1/3)%। [Cadet Model 2025 Q23]",
+        "ক 30 দিনে ও খ 40 দিনে দেয়াল তৈরি করে একত্রে 700 টাকা পায়; কাজের ক্ষমতার অনুপাত 4:3 হওয়ায় খ পায় 300 টাকা। [Cadet Model 2025 Q30]",
+        "ভাটিয়ারী দুর্গে 1500 সৈনিকের 40 দিনের খাদ্য; 15 দিন পর কিছু সৈনিক চলে যাওয়ায় বাকি খাদ্যে 30 দিন চলে -> চলে গিয়েছিল 250 জন। [BD Math Ex 2.3 CQ5]"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2308 @@
+{
+  "chapter_id": "class-10/ch-02-sets-functions-ssc-pack",
+  "output_prefix": "Class10_Ch02_SetsFunctions_SSC",
+  "subject_code": "GM",
+  "subject_folder": "General Math",
+  "short_title": "SetsFunctions_SSC",
+  "author_name_bn": "আব্দুল্লাহ আল মাহমুদ",
+  "author_phone_bn": "01404-793202",
+  "github_repo_url": "https://github.com/spacepirate00001/nctb-math-mastery-notebooks",
+  "class_label_bn": "10ম শ্রেণি • সাধারণ গণিত (SSC প্যাক)",
+  "chapter_title_bn": "অধ্যায় 2: সেট ও ফাংশন (SSC চ্যালেঞ্জার প্যাক)",
+  "selected_tutors": [
+    {
+      "name_bn": "রাকিব ভাই (Rakib's Classroom)",
+      "role_bn": "Priority 1: Casio MS/ES/CW ক্যালকুলেটর MCQ হ্যাক্স (PDF যাচাইকৃত)",
+      "qr_url": "https://youtu.be/gNmbEF_Lsdw"
+    },
+    {
+      "name_bn": "ফাহাদ স্যার / FT (Monir Sir)",
+      "role_bn": "Priority 2: SSC বোর্ড CQ পূর্ণ নম্বর কাঠামো (MzIvwgCqT-4)",
+      "qr_url": "https://youtu.be/MzIvwgCqT-4"
+    },
+    {
+      "name_bn": "চমক হাসান ভাই (Chamok Hasan)",
+      "role_bn": "Priority 3: উপসেট 2^n ও ফাংশনের গভীর অন্তর্দৃষ্টি (yCCzPNvnXXw)",
+      "qr_url": "https://youtu.be/yCCzPNvnXXw"
+    }
+  ],
+  "types": [
+    {
+      "type_id": "T1_BoardSetBuilder",
+      "code": "টাইপ 1",
+      "title_bn": "বোর্ড সেট-গঠন সমাধান: দ্বিঘাত, ঘন, মৌলিক ও পূর্ণসংখ্যা অসমতা",
+      "tier": "B",
+      "weighted_score": 62,
+      "tutor_credit_bn": "চমক হাসান ভাই (nBN8pE0khts) + SSC Board 2023-24",
+      "tutor_qr_url": "https://youtu.be/nBN8pE0khts",
+      "prerequisite_bridge": {
+        "label_bn": "মৌলিক, পূর্ণ ও স্বাভাবিক সংখ্যার ভিত্তি ঝালাই করো",
+        "qr_url": "https://drive.google.com/file/d/1UP0eJFIuQ07sg2nYiE9eLekBbcOm8gxf/view?usp=drivesdk"
+      },
+      "trigger_clue_bn": "SSC (ক) অংশে 2 নম্বরের জন্য x² − 5x + 6 = 0, x² ≤ 50 (মৌলিক), কিংবা x² > 9 এবং x³ < 130!",
+      "concept_bullets_bn": [
+        "সর্বদা প্রথমে ডোমেন শর্ত দেখো: $\\mathbb{N}$ হলে 1, 2, 3...; $\\mathbb{Z}$ হলে ঋণাত্মক ও 0-ও আসবে!",
+        "দ্বিঘাত সমীকরণ হলে মধ্যপদ বিশ্লেষণ করো; অগ্রহণযোগ্য মূল (যেমন ঋণাত্মক মূল যদি $x \\in \\mathbb{N}$ হয়) অবশ্যই বাদ দাও।",
+        "মৌলিক সংখ্যার শুরু 2 থেকে (1 মৌলিক নয়!)।"
+      ],
+      "model_problem": {
+        "question_bn": "$R = \\{x \\in \\mathbb{N} : x$ মৌলিক সংখ্যা এবং $x^2 \\le 50\\}$ এবং $A = \\{x \\in \\mathbb{N} : x^2 - 5x + 6 = 0\\}$ তালিকা পদ্ধতিতে প্রকাশ করো। [যশোর 2023 ও দিনাজপুর 2024]",
+        "steps": [
+          {
+            "math_bn": "মৌলিক সংখ্যা: $2^2=4, 3^2=9, 5^2=25, 7^2=49 \\le 50$ ($11^2=121 > 50$)",
+            "rule_bn": "মৌলিক সংখ্যা একে একে বর্গ করে 50 সীমানার ভেতরেরগুলো নিলাম।"
+          },
+          {
+            "math_bn": "$R = \\{2, 3, 5, 7\\}$",
+            "rule_bn": "11 থেকে বড় সব মৌলিকের বর্গ > 50, তাই এখানেই শেষ।"
+          },
+          {
+            "math_bn": "$x^2 - 5x + 6 = (x-2)(x-3) = 0 \\Rightarrow A = \\{2, 3\\}$",
+            "rule_bn": "উভয় মূল ধনাত্মক পূর্ণসংখ্যা হওয়ায় দুটিই গৃহীত।",
+            "side_note_bn": "বোর্ড টিপস: 9ম-10ম শ্রেণিতে x-এর শর্ত না মিললে অবশ্যই 'কিন্তু ... ∉ N, যা গ্রহণযোগ্য নয়' লিখবে!"
+          }
+        ],
+        "answer_bn": "$R = \\{2, 3, 5, 7\\}, A = \\{2, 3\\}$"
+      },
+      "half_solved_bridge": {
+        "question_bn": "$A = \\{x \\in \\mathbb{N} : x^2 - 7x + 12 = 0\\}$ তালিকা পদ্ধতিতে লেখো। [SSC আদলে]",
+        "starter_bn": "মধ্যপদ বিশ্লেষণ: $x^2 - 4x - 3x + 12 = 0$। উৎপাদক দুটি থেকে $x$ ও $A$ লেখো:",
+        "workspace_lines": 1,
+        "teacher_solution_bn": "$(x-3)(x-4)=0 \\Rightarrow A = \\{3, 4\\}$।"
+      },
+      "trap_alert_bn": "বোর্ড পরীক্ষায় x < 7 আর x ≤ 7-এর পার্থক্যে বহু শিক্ষার্থী 7 বাদ দিয়ে বা যোগ করে নম্বর হারায় — চিহ্নটা গোল দাগ দিয়ে পড়ো!",
+      "motivation_bn": "SSC (ক) অংশের 2 নম্বর 60 সেকেন্ডেই নিশ্চিত!",
+      "mcqs": [
+        {
+          "id": "1.1",
+          "difficulty": "easy",
+          "time_target": "20s",
+          "stem_bn": "$A = \\{x \\in \\mathbb{N} : x^2 - 3x + 2 = 0\\}$ হলে $A$ কোনটি? [সিলেট বোর্ড 2023]",
+          "options": {
+            "ক": "$\\{2, 3\\}$",
+            "খ": "$\\{-1, -2\\}$",
+            "গ": "$\\{1, 3\\}$",
+            "ঘ": "$\\{1, 2\\}$"
+          },
+          "correct_option": "ঘ",
+          "teacher_solution_bn": "$(x-1)(x-2)=0 \\Rightarrow \\{1, 2\\}$।",
+          "elimination_trick_bn": "যোগফল 3, গুণফল 2 -> {1, 2}!"
+        },
+        {
+          "id": "1.2",
+          "difficulty": "medium",
+          "time_target": "30s",
+          "stem_bn": "$\\{x \\in \\mathbb{Z} : x^2 \\le 4\\}$ সেটের উপাদান সংখ্যা কত? [কুমিল্লা 2023 আদলে]",
+          "options": {
+            "ক": "2",
+            "খ": "4",
+            "গ": "5",
+            "ঘ": "3"
+          },
+          "correct_option": "গ",
+          "teacher_solution_bn": "$\\{-2, -1, 0, 1, 2\\}$ = 5টি।",
+          "elimination_trick_bn": "−2 থেকে +2 পর্যন্ত 5টি!"
+        },
+        {
+          "id": "1.3",
+          "difficulty": "medium",
+          "time_target": "30s",
+          "stem_bn": "$\\{x \\in \\mathbb{N} : x$ মৌলিক ও $x^2 \\le 50\\}$-এর উপাদান সংখ্যা কত? [যশোর 2023]",
+          "options": {
+            "ক": "3",
+            "খ": "4",
+            "গ": "5",
+            "ঘ": "6"
+          },
+          "correct_option": "খ",
+          "teacher_solution_bn": "$\\{2, 3, 5, 7\\}$ = 4টি।",
+          "elimination_trick_bn": "7²=49 ≤ 50, 11²=121 > 50 -> 4টি!"
+        },
+        {
+          "id": "1.4",
+          "difficulty": "hard",
+          "time_target": "40s",
+          "stem_bn": "$\\{x \\in \\mathbb{N} : x^2 > 15$ এবং $x^3 < 220\\}$ কোনটি? [SSC চ্যালেঞ্জ]",
+          "options": {
+            "ক": "$\\{4, 5, 6\\}$",
+            "খ": "$\\{5, 6\\}$",
+            "গ": "$\\{3, 4, 5\\}$",
+            "ঘ": "$\\{4, 5\\}$"
+          },
+          "correct_option": "ক",
+          "teacher_solution_bn": "$4^2=16>15, 4^3=64; 5^3=125; 6^3=216<220$ — সবই ঠিক!",
+          "elimination_trick_bn": "6³ = 216 < 220 -> 6 আছে!"
+        },
+        {
+          "id": "1.5",
+          "difficulty": "hard",
+          "time_target": "45s",
+          "stem_bn": "$B = \\{x \\in \\mathbb{N} : x$ মৌলিক ও $x < 13\\}$ এবং $C = \\{x \\in \\mathbb{N} : x$ বিজোড় ও $x < 13\\}$ হলে $B \\cap C$ কত? [কুমিল্লা 2023]",
+          "options": {
+            "ক": "$\\{3,5,7,9,11\\}$",
+            "খ": "$\\{2,3,5,7,11\\}$",
+            "গ": "$\\{1,3,5,7,9,11\\}$",
+            "ঘ": "$\\{3,5,7,11\\}$"
+          },
+          "correct_option": "ঘ",
+          "teacher_solution_bn": "2 জোড় ও 9 যৌগিক বাদ দিলে $\\{3, 5, 7, 11\\}$।",
+          "elimination_trick_bn": "2 বাদ, 9 বাদ -> {3, 5, 7, 11}!"
+        }
+      ],
+      "short_questions": [
+        {
+          "id": "1.S1",
+          "difficulty": "easy",
+          "time_target": "2m",
+          "question_bn": "$\\{x \\in \\mathbb{N} : x^2 - 5x + 6 = 0\\}$ লেখো। [দিনাজপুর 2024 ক]",
+          "workspace_lines": 1,
+          "teacher_solution_bn": "$\\{2, 3\\}$।"
+        },
+        {
+          "id": "1.S2",
+          "difficulty": "medium",
+          "time_target": "3m",
+          "question_bn": "$\\{x \\in \\mathbb{Z} : -3 < x \\le 3\\}$ কে তালিকা পদ্ধতিতে লেখো। [SSC]",
+          "workspace_lines": 1,
+          "teacher_solution_bn": "$\\{-2, -1, 0, 1, 2, 3\\}$।"
+        },
+        {
+          "id": "1.S3",
+          "difficulty": "hard",
+          "time_target": "3m",
+          "question_bn": "36-এর জোড় গুণনীয়কগুলোর সেট লেখো। [SSC আদলে]",
+          "workspace_lines": 2,
+          "teacher_solution_bn": "$\\{2, 4, 6, 12, 18, 36\\}$।"
+        }
+      ],
+      "cqs": [
+        {
+          "id": "1.C1",
+          "difficulty": "hard",
+          "time_target": "15m",
+          "stem_bn": "$A = \\{x \\in \\mathbb{N} : x^2 - 5x + 6 = 0\\}$, $B = \\{x \\in \\mathbb{N} : x$ মৌলিক ও $x < 10\\}$ এবং $C = \\{3, 4, 5, 7, 9\\}$। [দিনাজপুর বোর্ড 2024 আদলে]",
+          "parts": [
+            {
+              "label": "ক",
+              "marks": 2,
+              "question_bn": "$A$ সেটটিকে তালিকা পদ্ধতিতে প্রকাশ করো।",
+              "teacher_solution_bn": "$x^2 - 5x + 6 = 0 \\Rightarrow (x-2)(x-3)=0 \\Rightarrow A = \\mathbf{\\{2, 3\\}}$।"
+            },
+            {
+              "label": "খ",
+              "marks": 4,
+              "question_bn": "$P(B \\cap C)$ নির্ণয় করে দেখাও যে এর উপাদান সংখ্যা $2^n$ কে সমর্থন করে।",
+              "teacher_solution_bn": "$B = \\{2, 3, 5, 7\\}$; $B \\cap C = \\{3, 5, 7\\}$ ($n=3$)।<br>$P(B \\cap C) = \\{\\{3,5,7\\}, \\{3,5\\}, \\{3,7\\}, \\{5,7\\}, \\{3\\}, \\{5\\}, \\{7\\}, \\emptyset\\}$।<br>উপাদান সংখ্যা $= 8 = 2^3 = 2^n$ (প্রমাণিত)।"
+            },
+            {
+              "label": "গ",
+              "marks": 4,
+              "question_bn": "দেখাও যে $A \\times (B \\cap C) = (A \\times B) \\cap (A \\times C)$।",
+              "teacher_solution_bn": "বামপক্ষ: $B \\cap C = \\{3,5,7\\} \\Rightarrow A \\times (B\\cap C) = \\{(2,3),(2,5),(2,7),(3,3),(3,5),(3,7)\\}$।<br>$A \\times B = \\{(2,2),(2,3),(2,5),(2,7),(3,2),(3,3),(3,5),(3,7)\\}$ (8টি)।<br>$A \\times C = \\{(2,3),(2,4),(2,5),(2,7),(2,9),(3,3),(3,4),(3,5),(3,7),(3,9)\\}$ (10টি)।<br>ডানপক্ষ $= (A\\times B) \\cap (A\\times C) = \\{(2,3),(2,5),(2,7),(3,3),(3,5),(3,7)\\}$ (দেখানো হলো)।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type_id": "T2_BoardPowerSetProof",
+      "code": "টাইপ 2",
+      "title_bn": "শক্তি সেট P(A) ও 2^n সমর্থন প্রমাণ (SSC #1 বোর্ড প্রশ্ন)",
+      "tier": "A",
+      "weighted_score": 88,
+      "tutor_credit_bn": "চমক হাসান ভাই (gCe1DMMxAFk) + SSC 2023-24",
+      "tutor_qr_url": "https://youtu.be/gCe1DMMxAFk",
+      "prerequisite_bridge": {
+        "label_bn": "উপসেট ও সূচক নিয়ম ঝালাই করো",
+        "qr_url": "https://drive.google.com/file/d/1UP0eJFIuQ07sg2nYiE9eLekBbcOm8gxf/view?usp=drivesdk"
+      },
+      "trigger_clue_bn": "ঢাকা 2023, যশোর 2023, কুমিল্লা 2023, দিনাজপুর 2024 — প্রতিটি বোর্ডের (খ) অংশে হুবহু এই P(A) => 2^n প্রশ্ন!",
+      "concept_bullets_bn": [
+        "উপাদান 3টি $\\Rightarrow 8$টি ($2^3$); উপাদান 4টি $\\Rightarrow 16$টি ($2^4$); উপাদান 5টি $\\Rightarrow 32$টি ($2^5$)।",
+        "4টি উপাদানের $P(A)$ লেখার নিরাপদ ক্রম: 4টি (1) → 3টি (4) → 2টি (6) → 1টি (4) → 0টি (1) = মোট 16টি!",
+        "বাইরের দ্বিতীয় বন্ধনী { ... } ও শেষের ∅ দুটোই বাধ্যতামূলক।"
+      ],
+      "model_problem": {
+        "question_bn": "$A = \\{2, 3, 5, 7\\}$ হলে $P(A)$ নির্ণয় করে দেখাও যে $P(A)$-এর উপাদান সংখ্যা $2^n$ সমর্থন করে। [ঢাকা ও যশোর বোর্ড 2023 খ]",
+        "steps": [
+          {
+            "math_bn": "$n = 4$ (4টি উপাদান: 2, 3, 5, 7)",
+            "rule_bn": "1 + 4 + 6 + 4 + 1 = 16টি উপসেট হবে!"
+          },
+          {
+            "math_bn": "4টি: $\\{2,3,5,7\\}$; 3টি: $\\{2,3,5\\}, \\{2,3,7\\}, \\{2,5,7\\}, \\{3,5,7\\}$",
+            "rule_bn": "প্রতিবার 1টি করে উপাদান বাদ দিয়ে 4টি উপসেট পেলাম।"
+          },
+          {
+            "math_bn": "2টি: $\\{2,3\\}, \\{2,5\\}, \\{2,7\\}, \\{3,5\\}, \\{3,7\\}, \\{5,7\\}$",
+            "rule_bn": "জোড়া মিলিয়ে 6টি উপসেট লিখলাম।"
+          },
+          {
+            "math_bn": "$P(A) = \\{\\{2,3,5,7\\}, \\{2,3,5\\}, \\{2,3,7\\}, \\{2,5,7\\}, \\{3,5,7\\}, \\{2,3\\}, \\{2,5\\}, \\{2,7\\}, \\{3,5\\}, \\{3,7\\}, \\{5,7\\}, \\{2\\}, \\{3\\}, \\{5\\}, \\{7\\}, \\emptyset\\}$",
+            "rule_bn": "একক 4টি ও ফাঁকা 1টি; বাইরে { } দিয়ে $P(A)$ সম্পন্ন।",
+            "side_note_bn": "মোট = $1+4+6+4+1 = 16 = 2^4 = 2^n$ (একদম নির্ভুল!)।"
+          }
+        ],
+        "answer_bn": "$n(P(A)) = 16 = 2^4 = 2^n$ (প্রমাণিত)"
+      },
+      "half_solved_bridge": {
+        "question_bn": "$B \\cap C = \\{3, 5, 7, 11\\}$ হলে $P(B \\cap C)$-এর মোট উপাদান সংখ্যা ও প্রকৃত উপসেট সংখ্যা কত? [কুমিল্লা 2023 খ]",
+        "starter_bn": "$n = 4$। সুতরাং মোট উপাদান $= 2^4 = ?$ এবং প্রকৃত উপসেট $= 2^4 - 1 = ?$:",
+        "workspace_lines": 1,
+        "teacher_solution_bn": "মোট $16$টি এবং প্রকৃত উপসেট $15$টি।"
+      },
+      "trap_alert_bn": "4টি উপাদানে P(A) লেখার সময় শিক্ষার্থীরা প্রায়ই 1টি 2-উপাদানবিশিষ্ট জোড়া বাদ দিয়ে 15টি লেখে! লেখার পর <b>1+4+6+4+1 = 16</b> গুনে মিলিয়ে নাও।",
+      "motivation_bn": "SSC পরীক্ষায় এই একটি ফরম্যাট মুখস্থ ছাড়াই বুঝে রাখলে 4 নম্বর নিশ্চিত!",
+      "mcqs": [
+        {
+          "id": "2.1",
+          "difficulty": "easy",
+          "time_target": "20s",
+          "stem_bn": "$A = \\{2,3,5,7\\}$-এর প্রকৃত উপসেট কতটি? [ঢাকা 2023]",
+          "options": {
+            "ক": "14",
+            "খ": "15",
+            "গ": "16",
+            "ঘ": "17"
+          },
+          "correct_option": "খ",
+          "teacher_solution_bn": "$2^4 - 1 = 15$।",
+          "elimination_trick_bn": "16 − 1 = 15!"
+        },
+        {
+          "id": "2.2",
+          "difficulty": "easy",
+          "time_target": "20s",
+          "stem_bn": "উপসেট সংখ্যা 32 হলে সদস্য সংখ্যা কত? [রাজশাহী 2023]",
+          "options": {
+            "ক": "4",
+            "খ": "6",
+            "গ": "5",
+            "ঘ": "8"
+          },
+          "correct_option": "গ",
+          "teacher_solution_bn": "$2^5 = 32 \\Rightarrow 5$।",
+          "elimination_trick_bn": "5!"
+        },
+        {
+          "id": "2.3",
+          "difficulty": "medium",
+          "time_target": "30s",
+          "stem_bn": "$B = \\{3,5,7,11\\}$-এ ঠিক 3-উপাদানবিশিষ্ট উপসেট কয়টি? [কুমিল্লা 2023]",
+          "options": {
+            "ক": "3",
+            "খ": "8",
+            "গ": "6",
+            "ঘ": "4"
+          },
+          "correct_option": "ঘ",
+          "teacher_solution_bn": "প্রতিবার 1টি করে বাদ দিলে 4টি।",
+          "elimination_trick_bn": "4টি!"
+        },
+        {
+          "id": "2.4",
+          "difficulty": "medium",
+          "time_target": "30s",
+          "stem_bn": "প্রকৃত উপসেট 31টি হলে মোট উপসেট কতটি? [দিনাজপুর 2023]",
+          "options": {
+            "ক": "32",
+            "খ": "31",
+            "গ": "30",
+            "ঘ": "64"
+          },
+          "correct_option": "ক",
+          "teacher_solution_bn": "$31 + 1 = 32$।",
+          "elimination_trick_bn": "প্রকৃত + 1 = মোট!"
+        },
+        {
+          "id": "2.5",
+          "difficulty": "hard",
+          "time_target": "40s",
+          "stem_bn": "$n(P(A)) = 2n(P(B))$ এবং $n(B)=3$ হলে $n(A)$ কত? [SSC চ্যালেঞ্জ]",
+          "options": {
+            "ক": "5",
+            "খ": "6",
+            "গ": "4",
+            "ঘ": "8"
+          },
+          "correct_option": "গ",
+          "teacher_solution_bn": "$2^{n(A)} = 2 \\times 2^3 = 2^4 \\Rightarrow n(A) = 4$।",
+          "elimination_trick_bn": "উপসেট দ্বিগুণ মানে উপাদান 1 বেশি = 4!"
+        },
+        {
+          "id": "2.6",
+          "difficulty": "hard",
+          "time_target": "40s",
+          "stem_bn": "$n(P(A)) + n(P(B)) = 24$ ও $n(A) > n(B)$ হলে $n(A) - n(B)$ কত? [Cadet]",
+          "options": {
+            "ক": "3",
+            "খ": "1",
+            "গ": "2",
+            "ঘ": "4"
+          },
+          "correct_option": "খ",
+          "teacher_solution_bn": "$16 + 8 = 24 \\Rightarrow 2^4 + 2^3 \\Rightarrow n(A)=4, n(B)=3 \\Rightarrow 4-3=1$।",
+          "elimination_trick_bn": "24 = 16 + 8 = $2^4 + 2^3$!"
+        },
+        {
+          "id": "2.7",
+          "difficulty": "hard",
+          "time_target": "45s",
+          "stem_bn": "$A = \\{\\emptyset, \\{\\emptyset\\}\\}$ হলে $n(P(A))$ কত? [Cadet]",
+          "options": {
+            "ক": "1",
+            "খ": "2",
+            "গ": "4",
+            "ঘ": "3"
+          },
+          "correct_option": "গ",
+          "teacher_solution_bn": "এতে 2টি ভিন্ন উপাদান আছে, তাই $2^2 = 4$।",
+          "elimination_trick_bn": "ভেতরে 2টি আলাদা জিনিস -> 4!"
+        },
+        {
+          "id": "2.8",
+          "difficulty": "medium",
+          "time_target": "30s",
+          "stem_bn": "$P(A) = \\{\\emptyset\\}$ হলে $A$ কোনটি? [SSC]",
+          "options": {
+            "ক": "$\\{1\\}$",
+            "খ": "$\\{0\\}$",
+            "গ": "$\\emptyset$",
+            "ঘ": "$\\{\\emptyset\\}$"
+          },
+          "correct_option": "গ",
+          "teacher_solution_bn": "$n(P(A))=1=2^0 \\Rightarrow n(A)=0 \\Rightarrow A=\\emptyset$।",
+          "elimination_trick_bn": "1 = $2^0$ -> ফাঁকা সেট!"
+        },
+        {
+          "id": "2.9",
+          "difficulty": "medium",
+          "time_target": "30s",
+          "stem_bn": "$U$-এর উপসেট 64টি হলে $U$-এর প্রকৃত উপসেট কয়টি? [যশোর 2017]",
+          "options": {
+            "ক": "6",
+            "খ": "63",
+            "গ": "31",
+            "ঘ": "65"
+          },
+          "correct_option": "খ",
+          "teacher_solution_bn": "$64 - 1 = 63$।",
+          "elimination_trick_bn": "64 − 1 = 63!"
+        },
+        {
+          "id": "2.10",
+          "difficulty": "hard",
+          "time_target": "45s",
+          "stem_bn": "কোনো সেটের উপাদান 4 থেকে 6 হলে উপসেট সংখ্যা কত বাড়বে? [SSC]",
+          "options": {
+            "ক": "48",
+            "খ": "32",
+            "গ": "16",
+            "ঘ": "64"
+          },
+          "correct_option": "ক",
+          "teacher_solution_bn": "$2^6 - 2^4 = 64 - 16 = 48$।",
+          "elimination_trick_bn": "64 − 16 = 48!"
+        }
+      ],
+      "short_questions": [
+        {
+          "id": "2.S1",
+          "difficulty": "easy",
+          "time_target": "2m",
+          "question_bn": "$n=4$-এর উপসেট সংখ্যার 1+4+6+4+1 বিভাজন দেখাও। [ঢাকা 2023]",
+          "workspace_lines": 1,
+          "teacher_solution_bn": "মোট 16টি $= 2^4$।"
+        },
+        {
+          "id": "2.S2",
+          "difficulty": "medium",
+          "time_target": "3m",
+          "question_bn": "$A=\\{2,3,5\\}$-এর প্রকৃত উপসেটগুলো লেখো। [SSC]",
+          "workspace_lines": 2,
+          "teacher_solution_bn": "$\\{2,3\\}, \\{2,5\\}, \\{3,5\\}, \\{2\\}, \\{3\\}, \\{5\\}, \\emptyset$ (7টি)।"
+        },
+        {
+          "id": "2.S3",
+          "difficulty": "medium",
+          "time_target": "3m",
+          "question_bn": "$n(P(A)) = 128$ হলে $A$-এর উপাদান ও প্রকৃত উপসেট কত? [SSC]",
+          "workspace_lines": 2,
+          "teacher_solution_bn": "$n = 7$, প্রকৃত উপসেট $= 127$।"
+        },
+        {
+          "id": "2.S4",
+          "difficulty": "hard",
+          "time_target": "4m",
+          "question_bn": "$P(A)$-তে 256টি উপাদান থাকলে $P(B)$-তে এর এক-চতুর্থাংশ উপাদান; $n(B)$ কত? [Cadet]",
+          "workspace_lines": 2,
+          "teacher_solution_bn": "$256 \\div 4 = 64 = 2^6 \\Rightarrow n(B) = 6$।"
+        },
+        {
+          "id": "2.S5",
+          "difficulty": "hard",
+          "time_target": "4m",
+          "question_bn": "$n(P(A)) - n(P(B)) = 24$ হলে সম্ভাব্য $(n(A), n(B))$ নির্ণয় করো। [SSC]",
+          "workspace_lines": 2,
+          "teacher_solution_bn": "$32 - 8 = 24 \\Rightarrow n(A) = 5, n(B) = 3$।"
+        }
+      ],
+      "cqs": [
+        {
+          "id": "2.C1",
+          "difficulty": "hard",
+          "time_target": "15m",
+          "stem_bn": "$B = \\{x \\in \\mathbb{N} : x$ মৌলিক ও $x < 13\\}$ এবং $C = \\{x \\in \\mathbb{N} : x$ বিজোড় ও $x < 13\\}$। [কুমিল্লা বোর্ড 2023]",
+          "parts": [
+            {
+              "label": "ক",
+              "marks": 2,
+              "question_bn": "$B$ ও $C$ সেট দুটিকে তালিকা পদ্ধতিতে প্রকাশ করো।",
+              "teacher_solution_bn": "$B = \\{2, 3, 5, 7, 11\\}$।<br>$C = \\{1, 3, 5, 7, 9, 11\\}$।"
+            },
+            {
+              "label": "খ",
+              "marks": 4,
+              "question_bn": "$P(B \\cap C)$ নির্ণয় করে দেখাও যে এর উপাদান সংখ্যা $2^n$ সমর্থন করে।",
+              "teacher_solution_bn": "$B \\cap C = \\{3, 5, 7, 11\\}$ ($n = 4$)।<br>$P(B \\cap C) = \\{\\{3,5,7,11\\}, \\{3,5,7\\}, \\{3,5,11\\}, \\{3,7,11\\}, \\{5,7,11\\}, \\{3,5\\}, \\{3,7\\}, \\{3,11\\}, \\{5,7\\}, \\{5,11\\}, \\{7,11\\}, \\{3\\}, \\{5\\}, \\{7\\}, \\{11\\}, \\emptyset\\}$<br>মোট উপাদান $= 1+4+6+4+1 = 16 = 2^4 = 2^n$ (দেখানো হলো)।"
+            },
+            {
+              "label": "গ",
+              "marks": 4,
+              "question_bn": "$B \\setminus C$ এবং $C \\setminus B$ নির্ণয় করে $P((B \\setminus C) \\cup (C \\setminus B))$ লেখো।",
+              "teacher_solution_bn": "$B \\setminus C = \\{2\\}$, $C \\setminus B = \\{1, 9\\}$।<br>সংযোগ $= \\{1, 2, 9\\}$ ($n=3$)।<br>$P(\\{1,2,9\\}) = \\{\\{1,2,9\\},\\{1,2\\},\\{1,9\\},\\{2,9\\},\\{1\\},\\{2\\},\\{9\\},\\emptyset\\}$ (8টি)।"
+            }
+          ]
+        },
+        {
+          "id": "2.C2",
+          "difficulty": "medium",
+          "time_target": "15m",
+          "stem_bn": "$R = \\{x \\in \\mathbb{N} : x$ মৌলিক সংখ্যা এবং $x^2 \\le 50\\}$। [যশোর বোর্ড 2023]",
+          "parts": [
+            {
+              "label": "ক",
+              "marks": 2,
+              "question_bn": "$R$ সেটটিকে তালিকা পদ্ধতিতে প্রকাশ করো।",
+              "teacher_solution_bn": "$R = \\mathbf{\\{2, 3, 5, 7\\}}$।"
+            },
+            {
+              "label": "খ",
+              "marks": 4,
+              "question_bn": "$P(R)$ নির্ণয় করে দেখাও যে এর উপাদান সংখ্যা $2^n$ কে সমর্থন করে।",
+              "teacher_solution_bn": "$R = \\{2, 3, 5, 7\\}$ ($n = 4$)।<br>$P(R) = \\{\\{2,3,5,7\\}, \\{2,3,5\\}, \\{2,3,7\\}, \\{2,5,7\\}, \\{3,5,7\\}, \\{2,3\\}, \\{2,5\\}, \\{2,7\\}, \\{3,5\\}, \\{3,7\\}, \\{5,7\\}, \\{2\\}, \\{3\\}, \\{5\\}, \\{7\\}, \\emptyset\\}$<br>মোট উপাদান $= 1+4+6+4+1 = 16 = 2^4 = 2^n$ (দেখানো হলো)।"
+            },
+            {
+              "label": "গ",
+              "marks": 4,
+              "question_bn": "যদি $R$ থেকে 7 বাদ দিয়ে $R_1$ গঠন করা হয়, তবে $n(P(R)) - n(P(R_1))$ এবং অনুপাত নির্ণয় করো।",
+              "teacher_solution_bn": "$R_1 = \\{2,3,5\\} \\Rightarrow n(P(R_1)) = 8$।<br>পার্থক্য $= 16 - 8 = \\mathbf{8}$; অনুপাত $= 16 : 8 = \\mathbf{2 : 1}$।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type_id": "T3_BoardSetIdentities",
+      "code": "টাইপ 3",
+      "title_bn": "সেট অভেদ প্রমাণ ও নিশ্ছেদ/পূরক বোর্ড সৃজনশীল",
+      "tier": "B",
+      "weighted_score": 56,
+      "tutor_credit_bn": "চমক হাসান ভাই (gCe1DMMxAFk)",
+      "tutor_qr_url": "https://youtu.be/gCe1DMMxAFk",
+      "prerequisite_bridge": {
+        "label_bn": "সেট অপারেশন ও ভেনচিত্র ঝালাই করো",
+        "qr_url": "https://drive.google.com/file/d/1UP0eJFIuQ07sg2nYiE9eLekBbcOm8gxf/view?usp=drivesdk"
+      },
+      "trigger_clue_bn": "রাজশাহী 2023 ও সিলেট 2023 বোর্ডে আসা প্রতিসম অন্তর, বণ্টন বিধি ও ডি মরগান প্রমাণ!",
+      "concept_bullets_bn": [
+        "প্রতিসম বিভাজন: $M \\cup N = (M \\setminus N) \\cup (N \\setminus M) \\cup (M \\cap N)$।",
+        "পূরক সেট: $A' = U \\setminus A$ (সর্বদা সার্বিক সেট $U$ থেকে বিয়োগ)।",
+        "ভেনচিত্রে প্রতিটি অংশকে আলাদা করে দেখলে প্রমাণের কোনো উপাদান বাদ পড়ে না।"
+      ],
+      "visual_block": {
+        "kind": "venn_diagram",
+        "title_bn": "ভেনচিত্রে পূরক সেট (A ∪ B)' — বাইরের ডোরাকাটা অঞ্চল",
+        "label_u": "U",
+        "label_a": "A",
+        "label_b": "B",
+        "shade": "complement",
+        "only_a": "A \\ B",
+        "both": "A ∩ B",
+        "only_b": "B \\ A",
+        "outside": "(A ∪ B)' = A' ∩ B'",
+        "caption_bn": "দুটি বৃত্তের বাইরের সম্পূর্ণ ডোরাকাটা অংশটিই হলো ডি মরগান বিধির জ্যামিতিক প্রমাণ!"
+      },
+      "model_problem": {
+        "question_bn": "$U = \\{1,2,3,4,5,6,7\\}, A = \\{1,3,5\\}, B = \\{2,3,6\\}$ হলে প্রমাণ করো $(A \\cup B)' = A' \\cap B'$। [SSC বোর্ড আদলে]",
+        "steps": [
+          {
+            "math_bn": "$A \\cup B = \\{1,2,3,5,6\\} \\Rightarrow \\text{বামপক্ষ } (A\\cup B)' = \\{4, 7\\}$",
+            "rule_bn": "U থেকে সংযোগ সেটের সব উপাদান বাদ দিলাম।"
+          },
+          {
+            "math_bn": "$A' = \\{2,4,6,7\\}$, $B' = \\{1,4,5,7\\}$",
+            "rule_bn": "U থেকে আলাদাভাবে A ও B বাদ দিলাম।"
+          },
+          {
+            "math_bn": "$\\text{ডানপক্ষ } A' \\cap B' = \\{4, 7\\}$",
+            "rule_bn": "উভয় পক্ষ সমান — প্রমাণিত!"
+          }
+        ],
+        "answer_bn": "উভয় পক্ষ $= \\{4, 7\\}$ (প্রমাণিত)"
+      },
+      "half_solved_bridge": {
+        "question_bn": "$A = \\{2, 4\\}, B = \\{1, 3, 5\\}$ হলে $A \\cap B$ কী এবং এদের কী সেট বলে? [SSC]",
+        "starter_bn": "দুটি সেটের মধ্যে কোনো সাধারণ উপাদান নেই, তাই $A \\cap B = \\emptyset$। এবার নাম লেখো:",
+        "workspace_lines": 1,
+        "teacher_solution_bn": "পরস্পর <b>নিশ্ছেদ সেট</b>।"
+      },
+      "trap_alert_bn": "অভেদ প্রমাণে কখনো 'উপাদান সংখ্যা সমান' লিখে ছেড়ে দিও না — উভয় পক্ষের সম্পূর্ণ সেট {...} লিখে দেখাতে হবে!",
+      "motivation_bn": "ভেনচিত্রটা মনে রাখলে যেকোনো ডি মরগান প্রমাণ 2 মিনিটেই হয়ে যাবে!",
+      "mcqs": [
+        {
+          "id": "3.1",
+          "difficulty": "easy",
+          "time_target": "20s",
+          "stem_bn": "$A \\cap A'$ সর্বদা কোনটি? [SSC]",
+          "options": {
+            "ক": "$U$",
+            "খ": "$A$",
+            "গ": "$A'$",
+            "ঘ": "$\\emptyset$"
+          },
+          "correct_option": "ঘ",
+          "teacher_solution_bn": "A ও তার বাইরের অংশের কোনো কমন নেই $= \\emptyset$।",
+          "elimination_trick_bn": "নিজে ও বিপরীতের কমন = ফাঁকা!"
+        },
+        {
+          "id": "3.2",
+          "difficulty": "medium",
+          "time_target": "30s",
+          "stem_bn": "$A \\cup A'$ সর্বদা কোনটি? [SSC]",
+          "options": {
+            "ক": "$\\emptyset$",
+            "খ": "$A$",
+            "গ": "$U$",
+            "ঘ": "$A'$"
+          },
+          "correct_option": "গ",
+          "teacher_solution_bn": "ভেতর + বাহির = সার্বিক সেট $U$।",
+          "elimination_trick_bn": "সব মিলে U!"
+        },
+        {
+          "id": "3.3",
+          "difficulty": "medium",
+          "time_target": "30s",
+          "stem_bn": "$M=\\{2,3,5\\}, N=\\{2,4,6\\}$ হলে $(M\\setminus N)\\cup(N\\setminus M)$ কত? [রাজশাহী 2023]",
+          "options": {
+            "ক": "$\\{2\\}$",
+            "খ": "$\\emptyset$",
+            "গ": "$\\{2,3,4,5,6\\}$",
+            "ঘ": "$\\{3,4,5,6\\}$"
+          },
+          "correct_option": "ঘ",
+          "teacher_solution_bn": "$\\{3,5\\} \\cup \\{4,6\\} = \\{3,4,5,6\\}$।",
+          "elimination_trick_bn": "কমন 2 বাদ দিয়ে বাকিগুলো!"
+        },
+        {
+          "id": "3.4",
+          "difficulty": "hard",
+          "time_target": "40s",
+          "stem_bn": "$A' \\cap B' = \\{4,7\\}$ এবং $U = \\{1,2,3,4,5,6,7\\}$ হলে $A \\cup B$ কত? [SSC]",
+          "options": {
+            "ক": "$\\{1,2,3,5,6\\}$",
+            "খ": "$\\{4,7\\}$",
+            "গ": "$\\{1,2,3\\}$",
+            "ঘ": "$\\emptyset$"
+          },
+          "correct_option": "ক",
+          "teacher_solution_bn": "$(A\\cup B)' = \\{4,7\\} \\Rightarrow A\\cup B = U \\setminus \\{4,7\\} = \\{1,2,3,5,6\\}$।",
+          "elimination_trick_bn": "4,7 বাদ দিলে বাকি সব!"
+        },
+        {
+          "id": "3.5",
+          "difficulty": "hard",
+          "time_target": "45s",
+          "stem_bn": "যেকোনো সেট $A, B$-এর জন্য $(A \\setminus B) \\cap B = ?$ [Cadet]",
+          "options": {
+            "ক": "$\\emptyset$",
+            "খ": "$B$",
+            "গ": "$A \\cap B$",
+            "ঘ": "$A$"
+          },
+          "correct_option": "ক",
+          "teacher_solution_bn": "$A \\setminus B$-তে $B$-এর কোনো উপাদান থাকে না, তাই ছেদ $= \\emptyset$।",
+          "elimination_trick_bn": "B বাদ দেওয়ার পর B-এর সাথে কমন = ফাঁকা!"
+        }
+      ],
+      "short_questions": [
+        {
+          "id": "3.S1",
+          "difficulty": "easy",
+          "time_target": "2m",
+          "question_bn": "$U=\\{1,2,3,4,5\\}, A=\\{1,3\\}$ হলে $A'$ লেখো। [SSC]",
+          "workspace_lines": 1,
+          "teacher_solution_bn": "$\\{2,4,5\\}$।"
+        },
+        {
+          "id": "3.S2",
+          "difficulty": "medium",
+          "time_target": "3m",
+          "question_bn": "$A=\\{1,2,3\\}, B=\\{2,3,4\\}$ হলে $(A\\setminus B)\\cup(B\\setminus A)$ নির্ণয় করো। [SSC]",
+          "workspace_lines": 2,
+          "teacher_solution_bn": "$\\{1\\} \\cup \\{4\\} = \\{1, 4\\}$।"
+        },
+        {
+          "id": "3.S3",
+          "difficulty": "hard",
+          "time_target": "3m",
+          "question_bn": "$U=\\{1,2,3,4,5,6\\}, A=\\{2,4\\}, B=\\{1,4,6\\}$ হলে $(A \\cap B)'$ বের করো। [SSC]",
+          "workspace_lines": 2,
+          "teacher_solution_bn": "$A\\cap B = \\{4\\} \\Rightarrow (A\\cap B)' = \\{1,2,3,5,6\\}$।"
+        }
+      ],
+      "cqs": [
+        {
+          "id": "3.C1",
+          "difficulty": "hard",
+          "time_target": "15m",
+          "stem_bn": "$U = \\{x \\in \\mathbb{N} : x \\le 7\\}$, $A = \\{1, 3, 5\\}$, $B = \\{2, 4, 6\\}$, $C = \\{3, 4, 5, 6, 7\\}$। [SSC বোর্ড আদলে]",
+          "parts": [
+            {
+              "label": "ক",
+              "marks": 2,
+              "question_bn": "দেখাও যে $A$ ও $B$ পরস্পর নিশ্ছেদ সেট।",
+              "teacher_solution_bn": "$A \\cap B = \\emptyset$, তাই নিশ্ছেদ সেট।"
+            },
+            {
+              "label": "খ",
+              "marks": 4,
+              "question_bn": "প্রমাণ করো $(A \\cup B)' = A' \\cap B'$।",
+              "teacher_solution_bn": "$A\\cup B = \\{1,2,3,4,5,6\\} \\Rightarrow (A\\cup B)' = \\mathbf{\\{7\\}}$।<br>$A'=\\{2,4,6,7\\}, B'=\\{1,3,5,7\\} \\Rightarrow A'\\cap B' = \\mathbf{\\{7\\}}$ (প্রমাণিত)।"
+            },
+            {
+              "label": "গ",
+              "marks": 4,
+              "question_bn": "দেখাও যে $(B \\cap C)' = B' \\cup C'$।",
+              "teacher_solution_bn": "$B\\cap C = \\{4,6\\} \\Rightarrow (B\\cap C)' = \\mathbf{\\{1,2,3,5,7\\}}$।<br>$B'=\\{1,3,5,7\\}, C'=\\{1,2\\} \\Rightarrow B'\\cup C' = \\mathbf{\\{1,2,3,5,7\\}}$ (প্রমাণিত)।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type_id": "T4_BoardRelationOrderedPair",
+      "code": "টাইপ 4",
+      "title_bn": "বোর্ড ক্রমজোড় সমীকরণ ও শর্তসাপেক্ষ অন্বয়ের ডোমেন-রেঞ্জ",
+      "tier": "B",
+      "weighted_score": 66,
+      "tutor_credit_bn": "ফাহাদ স্যার / FT (Monir Sir: MzIvwgCqT-4)",
+      "tutor_qr_url": "https://youtu.be/MzIvwgCqT-4",
+      "prerequisite_bridge": {
+        "label_bn": "ক্রমজোড় ও অন্বয়ের নিয়ম ঝালাই করো",
+        "qr_url": "https://drive.google.com/file/d/1UP0eJFIuQ07sg2nYiE9eLekBbcOm8gxf/view?usp=drivesdk"
+      },
+      "trigger_clue_bn": "যশোর 2023-এর (cx−dy, cd) = (cd, dx−cy) বা রাজশাহী/কুমিল্লা 2023-এর শর্তযুক্ত অন্বয় R!",
+      "concept_bullets_bn": [
+        "ক্রমজোড় সমতায় $(a,b) = (c,d) \\Rightarrow a=c, b=d$; এরপর অপনয়ন বা প্রতিস্থাপনে সমাধান করো।",
+        "অন্বয়ের প্রতিটি $(x, y)$-এর জন্য $x \\in A$ এবং $y \\in B$ দুটোই যাচাই করতে ভুলো না!"
+      ],
+      "visual_block": {
+        "kind": "mapping_diagram",
+        "title_bn": "অপুনরাবৃত্তি যাচাই: ফাংশন (এক-এক) উদাহরণ y = 2x + 3",
+        "left_title": "ডোমেন S",
+        "right_title": "রেঞ্জ S",
+        "left_nodes": [
+          "-3",
+          "-2",
+          "-1",
+          "0"
+        ],
+        "right_nodes": [
+          "-3",
+          "-1",
+          "1",
+          "3"
+        ],
+        "arrows": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "caption_bn": "কুমিল্লা 2023 আদলে: প্রতিটি ডোমেন উপাদানের ঠিক 1টি করে ভিন্ন প্রতিচ্ছবি — তাই এটি এক-এক ফাংশন!"
+      },
+      "model_problem": {
+        "question_bn": "$(ax - cy, a^2 - c^2) = (0, ay - cx)$ হলে $(x, y)$-এর মান নির্ণয় করো (যেখানে $a \\ne \\pm c, c \\ne 0$)। [NCTB 2.1 Q7খ]",
+        "steps": [
+          {
+            "math_bn": "$ax - cy = 0$ ... (i) এবং $ay - cx = a^2 - c^2$ ... (ii)",
+            "rule_bn": "ক্রমজোড় সমতার শর্তে দুটি সমীকরণ গঠন করলাম।"
+          },
+          {
+            "math_bn": "(i) থেকে $y = \\frac{ax}{c}$ (যদি $c \\ne 0$)",
+            "rule_bn": "প্রতিস্থাপন পদ্ধতিতে y-কে x-এর মাধ্যমে লিখলাম।"
+          },
+          {
+            "math_bn": "(ii)-এ বসিয়ে: $\\frac{a^2 x}{c} - cx = a^2 - c^2 \\Rightarrow \\frac{a^2 - c^2}{c}x = a^2 - c^2$",
+            "rule_bn": "উভয় পাশ $(a^2 - c^2)$ দিয়ে ভাগ করলেই $x = c$!"
+          },
+          {
+            "math_bn": "$x = c \\Rightarrow y = \\frac{ac}{c} = a$",
+            "rule_bn": "সুতরাং নির্ণেয় ক্রমজোড় $(x, y) = (c, a)$।",
+            "side_note_bn": "যাচাই: $(ac-ca, a^2-c^2) = (0, a^2-c^2)$ — হুবহু মিলে যায়!"
+          }
+        ],
+        "answer_bn": "$(x, y) = (c, a)$"
+      },
+      "half_solved_bridge": {
+        "question_bn": "$(x + 2, 5) = (7, 2y - 1)$ হলে $(x, y)$ নির্ণয় করো। [SSC MCQ]",
+        "starter_bn": "$x + 2 = 7$ এবং $2y - 1 = 5$। সমাধান করো:",
+        "workspace_lines": 1,
+        "teacher_solution_bn": "$x = 5, y = 3$; অতএব $(x, y) = (5, 3)$।"
+      },
+      "trap_alert_bn": "যখন সহগগুলো $a, c$ বা $c, d$ আকারে থাকে, সমাধান শেষে অবশ্যই মূল সমীকরণে বসিয়ে 10 সেকেন্ডে যাচাই করে নিও!",
+      "motivation_bn": "ক্রমজোড়ের বীজগাণিতিক অঙ্কগুলো যাচাই করলে কখনোই ভুল হয় না!",
+      "mcqs": [
+        {
+          "id": "4.1",
+          "difficulty": "easy",
+          "time_target": "25s",
+          "stem_bn": "$(x+1, 2y) = (4, 6)$ হলে $(x, y)$ কত? [SSC]",
+          "options": {
+            "ক": "(2, 3)",
+            "খ": "(3, 2)",
+            "গ": "(5, 3)",
+            "ঘ": "(3, 3)"
+          },
+          "correct_option": "ঘ",
+          "teacher_solution_bn": "$x=3, y=3$।",
+          "elimination_trick_bn": "3+1=4, 2×3=6!"
+        },
+        {
+          "id": "4.2",
+          "difficulty": "medium",
+          "time_target": "35s",
+          "stem_bn": "$(x - 2y, 3x + 2y) = (1, 19)$ হলে $x + y$ কত? [ঢাকা 2022]",
+          "options": {
+            "ক": "5",
+            "খ": "6",
+            "গ": "7",
+            "ঘ": "8"
+          },
+          "correct_option": "গ",
+          "teacher_solution_bn": "$x=5, y=2 \\Rightarrow x+y=7$।",
+          "elimination_trick_bn": "5 + 2 = 7!"
+        },
+        {
+          "id": "4.3",
+          "difficulty": "medium",
+          "time_target": "35s",
+          "stem_bn": "$S=\\{(x,y): x\\in\\{1,2,3\\}, y\\in\\{1,2,3,4,5\\}, y=x+2\\}$-এর রেঞ্জ কত? [SSC]",
+          "options": {
+            "ক": "$\\{1,2,3\\}$",
+            "খ": "$\\{3,4,5\\}$",
+            "গ": "$\\{2,3,4\\}$",
+            "ঘ": "$\\{1,3,5\\}$"
+          },
+          "correct_option": "খ",
+          "teacher_solution_bn": "$R=\\{(1,3),(2,4),(3,5)\\}$; রেঞ্জ $=\\{3,4,5\\}$।",
+          "elimination_trick_bn": "1+2=3, 2+2=4, 3+2=5!"
+        },
+        {
+          "id": "4.4",
+          "difficulty": "hard",
+          "time_target": "45s",
+          "stem_bn": "$(ax-cy, a^2-c^2) = (0, ay-cx)$ ($a \\ne \\pm c, c \\ne 0$) হলে $(x, y)$ কোনটি? [NCTB 2.1 Q7খ]",
+          "options": {
+            "ক": "$(a, c)$",
+            "খ": "$(a, -c)$",
+            "গ": "$(c, a)$",
+            "ঘ": "$(-c, a)$"
+          },
+          "correct_option": "গ",
+          "teacher_solution_bn": "$ax - cy = 0 \\Rightarrow y = \\frac{ax}{c}$; 2য় সমীকরণে বসিয়ে $\\frac{a^2-c^2}{c}x = a^2-c^2 \\Rightarrow x = c, y = a$।",
+          "elimination_trick_bn": "বসাও $(c,a)$: $ac - ca = 0$!"
+        },
+        {
+          "id": "4.5",
+          "difficulty": "hard",
+          "time_target": "50s",
+          "stem_bn": "$A=\\{0,1,2,3\\}, R=\\{(x,y): x,y\\in A, x+y=2\\}$ হলে $R$-এর উপাদান সংখ্যা কত? [SSC]",
+          "options": {
+            "ক": "2",
+            "খ": "3",
+            "গ": "4",
+            "ঘ": "5"
+          },
+          "correct_option": "খ",
+          "teacher_solution_bn": "$R = \\{(0,2), (1,1), (2,0)\\}$ = 3টি।",
+          "elimination_trick_bn": "(3, −1) বাদ -> 3টি!"
+        },
+        {
+          "id": "4.6",
+          "difficulty": "medium",
+          "time_target": "35s",
+          "stem_bn": "$R = \\{(1, 2), (2, 3), (3, 4)\\}$ হলে $\\text{Dom } R \\cap \\text{Range } R$ কত? [SSC]",
+          "options": {
+            "ক": "$\\{1, 2\\}$",
+            "খ": "$\\{2, 3\\}$",
+            "গ": "$\\{3, 4\\}$",
+            "ঘ": "$\\{1, 4\\}$"
+          },
+          "correct_option": "খ",
+          "teacher_solution_bn": "$\\{1,2,3\\} \\cap \\{2,3,4\\} = \\{2, 3\\}$।",
+          "elimination_trick_bn": "কমন 2 ও 3!"
+        },
+        {
+          "id": "4.7",
+          "difficulty": "hard",
+          "time_target": "45s",
+          "stem_bn": "$R = \\{(x, y) : x \\in \\mathbb{N}, y \\in \\{1,2,3,4\\}, y = x^2\\}$ হলে ডোমেন $R$ কত? [SSC]",
+          "options": {
+            "ক": "$\\{1, 2\\}$",
+            "খ": "$\\{1, 4\\}$",
+            "গ": "$\\{1, 2, 3\\}$",
+            "ঘ": "$\\{0, 1, 2\\}$"
+          },
+          "correct_option": "ক",
+          "teacher_solution_bn": "$R = \\{(1,1), (2,4)\\}$ ($0 \\notin \\mathbb{N}$); ডোমেন $= \\{1, 2\\}$।",
+          "elimination_trick_bn": "N-এ 0 নেই -> {1, 2}!"
+        }
+      ],
+      "short_questions": [
+        {
+          "id": "4.S1",
+          "difficulty": "easy",
+          "time_target": "2m",
+          "question_bn": "$(x+y, 2) = (6, x-y)$ হলে $(x, y)$ কত? [SSC]",
+          "workspace_lines": 1,
+          "teacher_solution_bn": "$x = 4, y = 2$; উত্তর $(4, 2)$।"
+        },
+        {
+          "id": "4.S2",
+          "difficulty": "medium",
+          "time_target": "3m",
+          "question_bn": "$R = \\{(x,y): x\\in\\{-1,0,1,2\\}, y\\in\\{0,1,2\\}, y=x+1\\}$ তালিকা আকারে লেখো। [SSC]",
+          "workspace_lines": 2,
+          "teacher_solution_bn": "$R = \\{(-1,0), (0,1), (1,2)\\}$।"
+        },
+        {
+          "id": "4.S3",
+          "difficulty": "medium",
+          "time_target": "3m",
+          "question_bn": "উপরের $R$-এর ডোমেন ও রেঞ্জ লেখো। [SSC]",
+          "workspace_lines": 1,
+          "teacher_solution_bn": "ডোমেন $=\\{-1,0,1\\}$, রেঞ্জ $=\\{0,1,2\\}$।"
+        },
+        {
+          "id": "4.S4",
+          "difficulty": "hard",
+          "time_target": "4m",
+          "question_bn": "$(2x - y, 7) = (3, x + 2y)$ হলে $x^2 + y^2$ কত? [Cadet]",
+          "workspace_lines": 2,
+          "teacher_solution_bn": "$x = \\frac{13}{5}, y = \\frac{11}{5} \\Rightarrow x^2+y^2 = \\frac{290}{25} = \\frac{58}{5}$।"
+        }
+      ],
+      "cqs": [
+        {
+          "id": "4.C1",
+          "difficulty": "hard",
+          "time_target": "15m",
+          "stem_bn": "$A = \\{x \\in \\mathbb{N} : x$ মৌলিক ও $x \\le 6\\}$, $B = \\{2, 4, 6\\}$ এবং $(ax - cy, a^2 - c^2) = (0, ay - cx)$। [রাজশাহী 2023 ও NCTB 2.1 Q7খ]",
+          "parts": [
+            {
+              "label": "ক",
+              "marks": 2,
+              "question_bn": "$A$ ও $B$-এর ছেদ সেট নির্ণয় করো।",
+              "teacher_solution_bn": "$A = \\{2, 3, 5\\}$; $A \\cap B = \\mathbf{\\{2\\}}$।"
+            },
+            {
+              "label": "খ",
+              "marks": 4,
+              "question_bn": "$R = \\{(x, y) : x \\in A, y \\in B$ এবং $y = 2x\\}$ অন্বয়ের তালিকা, ডোমেন ও রেঞ্জ নির্ণয় করো।",
+              "teacher_solution_bn": "$R = \\mathbf{\\{(2,4), (3,6)\\}}$; ডোমেন $= \\mathbf{\\{2, 3\\}}$, রেঞ্জ $= \\mathbf{\\{4, 6\\}}$।"
+            },
+            {
+              "label": "গ",
+              "marks": 4,
+              "question_bn": "উদ্দীপকের ক্রমজোড় সমতা থেকে $(x, y)$ নির্ণয় করো (যেখানে $a \\ne \\pm c, c \\ne 0$)।",
+              "teacher_solution_bn": "$ax - cy = 0 \\Rightarrow y = \\frac{ax}{c}$।<br>$ay - cx = a^2 - c^2 \\Rightarrow \\frac{a^2 - c^2}{c}x = a^2 - c^2 \\Rightarrow x = \\mathbf{c}, y = \\mathbf{a}$।<br>উত্তর: $\\mathbf{(c, a)}$।"
+            }
+          ]
+        },
+        {
+          "id": "4.C2",
+          "difficulty": "medium",
+          "time_target": "15m",
+          "stem_bn": "$P = \\{-2, -1, 0, 1, 2\\}$ এবং $Q = \\{(x, y) : x \\in P, y \\in P, y = x^2 - 2\\}$। [SSC বোর্ড আদলে]",
+          "parts": [
+            {
+              "label": "ক",
+              "marks": 2,
+              "question_bn": "$x = -2, 0, 2$-এর জন্য $y$-এর মান কত?",
+              "teacher_solution_bn": "$x=-2 \\to 2$, $x=0 \\to -2$, $x=2 \\to 2$ (সব $\\in P$)।"
+            },
+            {
+              "label": "খ",
+              "marks": 4,
+              "question_bn": "$Q$ অন্বয়টিকে তালিকা পদ্ধতিতে লিখে ডোমেন ও রেঞ্জ বের করো।",
+              "teacher_solution_bn": "$Q = \\{(-2,2), (-1,-1), (0,-2), (1,-1), (2,2)\\}$।<br>ডোমেন $= \\mathbf{\\{-2,-1,0,1,2\\}}$, রেঞ্জ $= \\mathbf{\\{-2,-1,2\\}}$।"
+            },
+            {
+              "label": "গ",
+              "marks": 4,
+              "question_bn": "$Q$ কি ফাংশন? এক-এক ফাংশন কি না যুক্তিসহ ব্যাখ্যা করো।",
+              "teacher_solution_bn": "প্রতিটি 1ম উপাদানের জন্য মাত্র 1টি 2য় উপাদান থাকায় $Q$ একটি <b>ফাংশন</b>।<br>কিন্তু $-2$ ও $2$ উভয়ের প্রতিচ্ছবি $2$ হওয়ায় এটি <b>এক-এক ফাংশন নয়</b>।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type_id": "T5_BoardRationalFunction",
+      "code": "টাইপ 5",
+      "title_bn": "যোজন-বিয়োজন, মূলদ ফাংশন সমীকরণ ও বীজগাণিতিক ঘাত প্রমাণ",
+      "tier": "A",
+      "weighted_score": 80,
+      "tutor_credit_bn": "ফাহাদ স্যার / FT (MzIvwgCqT-4) + SSC 2023-24",
+      "tutor_qr_url": "https://youtu.be/MzIvwgCqT-4",
+      "prerequisite_bridge": {
+        "label_bn": "যোজন-বিয়োজন ও ঘাত সূত্র ঝালাই করো",
+        "qr_url": "https://drive.google.com/file/d/1UP0eJFIuQ07sg2nYiE9eLekBbcOm8gxf/view?usp=drivesdk"
+      },
+      "trigger_clue_bn": "ঢাকা 2023 ((f(x⁻¹)+1)/(f(x⁻¹)−1) = 2), সিলেট 2023 (a^4 = 2207 − 1/a^4), দিনাজপুর 2024 ((f(1/x²)+1)/(f(1/x²)−1))!",
+      "concept_bullets_bn": [
+        "যোজন-বিয়োজন: $\\frac{A}{B} = \\frac{C}{D} \\Rightarrow \\frac{A+B}{A-B} = \\frac{C+D}{C-D}$।",
+        "উল্টো যোজন-বিয়োজন: যদি $\\frac{u+1}{u-1} = k$ হয় তবে সরাসরি $u = \\frac{k+1}{k-1}$!",
+        "দ্বিঘাত-ঘাত চেইন: $a + \\frac{1}{a} = t \\Rightarrow a^2 + \\frac{1}{a^2} = t^2 - 2 \\Rightarrow a^4 + \\frac{1}{a^4} = (t^2 - 2)^2 - 2$!"
+      ],
+      "model_problem": {
+        "question_bn": "$f(y) = \\frac{7y - 1}{y^2}$ এবং $f(a) = 1$ হলে প্রমাণ করো যে $a^4 = 2207 - \\frac{1}{a^4}$। [সিলেট বোর্ড 2023 গ]",
+        "steps": [
+          {
+            "math_bn": "$\\frac{7a - 1}{a^2} = 1 \\Rightarrow 7a - 1 = a^2 \\Rightarrow a^2 + 1 = 7a$",
+            "rule_bn": "আড়াআড়ি গুণ করে ধ্রুবক ও ঘাত আলাদা করলাম।"
+          },
+          {
+            "math_bn": "$a + \\frac{1}{a} = 7$",
+            "rule_bn": "উভয় পক্ষকে $a$ দিয়ে ভাগ করলাম ($a \\ne 0$)।"
+          },
+          {
+            "math_bn": "$a^2 + \\frac{1}{a^2} = 7^2 - 2 = 47$",
+            "rule_bn": "$(a+1/a)^2 = a^2 + 2 + 1/a^2$ সূত্র প্রয়োগ করলাম।"
+          },
+          {
+            "math_bn": "$a^4 + \\frac{1}{a^4} = 47^2 - 2 = 2209 - 2 = 2207 \\Rightarrow a^4 = 2207 - \\frac{1}{a^4}$",
+            "rule_bn": "পক্ষান্তর করলেই কাঙ্ক্ষিত প্রমাণ সম্পন্ন!",
+            "side_note_bn": "47² দ্রুত: $(50-3)^2 = 2500 - 300 + 9 = 2209$!"
+          }
+        ],
+        "answer_bn": "$a^4 = 2207 - \\frac{1}{a^4}$ (প্রমাণিত)"
+      },
+      "half_solved_bridge": {
+        "question_bn": "যদি $\\frac{f(x^{-1}) + 1}{f(x^{-1}) - 1} = 3$ হয়, তবে উল্টো যোজন-বিয়োজনে $f(x^{-1})$-এর মান কত? [SSC শর্টকাট]",
+        "starter_bn": "সূত্র: $u = \\frac{3 + 1}{3 - 1}$। মানটি বের করো:",
+        "workspace_lines": 1,
+        "teacher_solution_bn": "$f(x^{-1}) = \\frac{4}{2} = 2$।"
+      },
+      "trap_alert_bn": "যোজন-বিয়োজন রাশি $\\frac{f(1/x^2)+1}{f(1/x^2)-1}$ বের করার সময় হরে চিহ্ন উল্টাতে ভুল করবে না: -(3 - x²) = -3 + x²!",
+      "motivation_bn": "এই 3টি ধাপের চেইন শিখে রাখলে SSC-তে বীজগাণিতিক রাশি ও ফাংশন দুই অধ্যায়েই 10/10 পাবে!",
+      "mcqs": [
+        {
+          "id": "5.1",
+          "difficulty": "easy",
+          "time_target": "20s",
+          "stem_bn": "$a + \\frac{1}{a} = 5$ হলে $a^2 + \\frac{1}{a^2}$ কত? [SSC]",
+          "options": {
+            "ক": "29",
+            "খ": "25",
+            "গ": "23",
+            "ঘ": "27"
+          },
+          "correct_option": "গ",
+          "teacher_solution_bn": "$5^2 - 2 = 23$।",
+          "elimination_trick_bn": "25 − 2 = 23!"
+        },
+        {
+          "id": "5.2",
+          "difficulty": "easy",
+          "time_target": "25s",
+          "stem_bn": "$\\frac{u+1}{u-1} = 4$ হলে $u$-এর মান কত? [SSC]",
+          "options": {
+            "ক": "$\\frac{3}{5}$",
+            "খ": "$\\frac{5}{3}$",
+            "গ": "3",
+            "ঘ": "5"
+          },
+          "correct_option": "খ",
+          "teacher_solution_bn": "$u = \\frac{4+1}{4-1} = \\frac{5}{3}$।",
+          "elimination_trick_bn": "(4+1)/(4−1) = 5/3!"
+        },
+        {
+          "id": "5.3",
+          "difficulty": "medium",
+          "time_target": "35s",
+          "stem_bn": "$f(x) = \\frac{2x+1}{2x-1}$ ($x \\ne \\frac{1}{2}$) হলে $\\frac{f(1/x)+1}{f(1/x)-1}$ ($x \\ne 0, 2$) সমান কোনটি? [SSC]",
+          "options": {
+            "ক": "$2x$",
+            "খ": "$2$",
+            "গ": "$\\frac{x}{2}$",
+            "ঘ": "$\\frac{2}{x}$"
+          },
+          "correct_option": "ঘ",
+          "teacher_solution_bn": "$\\frac{(2+x)+(2-x)}{(2+x)-(2-x)} = \\frac{4}{2x} = \\frac{2}{x}$।",
+          "elimination_trick_bn": "$x = 4$ বসাও: $f(1/4) = -3 \\Rightarrow \\frac{-3+1}{-3-1} = \\frac{1}{2}$ -> কেবল $\\frac{2}{x}$ দেয় $\\frac{1}{2}$!"
+        },
+        {
+          "id": "5.4",
+          "difficulty": "medium",
+          "time_target": "35s",
+          "stem_bn": "$f(y) = \\frac{3y - 1}{y^2}$ এবং $f(a) = 1$ হলে $a + \\frac{1}{a}$ কত? [সিলেট 2023 আদলে]",
+          "options": {
+            "ক": "3",
+            "খ": "4",
+            "গ": "2",
+            "ঘ": "5"
+          },
+          "correct_option": "ক",
+          "teacher_solution_bn": "$a^2 + 1 = 3a \\Rightarrow a + \\frac{1}{a} = 3$।",
+          "elimination_trick_bn": "y-এর সহগ 3 -> সরাসরি 3!"
+        },
+        {
+          "id": "5.5",
+          "difficulty": "medium",
+          "time_target": "40s",
+          "stem_bn": "$f(x) = \\frac{4x-5}{3x-2}$; $f(x^{-1}) = 3$ হলে $x$ কত? [ঢাকা 2023 গ]",
+          "options": {
+            "ক": "3",
+            "খ": "5",
+            "গ": "6",
+            "ঘ": "4"
+          },
+          "correct_option": "খ",
+          "teacher_solution_bn": "$4-5x = 9-6x \\Rightarrow x = 5$।",
+          "elimination_trick_bn": "বসাও x=5: (4−25)/(3−10) = −21/−7 = 3!"
+        },
+        {
+          "id": "5.6",
+          "difficulty": "hard",
+          "time_target": "45s",
+          "stem_bn": "$f(x) = \\frac{x^4 + x^2 + 1}{x^2}$ ($x \\ne 0$) হলে $f\\left(\\frac{1}{x}\\right)$ সমান কোনটি? [NCTB 2.2 Q16]",
+          "options": {
+            "ক": "$f(x)$",
+            "খ": "$-f(x)$",
+            "গ": "$\\frac{1}{f(x)}$",
+            "ঘ": "$2f(x)$"
+          },
+          "correct_option": "ক",
+          "teacher_solution_bn": "$f(x) = x^2 + 1 + \\frac{1}{x^2}$; $x$-এর বদলে $\\frac{1}{x}$ বসালেও একই মান আসে!",
+          "elimination_trick_bn": "সমমাত্রিক/প্রতিসম -> $f(1/x) = f(x)$!"
+        },
+        {
+          "id": "5.7",
+          "difficulty": "hard",
+          "time_target": "50s",
+          "stem_bn": "$a + \\frac{1}{a} = 4$ হলে $a^4 + \\frac{1}{a^4}$ কত? [SSC চ্যালেঞ্জ]",
+          "options": {
+            "ক": "194",
+            "খ": "190",
+            "গ": "196",
+            "ঘ": "198"
+          },
+          "correct_option": "ক",
+          "teacher_solution_bn": "$4^2-2=14$; $14^2-2=194$।",
+          "elimination_trick_bn": "196 − 2 = 194!"
+        },
+        {
+          "id": "5.8",
+          "difficulty": "hard",
+          "time_target": "45s",
+          "stem_bn": "$f(x) = \\frac{1+x^2+x^4}{x^2}$ হলে $f(1)$ কত? [SSC]",
+          "options": {
+            "ক": "1",
+            "খ": "2",
+            "গ": "4",
+            "ঘ": "3"
+          },
+          "correct_option": "ঘ",
+          "teacher_solution_bn": "$(1+1+1)/1 = 3$।",
+          "elimination_trick_bn": "1+1+1 = 3!"
+        },
+        {
+          "id": "5.9",
+          "difficulty": "medium",
+          "time_target": "35s",
+          "stem_bn": "$f(x) = x^2 - 4x + 3$; $f(a) = 0$ হলে $a$-এর মান কোনটি? [SSC]",
+          "options": {
+            "ক": "2, 3",
+            "খ": "-1, -3",
+            "গ": "1, -3",
+            "ঘ": "1, 3"
+          },
+          "correct_option": "ঘ",
+          "teacher_solution_bn": "$(a-1)(a-3) = 0 \\Rightarrow a = 1, 3$।",
+          "elimination_trick_bn": "বসাও 1: 1−4+3=0!"
+        },
+        {
+          "id": "5.10",
+          "difficulty": "hard",
+          "time_target": "50s",
+          "stem_bn": "$f(x) = \\frac{x+1}{x-1}$ ($x \\ne 1$) হলে $f(f(x))$ সমান কোনটি? [SSC হায়ার-অর্ডার]",
+          "options": {
+            "ক": "$\\frac{1}{x}$",
+            "খ": "$x$",
+            "গ": "$-x$",
+            "ঘ": "$1$"
+          },
+          "correct_option": "খ",
+          "teacher_solution_bn": "$\\frac{(x+1)+(x-1)}{(x+1)-(x-1)} = \\frac{2x}{2} = x$।",
+          "elimination_trick_bn": "x=2: f(2)=3, f(3)=2 -> x!"
+        }
+      ],
+      "short_questions": [
+        {
+          "id": "5.S1",
+          "difficulty": "easy",
+          "time_target": "2m",
+          "question_bn": "$f(x) = x^2 + \\frac{1}{x^2}$ হলে $f(2)$ কত? [SSC]",
+          "workspace_lines": 1,
+          "teacher_solution_bn": "$4 + \\frac{1}{4} = \\frac{17}{4} = 4.25$।"
+        },
+        {
+          "id": "5.S2",
+          "difficulty": "medium",
+          "time_target": "3m",
+          "question_bn": "$\\frac{u+1}{u-1} = 5$ হলে $u$ নির্ণয় করো। [SSC]",
+          "workspace_lines": 2,
+          "teacher_solution_bn": "$u = \\frac{6}{4} = \\frac{3}{2} = 1.5$।"
+        },
+        {
+          "id": "5.S3",
+          "difficulty": "medium",
+          "time_target": "3m",
+          "question_bn": "$f(y) = \\frac{5y-1}{y^2}$ এবং $f(a)=1$ হলে $a^2 + \\frac{1}{a^2}$ কত? [সিলেট 2023 আদলে]",
+          "workspace_lines": 2,
+          "teacher_solution_bn": "$a + 1/a = 5 \\Rightarrow a^2 + 1/a^2 = 23$।"
+        },
+        {
+          "id": "5.S4",
+          "difficulty": "hard",
+          "time_target": "4m",
+          "question_bn": "$f(x) = \\frac{3x+1}{3x-1}$; $\\frac{f(1/x^2)+1}{f(1/x^2)-1} = 12$ হলে ধনাত্মক $x$ কত? [দিনাজপুর 2024 আদলে]",
+          "workspace_lines": 2,
+          "teacher_solution_bn": "$\\frac{3}{x^2} = 12 \\Rightarrow x^2 = \\frac{1}{4} \\Rightarrow x = \\frac{1}{2}$।"
+        },
+        {
+          "id": "5.S5",
+          "difficulty": "hard",
+          "time_target": "4m",
+          "question_bn": "$f(x) = \\frac{4x-3}{2x-1}$ হলে $f(0) + f(1)$ কত? [SSC]",
+          "workspace_lines": 2,
+          "teacher_solution_bn": "$f(0)=3$, $f(1)=1$; যোগফল $= 4$।"
+        }
+      ],
+      "cqs": [
+        {
+          "id": "5.C1",
+          "difficulty": "hard",
+          "time_target": "15m",
+          "stem_bn": "$f(x) = \\frac{3x + 1}{3x - 1}$ ($x \\ne \\frac{1}{3}$) এবং $g(t) = \\frac{t^4 + t^2 + 1}{t^2}$ ($t \\ne 0$)। [দিনাজপুর 2024 ও NCTB 2.2 Q16]",
+          "parts": [
+            {
+              "label": "ক",
+              "marks": 2,
+              "question_bn": "$f(-1)$-এর মান নির্ণয় করো।",
+              "teacher_solution_bn": "$f(-1) = \\frac{-3+1}{-3-1} = \\frac{-2}{-4} = \\mathbf{\\frac{1}{2}}$।"
+            },
+            {
+              "label": "খ",
+              "marks": 4,
+              "question_bn": "দেখাও যে $g\\left(\\frac{1}{t}\\right) = g(t)$।",
+              "teacher_solution_bn": "$g(t) = t^2 + 1 + \\frac{1}{t^2}$।<br>$g\\left(\\frac{1}{t}\\right) = \\frac{1}{t^2} + 1 + t^2 = g(t)$ (প্রমাণিত)।"
+            },
+            {
+              "label": "গ",
+              "marks": 4,
+              "question_bn": "$\\frac{f(1/x^2)+1}{f(1/x^2)-1}$ সরল করে মান নির্ণয় করো এবং এর মান 3 হলে $x$ কত?",
+              "teacher_solution_bn": "$f(1/x^2) = \\frac{3+x^2}{3-x^2}$।<br>যোজন-বিয়োজন $= \\frac{6}{2x^2} = \\mathbf{\\frac{3}{x^2}}$।<br>$\\frac{3}{x^2} = 3 \\Rightarrow x^2 = 1 \\Rightarrow x = \\mathbf{\\pm 1}$।"
+            }
+          ]
+        },
+        {
+          "id": "5.C2",
+          "difficulty": "hard",
+          "time_target": "15m",
+          "stem_bn": "$f(y) = \\frac{7y - 1}{y^2}$ ($y \\ne 0$) এবং $h(a) = 2a^3 + ka^2 - 32$। [সিলেট 2023 ও ঢাকা 2023]",
+          "parts": [
+            {
+              "label": "ক",
+              "marks": 2,
+              "question_bn": "$h(2) = 0$ হলে $k$-এর মান নির্ণয় করো।",
+              "teacher_solution_bn": "$16 + 4k - 32 = 0 \\Rightarrow k = \\mathbf{4}$।"
+            },
+            {
+              "label": "খ",
+              "marks": 4,
+              "question_bn": "$f(a) = 1$ হলে প্রমাণ করো যে $a^2 + \\frac{1}{a^2} = 47$।",
+              "teacher_solution_bn": "$7a-1 = a^2 \\Rightarrow a + \\frac{1}{a} = 7 \\Rightarrow a^2 + \\frac{1}{a^2} = 7^2 - 2 = \\mathbf{47}$।"
+            },
+            {
+              "label": "গ",
+              "marks": 4,
+              "question_bn": "প্রমাণ করো যে $a^4 = 2207 - \\frac{1}{a^4}$।",
+              "teacher_solution_bn": "$\\left(a^2+\\frac{1}{a^2}\\right)^2 = 47^2 = 2209 \\Rightarrow a^4 + \\frac{1}{a^4} = 2207 \\Rightarrow a^4 = \\mathbf{2207 - \\frac{1}{a^4}}$ (প্রমাণিত)।"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type_id": "T6_CasioCalculatorMCQ",
+      "code": "টাইপ 6",
+      "title_bn": "ক্যালকুলেটর হ্যাক্স (Casio MS/ES/CW): দ্রুত MCQ সমাধান কৌশল",
+      "tier": "A",
+      "weighted_score": 78,
+      "tutor_credit_bn": "রাকিব ভাই (Rakib Calc Hacks PDF)",
+      "tutor_qr_url": "https://youtu.be/gCe1DMMxAFk",
+      "prerequisite_bridge": {
+        "label_bn": "ক্রমজোড় ও ফাংশনের মান নির্ণয় ঝালাই করো",
+        "qr_url": "https://drive.google.com/file/d/1UP0eJFIuQ07sg2nYiE9eLekBbcOm8gxf/view?usp=drivesdk"
+      },
+      "trigger_clue_bn": "SSC MCQ পরীক্ষার 30 মিনিটে 30টি দাগাতে চিহ্নের ভুল এড়িয়ে 10 সেকেন্ডে উত্তর বের করার Casio MS/ES/CW টেকনিক!",
+      "concept_bullets_bn": [
+        "ফাংশন মান নির্ণয়ে (যেমন $f(x) = x^4 - 7x^3 - 5, f(-1)$) হাতে হিসাব করলে মাইনাসে ভুল হতে পারে — CALC বাটনে বসালে ভুল 0%!",
+        "ক্রমজোড় সমীকরণ (x - 2y, 3x + 2y) = (1, 19) সরাসরি EQN মোডে a1, b1, c1, a2, b2, c2 বসিয়ে 10 সেকেন্ডে (x, y) বের করো!",
+        "অজানা $k$ নির্ণয়ে অপশন SOLVE বা CALC দিয়ে টেস্ট করলে খাতা-কলম ছাড়াই সঠিক উত্তর মিলে যায়।"
+      ],
+      "visual_block": {
+        "kind": "comparison_table",
+        "title_bn": "Casio ক্যালকুলেটর MCQ স্পিড হ্যাক্স (রাকিব ভাইয়ের নোট)",
+        "headers": [
+          "প্রশ্নের ধরন",
+          "fx-991ES Plus",
+          "fx-100MS / fx-991CW"
+        ],
+        "rows": [
+          [
+            "উপসেট ($2^n$)",
+            "2 → ^ → n → = (প্রকৃত: −1)",
+            "উভয়েই: 2 → ^ → n → ="
+          ],
+          [
+            "ক্রমজোড় সমতা",
+            "MODE → 5 (EQN) → 1",
+            "MS: MODE×3 → 1 → 2 | CW: HOME → Equation → Simul"
+          ],
+          [
+            "ফাংশন মান f(−1)",
+            "X-এর রাশি তুলে CALC → −1 → =",
+            "CW: x তুলে CALC (MS-এ CALC নেই)"
+          ],
+          [
+            "অজানা k নির্ণয়",
+            "ALPHA+CALC (=) সহ তুলে SHIFT → CALC → =",
+            "CW: HOME → Equation → Solver"
+          ]
+        ],
+        "caption_bn": "সতর্কতা: ES Plus-এ X^4 লেখার পর ▶ চেপে ঘাত থেকে বের হয়ে তারপর পরের পদ লিখবে!"
+      },
+      "model_problem": {
+        "question_bn": "$f(x) = x^4 + 7x^2 - 5$ হলে ক্যালকুলেটরে CALC ব্যবহার করে $f(-1)$-এর মান নির্ণয় করো। [দিনাজপুর 2017, ঢাকা 2019]",
+        "steps": [
+          {
+            "math_bn": "ক্যালকুলেটরে টাইপ করো: $X^4 + 7X^2 - 5$",
+            "rule_bn": "ALPHA + ) চেপে X তোলা হয়।"
+          },
+          {
+            "math_bn": "CALC চেপে $X = -1$ ইনপুট দিয়ে = চাপো",
+            "rule_bn": "ক্যালকুলেটর নিজেই $(-1)^4$ ও $(-1)^2$ হিসাব করে!"
+          },
+          {
+            "math_bn": "ফলাফল $= 3$",
+            "rule_bn": "হাতে যাচাই: $1 + 7 - 5 = 3$ (একদম নির্ভুল!)।",
+            "side_note_bn": "একইভাবে $f(2), f(-2), f(\\frac{1}{2})$ বের করতে আবার টাইপ করতে হয় না — শুধু CALC চাপো!"
+          }
+        ],
+        "answer_bn": "$3$"
+      },
+      "half_solved_bridge": {
+        "question_bn": "$f(x) = x^4 - 7x^3 - 5$ হলে $f(-1)$-এর মান বের করো। [Rakib Calc Hacks Slide 14]",
+        "starter_bn": "সতর্কতা: $(-1)^3 = -1$, তাই $-7(-1) = +7$। এবার $1 + 7 - 5$ হিসাব করো:",
+        "workspace_lines": 1,
+        "teacher_solution_bn": "$1 + 7 - 5 = 3$।"
+      },
+      "trap_alert_bn": "EQN মোডে c সবসময় সমান চিহ্নের <b>ডানপাশে</b> থাকতে হয়! সমীকরণ x - 2y - 1 = 0 থাকলে আগে x - 2y = 1 বানিয়ে তবেই c1 = 1 বসাবে।",
+      "motivation_bn": "ক্যালকুলেটর হ্যাক্সে 5 মিনিট বাঁচালে বাকি কঠিন MCQ ও রিভিশনের জন্য অনেক সময় পাবে!",
+      "mcqs": [
+        {
+          "id": "6.1",
+          "difficulty": "easy",
+          "time_target": "15s",
+          "stem_bn": "$f(x) = x^4 + 7x^2 - 5$ হলে $f(-1)$ কত? [দি.বো. 17, ঢা.বো. 19]",
+          "options": {
+            "ক": "1",
+            "খ": "3",
+            "গ": "11",
+            "ঘ": "13"
+          },
+          "correct_option": "খ",
+          "teacher_solution_bn": "$1 + 7 - 5 = 3$।",
+          "elimination_trick_bn": "CALC(-1) -> 3!"
+        },
+        {
+          "id": "6.2",
+          "difficulty": "easy",
+          "time_target": "15s",
+          "stem_bn": "$P = \\{1,4,5,6\\}$ হলে $P$-এর উপসেট কয়টি? [কু.বো. 22, ঢা.বো. 20]",
+          "options": {
+            "ক": "16",
+            "খ": "15",
+            "গ": "4",
+            "ঘ": "17"
+          },
+          "correct_option": "ক",
+          "teacher_solution_bn": "$2^4 = 16$।",
+          "elimination_trick_bn": "2^4 = 16!"
+        },
+        {
+          "id": "6.3",
+          "difficulty": "easy",
+          "time_target": "15s",
+          "stem_bn": "$P = \\{1,4,5,6\\}$ হলে $P$-এর প্রকৃত উপসেট কয়টি? [কু.বো. 22, রা.বো. 20]",
+          "options": {
+            "ক": "4",
+            "খ": "17",
+            "গ": "15",
+            "ঘ": "16"
+          },
+          "correct_option": "গ",
+          "teacher_solution_bn": "$2^4 - 1 = 15$।",
+          "elimination_trick_bn": "2^4 − 1 = 15!"
+        },
+        {
+          "id": "6.4",
+          "difficulty": "medium",
+          "time_target": "20s",
+          "stem_bn": "$A$ সেটের উপসেট 32 হলে সদস্য সংখ্যা কত? [রা.বো. 2023]",
+          "options": {
+            "ক": "3",
+            "খ": "4",
+            "গ": "5",
+            "ঘ": "8"
+          },
+          "correct_option": "গ",
+          "teacher_solution_bn": "$2^5 = 32 \\Rightarrow 5$।",
+          "elimination_trick_bn": "log2(32) = 5!"
+        },
+        {
+          "id": "6.5",
+          "difficulty": "medium",
+          "time_target": "20s",
+          "stem_bn": "$U$-এর উপসেট 64 হলে সদস্য সংখ্যা কত? [য.বো. 2017]",
+          "options": {
+            "ক": "6",
+            "খ": "2",
+            "গ": "5",
+            "ঘ": "4"
+          },
+          "correct_option": "ক",
+          "teacher_solution_bn": "$2^6 = 64 \\Rightarrow 6$।",
+          "elimination_trick_bn": "2^6 = 64!"
+        },
+        {
+          "id": "6.6",
+          "difficulty": "medium",
+          "time_target": "25s",
+          "stem_bn": "$(x - 2y, 3x + 2y) = (1, 19)$ হলে $(x, y)$ কত? [ঢা.বো. 2022]",
+          "options": {
+            "ক": "(9, 4)",
+            "খ": "(2, 5)",
+            "গ": "(5, 2)",
+            "ঘ": "(4, 9)"
+          },
+          "correct_option": "গ",
+          "teacher_solution_bn": "EQN মোড: x=5, y=2।",
+          "elimination_trick_bn": "EQN(1,−2,1; 3,2,19) -> (5, 2)!"
+        },
+        {
+          "id": "6.7",
+          "difficulty": "medium",
+          "time_target": "25s",
+          "stem_bn": "$x+y=7, x-y=5$ হলে $(x, y)$ কত? [কু.বো. 2016]",
+          "options": {
+            "ক": "(6, 1)",
+            "খ": "(6, 2)",
+            "গ": "(1, 6)",
+            "ঘ": "(2, 6)"
+          },
+          "correct_option": "ক",
+          "teacher_solution_bn": "$x=6, y=1$।",
+          "elimination_trick_bn": "EQN(1,1,7; 1,−1,5) -> (6, 1)!"
+        },
+        {
+          "id": "6.8",
+          "difficulty": "hard",
+          "time_target": "30s",
+          "stem_bn": "$f(x) = x^4 - 7x^3 - 5$ হলে $f(-1)$ কত? [Rakib Calc Hacks]",
+          "options": {
+            "ক": "-13",
+            "খ": "-11",
+            "গ": "3",
+            "ঘ": "11"
+          },
+          "correct_option": "গ",
+          "teacher_solution_bn": "$1 + 7 - 5 = 3$।",
+          "elimination_trick_bn": "CALC(-1) -> 3!"
+        },
+        {
+          "id": "6.9",
+          "difficulty": "hard",
+          "time_target": "30s",
+          "stem_bn": "$f(x) = x^3 + 5x - 3$ হলে $f\\left(\\frac{1}{2}\\right)$ কত? [Rakib Slide 12 আদলে]",
+          "options": {
+            "ক": "$\\frac{3}{8}$",
+            "খ": "$\\frac{5}{8}$",
+            "গ": "$-\\frac{5}{8}$",
+            "ঘ": "$-\\frac{3}{8}$"
+          },
+          "correct_option": "ঘ",
+          "teacher_solution_bn": "$\\frac{1}{8} + \\frac{5}{2} - 3 = \\frac{1 + 20 - 24}{8} = -\\frac{3}{8}$।",
+          "elimination_trick_bn": "CALC(0.5) = -0.375 = -3/8!"
+        },
+        {
+          "id": "6.10",
+          "difficulty": "hard",
+          "time_target": "35s",
+          "stem_bn": "$f(x) = x^3 + kx^2 - 4x - 8$; $f(-2)=0$ হলে $k$ কত? [দি.বো. 2023]",
+          "options": {
+            "ক": "1",
+            "খ": "2",
+            "গ": "3",
+            "ঘ": "4"
+          },
+          "correct_option": "খ",
+          "teacher_solution_bn": "$-8 + 4k + 8 - 8 = 0 \\Rightarrow k = 2$।",
+          "elimination_trick_bn": "SOLVE: 4k = 8 -> k = 2!"
+        }
+      ],
+      "short_questions": [
+        {
+          "id": "6.S1",
+          "difficulty": "easy",
+          "time_target": "2m",
+          "question_bn": "EQN মোডে $(x-2y, 3x+2y)=(1,19)$ সমাধানের সহগগুলো ($a_1,b_1,c_1,a_2,b_2,c_2$) লেখো। [ঢা.বো. 22]",
+          "workspace_lines": 1,
+          "teacher_solution_bn": "$a_1=1, b_1=-2, c_1=1;\\ a_2=3, b_2=2, c_2=19$।"
+        },
+        {
+          "id": "6.S2",
+          "difficulty": "medium",
+          "time_target": "2m",
+          "question_bn": "$f(x) = x^4 + 5x - 3$ হলে $f(-1)$ ও $f(2)$ বের করো। [Rakib Slide 12]",
+          "workspace_lines": 2,
+          "teacher_solution_bn": "$f(-1) = 1 - 5 - 3 = -7$; $f(2) = 16 + 10 - 3 = 23$।"
+        },
+        {
+          "id": "6.S3",
+          "difficulty": "medium",
+          "time_target": "2m",
+          "question_bn": "ক্যালকুলেটরে EQN দিয়ে সমাধান শেষে আবার সাধারণ মোডে ফেরার ধাপ কী? [Rakib]",
+          "workspace_lines": 1,
+          "teacher_solution_bn": "MODE → 1 (COMP)!"
+        },
+        {
+          "id": "6.S4",
+          "difficulty": "hard",
+          "time_target": "3m",
+          "question_bn": "$f(x) = x^3 - 3x^2 + 2x$ হলে $f(0), f(1), f(2)$ নির্ণয় করে মন্তব্য লেখো। [SSC]",
+          "workspace_lines": 2,
+          "teacher_solution_bn": "সবগুলোর মান 0 — অর্থাৎ 0, 1, 2 হলো সমীকরণটির তিনটি মূল!"
+        },
+        {
+          "id": "6.S5",
+          "difficulty": "hard",
+          "time_target": "3m",
+          "question_bn": "কোনো সেটের উপসেট 1024 হলে $n$ কত? [SSC]",
+          "workspace_lines": 1,
+          "teacher_solution_bn": "$2^{10} = 1024 \\Rightarrow n = 10$।"
+        }
+      ],
+      "cqs": [
+        {
+          "id": "6.C1",
+          "difficulty": "hard",
+          "time_target": "15m",
+          "stem_bn": "$f(x) = x^4 + kx^2 - 5$ এবং $A = \\{x \\in \\mathbb{N} : x$ মৌলিক ও $2 \\le x \\le 7\\}$। [ঢাকা 2023 ও দিনাজপুর 2017 সমন্বিত]",
+          "parts": [
+            {
+              "label": "ক",
+              "marks": 2,
+              "question_bn": "$f(-1) = 3$ হলে $k$-এর মান নির্ণয় করো।",
+              "teacher_solution_bn": "$1 + k - 5 = 3 \\Rightarrow k = \\mathbf{7}$।"
+            },
+            {
+              "label": "খ",
+              "marks": 4,
+              "question_bn": "$k = 7$ ধরে $f(0), f(1), f(-1), f(2)$ নির্ণয় করো এবং দেখাও যে $f(x) = f(-x)$।",
+              "teacher_solution_bn": "$f(0)=-5, f(1)=3, f(-1)=3, f(2)=16+28-5=39$।<br>$f(-x)=(-x)^4+7(-x)^2-5 = x^4+7x^2-5 = f(x)$ (প্রমাণিত)।"
+            },
+            {
+              "label": "গ",
+              "marks": 4,
+              "question_bn": "$P(A)$ নির্ণয় করে দেখাও যে $n(P(A)) = 2^n$।",
+              "teacher_solution_bn": "$A = \\{2, 3, 5, 7\\}$ ($n = 4$)।<br>$P(A) = \\{\\{2,3,5,7\\}, \\{2,3,5\\}, \\{2,3,7\\}, \\{2,5,7\\}, \\{3,5,7\\}, \\{2,3\\}, \\{2,5\\}, \\{2,7\\}, \\{3,5\\}, \\{3,7\\}, \\{5,7\\}, \\{2\\}, \\{3\\}, \\{5\\}, \\{7\\}, \\emptyset\\}$<br>মোট উপাদান $= 1+4+6+4+1 = 16 = 2^4 = 2^n$ (দেখানো হলো)।"
+            }
+          ]
+        },
+        {
+          "id": "6.C2",
+          "difficulty": "medium",
+          "time_target": "15m",
+          "stem_bn": "$S_1 : (6x - y, 13) = (1, 3x + 2y)$ এবং $U = \\{1,2,3,4,5,6\\}$। [NCTB 2.1 Q7গ ও SSC]",
+          "parts": [
+            {
+              "label": "ক",
+              "marks": 2,
+              "question_bn": "$S_1$ থেকে প্রাপ্ত সমীকরণ দুটি আদর্শ আকারে ($ax+by=c$) লেখো।",
+              "teacher_solution_bn": "$6x - y = 1$ এবং $3x + 2y = 13$।"
+            },
+            {
+              "label": "খ",
+              "marks": 4,
+              "question_bn": "সমীকরণ দুটি সমাধান করে $(x, y)$ নির্ণয় করো এবং $P(\\{x, y\\})$ লেখো।",
+              "teacher_solution_bn": "সমাধান: $x = 1, y = 5 \\Rightarrow (1, 5)$।<br>$P(\\{1, 5\\}) = \\mathbf{\\{\\{1,5\\}, \\{1\\}, \\{5\\}, \\emptyset\\}}$।"
+            },
+            {
+              "label": "গ",
+              "marks": 4,
+              "question_bn": "(খ)-এ প্রাপ্ত $A = \\{x, y\\}$ এবং $B = \\{2, 4, 5\\}$ হলে $(A \\cup B)\\text{'}$ নির্ণয় করে $A\\text{'} \\cap B\\text{'}$-এর সাথে সমান দেখাও।",
+              "teacher_solution_bn": "$A\\cup B=\\{1,2,4,5\\} \\Rightarrow (A\\cup B)'=\\mathbf{\\{3,6\\}}$।<br>$A'=\\{2,3,4,6\\}, B'=\\{1,3,6\\} \\Rightarrow A'\\cap B'=\\mathbf{\\{3,6\\}}$ (সমান)।"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "mixed_challenge": {
+    "title_bn": "অধ্যায় সমাপনী মিক্সড চ্যালেঞ্জ (SSC Board Pack)",
+    "mcqs": [
+      {
+        "id": "M.1",
+        "difficulty": "hard",
+        "stem_bn": "$A=\\{2,3,5,7,11\\}$-এর প্রকৃত উপসেট কয়টি? [মিশ্র অনুশীলন]",
+        "options": {
+          "ক": "30",
+          "খ": "63",
+          "গ": "32",
+          "ঘ": "31"
+        },
+        "correct_option": "ঘ",
+        "teacher_solution_bn": "$2^5 - 1 = 31$।",
+        "elimination_trick_bn": "32 − 1 = 31!"
+      },
+      {
+        "id": "M.2",
+        "difficulty": "hard",
+        "stem_bn": "$f(x) = x^3 - 6x^2 + 11x - 6$ হলে $f(3)$ কত? [মিশ্র অনুশীলন]",
+        "options": {
+          "ক": "2",
+          "খ": "0",
+          "গ": "6",
+          "ঘ": "-6"
+        },
+        "correct_option": "খ",
+        "teacher_solution_bn": "$27 - 54 + 33 - 6 = 0$।",
+        "elimination_trick_bn": "60 − 60 = 0!"
+      },
+      {
+        "id": "M.3",
+        "difficulty": "hard",
+        "stem_bn": "$(x+y, x-y) = (10, 4)$ হলে $xy$ কত? [মিশ্র অনুশীলন]",
+        "options": {
+          "ক": "24",
+          "খ": "28",
+          "গ": "25",
+          "ঘ": "21"
+        },
+        "correct_option": "ঘ",
+        "teacher_solution_bn": "$x=7, y=3 \\Rightarrow xy = 21$।",
+        "elimination_trick_bn": "7 × 3 = 21!"
+      },
+      {
+        "id": "M.4",
+        "difficulty": "hard",
+        "stem_bn": "একটি সেটের প্রকৃত উপসেট 15টি হলে $P(A)$-এর উপাদান সংখ্যা কত? [মিশ্র অনুশীলন]",
+        "options": {
+          "ক": "16",
+          "খ": "15",
+          "গ": "4",
+          "ঘ": "32"
+        },
+        "correct_option": "ক",
+        "teacher_solution_bn": "$15 + 1 = 16$।",
+        "elimination_trick_bn": "16!"
+      },
+      {
+        "id": "M.5",
+        "difficulty": "hard",
+        "stem_bn": "$U=\\{1,2,3,4,5\\}, A=\\{1,2\\}, B=\\{2,3\\}$ হলে $(A\\cup B)'$ কত? [মিশ্র অনুশীলন]",
+        "options": {
+          "ক": "$\\{4\\}$",
+          "খ": "$\\{1,3\\}$",
+          "গ": "$\\{2\\}$",
+          "ঘ": "$\\{4,5\\}$"
+        },
+        "correct_option": "ঘ",
+        "teacher_solution_bn": "$U \\setminus \\{1,2,3\\} = \\{4, 5\\}$।",
+        "elimination_trick_bn": "{4, 5}!"
+      },
+      {
+        "id": "M.6",
+        "difficulty": "hard",
+        "stem_bn": "$f(x)=\\frac{x+2}{x-2}$ হলে $f(3)$ ও $f(4)$-এর গুণফল কত? [মিশ্র অনুশীলন]",
+        "options": {
+          "ক": "15",
+          "খ": "12",
+          "গ": "10",
+          "ঘ": "18"
+        },
+        "correct_option": "ক",
+        "teacher_solution_bn": "$f(3)=5, f(4)=3 \\Rightarrow 5 \\times 3 = 15$।",
+        "elimination_trick_bn": "5 × 3 = 15!"
+      }
+    ],
+    "cqs": [
+      {
+        "id": "M.C1",
+        "difficulty": "hard",
+        "stem_bn": "$A = \\{x \\in \\mathbb{N} : x^2 - 7x + 12 = 0\\}$, $B = \\{x \\in \\mathbb{N} : x$ মৌলিক ও $x < 7\\}$ এবং $f(x) = \\frac{2x+3}{2x-3}$ ($x \\ne \\frac{3}{2}$)। [SSC মিক্সড]",
+        "parts": [
+          {
+            "label": "ক",
+            "marks": 2,
+            "question_bn": "$A$ ও $B$ তালিকা পদ্ধতিতে প্রকাশ করো।",
+            "teacher_solution_bn": "$A = \\mathbf{\\{3, 4\\}}$, $B = \\mathbf{\\{2, 3, 5\\}}$।"
+          },
+          {
+            "label": "খ",
+            "marks": 4,
+            "question_bn": "$P(A \\cup B)$ নির্ণয় করে এর উপাদান সংখ্যা $2^n$ সমর্থন করে দেখাও।",
+            "teacher_solution_bn": "$A \\cup B = \\{2, 3, 4, 5\\}$ ($n = 4$)।<br>$P(A \\cup B) = \\{\\{2,3,4,5\\}, \\{2,3,4\\}, \\{2,3,5\\}, \\{2,4,5\\}, \\{3,4,5\\}, \\{2,3\\}, \\{2,4\\}, \\{2,5\\}, \\{3,4\\}, \\{3,5\\}, \\{4,5\\}, \\{2\\}, \\{3\\}, \\{4\\}, \\{5\\}, \\emptyset\\}$<br>মোট উপাদান $= 1+4+6+4+1 = 16 = 2^4 = 2^n$ (দেখানো হলো)।"
+          },
+          {
+            "label": "গ",
+            "marks": 4,
+            "question_bn": "$\\frac{f(1/x)+1}{f(1/x)-1} = 4$ হলে $x$-এর মান নির্ণয় করো।",
+            "teacher_solution_bn": "$f(1/x)=\\frac{2+3x}{2-3x} \\Rightarrow \\text{যোজন-বিয়োজন} = \\frac{4}{6x} = \\frac{2}{3x}$।<br>$\\frac{2}{3x} = 4 \\Rightarrow 12x = 2 \\Rightarrow x = \\mathbf{\\frac{1}{6}}$।"
+          }
+        ]
+      },
+      {
+        "id": "M.C2",
+        "difficulty": "hard",
+        "stem_bn": "$P = \\{1,2,3,4\\}$, $R = \\{(x, y) : x \\in P, y \\in P, y = x + 1\\}$ এবং $(3x-2, 5) = (7, 2y+1)$। [SSC মিক্সড]",
+        "parts": [
+          {
+            "label": "ক",
+            "marks": 2,
+            "question_bn": "ক্রমজোড় সমতা থেকে $(x, y)$ নির্ণয় করো।",
+            "teacher_solution_bn": "$3x-2=7 \\Rightarrow x=3$; $2y+1=5 \\Rightarrow y=2$। উত্তর: $\\mathbf{(3, 2)}$।"
+          },
+          {
+            "label": "খ",
+            "marks": 4,
+            "question_bn": "$R$ তালিকা পদ্ধতিতে প্রকাশ করে ডোমেন ও রেঞ্জ নির্ণয় করো।",
+            "teacher_solution_bn": "$R = \\mathbf{\\{(1,2),(2,3),(3,4)\\}}$; ডোমেন $=\\mathbf{\\{1,2,3\\}}$, রেঞ্জ $=\\mathbf{\\{2,3,4\\}}$।"
+          },
+          {
+            "label": "গ",
+            "marks": 4,
+            "question_bn": "$P(\\text{Dom } R \\cap \\text{Range } R)$ নির্ণয় করো।",
+            "teacher_solution_bn": "$\\text{Dom } R \\cap \\text{Range } R = \\{2, 3\\}$।<br>$P(\\{2,3\\}) = \\mathbf{\\{\\{2,3\\}, \\{2\\}, \\{3\\}, \\emptyset\\}}$।"
+          }
+        ]
+      }
+    ]
+  },
+  "cheat_sheet": {
+    "title_bn": "এক নজরে SSC প্যাক — অধ্যায় 2: সেট ও ফাংশন",
+    "subtitle_bn": "বোর্ড পরীক্ষার আগে 5 মিনিটে দ্রুত রিভিশন",
+    "items": [
+      {
+        "heading_bn": "টাইপ 1: সেট গঠন",
+        "formula_bn": "N={1,2,3...}, Z={...-1,0,1...}, ক্ষুদ্রতম মৌলিক = 2।",
+        "trap_bn": "x < 7 বনাম x ≤ 7 চিহ্ন খেয়াল রেখো!"
+      },
+      {
+        "heading_bn": "টাইপ 2: শক্তি সেট (খ)",
+        "formula_bn": "মোট = $2^n$; প্রকৃত = $2^n - 1$; 4 উপাদানে 1+4+6+4+1 = 16।",
+        "trap_bn": "বাইরের { } এবং ∅ কখনো বাদ দিবে না!"
+      },
+      {
+        "heading_bn": "টাইপ 3: ডি মরগান ও অভেদ",
+        "formula_bn": "$(A\\cup B)' = A'\\cap B'$; $(A\\cap B)' = A'\\cup B'$।",
+        "trap_bn": "সেট প্রমাণে সম্পূর্ণ উপাদান তালিকা দেখাও!"
+      },
+      {
+        "heading_bn": "টাইপ 4: ক্রমজোড় ও অন্বয়",
+        "formula_bn": "$(a,b)=(c,d) \\Rightarrow a=c, b=d$; ডোমেন=1ম, রেঞ্জ=2য়।",
+        "trap_bn": "অন্বয়ে y অবশ্যই 2য় সেটের সদস্য হতে হবে!"
+      },
+      {
+        "heading_bn": "টাইপ 5: যোজন-বিয়োজন",
+        "formula_bn": "$\\frac{u+1}{u-1}=k \\Rightarrow u=\\frac{k+1}{k-1}$ ($k \\ne 1$); $t \\to t^2-2 \\to (t^2-2)^2-2$।",
+        "trap_bn": "হরে বিয়োগের পর চিহ্ন পাল্টাতে ভুলো না!"
+      },
+      {
+        "heading_bn": "টাইপ 6: Casio হ্যাক্স",
+        "formula_bn": "EQN: ES MODE 5 1 | MS MODE×3 1 2 | CW HOME → Equation।",
+        "trap_bn": "EQN-এ c কে ডানপাশে নিয়ে তবেই ইনপুট দাও!"
+      }
+    ],
+    "quick_values_bn": [
+      "SSC বোর্ড (2023-24) প্যাটার্ন: (ক) সেট-গঠন/f(a) [2] + (খ) P(A) 2^n প্রমাণ [4] + (গ) অন্বয় বা মূলদ ফাংশন [4]"
+    ]
+  },
+  "verification_suite": [
+    {
+      "id": "C10-2-V01",
+      "kind": "sympy_eval",
+      "expr": "2**2 - 5*2 + 6",
+      "expected": "0",
+      "desc": "Dinajpur 2024 root 2"
+    },
+    {
+      "id": "C10-2-V02",
+      "kind": "sympy_eval",
+      "expr": "3**2 - 5*3 + 6",
+      "expected": "0",
+      "desc": "Dinajpur 2024 root 3"
+    },
+    {
+      "id": "C10-2-V03",
+      "kind": "set_op",
+      "op": "intersection",
+      "A": [
+        2,
+        3,
+        5,
+        7,
+        11
+      ],
+      "B": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "expected": [
+        3,
+        5,
+        7,
+        11
+      ],
+      "desc": "Cumilla 2023 B∩C"
+    },
+    {
+      "id": "C10-2-V04",
+      "kind": "set_op",
+      "op": "power_count",
+      "A": [
+        3,
+        5,
+        7,
+        11
+      ],
+      "expected": 16,
+      "desc": "Cumilla 2023 n(P(B∩C))=16"
+    },
+    {
+      "id": "C10-2-V05",
+      "kind": "set_op",
+      "op": "proper_subset_count",
+      "A": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "expected": 15,
+      "desc": "Dhaka 2023 proper=15"
+    },
+    {
+      "id": "C10-2-V06",
+      "kind": "set_op",
+      "op": "power_count",
+      "A": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "expected": 32,
+      "desc": "Rajshahi 2023 = 32"
+    },
+    {
+      "id": "C10-2-V07",
+      "kind": "set_op",
+      "op": "power_count",
+      "A": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "expected": 64,
+      "desc": "Jessore 2017 = 64"
+    },
+    {
+      "id": "C10-2-V08",
+      "kind": "sympy_eval",
+      "expr": "2**6 - 2**4",
+      "expected": "48",
+      "desc": "4->6 growth = 48"
+    },
+    {
+      "id": "C10-2-V09",
+      "kind": "set_op",
+      "op": "diff",
+      "A": [
+        2,
+        3,
+        5,
+        7,
+        11
+      ],
+      "B": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "expected": [
+        2
+      ],
+      "desc": "B\\C = {2}"
+    },
+    {
+      "id": "C10-2-V10",
+      "kind": "set_op",
+      "op": "diff",
+      "A": [
+        1,
+        3,
+        5,
+        7,
+        9,
+        11
+      ],
+      "B": [
+        2,
+        3,
+        5,
+        7,
+        11
+      ],
+      "expected": [
+        1,
+        9
+      ],
+      "desc": "C\\B = {1,9}"
+    },
+    {
+      "id": "C10-2-V11",
+      "kind": "set_op",
+      "op": "complement",
+      "U": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "A": [
+        1,
+        2,
+        3,
+        5,
+        6
+      ],
+      "expected": [
+        4,
+        7
+      ],
+      "desc": "De Morgan = {4,7}"
+    },
+    {
+      "id": "C10-2-V12",
+      "kind": "set_op",
+      "op": "complement",
+      "U": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "A": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "expected": [
+        7
+      ],
+      "desc": "C1 = {7}"
+    },
+    {
+      "id": "C10-2-V13",
+      "kind": "set_op",
+      "op": "complement",
+      "U": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "A": [
+        4,
+        6
+      ],
+      "expected": [
+        1,
+        2,
+        3,
+        5,
+        7
+      ],
+      "desc": "C1(g)"
+    },
+    {
+      "id": "C10-2-V14",
+      "kind": "sympy_eval",
+      "expr": "(a*c - c*a)",
+      "expected": "0",
+      "desc": "Q7kh eq1"
+    },
+    {
+      "id": "C10-2-V15",
+      "kind": "sympy_eval",
+      "expr": "(a*a - c*c) - (a**2 - c**2)",
+      "expected": "0",
+      "desc": "Q7kh eq2"
+    },
+    {
+      "id": "C10-2-V16",
+      "kind": "relation_check",
+      "A": [
+        -2,
+        -1,
+        0,
+        1,
+        2
+      ],
+      "B": [
+        -2,
+        -1,
+        0,
+        1,
+        2
+      ],
+      "rule": "y == x**2 - 2",
+      "expected_domain": [
+        -2,
+        -1,
+        0,
+        1,
+        2
+      ],
+      "expected_range": [
+        -2,
+        -1,
+        2
+      ],
+      "desc": "C2 Q rel"
+    },
+    {
+      "id": "C10-2-V17",
+      "kind": "relation_check",
+      "A": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "B": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rule": "x + y == 2",
+      "expected_pairs": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "desc": "x+y=2"
+    },
+    {
+      "id": "C10-2-V18",
+      "kind": "relation_check",
+      "A": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "B": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "rule": "y == x + 1",
+      "expected_pairs": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "desc": "M.C2 R"
+    },
+    {
+      "id": "C10-2-V19",
+      "kind": "sympy_eval",
+      "expr": "7**2 - 2",
+      "expected": "47",
+      "desc": "Sylhet 2023 = 47"
+    },
+    {
+      "id": "C10-2-V20",
+      "kind": "sympy_eval",
+      "expr": "47**2 - 2",
+      "expected": "2207",
+      "desc": "Sylhet 2023 = 2207"
+    },
+    {
+      "id": "C10-2-V21",
+      "kind": "sympy_eval",
+      "expr": "4**2 - 2",
+      "expected": "14",
+      "desc": "14"
+    },
+    {
+      "id": "C10-2-V22",
+      "kind": "sympy_eval",
+      "expr": "14**2 - 2",
+      "expected": "194",
+      "desc": "194"
+    },
+    {
+      "id": "C10-2-V23",
+      "kind": "sympy_eval",
+      "expr": "((2/x+1)/(2/x-1)+1)/((2/x+1)/(2/x-1)-1) - 2/x",
+      "expected": "0",
+      "desc": "5.3 fn"
+    },
+    {
+      "id": "C10-2-V24",
+      "kind": "sympy_eval",
+      "expr": "((3/x**2+1)/(3/x**2-1)+1)/((3/x**2+1)/(3/x**2-1)-1) - 3/x**2",
+      "expected": "0",
+      "desc": "Dinajpur 2024 fn"
+    },
+    {
+      "id": "C10-2-V25",
+      "kind": "sympy_eval",
+      "expr": "((x+1)/(x-1)+1)/((x+1)/(x-1)-1) - x",
+      "expected": "0",
+      "desc": "f(f(x))=x"
+    },
+    {
+      "id": "C10-2-V26",
+      "kind": "sympy_eval",
+      "expr": "(4 - 5*5)/(3 - 2*5)",
+      "expected": "3",
+      "desc": "Dhaka 2023 x=5"
+    },
+    {
+      "id": "C10-2-V27",
+      "kind": "sympy_eval",
+      "expr": "(-1)**4 + 7*(-1)**2 - 5",
+      "expected": "3",
+      "desc": "Dinajpur 2017 f(-1)"
+    },
+    {
+      "id": "C10-2-V28",
+      "kind": "sympy_eval",
+      "expr": "(-1)**4 - 7*(-1)**3 - 5",
+      "expected": "3",
+      "desc": "Rakib Calc f(-1)"
+    },
+    {
+      "id": "C10-2-V29",
+      "kind": "sympy_eval",
+      "expr": "(1/2)**3 + 5*(1/2) - 3",
+      "expected": "-3/8",
+      "desc": "f(1/2)=-3/8"
+    },
+    {
+      "id": "C10-2-V30",
+      "kind": "sympy_eval",
+      "expr": "(-2)**3 + 2*(-2)**2 - 4*(-2) - 8",
+      "expected": "0",
+      "desc": "Dinajpur 2023 k=2"
+    },
+    {
+      "id": "C10-2-V31",
+      "kind": "sympy_eval",
+      "expr": "2**4 + 7*2**2 - 5",
+      "expected": "39",
+      "desc": "6.C1 f(2)=39"
+    },
+    {
+      "id": "C10-2-V32",
+      "kind": "sympy_eval",
+      "expr": "((2/x+3)/(2/x-3)+1)/((2/x+3)/(2/x-3)-1) - 2/(3*x)",
+      "expected": "0",
+      "desc": "M.C1 fn"
+    },
+    {
+      "id": "C10-2-V33",
+      "kind": "sympy_eval",
+      "expr": "2/(3*(1/6))",
+      "expected": "4",
+      "desc": "M.C1 x=1/6"
+    },
+    {
+      "id": "C10-2-V34",
+      "kind": "sympy_eval",
+      "expr": "3**3 - 6*3**2 + 11*3 - 6",
+      "expected": "0",
+      "desc": "M.2 f(3)=0"
+    },
+    {
+      "id": "C10-2-V35",
+      "kind": "sympy_eval",
+      "expr": "7*3",
+      "expected": "21",
+      "desc": "M.3 xy=21"
+    },
+    {
+      "id": "C10-2-V36",
+      "kind": "sympy_eval",
+      "expr": "((3+2)/(3-2))*((4+2)/(4-2))",
+      "expected": "15",
+      "desc": "M.6 = 15"
+    },
+    {
+      "id": "C10-2-V37",
+      "kind": "sympy_eval",
+      "expr": "16 + 4*4 - 32",
+      "expected": "0",
+      "desc": "Dhaka 2023 k=4"
+    },
+    {
+      "id": "C10-2-V38",
+      "kind": "set_op",
+      "op": "complement",
+      "U": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "A": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "expected": [
+        3,
+        6
+      ],
+      "desc": "6.C2 (A∪B)'={3,6}"
+    },
+    {
+      "id": "C10-2-V39",
+      "kind": "set_op",
+      "op": "complement",
+      "U": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "A": [
+        1,
+        2,
+        3
+      ],
+      "expected": [
+        4,
+        5
+      ],
+      "desc": "M.5 = {4,5}"
+    },
+    {
+      "id": "C10-2-V40",
+      "kind": "sympy_eval",
+      "expr": "(13/5)**2 + (11/5)**2",
+      "expected": "58/5",
+      "desc": "4.S4 = 58/5"
+    }
+  ]
+}

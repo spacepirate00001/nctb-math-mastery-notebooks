@@ -187,10 +187,91 @@ def check_spec(spec: dict) -> tuple[bool, str, str]:
         f = Fraction(spec["num"], spec["den"])
         exp = parse_repeating(spec["expected"])
         return f == exp, str(exp), str(f)
+    elif kind == "ratio_simplify":
+        vals = [Fraction(str(x)) for x in spec["values"]]
+        # Clear denominators
+        den_lcm = math.lcm(*(v.denominator for v in vals))
+        ints = [int(v * den_lcm) for v in vals]
+        g = math.gcd(*ints)
+        got = [x // g for x in ints]
+        exp = [int(x) for x in spec["expected"]]
+        return got == exp, str(got), str(exp)
+    elif kind == "interest_calc":
+        P = Fraction(str(spec["P"]))
+        r = Fraction(str(spec["r"]))
+        n = int(spec["n"])
+        mode = spec["mode"]
+        if mode == "simple_I":
+            got_f = P * r * n
+        elif mode == "simple_A":
+            got_f = P * (1 + r * n)
+        elif mode == "compound_C":
+            got_f = P * ((1 + r) ** n)
+        elif mode == "compound_CI":
+            got_f = P * ((1 + r) ** n - 1)
+        elif mode == "ci_minus_si":
+            got_f = P * ((1 + r) ** n - 1) - (P * r * n)
+        else:
+            raise ValueError(f"Unknown interest_calc mode: {mode}")
+        if "places" in spec:
+            q = Decimal("10") ** (-int(spec["places"]))
+            got_s = str((Decimal(got_f.numerator) / Decimal(got_f.denominator)).quantize(q, rounding=ROUND_HALF_UP))
+            exp_s = str(spec["expected"])
+            return got_s == exp_s, got_s, exp_s
+        exp_f = Fraction(str(spec["expected"]))
+        return got_f == exp_f, str(got_f), str(exp_f)
+    elif kind == "set_op":
+        A = set(spec.get("A", []))
+        B = set(spec.get("B", []))
+        U = set(spec.get("U", []))
+        op = spec["op"]
+        if op == "union":
+            got = sorted(A | B)
+        elif op == "intersection":
+            got = sorted(A & B)
+        elif op == "diff":
+            got = sorted(A - B)
+        elif op == "complement":
+            got = sorted(U - A)
+        elif op == "power_count":
+            got = 2 ** len(A)
+        elif op == "proper_subset_count":
+            got = 2 ** len(A) - 1
+        elif op == "cartesian_count":
+            got = len(A) * len(B)
+        else:
+            raise ValueError(f"Unknown set_op: {op}")
+        exp = spec["expected"]
+        if isinstance(exp, list):
+            exp = sorted(exp)
+        return got == exp, str(got), str(exp)
+    elif kind == "relation_check":
+        A = list(spec.get("A", []))
+        B = list(spec.get("B", []))
+        rule = spec["rule"]
+        pairs = []
+        for x in A:
+            for y in B:
+                if eval(rule, {"__builtins__": {}}, {"x": x, "y": y, "abs": abs}):
+                    pairs.append([x, y])
+        exp_pairs = spec.get("expected_pairs")
+        exp_dom = spec.get("expected_domain")
+        exp_rng = spec.get("expected_range")
+        dom = sorted({p[0] for p in pairs})
+        rng = sorted({p[1] for p in pairs})
+        ok = True
+        if exp_pairs is not None:
+            ok = ok and (sorted(pairs) == sorted(exp_pairs))
+        if exp_dom is not None:
+            ok = ok and (dom == sorted(exp_dom))
+        if exp_rng is not None:
+            ok = ok and (rng == sorted(exp_rng))
+        return ok, f"pairs={pairs}, dom={dom}, rng={rng}", f"pairs={exp_pairs}, dom={exp_dom}, rng={exp_rng}"
     else:
         raise ValueError(f"Unknown verify kind: {kind}")
 
 def main():
+    import re
     parser = argparse.ArgumentParser()
     parser.add_argument(
         "--chapter-dir",
@@ -203,7 +284,11 @@ def main():
     if not ch_dir.is_absolute():
         ch_dir = REPO / ch_dir
 
-    content_path = ch_dir / "verified/ch01_content.json"
+    m_ch = re.search(r"ch-(\d{2})", ch_dir.name)
+    ch_tag = f"ch{m_ch.group(1)}" if m_ch else "ch01"
+    content_path = ch_dir / f"verified/{ch_tag}_content.json"
+    if not content_path.exists():
+        content_path = ch_dir / "verified/ch01_content.json"
     report_path = ch_dir / "verified/sympy_report.json"
 
     if not content_path.exists():
@@ -260,7 +345,11 @@ def main():
         qr_url = t.get("tutor_qr_url", "")
         if "youtube.com/playlist?list=" in qr_url:
             schema_errors.append(f"{t.get('type_id')}: playlist URL forbidden in tutor_qr_url ({qr_url})")
-        long_vids = ("ufCizoFpCZs", "92AoXvTET6w", "QgxwYO7YNXQ", "I8Z9252rN38", "YpX87BmgtC0", "xwWF2OIV7CI", "4OlgX3-iMrQ")
+        long_vids = (
+            "ufCizoFpCZs", "92AoXvTET6w", "QgxwYO7YNXQ", "I8Z9252rN38", "YpX87BmgtC0", "xwWF2OIV7CI", "4OlgX3-iMrQ",
+            "DRLzm6KLASs", "nfwZ7derrr4", "gNmbEF_Lsdw", "p37CKNpljYY", "TH7mbFWQznY", "xwXIqnmDOoE",
+            "kci75cIyOow", "m1hKLqTiNuE", "6JiBrMNZXkY", "Z8zTS9ZvEk8",
+        )
         if any(vid in qr_url for vid in long_vids) and ("?t=" not in qr_url and "&t=" not in qr_url):
             schema_errors.append(f"{t.get('type_id')}: long One-Shot tutor_qr_url missing ?t= timestamp ({qr_url})")
 

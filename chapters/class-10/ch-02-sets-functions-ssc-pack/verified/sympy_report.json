@@ -1,0 +1,330 @@
+{
+  "chapter": "class-10/ch-02-sets-functions-ssc-pack",
+  "total_math_checks": 40,
+  "passed_checks": 40,
+  "failed_checks": 0,
+  "schema_errors": [],
+  "status": "PASS",
+  "details": [
+    {
+      "id": "C10-2-V01",
+      "desc": "Dinajpur 2024 root 2",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "0",
+      "expected": "0"
+    },
+    {
+      "id": "C10-2-V02",
+      "desc": "Dinajpur 2024 root 3",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "0",
+      "expected": "0"
+    },
+    {
+      "id": "C10-2-V03",
+      "desc": "Cumilla 2023 B∩C",
+      "kind": "set_op",
+      "passed": true,
+      "got": "[3, 5, 7, 11]",
+      "expected": "[3, 5, 7, 11]"
+    },
+    {
+      "id": "C10-2-V04",
+      "desc": "Cumilla 2023 n(P(B∩C))=16",
+      "kind": "set_op",
+      "passed": true,
+      "got": "16",
+      "expected": "16"
+    },
+    {
+      "id": "C10-2-V05",
+      "desc": "Dhaka 2023 proper=15",
+      "kind": "set_op",
+      "passed": true,
+      "got": "15",
+      "expected": "15"
+    },
+    {
+      "id": "C10-2-V06",
+      "desc": "Rajshahi 2023 = 32",
+      "kind": "set_op",
+      "passed": true,
+      "got": "32",
+      "expected": "32"
+    },
+    {
+      "id": "C10-2-V07",
+      "desc": "Jessore 2017 = 64",
+      "kind": "set_op",
+      "passed": true,
+      "got": "64",
+      "expected": "64"
+    },
+    {
+      "id": "C10-2-V08",
+      "desc": "4->6 growth = 48",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "48",
+      "expected": "48"
+    },
+    {
+      "id": "C10-2-V09",
+      "desc": "B\\C = {2}",
+      "kind": "set_op",
+      "passed": true,
+      "got": "[2]",
+      "expected": "[2]"
+    },
+    {
+      "id": "C10-2-V10",
+      "desc": "C\\B = {1,9}",
+      "kind": "set_op",
+      "passed": true,
+      "got": "[1, 9]",
+      "expected": "[1, 9]"
+    },
+    {
+      "id": "C10-2-V11",
+      "desc": "De Morgan = {4,7}",
+      "kind": "set_op",
+      "passed": true,
+      "got": "[4, 7]",
+      "expected": "[4, 7]"
+    },
+    {
+      "id": "C10-2-V12",
+      "desc": "C1 = {7}",
+      "kind": "set_op",
+      "passed": true,
+      "got": "[7]",
+      "expected": "[7]"
+    },
+    {
+      "id": "C10-2-V13",
+      "desc": "C1(g)",
+      "kind": "set_op",
+      "passed": true,
+      "got": "[1, 2, 3, 5, 7]",
+      "expected": "[1, 2, 3, 5, 7]"
+    },
+    {
+      "id": "C10-2-V14",
+      "desc": "Q7kh eq1",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "0",
+      "expected": "0"
+    },
+    {
+      "id": "C10-2-V15",
+      "desc": "Q7kh eq2",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "0",
+      "expected": "0"
+    },
+    {
+      "id": "C10-2-V16",
+      "desc": "C2 Q rel",
+      "kind": "relation_check",
+      "passed": true,
+      "got": "pairs=[[-2, 2], [-1, -1], [0, -2], [1, -1], [2, 2]], dom=[-2, -1, 0, 1, 2], rng=[-2, -1, 2]",
+      "expected": "pairs=None, dom=[-2, -1, 0, 1, 2], rng=[-2, -1, 2]"
+    },
+    {
+      "id": "C10-2-V17",
+      "desc": "x+y=2",
+      "kind": "relation_check",
+      "passed": true,
+      "got": "pairs=[[0, 2], [1, 1], [2, 0]], dom=[0, 1, 2], rng=[0, 1, 2]",
+      "expected": "pairs=[[0, 2], [1, 1], [2, 0]], dom=None, rng=None"
+    },
+    {
+      "id": "C10-2-V18",
+      "desc": "M.C2 R",
+      "kind": "relation_check",
+      "passed": true,
+      "got": "pairs=[[1, 2], [2, 3], [3, 4]], dom=[1, 2, 3], rng=[2, 3, 4]",
+      "expected": "pairs=[[1, 2], [2, 3], [3, 4]], dom=None, rng=None"
+    },
+    {
+      "id": "C10-2-V19",
+      "desc": "Sylhet 2023 = 47",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "47",
+      "expected": "47"
+    },
+    {
+      "id": "C10-2-V20",
+      "desc": "Sylhet 2023 = 2207",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "2207",
+      "expected": "2207"
+    },
+    {
+      "id": "C10-2-V21",
+      "desc": "14",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "14",
+      "expected": "14"
+    },
+    {
+      "id": "C10-2-V22",
+      "desc": "194",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "194",
+      "expected": "194"
+    },
+    {
+      "id": "C10-2-V23",
+      "desc": "5.3 fn",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "0",
+      "expected": "0"
+    },
+    {
+      "id": "C10-2-V24",
+      "desc": "Dinajpur 2024 fn",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "0",
+      "expected": "0"
+    },
+    {
+      "id": "C10-2-V25",
+      "desc": "f(f(x))=x",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "0",
+      "expected": "0"
+    },
+    {
+      "id": "C10-2-V26",
+      "desc": "Dhaka 2023 x=5",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "3",
+      "expected": "3"
+    },
+    {
+      "id": "C10-2-V27",
+      "desc": "Dinajpur 2017 f(-1)",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "3",
+      "expected": "3"
+    },
+    {
+      "id": "C10-2-V28",
+      "desc": "Rakib Calc f(-1)",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "3",
+      "expected": "3"
+    },
+    {
+      "id": "C10-2-V29",
+      "desc": "f(1/2)=-3/8",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "-3/8",
+      "expected": "-3/8"
+    },
+    {
+      "id": "C10-2-V30",
+      "desc": "Dinajpur 2023 k=2",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "0",
+      "expected": "0"
+    },
+    {
+      "id": "C10-2-V31",
+      "desc": "6.C1 f(2)=39",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "39",
+      "expected": "39"
+    },
+    {
+      "id": "C10-2-V32",
+      "desc": "M.C1 fn",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "0",
+      "expected": "0"
+    },
+    {
+      "id": "C10-2-V33",
+      "desc": "M.C1 x=1/6",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "4",
+      "expected": "4"
+    },
+    {
+      "id": "C10-2-V34",
+      "desc": "M.2 f(3)=0",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "0",
+      "expected": "0"
+    },
+    {
+      "id": "C10-2-V35",
+      "desc": "M.3 xy=21",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "21",
+      "expected": "21"
+    },
+    {
+      "id": "C10-2-V36",
+      "desc": "M.6 = 15",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "15",
+      "expected": "15"
+    },
+    {
+      "id": "C10-2-V37",
+      "desc": "Dhaka 2023 k=4",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "0",
+      "expected": "0"
+    },
+    {
+      "id": "C10-2-V38",
+      "desc": "6.C2 (A∪B)'={3,6}",
+      "kind": "set_op",
+      "passed": true,
+      "got": "[3, 6]",
+      "expected": "[3, 6]"
+    },
+    {
+      "id": "C10-2-V39",
+      "desc": "M.5 = {4,5}",
+      "kind": "set_op",
+      "passed": true,
+      "got": "[4, 5]",
+      "expected": "[4, 5]"
+    },
+    {
+      "id": "C10-2-V40",
+      "desc": "4.S4 = 58/5",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "58/5",
+      "expected": "58/5"
+    }
+  ]
+}

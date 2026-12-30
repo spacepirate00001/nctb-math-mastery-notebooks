@@ -1,0 +1,140 @@
+{
+  "chapter": "class-09/ch-02-sets-functions",
+  "title_bn": "অধ্যায় 2: সেট ও ফাংশন (Sets and Functions)",
+  "weighting_policy": {
+    "board_exam": 3,
+    "top_school_or_cadet": 2,
+    "guide_or_online_note": 1,
+    "telegram_preview": 1,
+    "drive_slide": 1,
+    "nctb_anchor": 2
+  },
+  "ranked_types": [
+    {
+      "type_id": "T2_SubsetsPowerSet",
+      "code": "T2",
+      "title_bn": "উপসেট, প্রকৃত উপসেট ও শক্তি সেট P(A) (2^n প্রমাণ)",
+      "nctb_score": 18,
+      "board_count": 18,
+      "school_count": 0,
+      "guide_count": 0,
+      "weighted_score": 72,
+      "isomorphic_clusters_merged": 14,
+      "tier": "A",
+      "allocation": {
+        "label_bn": "অতি গুরুত্বপূর্ণ (Tier A)",
+        "target_mcq": 10,
+        "target_short": 5,
+        "target_cq": 2
+      }
+    },
+    {
+      "type_id": "T7_FunctionsEvaluation",
+      "code": "T7",
+      "title_bn": "ফাংশনের মান নির্ণয় ও বীজগাণিতিক রাশি-প্রমাণ (f(x), f(1/x²))",
+      "nctb_score": 24,
+      "board_count": 16,
+      "school_count": 0,
+      "guide_count": 0,
+      "weighted_score": 72,
+      "isomorphic_clusters_merged": 16,
+      "tier": "A",
+      "allocation": {
+        "label_bn": "অতি গুরুত্বপূর্ণ (Tier A)",
+        "target_mcq": 10,
+        "target_short": 5,
+        "target_cq": 2
+      }
+    },
+    {
+      "type_id": "T3_SetOperationsProofs",
+      "code": "T3",
+      "title_bn": "সেট প্রক্রিয়াকরণ (∪, ∩, \\, A') ও অভেদ প্রমাণ (ডি মরগান/বণ্টন বিধি)",
+      "nctb_score": 24,
+      "board_count": 14,
+      "school_count": 0,
+      "guide_count": 0,
+      "weighted_score": 66,
+      "isomorphic_clusters_merged": 15,
+      "tier": "B",
+      "allocation": {
+        "label_bn": "মধ্যম গুরুত্বপূর্ণ (Tier B)",
+        "target_mcq": 7,
+        "target_short": 4,
+        "target_cq": 2
+      }
+    },
+    {
+      "type_id": "T1_SetRepresentation",
+      "code": "T1",
+      "title_bn": "সেট প্রকাশের পদ্ধতি (তালিকা ↔ সেট গঠন) ও উপাদান নির্ণয়",
+      "nctb_score": 20,
+      "board_count": 14,
+      "school_count": 0,
+      "guide_count": 0,
+      "weighted_score": 62,
+      "isomorphic_clusters_merged": 12,
+      "tier": "B",
+      "allocation": {
+        "label_bn": "মধ্যম গুরুত্বপূর্ণ (Tier B)",
+        "target_mcq": 7,
+        "target_short": 4,
+        "target_cq": 2
+      }
+    },
+    {
+      "type_id": "T6_RelationsDomainRange",
+      "code": "T6",
+      "title_bn": "অন্বয় R গঠন, তালিকা প্রকাশ, ডোমেন ও রেঞ্জ",
+      "nctb_score": 20,
+      "board_count": 13,
+      "school_count": 0,
+      "guide_count": 0,
+      "weighted_score": 59,
+      "isomorphic_clusters_merged": 12,
+      "tier": "B",
+      "allocation": {
+        "label_bn": "মধ্যম গুরুত্বপূর্ণ (Tier B)",
+        "target_mcq": 7,
+        "target_short": 4,
+        "target_cq": 2
+      }
+    },
+    {
+      "type_id": "T5_OrderedPairsCartesian",
+      "code": "T5",
+      "title_bn": "ক্রমজোড় সমতা ও কার্তেসীয় গুণজ (A × B)",
+      "nctb_score": 18,
+      "board_count": 12,
+      "school_count": 0,
+      "guide_count": 0,
+      "weighted_score": 54,
+      "isomorphic_clusters_merged": 11,
+      "tier": "C",
+      "allocation": {
+        "label_bn": "তুলনামূলক কম গুরুত্বপূর্ণ (Tier C)",
+        "target_mcq": 5,
+        "target_short": 3,
+        "target_cq": 1
+      }
+    },
+    {
+      "type_id": "T4_VennDiagramWord",
+      "code": "T4",
+      "title_bn": "ভেনচিত্র ও বাস্তবভিত্তিক সেট সমস্যা",
+      "nctb_score": 16,
+      "board_count": 0,
+      "school_count": 0,
+      "guide_count": 9,
+      "weighted_score": 25,
+      "isomorphic_clusters_merged": 7,
+      "tier": "C",
+      "allocation": {
+        "label_bn": "তুলনামূলক কম গুরুত্বপূর্ণ (Tier C)",
+        "target_mcq": 5,
+        "target_short": 3,
+        "target_cq": 1
+      }
+    }
+  ]
+}

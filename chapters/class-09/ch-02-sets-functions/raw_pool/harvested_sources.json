@@ -1,0 +1,14 @@
+{
+  "chapter": "class-09/ch-02-sets-functions",
+  "sources": [
+    {"source_id": "SRC-C9-CH02-001", "title": "NCTB Class 9-10 General Math Ch 2 (Ex 2.1 & 2.2)", "category": "nctb_anchor", "url": "https://courstika.com/", "notes": "Core NCTB syllabus inventory covering sets, Venn diagrams, ordered pairs, relations, and functions."},
+    {"source_id": "SRC-C9-CH02-002", "title": "Satt Academy — SSC Sets & Functions CQ Bank (266 CQs)", "category": "board_exam", "url": "https://sattacademy.com/all-written/%E0%A6%B8%E0%A7%87%E0%A6%9F-%E0%A6%93-%E0%A6%AB%E0%A6%BE%E0%A6%82%E0%A6%B6%E0%A6%A8", "notes": "Harvested SSC Board 2023-2024 CQs (Dhaka, Rajshahi, Jessore, Sylhet, Cumilla, Dinajpur)."},
+    {"source_id": "SRC-C9-CH02-003", "title": "Satt Academy — SSC Sets & Functions MCQ Bank (444 MCQs)", "category": "board_exam", "url": "https://sattacademy.com/all-mcq/%E0%A6%B8%E0%A7%87%E0%A6%9F-%E0%A6%93-%E0%A6%AB%E0%A6%BE%E0%A6%82%E0%A6%B6%E0%A6%A8", "notes": "Harvested SSC Board 2023 MCQs (Dhaka, Rajshahi, Sylhet, Chattogram, Dinajpur)."},
+    {"source_id": "SRC-C9-CH02-004", "title": "eNoteShare — 70 Sets & Functions Creative Solutions", "category": "guide_or_online_note", "url": "https://enoteshare.com/", "notes": "70 worked CQ bank cached & analyzed."},
+    {"source_id": "SRC-C9-CH02-005", "title": "Rakib's Classroom — Calculator Hacks PDF (Ch 2 Sets & Functions, Kazi Rakibul Hasan)", "category": "drive_slide", "url": "https://youtu.be/gNmbEF_Lsdw", "notes": "Verified SSC Board Casio MS/ES/CW MCQ hacks with board tags (2016-2023)."},
+    {"source_id": "SRC-C9-CH02-006", "title": "Chamok Hasan — নবম-দশম শ্রেণির গণিত: সেট ও ফাংশন পাঠ 1 (nBN8pE0khts)", "category": "guide_or_online_note", "url": "https://youtu.be/nBN8pE0khts", "notes": "User-selected tutor intuition for sets & notation."},
+    {"source_id": "SRC-C9-CH02-007", "title": "Chamok Hasan — সেট ও ফাংশন পাঠ 2: উপসেট 2^n ও সেট অপারেশন (gCe1DMMxAFk)", "category": "guide_or_online_note", "url": "https://youtu.be/gCe1DMMxAFk", "notes": "User-selected tutor 16:57 video explaining why subset count is 2^n."},
+    {"source_id": "SRC-C9-CH02-008", "title": "Chamok Hasan — গণিতের গপ্পো 9: আমগাছ ও ফাংশন (yCCzPNvnXXw)", "category": "guide_or_online_note", "url": "https://youtu.be/yCCzPNvnXXw", "notes": "User-selected tutor mango-tree analogy for function, domain & range."},
+    {"source_id": "SRC-C9-CH02-009", "title": "Fahad's Tutorial (Monir Sir) — 02. অন্বয়, ফাংশন, ডোমেন, রেঞ্জ (MzIvwgCqT-4)", "category": "guide_or_online_note", "url": "https://youtu.be/MzIvwgCqT-4", "notes": "User-selected tutor channel dedicated Ex 2.2 domain/range class."}
+  ]
+}

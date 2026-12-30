@@ -1,0 +1,75 @@
+{
+  "chapter": "class-08/ch-02-profit-interest",
+  "sources": [
+    {
+      "source_id": "SRC-C8-CH02-001",
+      "title": "NCTB Class 8 Mathematics Textbook — Chapter 2 (অনুশীলনী 2.1 ও 2.2)",
+      "category": "nctb_anchor",
+      "url": "https://accessiblebookbd.org/%E0%A6%97%E0%A6%A3%E0%A6%BF%E0%A6%A4-%E0%A6%85%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A6%AE-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A3%E0%A6%BF/",
+      "notes": "Core textbook syllabus inventory: simple interest, compound interest, installments & growth."
+    },
+    {
+      "source_id": "SRC-C8-CH02-002",
+      "title": "Satt Academy — Class 8 Ex 2.1 CQ & MCQ Bank (মুনাফা)",
+      "category": "guide_or_online_note",
+      "url": "https://sattacademy.com/all-written/%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%B6%E0%A7%80%E0%A6%B2%E0%A6%A8%E0%A7%80-%E0%A7%A8%E0%A7%A7-97943",
+      "notes": "Complete Ex 2.1 Q6, Q8, Q9, Q11, Q13, Q14, Q15 problems and MCQ bank."
+    },
+    {
+      "source_id": "SRC-C8-CH02-003",
+      "title": "Satt Academy — Class 8 Ex 2.2 CQ & MCQ Bank (65 MCQs, 13 CQs)",
+      "category": "guide_or_online_note",
+      "url": "https://sattacademy.com/all-written/%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%B6%E0%A7%80%E0%A6%B2%E0%A6%A8%E0%A7%80-%E0%A7%A8%E0%A7%A8",
+      "notes": "Includes Ex 2.2 CQ 13 (19500/20280) and CQ 14 (Shipra Barua 3000/3600)."
+    },
+    {
+      "source_id": "SRC-C8-CH02-004",
+      "title": "90 DEGREE Education — Class 8 Ch 2 Model Test (5 Full CQs)",
+      "category": "top_school_or_cadet",
+      "url": "https://90degreeeducation.com/476/model-test/",
+      "notes": "5 JSC-style creative questions covering simple profit, mango loss-gain, average rate, and dual-time."
+    },
+    {
+      "source_id": "SRC-C8-CH02-005",
+      "title": "Satt Academy — Compound Profit CQ Question Bank (চক্রবৃদ্ধি মুনাফা)",
+      "category": "board_exam",
+      "url": "https://sattacademy.com/all-written/%E0%A6%9A%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A7%83%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%BF-%E0%A6%AE%E0%A7%81%E0%A6%A8%E0%A6%BE%E0%A6%AB%E0%A6%BE-compound-profit-41174",
+      "notes": "JSC-style multi-stage CQs comparing simple vs compound profit (3-year CI−SI difference, 8000 at 10%, 10000 at 8.5%)."
+    },
+    {
+      "source_id": "SRC-C8-CH02-006",
+      "title": "Courstika — Class 8 Math Ch 2 Solution PDF",
+      "category": "guide_or_online_note",
+      "url": "https://courstika.com/pdf-%E0%A7%AE%E0%A6%AE-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A3%E0%A6%BF%E0%A6%B0-%E0%A6%97%E0%A6%A3%E0%A6%BF%E0%A6%A4-%E0%A7%A8%E0%A7%9F-%E0%A6%85%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A7%9F/",
+      "notes": "Supplementary Ex 2.1 & 2.2 worked guide."
+    },
+    {
+      "source_id": "SRC-C8-CH02-007",
+      "title": "Amader School — JSC Math Ch 2.2 মুনাফা (e8lV2Ntz-qo)",
+      "category": "guide_or_online_note",
+      "url": "https://youtu.be/e8lV2Ntz-qo",
+      "notes": "User-selected tutor (Fahad Sir / Amader School) dedicated Ch 2.2 lesson."
+    },
+    {
+      "source_id": "SRC-C8-CH02-008",
+      "title": "Fahad's Tutorial — Class 8 Junior Scholarship MCQ Series Ch 2 (m1hKLqTiNuE)",
+      "category": "guide_or_online_note",
+      "url": "https://youtu.be/m1hKLqTiNuE",
+      "notes": "User-selected tutor channel (FT, Aminul Sir) MCQ shortcuts for profit-loss & simple profit."
+    },
+    {
+      "source_id": "SRC-C8-CH02-009",
+      "title": "JSC Board Archive 2015-2019 (Dhaka/Rajshahi/Sylhet/Barishal)",
+      "category": "board_exam",
+      "url": "https://www.youtube.com/watch?v=LaJbmmAcVIs",
+      "notes": "Verified JSC 2018-2019 board CQ themes: dual-time principal, CI vs SI, loan installment."
+    },
+    {
+      "source_id": "SRC-C8-CH02-010",
+      "title": "Chamok Hasan — Arithmetic Money Logic & Comparison Intuition (5NxmWRKbWBQ)",
+      "category": "guide_or_online_note",
+      "url": "https://youtu.be/5NxmWRKbWBQ",
+      "notes": "User-selected tutor conceptual money-base & comparison sanity check."
+    }
+  ]
+}

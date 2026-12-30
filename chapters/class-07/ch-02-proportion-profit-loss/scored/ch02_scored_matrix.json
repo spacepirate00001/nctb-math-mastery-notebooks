@@ -1,0 +1,140 @@
+{
+  "chapter": "class-07-ch-02",
+  "title_bn": "দ্বিতীয় অধ্যায়: সমানুপাত ও লাভ-ক্ষতি",
+  "weighting_policy": {
+    "board_exam": 3,
+    "top_school_or_cadet": 2,
+    "guide_or_online_note": 1,
+    "telegram_preview": 1,
+    "drive_slide": 1,
+    "nctb_anchor": 2
+  },
+  "ranked_types": [
+    {
+      "type_id": "T3_ProfitLossPercentVatCurrency",
+      "code": "T3",
+      "title_bn": "লাভ-ক্ষতি, শতকরা লাভ-ক্ষতি ও ভ্যাট-আয়কর-মুদ্রা বিনিময়",
+      "nctb_score": 48,
+      "board_count": 0,
+      "school_count": 5,
+      "guide_count": 14,
+      "weighted_score": 72,
+      "isomorphic_clusters_merged": 16,
+      "tier": "A",
+      "allocation": {
+        "label_bn": "অতি গুরুত্বপূর্ণ (Tier A)",
+        "target_mcq": 10,
+        "target_short": 5,
+        "target_cq": 2
+      }
+    },
+    {
+      "type_id": "T1_MultiSerialRatioAndProportion",
+      "code": "T1",
+      "title_bn": "বহুরাশিক ও ধারাবাহিক অনুপাত এবং সমানুপাত ও ত্রৈরাশিক (১ম × ৪র্থ = ২য় × ৩য়)",
+      "nctb_score": 42,
+      "board_count": 0,
+      "school_count": 4,
+      "guide_count": 11,
+      "weighted_score": 61,
+      "isomorphic_clusters_merged": 14,
+      "tier": "A",
+      "allocation": {
+        "label_bn": "অতি গুরুত্বপূর্ণ (Tier A)",
+        "target_mcq": 10,
+        "target_short": 5,
+        "target_cq": 2
+      }
+    },
+    {
+      "type_id": "T2_ContinuedProportionAndDivision",
+      "code": "T2",
+      "title_bn": "ক্রমিক সমানুপাত (মধ্য² = ১ম × ৩য়) ও সমানুপাতিক ভাগ (বণ্টন ও মিশ্রণ)",
+      "nctb_score": 38,
+      "board_count": 0,
+      "school_count": 5,
+      "guide_count": 13,
+      "weighted_score": 61,
+      "isomorphic_clusters_merged": 12,
+      "tier": "B",
+      "allocation": {
+        "label_bn": "মধ্যম গুরুত্বপূর্ণ (Tier B)",
+        "target_mcq": 7,
+        "target_short": 4,
+        "target_cq": 2
+      }
+    },
+    {
+      "type_id": "T7_BoatStreamAndTrainSpeed",
+      "code": "T7",
+      "title_bn": "স্রোত-নৌকা (অনুকূল-প্রতিকূল) ও ট্রেন-সেতু/খুঁটি গতিবেগ সমস্যা",
+      "nctb_score": 22,
+      "board_count": 0,
+      "school_count": 5,
+      "guide_count": 11,
+      "weighted_score": 43,
+      "isomorphic_clusters_merged": 9,
+      "tier": "B",
+      "allocation": {
+        "label_bn": "মধ্যম গুরুত্বপূর্ণ (Tier B)",
+        "target_mcq": 7,
+        "target_short": 4,
+        "target_cq": 2
+      }
+    },
+    {
+      "type_id": "T5_UnitaryWorkTimeWorkers",
+      "code": "T5",
+      "title_bn": "ঐকিক নিয়ম: কাজ, সময় ও শ্রমিক (একত্রে কাজ ও শ্রমিক হ্রাস-বৃদ্ধি)",
+      "nctb_score": 18,
+      "board_count": 0,
+      "school_count": 4,
+      "guide_count": 10,
+      "weighted_score": 36,
+      "isomorphic_clusters_merged": 8,
+      "tier": "B",
+      "allocation": {
+        "label_bn": "মধ্যম গুরুত্বপূর্ণ (Tier B)",
+        "target_mcq": 7,
+        "target_short": 4,
+        "target_cq": 2
+      }
+    },
+    {
+      "type_id": "T4_CostSellingPriceEquations",
+      "code": "T4",
+      "title_bn": "শর্তসাপেক্ষ ক্রয়মূল্য-বিক্রয়মূল্য নির্ণয় ও শতকরা লাভ-ক্ষতি পরিবর্তন",
+      "nctb_score": 8,
+      "board_count": 0,
+      "school_count": 5,
+      "guide_count": 10,
+      "weighted_score": 28,
+      "isomorphic_clusters_merged": 7,
+      "tier": "C",
+      "allocation": {
+        "label_bn": "তুলনামূলক কম গুরুত্বপূর্ণ (Tier C)",
+        "target_mcq": 5,
+        "target_short": 3,
+        "target_cq": 1
+      }
+    },
+    {
+      "type_id": "T6_PipesAndCisterns",
+      "code": "T6",
+      "title_bn": "নল ও চৌবাচ্চা সংক্রান্ত সমস্যা (পূর্ণ-খালি ও মাঝপথে নল বন্ধ)",
+      "nctb_score": 6,
+      "board_count": 0,
+      "school_count": 4,
+      "guide_count": 9,
+      "weighted_score": 23,
+      "isomorphic_clusters_merged": 5,
+      "tier": "C",
+      "allocation": {
+        "label_bn": "তুলনামূলক কম গুরুত্বপূর্ণ (Tier C)",
+        "target_mcq": 5,
+        "target_short": 3,
+        "target_cq": 1
+      }
+    }
+  ]
+}

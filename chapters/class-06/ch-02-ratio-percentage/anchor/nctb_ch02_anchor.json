@@ -1,0 +1,117 @@
+{
+  "chapter_id": "class-06/ch-02-ratio-percentage",
+  "textbook": "NCTB গণিত — ষষ্ঠ শ্রেণি (সর্বশেষ সংস্করণ, 2026 যাচাইকৃত)",
+  "chapter_title_bn": "অধ্যায় 2: অনুপাত ও শতকরা (Ratio and Percentage)",
+  "exercise": "অনুশীলনী 2.1, 2.2, 2.3",
+  "exam_structure_note": "Class 6 has no public SSC Board exam; Abswer 2027 Class 6 Marks Distribution assigns 20 CQ marks (2 out of 3 CQs) to 'ক' বিভাগ: পাটিগণিত (Ch 1 & Ch 2) plus Arithmetic MCQs. PECE 2018-2019 Q9 (Percentage/Profit-Loss) serves as the national board predecessor, while Cadet College Admission Test 2027 (70 Math marks) directly tests Ch 2 in 6 items (Q1ঘ, Q2ঘ, Q3খ, Q3গ, Q5খ, Q6 CQ).",
+  "core_types": [
+    {
+      "type_id": "T1_Ratio_Units_Simplification",
+      "code": "টাইপ 1",
+      "title_bn": "সমজাতীয় রাশির অনুপাত গঠন (একক রূপান্তর), লঘিষ্ঠকরণ ও সমতুল অনুপাত (খালিঘর পূরণ)",
+      "nctb_refs": [
+        "পাঠ 2.1–2.2",
+        "কাজ (পৃ. অনুপাত পরিচিতি)",
+        "অনুশীলনী 2.1: প্রশ্ন 1–5",
+        "অনুশীলনী 2.3: MCQ 2, 3"
+      ],
+      "nctb_item_count": 10,
+      "isomorphic_merges": 12,
+      "baseline_observations": {
+        "board_exam": 0,
+        "top_school_or_cadet": 4,
+        "guide_or_online_note": 42
+      }
+    },
+    {
+      "type_id": "T2_Ratio_Types_Inverse_Mixed",
+      "code": "টাইপ 2",
+      "title_bn": "বিভিন্ন প্রকার অনুপাত (সরল, লঘু, গুরু, একক, ব্যস্ত ও মিশ্র অনুপাত নির্ণয়)",
+      "nctb_refs": [
+        "পাঠ 2.2 (বিভিন্ন অনুপাত)",
+        "উদাহরণ 3",
+        "কাজ 1–5",
+        "অনুশীলনী 2.1: প্রশ্ন 6–8",
+        "অনুশীলনী 2.3: মিলকরণ 1, MCQ 4, 7"
+      ],
+      "nctb_item_count": 12,
+      "isomorphic_merges": 10,
+      "baseline_observations": {
+        "board_exam": 0,
+        "top_school_or_cadet": 5,
+        "guide_or_online_note": 38
+      }
+    },
+    {
+      "type_id": "T3_Proportional_Division_Missing_Qty",
+      "code": "টাইপ 3",
+      "title_bn": "অনুপাতে রাশি বিভাজন, মিশ্রণ ও একটি রাশি থেকে অপর রাশি নির্ণয় (বয়স, মূল্য, উপাদান)",
+      "nctb_refs": [
+        "পাঠ 2.2",
+        "উদাহরণ 1, 2, 4–6",
+        "অনুশীলনী 2.1: প্রশ্ন 9–16"
+      ],
+      "nctb_item_count": 13,
+      "isomorphic_merges": 14,
+      "baseline_observations": {
+        "board_exam": 0,
+        "top_school_or_cadet": 7,
+        "guide_or_online_note": 45
+      }
+    },
+    {
+      "type_id": "T4_Percent_Fraction_Decimal_Ratio_Conv",
+      "code": "টাইপ 4",
+      "title_bn": "শতকরা ↔ সাধারণ ভগ্নাংশ ↔ দশমিক ভগ্নাংশ ↔ অনুপাত পারস্পরিক রূপান্তর ও রাশির শতকরা নির্ণয়",
+      "nctb_refs": [
+        "পাঠ 2.3 (অনুপাত ও শতকরার সম্পর্ক)",
+        "কাজ 1–2",
+        "উদাহরণ 7–9",
+        "অনুশীলনী 2.2: প্রশ্ন 1–4",
+        "অনুশীলনী 2.3: MCQ 5, 6, 8–10"
+      ],
+      "nctb_item_count": 14,
+      "isomorphic_merges": 16,
+      "baseline_observations": {
+        "board_exam": 2,
+        "top_school_or_cadet": 6,
+        "guide_or_online_note": 52
+      }
+    },
+    {
+      "type_id": "T5_Percent_WordProblems_Commission_ProfitLoss",
+      "code": "টাইপ 5",
+      "title_bn": "শতকরা বাস্তব সমস্যা: কমিশন (ছাড়), লাভ-ক্ষতি, আয়-ব্যয়, পরীক্ষায় নম্বর ও জনসংখ্যা হ্রাস-বৃদ্ধি",
+      "nctb_refs": [
+        "পাঠ 2.3",
+        "উদাহরণ 10–12",
+        "অনুশীলনী 2.2: প্রশ্ন 5–13",
+        "অনুশীলনী 2.3: MCQ 13"
+      ],
+      "nctb_item_count": 13,
+      "isomorphic_merges": 18,
+      "baseline_observations": {
+        "board_exam": 6,
+        "top_school_or_cadet": 10,
+        "guide_or_online_note": 62
+      }
+    },
+    {
+      "type_id": "T6_Unitary_Method_Work_Food_Speed",
+      "code": "টাইপ 6",
+      "title_bn": "ঐকিক নিয়ম (সরল ও ব্যস্ত সম্পর্ক): মূল্য, খাদ্য-দিন, শ্রমিক-কাজ, পুরুষ-বালক রূপান্তর ও গতিবেগ",
+      "nctb_refs": [
+        "পাঠ 2.4 (ঐকিক নিয়ম)",
+        "উদাহরণ 13–20",
+        "অনুশীলনী 2.3: MCQ 11, 12, 14 ও প্রশ্ন 15–29"
+      ],
+      "nctb_item_count": 26,
+      "isomorphic_merges": 20,
+      "baseline_observations": {
+        "board_exam": 4,
+        "top_school_or_cadet": 12,
+        "guide_or_online_note": 78
+      }
+    }
+  ]
+}

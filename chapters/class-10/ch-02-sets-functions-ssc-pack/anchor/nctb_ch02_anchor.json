@@ -1,0 +1,15 @@
+{
+  "chapter_id": "class-10/ch-02-sets-functions-ssc-pack",
+  "textbook": "NCTB Class 9-10 General Math (সাধারণ গণিত) — Chapter 2 (SSC Challenger Pack)",
+  "chapter_title_bn": "অধ্যায় 2: সেট ও ফাংশন (SSC চ্যালেঞ্জার প্যাক)",
+  "exercise": "SSC বোর্ড 2016–2024 ও ক্যাডেট চ্যালেঞ্জার",
+  "assessment_note": "High-yield SSC Board exam revision pack focusing on 2017-2024 real board CQs, MCQs & Casio calculator hacks.",
+  "core_types": [
+    {"type_id": "T1_BoardSetBuilder", "code": "T1", "title_bn": "বোর্ড সেট-গঠন সমাধান: দ্বিঘাত, ঘন, মৌলিক ও পূর্ণসংখ্যা অসমতা", "nctb_refs": ["Dhaka 2023", "Dinajpur 2024", "Jessore 2023"], "nctb_item_count": 10, "isomorphic_merges": 12, "baseline_observations": {"board_exam": 12, "top_school_or_cadet": 8, "guide_or_online_note": 10}},
+    {"type_id": "T2_BoardPowerSetProof", "code": "T2", "title_bn": "শক্তি সেট P(A) ও 2^n সমর্থন প্রমাণ (SSC #1 (খ) প্রশ্ন)", "nctb_refs": ["Dhaka 2023", "Cumilla 2023", "Jessore 2023", "Dinajpur 2024"], "nctb_item_count": 12, "isomorphic_merges": 15, "baseline_observations": {"board_exam": 16, "top_school_or_cadet": 9, "guide_or_online_note": 12}},
+    {"type_id": "T3_BoardSetIdentities", "code": "T3", "title_bn": "সেট অভেদ প্রমাণ ও নিশ্ছেদ/পূরক বোর্ড সৃজনশীল", "nctb_refs": ["Rajshahi 2023", "Sylhet 2023"], "nctb_item_count": 10, "isomorphic_merges": 10, "baseline_observations": {"board_exam": 10, "top_school_or_cadet": 7, "guide_or_online_note": 9}},
+    {"type_id": "T4_BoardRelationOrderedPair", "code": "T4", "title_bn": "বোর্ড ক্রমজোড় সমীকরণ ও শর্তসাপেক্ষ অন্বয়ের ডোমেন-রেঞ্জ", "nctb_refs": ["Jessore 2023", "Rajshahi 2023", "Cumilla 2023"], "nctb_item_count": 10, "isomorphic_merges": 11, "baseline_observations": {"board_exam": 11, "top_school_or_cadet": 8, "guide_or_online_note": 10}},
+    {"type_id": "T5_BoardRationalFunction", "code": "T5", "title_bn": "যোজন-বিয়োজন, মূলদ ফাংশন সমীকরণ ও বীজগাণিতিক ঘাত প্রমাণ", "nctb_refs": ["Dhaka 2023", "Sylhet 2023", "Dinajpur 2024"], "nctb_item_count": 12, "isomorphic_merges": 13, "baseline_observations": {"board_exam": 14, "top_school_or_cadet": 9, "guide_or_online_note": 11}},
+    {"type_id": "T6_CasioCalculatorMCQ", "code": "T6", "title_bn": "ক্যালকুলেটর হ্যাক্স (Casio MS/ES/CW): দ্রুত MCQ সমাধান কৌশল", "nctb_refs": ["Rakib Calc Hacks PDF", "Dhaka/Raj/Cumilla/Dinajpur MCQs"], "nctb_item_count": 12, "isomorphic_merges": 14, "baseline_observations": {"board_exam": 10, "top_school_or_cadet": 6, "guide_or_online_note": 15}}
+  ]
+}

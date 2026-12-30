@@ -1,0 +1,13 @@
+{
+  "chapter": "class-10/ch-02-sets-functions-ssc-pack",
+  "title_bn": "অধ্যায় 2: সেট ও ফাংশন (SSC চ্যালেঞ্জার প্যাক)",
+  "harvested_at": "2026-12-30",
+  "entries": [
+    {"pattern_id": "PAT-C10-CH02-01", "mapped_type_id": "T1_BoardSetBuilder", "topic_bn": "দ্বিঘাত, মৌলিক ও অসমতা ভিত্তিক সেট-গঠন (SSC 2023-24)", "source_category": "board_exam", "source_ids": ["SRC-C10-CH02-001"], "question_format": "CQ(ক)", "frequency_hits": 12, "years": ["2017-2024"], "boards_or_schools": ["Dhaka 2023", "Dinajpur 2024", "Jessore 2023"], "sample_items": ["x²-5x+6=0, x²≤50 prime"]},
+    {"pattern_id": "PAT-C10-CH02-02", "mapped_type_id": "T2_BoardPowerSetProof", "topic_bn": "P(A) ও 2^n সমর্থন প্রমাণ — SSC #1 (খ) বোর্ড প্রশ্ন", "source_category": "board_exam", "source_ids": ["SRC-C10-CH02-001", "SRC-C10-CH02-002"], "question_format": "MCQ + CQ(খ)", "frequency_hits": 16, "years": ["2017-2024"], "boards_or_schools": ["Dhaka 2023", "Cumilla 2023", "Jessore 2023", "Dinajpur 2024"], "sample_items": ["P(B∩C) => 2^n"]},
+    {"pattern_id": "PAT-C10-CH02-03", "mapped_type_id": "T3_BoardSetIdentities", "topic_bn": "সেট অভেদ ও নিশ্ছেদ প্রমাণ", "source_category": "board_exam", "source_ids": ["SRC-C10-CH02-001"], "question_format": "CQ(ক, খ)", "frequency_hits": 10, "years": ["2019-2024"], "boards_or_schools": ["Rajshahi 2023", "Sylhet 2023"], "sample_items": ["M∪N = (M\\N)∪(N\\M)∪(M∩N)"]},
+    {"pattern_id": "PAT-C10-CH02-04", "mapped_type_id": "T4_BoardRelationOrderedPair", "topic_bn": "ক্রমজোড় সমীকরণ ও অন্বয় ডোমেন-রেঞ্জ", "source_category": "board_exam", "source_ids": ["SRC-C10-CH02-001", "SRC-C10-CH02-003"], "question_format": "MCQ + CQ(গ)", "frequency_hits": 11, "years": ["2016-2023"], "boards_or_schools": ["Jessore 2023", "Rajshahi 2023", "Dhaka 2022"], "sample_items": ["(cx-dy, cd) = (cd, dx-cy)"]},
+    {"pattern_id": "PAT-C10-CH02-05", "mapped_type_id": "T5_BoardRationalFunction", "topic_bn": "যোজন-বিয়োজন, মূলদ ফাংশন ও ঘাত প্রমাণ", "source_category": "board_exam", "source_ids": ["SRC-C10-CH02-001"], "question_format": "CQ(গ)", "frequency_hits": 14, "years": ["2018-2024"], "boards_or_schools": ["Dhaka 2023", "Sylhet 2023", "Dinajpur 2024"], "sample_items": ["(f(x^-1)+1)/(f(x^-1)-1)=2"]},
+    {"pattern_id": "PAT-C10-CH02-06", "mapped_type_id": "T6_CasioCalculatorMCQ", "topic_bn": "Casio MS/ES/CW ক্যালকুলেটর MCQ হ্যাক্স", "source_category": "drive_slide", "source_ids": ["SRC-C10-CH02-003"], "question_format": "MCQ", "frequency_hits": 15, "years": ["2016-2023"], "boards_or_schools": ["Dhaka 2022", "Dinajpur 2017", "Cumilla 2016"], "sample_items": ["MODE->EQN for ordered pairs; CALC for f(-1)"]}
+  ]
+}

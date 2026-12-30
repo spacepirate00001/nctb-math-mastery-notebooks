@@ -1,0 +1,126 @@
+{
+  "chapter": "class-07-ch-02",
+  "harvested_at": "2026-12-30",
+  "sources": [
+    {
+      "source_id": "SRC-C7-CH02-001",
+      "category": "nctb_anchor",
+      "title": "NCTB Class 7 Mathematics Official Portal (সপ্তম শ্রেণির গণিত পাঠ্যপুস্তক পোর্টাল)",
+      "url": "https://nctb.gov.bd/pages/static-pages/695b9aeec4774958d7b70908",
+      "notes": "Official NCTB textbook landing page for Class 7 Bangla/English version chapters; Chapter 2 covers Proportion & Profit-Loss (Ex 2.1, 2.2, 2.3).",
+      "accessible": true
+    },
+    {
+      "source_id": "SRC-C7-CH02-002",
+      "category": "guide_or_online_note",
+      "title": "Satt Academy — সপ্তম শ্রেণির গণিত অধ্যায় ২ (অনুচ্ছেদ ২.১, ২.২ ও অনুশীলনী ২.১)",
+      "url": "https://sattacademy.com/guide/%E0%A6%B8%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%81%E0%A6%AA%E0%A6%BE%E0%A6%A4-%E0%A6%93-%E0%A6%B2%E0%A6%BE%E0%A6%AD%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%A4%E0%A6%BF",
+      "notes": "Full NCTB Ch 2 Sec 2.1-2.2 theory, Examples 1-8, কাজ exercises, plus Ex 2.1 subpage (71275).",
+      "accessible": true
+    },
+    {
+      "source_id": "SRC-C7-CH02-003",
+      "category": "guide_or_online_note",
+      "title": "Satt Academy — অনুচ্ছেদ ২.৩ লাভ-ক্ষতি ও ২.৪ গতি বিষয়ক সমস্যা এবং অনুশীলনী ২.৩",
+      "url": "https://sattacademy.com/guide/%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%B6%E0%A7%80%E0%A6%B2%E0%A6%A8%E0%A7%80-22019",
+      "notes": "Companion guides for Sec 2.3 Profit-Loss (10205, Examples 9-17 + VAT কাজ), Sec 2.4 Speed (গতি-বিষয়ক-সমস্যা, Examples 18-21), Ex 2.3 items 1-26, and 136-MCQ bank (all-mcq).",
+      "accessible": true
+    },
+    {
+      "source_id": "SRC-C7-CH02-004",
+      "category": "guide_or_online_note",
+      "title": "Khan Academy Bangla — সপ্তম শ্রেণির গণিত অধ্যায় ২ (সমানুপাত ও লাভ-ক্ষতি)",
+      "url": "https://bn.khanacademy.org/math/bn-seventh-grade-math-nctb/xc9d61d3c08303dd4:proportion-profit-loss/xc9d61d3c08303dd4:proportion/e/word-problems-on-proportion",
+      "notes": "Interactive NCTB-aligned Bangla unit covering proportion word problems, profit-loss concepts, and unit test.",
+      "accessible": true
+    },
+    {
+      "source_id": "SRC-C7-CH02-005",
+      "category": "guide_or_online_note",
+      "title": "School Math BD — Class 7 Math Ex 2.1, 2.2 & 2.3 Full Solutions",
+      "url": "https://www.schoolmathbd.com/2021/01/Class%207%20Math%20BD-%20%20%20%20-.%20-.html",
+      "notes": "Complete step-by-step Bangla solutions across Ex 2.1, 2.2, and 2.3 (audit flagged typo in Ex 2.2 #15 where 26700 is printed before 267000 and 1x87000/100 before 8700).",
+      "accessible": true
+    },
+    {
+      "source_id": "SRC-C7-CH02-006",
+      "category": "guide_or_online_note",
+      "title": "Codehorse BD — ৭ম শ্রেণির গণিত অনুশীলনী ২.১ সমাধান",
+      "url": "https://codehorsebd.com/%E0%A7%AD%E0%A6%AE-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A3%E0%A6%BF%E0%A6%B0-%E0%A6%97%E0%A6%A3%E0%A6%BF%E0%A6%A4-%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%B6%E0%A7%80%E0%A6%B2%E0%A6%A8%E0%A7%80-2/",
+      "notes": "Verified step-by-step solutions for Ex 2.1 items 1-16 (multi-ratio, continued proportion, proportional division).",
+      "accessible": true
+    },
+    {
+      "source_id": "SRC-C7-CH02-007",
+      "category": "guide_or_online_note",
+      "title": "Courstika — ৭ম শ্রেণির গণিত ২য় অধ্যায় (সমানুপাত ও লাভ-ক্ষতি)",
+      "url": "https://courstika.com/pdf-%E0%A7%AD%E0%A6%AE-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A3%E0%A6%BF%E0%A6%B0-%E0%A6%97%E0%A6%A3%E0%A6%BF%E0%A6%A4-%E0%A7%A8%E0%A7%9F-%E0%A6%85%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%AF/",
+      "notes": "BD student guide summarizing Chapter 2 formulas and exercise solutions.",
+      "accessible": true
+    },
+    {
+      "source_id": "SRC-C7-CH02-008",
+      "category": "guide_or_online_note",
+      "title": "Medhabi — সমানুপাত ও লাভ-ক্ষতি: প্রশ্ন উত্তর, MCQ ও ৪টি সৃজনশীল",
+      "url": "https://medhabi.app/study/guide_0b4bf2cdcd5e-%E0%A6%B8%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%81%E0%A6%AA%E0%A6%BE%E0%A6%A4-%E0%A6%93-%E0%A6%B2%E0%A6%BE%E0%A6%AD-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%A4%E0%A6%BF",
+      "notes": "Contains 4 structured school-style Creative Questions (CQ 1-4: calculator+watch profit/loss, 190g alloy + zinc mixing, 3-pipe cistern + train platform, USD import + 10% tariff + 4% VAT) and 33 MCQs.",
+      "accessible": true
+    },
+    {
+      "source_id": "SRC-C7-CH02-009",
+      "category": "top_school_or_cadet",
+      "title": "শিক্ষক বাতায়ন (Teachers Portal, a2i/GoB) — সপ্তম শ্রেণি অধ্যায় ২ শ্রেণি পাঠ ও মূল্যায়ন",
+      "url": "https://www.teachers.gov.bd/content/details/1723412",
+      "notes": "Government Teachers Portal school teacher content (plus items 1724914, 1724920, 1042295) covering Class 7 Chapter 2 school lessons and assessment items.",
+      "accessible": true
+    },
+    {
+      "source_id": "SRC-C7-CH02-010",
+      "category": "top_school_or_cadet",
+      "title": "খবরের কাগজ শিক্ষা পাতা — সাধন সরকার (লৌহজং বালিকা পাইলট উচ্চ বিদ্যালয়) MCQ সিরিজ",
+      "url": "https://www.khaborerkagoj.com/education/860795",
+      "notes": "Published school-teacher exam MCQ series (parts 1, 2, 8, 13: 860795, 861148, 863176, 865094) for Class 7 Chapter 2.",
+      "accessible": true
+    },
+    {
+      "source_id": "SRC-C7-CH02-011",
+      "category": "top_school_or_cadet",
+      "title": "Institution.bd — Cadet College Admission Math Syllabus & Question Pattern (2026-2027)",
+      "url": "https://institution.bd/blog/cadet-exam-question-2027-pdf-solution",
+      "notes": "Cadet admission syllabus heavily tests Class 6-7 ratio/proportion, profit-loss percentage, unitary work-time, pipes & cisterns, and boat-stream/train speed.",
+      "accessible": true
+    },
+    {
+      "source_id": "SRC-C7-CH02-012",
+      "category": "top_school_or_cadet",
+      "title": "Scribd — ক্যাডেট পরীক্ষা ২০২৬ অনুপাত, লাভ-ক্ষতি ও ঐকিক প্রস্তুতি শিট",
+      "url": "https://www.scribd.com/document/938368033/%E0%A6%95-%E0%A6%AF%E0%A6%BE%E0%A6%A1%E0%A7%87%E0%A6%9F-%E0%A6%AA%E0%A6%B0%E0%A7%80%E0%A6%95-%E0%A6%B7%E0%A6%BE-%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AC",
+      "notes": "Cadet entrance practice questions focusing on continued proportion, conditional CP-SP, work-time, and boat-stream problems.",
+      "accessible": true
+    },
+    {
+      "source_id": "SRC-C7-CH02-013",
+      "category": "drive_slide",
+      "title": "Rakib's Classroom — Class 7 Math Chapter 2 One-Shot Full Lecture (02:45:25)",
+      "url": "https://youtu.be/6JiBrMNZXkY",
+      "notes": "Complete 9925s Bangla lecture covering all 3 exercises via 8 smartboard problem types; bn-orig json3 captions extracted for verified timestamps.",
+      "accessible": true
+    },
+    {
+      "source_id": "SRC-C7-CH02-014",
+      "category": "drive_slide",
+      "title": "Rakib Bhai Smartboard Class Note PDF — Class 7 Math Ch 2 (71 Slides)",
+      "url": "https://drive.google.com/file/d/1d_c1ebNmtoLtwA66H2cq5LhqBx2GESza/view?usp=sharing",
+      "notes": "Verified Google Drive link from 6JiBrMNZXkY video description; 71-page annotated smartboard PDF downloaded & visually inspected (21.2 MB).",
+      "accessible": true
+    },
+    {
+      "source_id": "SRC-C7-CH02-015",
+      "category": "guide_or_online_note",
+      "title": "10MS Class 6-10 & Chamok Hasan Intuition References (Selected Tutors Check)",
+      "url": "https://youtu.be/_DLYUWNkDbo",
+      "notes": "10MS Class 6-10 Ch 2 micro-lesson (02.08 লাভক্ষতি, 155s) plus Chamok Hasan math-riddle video (https://youtu.be/5NxmWRKbWBQ, 299s) and Amader School Class 7 playlist check (only Ch 1 uploaded).",
+      "accessible": true
+    }
+  ]
+}

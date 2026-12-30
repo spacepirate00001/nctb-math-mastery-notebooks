@@ -1,0 +1,16 @@
+{
+  "chapter_id": "class-09/ch-02-sets-functions",
+  "textbook": "NCTB Class 9-10 General Math (সাধারণ গণিত) — Chapter 2",
+  "chapter_title_bn": "অধ্যায় 2: সেট ও ফাংশন (Sets and Functions)",
+  "exercise": "অনুশীলনী 2.1 ও 2.2",
+  "assessment_note": "SSC Board Math mandatory chapter: typically 1 full CQ (10 marks) + 3-5 MCQs every single board every year.",
+  "core_types": [
+    {"type_id": "T1_SetRepresentation", "code": "T1", "title_bn": "সেট প্রকাশের পদ্ধতি (তালিকা ↔ সেট গঠন) ও উপাদান নির্ণয়", "nctb_refs": ["Ex 2.1 Q1-2"], "nctb_item_count": 10, "isomorphic_merges": 12, "baseline_observations": {"board_exam": 8, "top_school_or_cadet": 6, "guide_or_online_note": 14}},
+    {"type_id": "T2_SubsetsPowerSet", "code": "T2", "title_bn": "উপসেট, প্রকৃত উপসেট ও শক্তি সেট P(A) (2^n প্রমাণ)", "nctb_refs": ["Ex 2.1 Q8, Q10"], "nctb_item_count": 9, "isomorphic_merges": 14, "baseline_observations": {"board_exam": 12, "top_school_or_cadet": 8, "guide_or_online_note": 15}},
+    {"type_id": "T3_SetOperationsProofs", "code": "T3", "title_bn": "সেট প্রক্রিয়াকরণ (∪, ∩, \\, A') ও অভেদ প্রমাণ (ডি মরগান/বণ্টন বিধি)", "nctb_refs": ["Ex 2.1 Q3-6"], "nctb_item_count": 12, "isomorphic_merges": 15, "baseline_observations": {"board_exam": 10, "top_school_or_cadet": 7, "guide_or_online_note": 16}},
+    {"type_id": "T4_VennDiagramWord", "code": "T4", "title_bn": "ভেনচিত্র ও বাস্তবভিত্তিক সেট সমস্যা", "nctb_refs": ["Ex 2.1 Q11-12"], "nctb_item_count": 8, "isomorphic_merges": 7, "baseline_observations": {"board_exam": 4, "top_school_or_cadet": 5, "guide_or_online_note": 9}},
+    {"type_id": "T5_OrderedPairsCartesian", "code": "T5", "title_bn": "ক্রমজোড় সমতা ও কার্তেসীয় গুণজ (A × B)", "nctb_refs": ["Ex 2.1 Q7-9"], "nctb_item_count": 9, "isomorphic_merges": 11, "baseline_observations": {"board_exam": 9, "top_school_or_cadet": 6, "guide_or_online_note": 12}},
+    {"type_id": "T6_RelationsDomainRange", "code": "T6", "title_bn": "অন্বয় R গঠন, তালিকা প্রকাশ, ডোমেন ও রেঞ্জ", "nctb_refs": ["Ex 2.2 Q8-11"], "nctb_item_count": 10, "isomorphic_merges": 12, "baseline_observations": {"board_exam": 11, "top_school_or_cadet": 7, "guide_or_online_note": 13}},
+    {"type_id": "T7_FunctionsEvaluation", "code": "T7", "title_bn": "ফাংশনের মান নির্ণয় ও বীজগাণিতিক রাশি-প্রমাণ (f(x), f(1/x²))", "nctb_refs": ["Ex 2.2 Q12-16"], "nctb_item_count": 12, "isomorphic_merges": 16, "baseline_observations": {"board_exam": 14, "top_school_or_cadet": 9, "guide_or_online_note": 16}}
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "chapter": "class-10/ch-02-sets-functions-ssc-pack",
+  "sources": [
+    {"source_id": "SRC-C10-CH02-001", "title": "Satt Academy — SSC Board 2023-2024 Sets & Functions CQs", "category": "board_exam", "url": "https://sattacademy.com/all-written/%E0%A6%B8%E0%A7%87%E0%A6%9F-%E0%A6%93-%E0%A6%AB%E0%A6%BE%E0%A6%82%E0%A6%B6%E0%A6%A8", "notes": "Dhaka 2023, Rajshahi 2023, Jessore 2023, Sylhet 2023, Cumilla 2023, Dinajpur 2024."},
+    {"source_id": "SRC-C10-CH02-002", "title": "Satt Academy — SSC Board 2023 Sets & Functions MCQs", "category": "board_exam", "url": "https://sattacademy.com/all-mcq/%E0%A6%B8%E0%A7%87%E0%A6%9F-%E0%A6%93-%E0%A6%AB%E0%A6%BE%E0%A6%82%E0%A6%B6%E0%A6%A8", "notes": "Verified SSC 2023 MCQs across 5 boards."},
+    {"source_id": "SRC-C10-CH02-003", "title": "Rakib's Classroom — Calculator Hacks PDF (Ch 2 Sets & Functions, Kazi Rakibul Hasan)", "category": "drive_slide", "url": "https://youtu.be/gNmbEF_Lsdw", "notes": "EQN/CALC key hacks for ordered-pair equations & function evaluations (2016-2023 board MCQs)."},
+    {"source_id": "SRC-C10-CH02-004", "title": "Chamok Hasan — সেট ও ফাংশন পাঠ 2 (gCe1DMMxAFk)", "category": "guide_or_online_note", "url": "https://youtu.be/gCe1DMMxAFk", "notes": "Deep proof intuition for 2^n subsets & set operations."},
+    {"source_id": "SRC-C10-CH02-005", "title": "Fahad's Tutorial (Monir Sir) — অন্বয়, ফাংশন, ডোমেন ও রেঞ্জ (MzIvwgCqT-4)", "category": "guide_or_online_note", "url": "https://youtu.be/MzIvwgCqT-4", "notes": "Exam-ready board steps for relations & functions."}
+  ]
+}

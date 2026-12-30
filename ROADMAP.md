@@ -21,8 +21,15 @@
 - [x] Cross-Chapter Vertical Attention Matrix (`attention_matrix/ch01_vertical_attention.json`)
 - [x] সব 20টি PDF (`10 Normal` GitHub + Drive `Normal Edition`; `10 DEC` প্রাইভেট Drive `Different Education Center`) ভিজ্যুয়াল অডিটসহ আপলোড সম্পন্ন ✅
 
-## Phase 3: অধ্যায় ২ সিরিজ (ক্লাস ৬–১০)
-- [ ] ৬ষ্ঠ → ৭ম → ৮ম → ৯ম → ১০ম (অধ্যায় ২ ধারাবাহিক)
+## Phase 3: অধ্যায় 2 সিরিজ (ক্লাস 6–10) — 100% সম্পন্ন! *(20টি PDF বিল্ড, অডিট ও Drive আর্কাইভড ✅)*
+- [x] **6ষ্ঠ শ্রেণি — অধ্যায় 2: অনুপাত ও শতকরা (`MATH`)** (6 টাইপ, `48/48` SymPy PASS, Student 9p/DEC 10p, Teacher 8p)
+- [x] **7ম শ্রেণি — অধ্যায় 2: সমানুপাত ও লাভ-ক্ষতি (`MATH`)** (7 টাইপ, `48/48` SymPy PASS, Student 10p, Teacher 8p)
+- [x] **8ম শ্রেণি — অধ্যায় 2: মুনাফা (`MATH`)** (6 টাইপ, `48/48` SymPy PASS, Student 9p, Teacher 7p)
+- [x] **9ম শ্রেণি — অধ্যায় 2: সেট ও ফাংশন (`GM`)** (7 টাইপ, `45/45` SymPy PASS, Student 10p, Teacher 8p)
+- [x] **10ম শ্রেণি — অধ্যায় 2: সেট ও ফাংশন — SSC চ্যালেঞ্জার প্যাক (`GM`)** (6 টাইপ, `40/40` SymPy PASS, Student 8p, Teacher 5p)
+- [x] Cross-Chapter Vertical Attention Matrix (`attention_matrix/ch02_vertical_attention.json`) ও 2টি নতুন প্রাক-প্রস্তুতি PDF (`NCTB-Math-Mastery-Prerequisites`)
+- [x] মোট `143` যাচাইকৃত সোর্স (`+54`), `229/229` SymPy PASS, 10টি EGM Dual-Goldfish অডিট ও ভিজ্যুয়াল PNG অডিট সম্পন্ন ✅
+- [x] সব 20টি PDF (`10 Normal` GitHub + Drive `Normal Edition`; `10 DEC` প্রাইভেট Drive `Different Education Center`) 4-স্তর ফোল্ডারে আপলোড সম্পন্ন ✅
 
 ## Phase 4: পরবর্তী অধ্যায়সমূহ ও ফুল-বুক মিক্সড
 - [ ] অধ্যায় ৩, ৪, ... ক্রমান্বয়ে ক্লাস ৬–১০

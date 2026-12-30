@@ -1,0 +1,122 @@
+{
+  "chapter": "class-08/ch-02-profit-interest",
+  "title_bn": "অধ্যায় 2: মুনাফা (Profit & Interest)",
+  "weighting_policy": {
+    "board_exam": 3,
+    "top_school_or_cadet": 2,
+    "guide_or_online_note": 1,
+    "telegram_preview": 1,
+    "drive_slide": 1,
+    "nctb_anchor": 2
+  },
+  "ranked_types": [
+    {
+      "type_id": "T3_DualTimeAndAverageRate",
+      "code": "T3",
+      "title_bn": "দুই সময়ের মুনাফা-আসল, দ্বিগুণ সময় ও গড় মুনাফার হার",
+      "nctb_score": 28,
+      "board_count": 14,
+      "school_count": 0,
+      "guide_count": 0,
+      "weighted_score": 70,
+      "isomorphic_clusters_merged": 12,
+      "tier": "A",
+      "allocation": {
+        "label_bn": "অতি গুরুত্বপূর্ণ (Tier A)",
+        "target_mcq": 10,
+        "target_short": 5,
+        "target_cq": 2
+      }
+    },
+    {
+      "type_id": "T6_BoardCompoundCQs",
+      "code": "T6",
+      "title_bn": "বোর্ড সৃজনশীল: পরপর 2 বছরের চক্রবৃদ্ধি মূলধন ও সরল-চক্রবৃদ্ধি তুলনা",
+      "nctb_score": 24,
+      "board_count": 12,
+      "school_count": 0,
+      "guide_count": 0,
+      "weighted_score": 60,
+      "isomorphic_clusters_merged": 10,
+      "tier": "A",
+      "allocation": {
+        "label_bn": "অতি গুরুত্বপূর্ণ (Tier A)",
+        "target_mcq": 10,
+        "target_short": 5,
+        "target_cq": 2
+      }
+    },
+    {
+      "type_id": "T5_CIDifferenceAndGrowth",
+      "code": "T5",
+      "title_bn": "সরল ও চক্রবৃদ্ধি মুনাফার পার্থক্য (CI − SI) ও ঋণের কিস্তি/বৃদ্ধি",
+      "nctb_score": 20,
+      "board_count": 11,
+      "school_count": 0,
+      "guide_count": 0,
+      "weighted_score": 53,
+      "isomorphic_clusters_merged": 8,
+      "tier": "B",
+      "allocation": {
+        "label_bn": "মধ্যম গুরুত্বপূর্ণ (Tier B)",
+        "target_mcq": 7,
+        "target_short": 4,
+        "target_cq": 2
+      }
+    },
+    {
+      "type_id": "T4_CompoundPrincipalAndProfit",
+      "code": "T4",
+      "title_bn": "চক্রবৃদ্ধি মূলধন C = P(1+r)^n ও চক্রবৃদ্ধি মুনাফা CI = C − P",
+      "nctb_score": 22,
+      "board_count": 0,
+      "school_count": 0,
+      "guide_count": 13,
+      "weighted_score": 48,
+      "isomorphic_clusters_merged": 9,
+      "tier": "B",
+      "allocation": {
+        "label_bn": "মধ্যম গুরুত্বপূর্ণ (Tier B)",
+        "target_mcq": 7,
+        "target_short": 4,
+        "target_cq": 2
+      }
+    },
+    {
+      "type_id": "T1_SimpleProfitBasics",
+      "code": "T1",
+      "title_bn": "সরল মুনাফার মূল সূত্র: I = Prn, আসল P, হার r ও সময় n নির্ণয়",
+      "nctb_score": 20,
+      "board_count": 0,
+      "school_count": 0,
+      "guide_count": 12,
+      "weighted_score": 44,
+      "isomorphic_clusters_merged": 8,
+      "tier": "C",
+      "allocation": {
+        "label_bn": "তুলনামূলক কম গুরুত্বপূর্ণ (Tier C)",
+        "target_mcq": 5,
+        "target_short": 3,
+        "target_cq": 1
+      }
+    },
+    {
+      "type_id": "T2_ProfitLossCostSelling",
+      "code": "T2",
+      "title_bn": "লাভ-ক্ষতি ও ক্রয়মূল্য-বিক্রয়মূল্য সমীকরণ",
+      "nctb_score": 14,
+      "board_count": 0,
+      "school_count": 8,
+      "guide_count": 0,
+      "weighted_score": 30,
+      "isomorphic_clusters_merged": 6,
+      "tier": "C",
+      "allocation": {
+        "label_bn": "তুলনামূলক কম গুরুত্বপূর্ণ (Tier C)",
+        "target_mcq": 5,
+        "target_short": 3,
+        "target_cq": 1
+      }
+    }
+  ]
+}

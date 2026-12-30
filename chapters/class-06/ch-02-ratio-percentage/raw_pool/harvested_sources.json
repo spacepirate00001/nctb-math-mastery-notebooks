@@ -1,0 +1,126 @@
+{
+  "chapter": "class-06/ch-02-ratio-percentage",
+  "harvested_at": "2026-12-30T15:21:00Z",
+  "sources": [
+    {
+      "source_id": "SRC-C6-CH02-001",
+      "category": "nctb_anchor",
+      "title": "NCTB 2026 Class 6 Mathematics Textbook Portal (Bangla & English Version Links)",
+      "url": "https://nctb.gov.bd/pages/static-pages/695b987ac4774958d7b7040b",
+      "notes": "Official NCTB portal indexing 2026 Class 6 Math PDFs: Bangla Drive (https://drive.google.com/file/d/1oqu8SmpC5WmAOy4kT4ETViYJCq02Oojm/view?usp=drive_link), Bangla eGovCloud (https://drive.egovcloud.gov.bd/index.php/s/8DLCm943XS8vu3L), English Drive (https://drive.google.com/file/d/1fj63KVxmVoaAOQ8IpbOCp8nJ2ewwkwi3/view?usp=drive_link).",
+      "accessible": "partially_accessible"
+    },
+    {
+      "source_id": "SRC-C6-CH02-002",
+      "category": "nctb_anchor",
+      "title": "Satt Academy — Class 6 Math Chapter 2 Full Textbook Sections (2.1-2.4), Ex 2.1, Ex 2.2 & Topic Banks",
+      "url": "https://sattacademy.com/guide/%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%AA%E0%A6%BE%E0%A6%A4-%E0%A6%93-%E0%A6%B6%E0%A6%A4%E0%A6%95%E0%A6%B0%E0%A6%BE",
+      "notes": "Publicly accessible textbook guide reproducing Chapter 2 learning outcomes, Sections 2.1-2.4, Worked Examples 1-12, Works, Ex 2.1 (1-16), Ex 2.2 (https://sattacademy.com/guide/%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%B6%E0%A7%80%E0%A6%B2%E0%A6%A8%E0%A7%80-84871), and CQ Question Bank (https://sattacademy.com/all-written/%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%AA%E0%A6%BE%E0%A6%A4-%E0%A6%93-%E0%A6%B6%E0%A6%A4%E0%A6%95%E0%A6%B0%E0%A6%BE). Portal indexes 198 MCQs and 260 CQs for Chapter 2.",
+      "accessible": "publicly_accessible"
+    },
+    {
+      "source_id": "SRC-C6-CH02-003",
+      "category": "nctb_anchor",
+      "title": "School Math BD — Class 6 Math Ex 2.1, Ex 2.2 & Ex 2.3 Full Textbook Solutions",
+      "url": "https://www.schoolmathbd.com/2021/01/Class%206%20Math%20BD-Chapter%202.1.html",
+      "notes": "Publicly accessible full exercise solutions: Ex 2.1 (1-16), Ex 2.2 (https://www.schoolmathbd.com/2021/01/Class%206%20Math%20BD-Chapter%202.2.html, 1-13), Ex 2.3 (https://www.schoolmathbd.com/2021/01/class-6-math-bd_15.html, 1-29 incl. matching #1, MCQs 2-14, descriptive 15-28, CQ 29). Editorial typos spotted and flagged via Fraction checks: Ex 2.1 Q10 stem writes 10:3 while solution uses 14:3 (=12 yrs); Ex 2.2 Q1(ঘ) prints 6(2/25) instead of 2(6/25) = 56/25 = 224%; Ex 2.3 Q15 writes 40x15=360 instead of 600; Ex 2.3 Q19 middle line writes 20x15 instead of 30x15.",
+      "accessible": "publicly_accessible"
+    },
+    {
+      "source_id": "SRC-C6-CH02-004",
+      "category": "board_exam",
+      "title": "PECE (Primary Education Completion Exam) 2018-2019 Q9 Percentage & Unitary Board Questions",
+      "url": "https://youtu.be/R72RDEi_NTw",
+      "notes": "Class 6 has no public SSC Board exam; PECE Ch 9 (Percentage/Profit-Loss/Simple Interest) & Unitary Board exams serve as the official national public benchmark. Verified via Amader School PECE 2019 Dhaka Zilla Set 648 Q9(a) (https://youtu.be/R72RDEi_NTw) and Q9(b) (https://youtu.be/6xthtg_wXOI) plus Teachers Portal PEC Math Guideline PDF (https://teachers.gov.bd/shared/contents/2019/November/22/megazine/file_372177_1574392441.pdf) and 2019 Shyampur village 52% female CQ.",
+      "accessible": "publicly_accessible"
+    },
+    {
+      "source_id": "SRC-C6-CH02-005",
+      "category": "top_school_or_cadet",
+      "title": "Suggestion BD — Cadet College Admission Question 2027 Solution (Held 26 Dec 2026)",
+      "url": "https://suggestion.bd/cadet-college-question-2027/",
+      "notes": "Publicly accessible full 200-mark Cadet College Admission Test 2027 (70 Math marks, based on Class 6 NCTB syllabus). Directly tests Ch 2 in 6 items: Q1(ঘ) equivalent ratio 52:60=x:15 (x=13), Q2(ঘ) mixed fraction 11(3/10) = 1130% (True), Q3(খ) 7:(4+x)=4:5 (x=19/4), Q3(গ) commission 95 on 125 Tk (24%), Q5(খ) net +7%-3% enrollment (650:676=25:26), and Q6 10-mark CQ combining crop fractions, percentage & profit-ratio (69:110).",
+      "accessible": "publicly_accessible"
+    },
+    {
+      "source_id": "SRC-C6-CH02-006",
+      "category": "top_school_or_cadet",
+      "title": "BD Math — Cadet College Admission Special Model Test 2025 Part 2",
+      "url": "https://bdmath.com/cadet-college-admission-special-model-test-2025-part-2/",
+      "notes": "Publicly accessible 34-question Cadet College Admission mock paper testing Ch 2 heavily: Q6 simple+inverse mixed ratio (=unit ratio 1:1), Q9 k/25 percentage (4k%), Q11 50%->75% (=30), Q19 guru ratio, Q22 4:5:6 with average 25 (max=30), Q23 8 workers 12 days (-2 workers -> +33 1/3% days), Q25 oil price +25% (consumption cut 20%), Q27 7.5% discount (SP 1017.50 -> MP 1100), Q30 A(30d)/B(40d) 700 Tk wage split (300 Tk).",
+      "accessible": "publicly_accessible"
+    },
+    {
+      "source_id": "SRC-C6-CH02-007",
+      "category": "top_school_or_cadet",
+      "title": "LessonKits — Class 6 Math CQ Question Full Sets 1-3 (2027 Annual Exam Blueprint)",
+      "url": "https://lessonkits.com/blog/post/class-6-mathematics-cq-question-full-set/",
+      "notes": "Publicly accessible 3 full 10-CQ model test papers aligned to 2027 annual marks distribution: Set 1 CQ2 (12 workers 15 days, 4 leave after 5 days -> +15 more days, 20 total), Set 2 CQ2 (200 pens @15 Tk, 20 damaged, 180 sold @18 Tk -> 8% profit, +20% target SP=20 Tk/pen), Set 3 CQ2 (54 km trip: speed ratio 18:36 = 1:2 inverse to time ratio 3:1.5 = 2:1, +50% speed for 2 hr).",
+      "accessible": "publicly_accessible"
+    },
+    {
+      "source_id": "SRC-C6-CH02-008",
+      "category": "guide_or_online_note",
+      "title": "Khan Academy Bangla — Class 6 NCTB Chapter 2: অনুপাত ও শতকরা",
+      "url": "https://bn.khanacademy.org/math/bn-sixth-grade-math-nctb-new/x8a526367f9e3dc86:2nd-ratio-and-percentage",
+      "notes": "Publicly accessible NCTB-aligned Bangla curriculum module covering 2.1 Ratio, 2.2 Various Ratios + Quiz 1, 2.3 Ratio & Percentage + Quiz 2, 2.4 Unitary Method + Quiz 3 + Chapter Test, with Agami Bangla video lessons (https://bn.khanacademy.org/.../v/basics-of-percentage, .../v/find-the-percentage, .../v/taking-a-percentage-example).",
+      "accessible": "publicly_accessible"
+    },
+    {
+      "source_id": "SRC-C6-CH02-009",
+      "category": "guide_or_online_note",
+      "title": "BD Math — Class 6 Math Ex 2.1, Ex 2.2 & Ex 2.3 Solutions and Creative Practice Sheets",
+      "url": "https://bdmath.com/%E0%A7%AC%E0%A6%B7%E0%A7%8D%E0%A6%A0-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A3%E0%A6%BF-%E0%A6%97%E0%A6%A3%E0%A6%BF%E0%A6%A4-class-six-math-%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%B6%E0%A7%80%E0%A6%B2-4/",
+      "notes": "Publicly accessible full solutions & CQ practice banks: Ex 2.1 (https://bdmath.com/class-6-%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%AA%E0%A6%BE%E0%A6%A4-2-1/), Ex 2.2 41 CQs (https://bdmath.com/%E0%A7%AC%E0%A6%B7%E0%A7%8D%E0%A6%A0-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A3%E0%A6%BF-%E0%A6%97%E0%A6%A3%E0%A6%BF%E0%A6%A4-class-six-math-%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%B6%E0%A7%80%E0%A6%B2-2/), Ex 2.3 solutions (https://bdmath.com/class-6-math-ex-2-3-solution/), and Ex 2.3 8 worked CQs + 11 practice CQs (main URL). Note: Ex 2.3 Q19 middle line typo 20x15 instead of 30x15 (final 22.5 days is right).",
+      "accessible": "publicly_accessible"
+    },
+    {
+      "source_id": "SRC-C6-CH02-010",
+      "category": "guide_or_online_note",
+      "title": "Courstika — Class 6 Math Chapter 2 Short Questions & Answers",
+      "url": "https://courstika.com/class-6-math-chapter-2-short-question-answer/",
+      "notes": "Publicly accessible 15 short questions across Ex 2.1-2.3 (ratio definitions, mixed/inverse ratio, 50 Tk of 100 Tk %, 50% to ratio, loss formula, 0.00035 of 6%, 60 Tk = 20% of ?, 4:20 to %, 200cm of 2%, men-boys conversion, rice cost). Editorial typos spotted: Q9 computes 0.00035*0.06 = 0.0000270 instead of 0.000021; Q15 stem writes 10 kg while solution uses 15.",
+      "accessible": "publicly_accessible"
+    },
+    {
+      "source_id": "SRC-C6-CH02-011",
+      "category": "guide_or_online_note",
+      "title": "Teachers Portal (শিক্ষক বাতায়ন) & Jashore Board Online Classroom — Ch 2 Lessons & CQs",
+      "url": "https://www.teachers.gov.bd/content/details/1736100",
+      "notes": "Publicly accessible government teacher lesson plans and CQ sessions: Teachers Portal Ratio-Percent Relation (https://www.teachers.gov.bd/content/details/1736100, note: Q1 in section 6 writes 3/(3+5)*100=37.5% confusing part-to-whole with part-to-part 3:5=60%), Teachers Portal Ex 2.1 9-16+CQ (https://teachers.gov.bd/content/details/550461), and Jashore Board Online Classroom Ch 2 CQ (https://www.jessoreboard.gov.bd/index.php/classroom/viewclass/83413).",
+      "accessible": "publicly_accessible"
+    },
+    {
+      "source_id": "SRC-C6-CH02-012",
+      "category": "guide_or_online_note",
+      "title": "ValoResult — Class 6 Math Ch 2 Interactive Guides, Textbook Examples 13/17/20 & Short Qs",
+      "url": "https://valoresult.com/class-6/mathematics/chapter-2/learn/percent/short-answer",
+      "notes": "Publicly accessible visual notes & textbook examples: Percentage Short Answers (main URL), Unitary Intro + Example 13 (https://valoresult.com/class-6/mathematics/chapter-2/learn/unitary/unitary-intro), Unitary Multi-Step + Example 17 & Example 20 Contractor 100km CQ (https://valoresult.com/class-6/mathematics/chapter-2/learn/unitary/multi-step).",
+      "accessible": "publicly_accessible"
+    },
+    {
+      "source_id": "SRC-C6-CH02-013",
+      "category": "guide_or_online_note",
+      "title": "Abswer.com (2027 Marks Blueprint) & Sattar365 (Ex 2.1 MCQ Bank)",
+      "url": "https://www.abswer.com/class-6-math-solution-book/",
+      "notes": "Abswer 2027 Class 6 Math assessment blueprint (100 marks = 70 CQ + 30 MCQ; 'ক' বিভাগ পাটিগণিত covers Ch 1 & Ch 2 with 2 of 3 CQs = 20 marks) plus Sattar365 Ex 2.1 solutions and 51-MCQ bank (https://www.sattar365.com/2022/01/mathematics-geometry.html).",
+      "accessible": "publicly_accessible"
+    },
+    {
+      "source_id": "SRC-C6-CH02-014",
+      "category": "drive_slide",
+      "title": "Selected Tutor Drive Class Notes & Project Prerequisite Fractions/Decimals PDF",
+      "url": "https://drive.google.com/file/d/1d_c1ebNmtoLtwA66H2cq5LhqBx2GESza/view?usp=drivesdk",
+      "notes": "Verified via gdrive readonly info: Rakib's Classroom Class 7 Ch 2 Note (20260928223413485.pdf, 21.2 MB, owner rakibclassroom@gmail.com), Fahad's Tutorial Rubaiet Sir Ch 11 Ratio/Proportion Slide (https://drive.google.com/file/d/1XH5II4ROJFQxudAhD1JzgNMTkqITYcbn/view?usp=drivesdk, 11.9 MB, owner fahadstutorial@gmail.com), and Project Prereq Fractions/Decimals PDF (https://drive.google.com/file/d/1wc98aP56f06lo637Ta1oiHvgA2oYNZA0/view?usp=drivesdk).",
+      "accessible": "publicly_accessible"
+    },
+    {
+      "source_id": "SRC-C6-CH02-015",
+      "category": "guide_or_online_note",
+      "title": "Selected YouTube Tutors — Rakib Bhai, Fahad Sir / FT / Amader School & Chamok Hasan",
+      "url": "https://youtu.be/6JiBrMNZXkY?t=141",
+      "notes": "Verified via yt-dlp & bn-orig json3 captions: Rakib's Classroom Class 7 Ch 2 bridge (6JiBrMNZXkY: t=141, 421, 967, 3561, 4979), Class 5 Unitary/Percent (zCjNUUdljRI: t=6042, 8660, 22602, 23187), SSC Ch 11 (M7D6xQv3Wsg: t=258); Amader School Towhid Sir (2Rx0qShPTtQ Class 5 % Part 1, R72RDEi_NTw & 6xthtg_wXOI PECE 2019 Q9, l4LAex40SfY JSC Profit/Loss) & Fahad's Tutorial Rubaiet Sir (kBTc5h8g7oI: t=114, 12925); Chamok Hasan base-10 & comparison intuition (XYhBKa5Cegk, ddJlIng4Kts, ecDE_dxyVec, 5NxmWRKbWBQ).",
+      "accessible": "publicly_accessible"
+    }
+  ]
+}

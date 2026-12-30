@@ -1,0 +1,394 @@
+{
+  "chapter": "class-07/ch-02-proportion-profit-loss",
+  "total_math_checks": 48,
+  "passed_checks": 48,
+  "failed_checks": 0,
+  "schema_errors": [],
+  "status": "PASS",
+  "details": [
+    {
+      "id": "C7-2-V01",
+      "desc": "7:5 & 8:9 => 56:40:45",
+      "kind": "ratio_simplify",
+      "passed": true,
+      "got": "[56, 40, 45]",
+      "expected": "[56, 40, 45]"
+    },
+    {
+      "id": "C7-2-V02",
+      "desc": "Fourth prop 3,5,15 = 25",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "25",
+      "expected": "25"
+    },
+    {
+      "id": "C7-2-V03",
+      "desc": "5*14 - 7*10 = 0",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "0",
+      "expected": "0"
+    },
+    {
+      "id": "C7-2-V04",
+      "desc": "5*12/4 = 15",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "15",
+      "expected": "15"
+    },
+    {
+      "id": "C7-2-V05",
+      "desc": "25000*6/5 = 30000",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "30000",
+      "expected": "30000"
+    },
+    {
+      "id": "C7-2-V06",
+      "desc": "12*16/8 = 24",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "24",
+      "expected": "24"
+    },
+    {
+      "id": "C7-2-V07",
+      "desc": "3/4 * 2/5 = 3:10",
+      "kind": "ratio_simplify",
+      "passed": true,
+      "got": "[3, 10]",
+      "expected": "[3, 10]"
+    },
+    {
+      "id": "C7-2-V08",
+      "desc": "7*30/14 = 15",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "15",
+      "expected": "15"
+    },
+    {
+      "id": "C7-2-V09",
+      "desc": "4k^2=36 => 2k=6",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "6",
+      "expected": "6"
+    },
+    {
+      "id": "C7-2-V10",
+      "desc": "(1/3 * 1/4) / (1/2) = 1/6",
+      "kind": "fraction_op",
+      "passed": true,
+      "got": "1/6",
+      "expected": "1/6"
+    },
+    {
+      "id": "C7-2-V11",
+      "desc": "48:18:14 = 24:9:7",
+      "kind": "ratio_simplify",
+      "passed": true,
+      "got": "[24, 9, 7]",
+      "expected": "[24, 9, 7]"
+    },
+    {
+      "id": "C7-2-V12",
+      "desc": "80 + 140 + 98 = 318",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "318",
+      "expected": "318"
+    },
+    {
+      "id": "C7-2-V13",
+      "desc": "sqrt(4*16) = 8",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "8",
+      "expected": "8"
+    },
+    {
+      "id": "C7-2-V14",
+      "desc": "sqrt(9*25) = 15",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "15",
+      "expected": "15"
+    },
+    {
+      "id": "C7-2-V15",
+      "desc": "12^2/9 = 16",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "16",
+      "expected": "16"
+    },
+    {
+      "id": "C7-2-V16",
+      "desc": "9600*5/12 = 4000",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "4000",
+      "expected": "4000"
+    },
+    {
+      "id": "C7-2-V17",
+      "desc": "Alloy 190*3/19 = 30",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "30",
+      "expected": "30"
+    },
+    {
+      "id": "C7-2-V18",
+      "desc": "Zinc added 30*3 - 60 = 30",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "30",
+      "expected": "30"
+    },
+    {
+      "id": "C7-2-V19",
+      "desc": "20:16 = 5:4",
+      "kind": "ratio_simplify",
+      "passed": true,
+      "got": "[5, 4]",
+      "expected": "[5, 4]"
+    },
+    {
+      "id": "C7-2-V20",
+      "desc": "sqrt(6*24) = 12",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "12",
+      "expected": "12"
+    },
+    {
+      "id": "C7-2-V21",
+      "desc": "1000:1440:2000 = 25:36:50",
+      "kind": "ratio_simplify",
+      "passed": true,
+      "got": "[25, 36, 50]",
+      "expected": "[25, 36, 50]"
+    },
+    {
+      "id": "C7-2-V22",
+      "desc": "Lemon 5/15*100 = 100/3",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "100/3",
+      "expected": "100/3"
+    },
+    {
+      "id": "C7-2-V23",
+      "desc": "Cloth 5/20*100 = 25",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "25",
+      "expected": "25"
+    },
+    {
+      "id": "C7-2-V24",
+      "desc": "Rupee 42500 / (85/100) = 50000",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "50000",
+      "expected": "50000"
+    },
+    {
+      "id": "C7-2-V25",
+      "desc": "Income tax (22250*12 - 250000)*0.1 = 1700",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "1700",
+      "expected": "1700"
+    },
+    {
+      "id": "C7-2-V26",
+      "desc": "Watches 50*120*1.1*1.2*5*1.04 = 41184",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "41184",
+      "expected": "41184"
+    },
+    {
+      "id": "C7-2-V27",
+      "desc": "Savings (267000 - 1700)*20/100 = 53060",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "53060",
+      "expected": "53060"
+    },
+    {
+      "id": "C7-2-V28",
+      "desc": "100*45/15 = 300",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "300",
+      "expected": "300"
+    },
+    {
+      "id": "C7-2-V29",
+      "desc": "625*110/90 = 6875/9",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "6875/9",
+      "expected": "6875/9"
+    },
+    {
+      "id": "C7-2-V30",
+      "desc": "1600*100/125 = 1280",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "1280",
+      "expected": "1280"
+    },
+    {
+      "id": "C7-2-V31",
+      "desc": "800 + (1200-800)/4 = 900",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "900",
+      "expected": "900"
+    },
+    {
+      "id": "C7-2-V32",
+      "desc": "Profit 2450 - (1280+900) = 270",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "270",
+      "expected": "270"
+    },
+    {
+      "id": "C7-2-V33",
+      "desc": "1/24 + 1/16 = 5/48",
+      "kind": "fraction_op",
+      "passed": true,
+      "got": "5/48",
+      "expected": "5/48"
+    },
+    {
+      "id": "C7-2-V34",
+      "desc": "(3/4) / (5/48) = 36/5",
+      "kind": "fraction_op",
+      "passed": true,
+      "got": "36/5",
+      "expected": "36/5"
+    },
+    {
+      "id": "C7-2-V35",
+      "desc": "1/16 + 1/12 + 1/20 = 47/240",
+      "kind": "fraction_op",
+      "passed": true,
+      "got": "47/240",
+      "expected": "47/240"
+    },
+    {
+      "id": "C7-2-V36",
+      "desc": "47/480 - 1/12 = 7/480",
+      "kind": "fraction_op",
+      "passed": true,
+      "got": "7/480",
+      "expected": "7/480"
+    },
+    {
+      "id": "C7-2-V37",
+      "desc": "1/12 + 1/18 = 5/36",
+      "kind": "fraction_op",
+      "passed": true,
+      "got": "5/36",
+      "expected": "5/36"
+    },
+    {
+      "id": "C7-2-V38",
+      "desc": "1/20 + 1/30 - 1/60 = 1/15",
+      "kind": "fraction_op",
+      "passed": true,
+      "got": "1/15",
+      "expected": "1/15"
+    },
+    {
+      "id": "C7-2-V39",
+      "desc": "(2/5) / (1/20) = 8",
+      "kind": "fraction_op",
+      "passed": true,
+      "got": "8",
+      "expected": "8"
+    },
+    {
+      "id": "C7-2-V40",
+      "desc": "48*5/18 = 40/3",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "40/3",
+      "expected": "40/3"
+    },
+    {
+      "id": "C7-2-V41",
+      "desc": "Bridge (40/3)*30 - 100 = 300",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "300",
+      "expected": "300"
+    },
+    {
+      "id": "C7-2-V42",
+      "desc": "Pole 60 / (40/3) = 9/2",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "9/2",
+      "expected": "9/2"
+    },
+    {
+      "id": "C7-2-V43",
+      "desc": "Platform (120+180) / 15 = 20",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "20",
+      "expected": "20"
+    },
+    {
+      "id": "C7-2-V44",
+      "desc": "Boat (12+4)/2 = 8",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "8",
+      "expected": "8"
+    },
+    {
+      "id": "C7-2-V45",
+      "desc": "Stream (12-4)/2 = 4",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "4",
+      "expected": "4"
+    },
+    {
+      "id": "C7-2-V46",
+      "desc": "Roundtrip 36/12 + 36/4 = 12",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "12",
+      "expected": "12"
+    },
+    {
+      "id": "C7-2-V47",
+      "desc": "Train diff (320-100)/(40/3) = 33/2",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "33/2",
+      "expected": "33/2"
+    },
+    {
+      "id": "C7-2-V48",
+      "desc": "M.C1: B=2400, 15% profit = 360",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "360",
+      "expected": "360"
+    }
+  ]
+}

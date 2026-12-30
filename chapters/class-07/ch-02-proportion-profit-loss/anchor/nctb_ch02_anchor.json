@@ -1,0 +1,126 @@
+{
+  "chapter_id": "class-07-ch-02",
+  "textbook": "NCTB Class 7 Mathematics (সপ্তম শ্রেণির গণিত, ২০২৫-২০২৬ সংস্করণ)",
+  "chapter_title_bn": "দ্বিতীয় অধ্যায়: সমানুপাত ও লাভ-ক্ষতি",
+  "exercise": "অনুশীলনী ২.১, ২.২ ও ২.৩ (সম্পূর্ণ অধ্যায়)",
+  "assessment_note": "Class 7 has no national public board exam; school half-yearly/annual exams (e.g., top schools in Dhaka) and Cadet College admission exams use NCTB exercises plus CQ stems modeled on NCTB Ex 2.1–2.3 and Examples 1–21. All IDs, counts, and scores use English digits 0-9.",
+  "core_types": [
+    {
+      "type_id": "T1_MultiSerialRatioAndProportion",
+      "code": "T1",
+      "title_bn": "বহুরাশিক ও ধারাবাহিক অনুপাত এবং সমানুপাত ও ত্রৈরাশিক (১ম × ৪র্থ = ২য় × ৩য়)",
+      "nctb_refs": [
+        "অনুচ্ছেদ ২.১ উদাহরণ ১ ও কাজ (৪টি)",
+        "অনুচ্ছেদ ২.২ উদাহরণ ২, ৩ ও কাজ (ক, খ)",
+        "অনুশীলনী ২.১: প্রশ্ন ১(ক–ঙ), ৩(ক–ঙ), ৪(ক–ঙ), ৫, ৬, ১৩, ১৬",
+        "অনুশীলনী ২.৩: MCQ ২, ৩"
+      ],
+      "nctb_item_count": 21,
+      "isomorphic_merges": 14,
+      "baseline_observations": {
+        "board_exam": 0,
+        "top_school_or_cadet": 4,
+        "guide_or_online_note": 9
+      }
+    },
+    {
+      "type_id": "T2_ContinuedProportionAndDivision",
+      "code": "T2",
+      "title_bn": "ক্রমিক সমানুপাত (মধ্য² = ১ম × ৩য়) ও সমানুপাতিক ভাগ (বণ্টন ও মিশ্রণ)",
+      "nctb_refs": [
+        "অনুচ্ছেদ ২.২ উদাহরণ ৪–৮ ও কাজ (৩টি)",
+        "অনুশীলনী ২.১: প্রশ্ন ২(ক–ঙ), ৭, ৮, ৯, ১০, ১১, ১২, ১৪, ১৫",
+        "অনুশীলনী ২.৩: MCQ ১, ৫ এবং সৃজনশীল ২৫"
+      ],
+      "nctb_item_count": 19,
+      "isomorphic_merges": 12,
+      "baseline_observations": {
+        "board_exam": 0,
+        "top_school_or_cadet": 5,
+        "guide_or_online_note": 11
+      }
+    },
+    {
+      "type_id": "T3_ProfitLossPercentVatCurrency",
+      "code": "T3",
+      "title_bn": "লাভ-ক্ষতি, শতকরা লাভ-ক্ষতি ও ভ্যাট-আয়কর-মুদ্রা বিনিময়",
+      "nctb_refs": [
+        "অনুচ্ছেদ ২.৩ (লাভ-ক্ষতি) উদাহরণ ৯–১৫, ১৭ ও ভ্যাট কাজ (১, ২)",
+        "অনুশীলনী ২.২: প্রশ্ন ১, ২, ৩, ৪, ৫, ৬, ৭, ৮, ৯, ১০, ১৩, ১৪, ১৫",
+        "অনুশীলনী ২.৩: MCQ ৪, ৬"
+      ],
+      "nctb_item_count": 24,
+      "isomorphic_merges": 16,
+      "baseline_observations": {
+        "board_exam": 0,
+        "top_school_or_cadet": 5,
+        "guide_or_online_note": 12
+      }
+    },
+    {
+      "type_id": "T4_CostSellingPriceEquations",
+      "code": "T4",
+      "title_bn": "শর্তসাপেক্ষ ক্রয়মূল্য-বিক্রয়মূল্য নির্ণয় ও শতকরা লাভ-ক্ষতি পরিবর্তন",
+      "nctb_refs": [
+        "অনুচ্ছেদ ২.৩ উদাহরণ ১৬",
+        "অনুশীলনী ২.২: প্রশ্ন ১১, ১২",
+        "অনুশীলনী ২.৩: সৃজনশীল ২৬"
+      ],
+      "nctb_item_count": 4,
+      "isomorphic_merges": 7,
+      "baseline_observations": {
+        "board_exam": 0,
+        "top_school_or_cadet": 5,
+        "guide_or_online_note": 8
+      }
+    },
+    {
+      "type_id": "T5_UnitaryWorkTimeWorkers",
+      "code": "T5",
+      "title_bn": "ঐকিক নিয়ম: কাজ, সময় ও শ্রমিক (একত্রে কাজ ও শ্রমিক হ্রাস-বৃদ্ধি)",
+      "nctb_refs": [
+        "অনুশীলনী ২.৩: প্রশ্ন ১১, ১২, ১৩, ১৪, ১৫, ২০, ২১",
+        "অনুশীলনী ২.৩: মিলকরণ ১০ ও MCQ ৭"
+      ],
+      "nctb_item_count": 9,
+      "isomorphic_merges": 8,
+      "baseline_observations": {
+        "board_exam": 0,
+        "top_school_or_cadet": 4,
+        "guide_or_online_note": 8
+      }
+    },
+    {
+      "type_id": "T6_PipesAndCisterns",
+      "code": "T6",
+      "title_bn": "নল ও চৌবাচ্চা সংক্রান্ত সমস্যা (পূর্ণ-খালি ও মাঝপথে নল বন্ধ)",
+      "nctb_refs": [
+        "অনুচ্ছেদ ২.৪ ও উদাহরণ (৩ নলের ৩০, ২০, ৬০ মিনিট চৌবাচ্চা)",
+        "অনুশীলনী ২.৩: প্রশ্ন ১৬, ২২"
+      ],
+      "nctb_item_count": 3,
+      "isomorphic_merges": 5,
+      "baseline_observations": {
+        "board_exam": 0,
+        "top_school_or_cadet": 4,
+        "guide_or_online_note": 7
+      }
+    },
+    {
+      "type_id": "T7_BoatStreamAndTrainSpeed",
+      "code": "T7",
+      "title_bn": "স্রোত-নৌকা (অনুকূল-প্রতিকূল) ও ট্রেন-সেতু/খুঁটি গতিবেগ সমস্যা",
+      "nctb_refs": [
+        "অনুচ্ছেদ ২.৪ উদাহরণ ১৮–২১ (নৌকা-স্রোত ও ৬০ মি./১০০ মি. ট্রেন)",
+        "অনুশীলনী ২.৩: প্রশ্ন ১৭, ১৮, ১৯, ২৩, ২৪ ও MCQ ৮, ৯"
+      ],
+      "nctb_item_count": 11,
+      "isomorphic_merges": 9,
+      "baseline_observations": {
+        "board_exam": 0,
+        "top_school_or_cadet": 5,
+        "guide_or_online_note": 9
+      }
+    }
+  ]
+}

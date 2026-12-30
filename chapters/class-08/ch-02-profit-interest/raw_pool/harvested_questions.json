@@ -1,0 +1,98 @@
+{
+  "chapter": "class-08/ch-02-profit-interest",
+  "title_bn": "অধ্যায় 2: মুনাফা",
+  "harvested_at": "2026-12-30",
+  "entries": [
+    {
+      "pattern_id": "PAT-C8-CH02-01",
+      "mapped_type_id": "T1_SimpleProfitBasics",
+      "topic_bn": "সরল মুনাফা I = Prn, আসল P, হার r ও সময় n নির্ণয় (NCTB 2.1)",
+      "source_category": "nctb_anchor",
+      "source_ids": ["SRC-C8-CH02-001", "SRC-C8-CH02-002"],
+      "question_format": "MCQ + Short + CQ(ক)",
+      "frequency_hits": 12,
+      "years": ["2018-2026"],
+      "boards_or_schools": ["NCTB Ex 2.1 Q6, Q9", "Satt Academy"],
+      "sample_items": [
+        "বার্ষিক শতকরা মুনাফা কত হলে 13,000 টাকা 5 বছরে মুনাফা-আসলে 18,850 টাকা হবে? [NCTB 2.1 Q6]",
+        "রিয়াজ সাহেব 4 বছর পর 4,760 টাকা মুনাফা পান; বার্ষিক হার 8.50% হলে আসল কত? [NCTB 2.1 Q9]"
+      ]
+    },
+    {
+      "pattern_id": "PAT-C8-CH02-02",
+      "mapped_type_id": "T2_ProfitLossCostSelling",
+      "topic_bn": "লাভ-ক্ষতি, ক্রয়মূল্য-বিক্রয়মূল্য ও শতকরা লাভ-ক্ষতি (NCTB 2.1 Q1-5 ও মডেল টেস্ট)",
+      "source_category": "top_school_or_cadet",
+      "source_ids": ["SRC-C8-CH02-001", "SRC-C8-CH02-004"],
+      "question_format": "MCQ + Short + CQ",
+      "frequency_hits": 8,
+      "years": ["2019-2026"],
+      "boards_or_schools": ["90 DEGREE Model Test Q2", "NCTB Ex 2.1"],
+      "sample_items": [
+        "হাসান সাহেব 30 টাকা কেজি দরে আম কিনে 20% ক্ষতিতে বিক্রি করে মোট 15,000 টাকা ক্ষতি করেন; কত কেজি আম কিনেছিলেন? [90 DEGREE Q2]"
+      ]
+    },
+    {
+      "pattern_id": "PAT-C8-CH02-03",
+      "mapped_type_id": "T3_DualTimeAndAverageRate",
+      "topic_bn": "দুই সময়ের মুনাফা-আসল, দ্বিগুণ-তিনগুণ সময় ও গড় মুনাফার হার (NCTB 2.1 Q8,11,13-17)",
+      "source_category": "board_exam",
+      "source_ids": ["SRC-C8-CH02-002", "SRC-C8-CH02-004", "SRC-C8-CH02-009"],
+      "question_format": "MCQ + CQ(খ, গ)",
+      "frequency_hits": 14,
+      "years": ["2015-2026"],
+      "boards_or_schools": ["JSC Board 2018-2019", "NCTB 2.1 Q13-15", "90 DEGREE Q1, Q4, Q5"],
+      "sample_items": [
+        "কোনো আসল 3 বছরে মুনাফা-আসলে 1,578 টাকা ও 5 বছরে 1,830 টাকা হলে আসল ও মুনাফার হার কত? [NCTB 2.1 Q13]",
+        "10% মুনাফায় 3,000 টাকা এবং 8% মুনাফায় 2,000 টাকা বিনিয়োগ করলে গড় মুনাফার হার কত? [NCTB 2.1 Q14]",
+        "রড্রিক গোমেজ 3 বছরের জন্য 10,000 ও 4 বছরের জন্য 15,000 টাকা ঋণ নিয়ে মোট 1,900 টাকা মুনাফা দিলে হার কত? [NCTB 2.1 Q15]"
+      ]
+    },
+    {
+      "pattern_id": "PAT-C8-CH02-04",
+      "mapped_type_id": "T4_CompoundPrincipalAndProfit",
+      "topic_bn": "চক্রবৃদ্ধি মূলধন C = P(1+r)^n ও চক্রবৃদ্ধি মুনাফা CI = C − P (NCTB 2.2)",
+      "source_category": "nctb_anchor",
+      "source_ids": ["SRC-C8-CH02-001", "SRC-C8-CH02-003", "SRC-C8-CH02-005"],
+      "question_format": "MCQ + Short + CQ",
+      "frequency_hits": 13,
+      "years": ["2017-2026"],
+      "boards_or_schools": ["NCTB Ex 2.2 Q7, Q9", "Satt Academy Ex 2.2"],
+      "sample_items": [
+        "বার্ষিক 10% মুনাফায় 8,000 টাকার 3 বছরের চক্রবৃদ্ধি মূলধন নির্ণয় করো। [NCTB 2.2 Q7]",
+        "বার্ষিক 8.50% চক্রবৃদ্ধি মুনাফায় 10,000 টাকার 2 বছরের চক্রবৃদ্ধি মূলধন ও মুনাফা কত? [NCTB 2.2 Q9]"
+      ]
+    },
+    {
+      "pattern_id": "PAT-C8-CH02-05",
+      "mapped_type_id": "T5_CIDifferenceAndGrowth",
+      "topic_bn": "সরল ও চক্রবৃদ্ধি মুনাফার পার্থক্য (CI − SI), ঋণ কিস্তি ও জনসংখ্যা বৃদ্ধি (NCTB 2.2 Q8,12)",
+      "source_category": "board_exam",
+      "source_ids": ["SRC-C8-CH02-003", "SRC-C8-CH02-005", "SRC-C8-CH02-009"],
+      "question_format": "MCQ + CQ(খ, গ)",
+      "frequency_hits": 11,
+      "years": ["2016-2026"],
+      "boards_or_schools": ["JSC Board", "Satt Academy", "NCTB Ex 2.2 Q8, Q12"],
+      "sample_items": [
+        "10% মুনাফায় 5,000 টাকার 3 বছরের সরল ও চক্রবৃদ্ধি মুনাফার পার্থক্য কত? [NCTB 2.2 Q8]",
+        "4% হারে 2 বছরের সরল ও চক্রবৃদ্ধি মুনাফার পার্থক্য 3 টাকা হলে মূলধন কত? [Satt Academy MCQ]",
+        "8% চক্রবৃদ্ধি মুনাফায় 5,000 টাকা ঋণ নিয়ে প্রতিবছর শেষে 2,000 টাকা শোধ করলে 2য় কিস্তি পর ঋণ কত? [NCTB 2.2 Q12]"
+      ]
+    },
+    {
+      "pattern_id": "PAT-C8-CH02-06",
+      "mapped_type_id": "T6_BoardCompoundCQs",
+      "topic_bn": "বোর্ড সৃজনশীল: পরপর 2 বছরের চক্রবৃদ্ধি মূলধন ও সরল-চক্রবৃদ্ধি তুলনা (NCTB 2.2 Q13-14)",
+      "source_category": "board_exam",
+      "source_ids": ["SRC-C8-CH02-003", "SRC-C8-CH02-005", "SRC-C8-CH02-009"],
+      "question_format": "CQ",
+      "frequency_hits": 12,
+      "years": ["2015-2026"],
+      "boards_or_schools": ["JSC Dhaka/Rajshahi/Sylhet 2019", "NCTB Ex 2.2 CQ 13, 14"],
+      "sample_items": [
+        "1 বছরান্তে চক্রবৃদ্ধি মূলধন 19,500 টাকা ও 2 বছরান্তে 20,280 টাকা; মূলধন ও 3 বছর পর CI−SI পার্থক্য নির্ণয় করো। [NCTB 2.2 CQ-13]",
+        "শিপ্রা বড়ুয়া 3,000 টাকা রেখে 2 বছরে মুনাফাসহ 3,600 টাকা পান; হার, আরও 3 বছর পর মুনাফা-আসল ও চক্রবৃদ্ধি মূলধন বের করো। [NCTB 2.2 CQ-14]"
+      ]
+    }
+  ]
+}

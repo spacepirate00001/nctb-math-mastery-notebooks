@@ -1,0 +1,15 @@
+{
+  "chapter_id": "class-08/ch-02-profit-interest",
+  "textbook": "NCTB Class 8 Mathematics (সাধারণ গণিত) — Chapter 2",
+  "chapter_title_bn": "অধ্যায় 2: মুনাফা (Profit & Interest)",
+  "exercise": "অনুশীলনী 2.1 ও 2.2",
+  "assessment_note": "JSC Board & Class 8 Annual Exam core arithmetic chapter (1-2 CQs + 4-6 MCQs).",
+  "core_types": [
+    {"type_id": "T1_SimpleProfitBasics", "code": "T1", "title_bn": "সরল মুনাফার মূল সূত্র: I = Prn, আসল P, হার r ও সময় n নির্ণয়", "nctb_refs": ["Ex 2.1 Q6, Q9, Q11, Q17"], "nctb_item_count": 10, "isomorphic_merges": 8, "baseline_observations": {"board_exam": 3, "top_school_or_cadet": 5, "guide_or_online_note": 12}},
+    {"type_id": "T2_ProfitLossCostSelling", "code": "T2", "title_bn": "লাভ-ক্ষতি ও ক্রয়মূল্য-বিক্রয়মূল্য সমীকরণ", "nctb_refs": ["Ex 2.1 Q1-5"], "nctb_item_count": 7, "isomorphic_merges": 6, "baseline_observations": {"board_exam": 1, "top_school_or_cadet": 4, "guide_or_online_note": 8}},
+    {"type_id": "T3_DualTimeAndAverageRate", "code": "T3", "title_bn": "দুই সময়ের মুনাফা-আসল, দ্বিগুণ সময় ও গড় মুনাফার হার", "nctb_refs": ["Ex 2.1 Q8, Q13-16"], "nctb_item_count": 14, "isomorphic_merges": 12, "baseline_observations": {"board_exam": 6, "top_school_or_cadet": 8, "guide_or_online_note": 14}},
+    {"type_id": "T4_CompoundPrincipalAndProfit", "code": "T4", "title_bn": "চক্রবৃদ্ধি মূলধন C = P(1+r)^n ও চক্রবৃদ্ধি মুনাফা CI = C − P", "nctb_refs": ["Ex 2.2 Q7, Q9, Q10"], "nctb_item_count": 11, "isomorphic_merges": 9, "baseline_observations": {"board_exam": 4, "top_school_or_cadet": 6, "guide_or_online_note": 13}},
+    {"type_id": "T5_CIDifferenceAndGrowth", "code": "T5", "title_bn": "সরল ও চক্রবৃদ্ধি মুনাফার পার্থক্য (CI − SI) ও ঋণের কিস্তি/বৃদ্ধি", "nctb_refs": ["Ex 2.2 Q8, Q11, Q12"], "nctb_item_count": 10, "isomorphic_merges": 8, "baseline_observations": {"board_exam": 4, "top_school_or_cadet": 6, "guide_or_online_note": 11}},
+    {"type_id": "T6_BoardCompoundCQs", "code": "T6", "title_bn": "বোর্ড সৃজনশীল: পরপর 2 বছরের চক্রবৃদ্ধি মূলধন ও সরল-চক্রবৃদ্ধি তুলনা", "nctb_refs": ["Ex 2.2 CQ 13, 14"], "nctb_item_count": 12, "isomorphic_merges": 10, "baseline_observations": {"board_exam": 8, "top_school_or_cadet": 7, "guide_or_online_note": 12}}
+  ]
+}

@@ -153,5 +153,25 @@
   - সব 5টি `ch01_content.json`-এ `subject_code`, `subject_folder`, ও `short_title` যুক্ত করা হয়েছে (`221/221 SymPy PASS`)।
   - `print-design-and-layout` স্কিলে এই নিয়ম স্থায়ীভাবে সংরক্ষিত।
 
+## Phase 3: অধ্যায় 2 সিরিজ সম্পন্ন (ক্লাস 6–10) — 2026-12-30
+- **মোট অগ্রগতি:** 5টি অধ্যায় (`32`টি মূল টাইপ), `143`টি যাচাইকৃত সোর্স (`+54`টি নতুন Ch 2 সোর্স [sources/source_registry.json](file:///home/antigravity/nctb-math-mastery-notebooks/sources/source_registry.json)-এ যুক্ত), এবং [attention_matrix/ch02_vertical_attention.json](file:///home/antigravity/nctb-math-mastery-notebooks/attention_matrix/ch02_vertical_attention.json) তৈরি।
+- **নতুন প্রাক-প্রস্তুতি মিনি-নোট (Google Drive পাবলিক রিড-অনলি):**
+  - `Prereq_Class06_07_Ratio_Percent_Profit_Basics.pdf` (ID: `1oAIIHeq5yUmWPR6wjKCTQpxqIAJxSPvy`) → C6–C8 Ch 2 QR-এ যুক্ত।
+  - `Prereq_Class08_09_Sets_Factors_Functions_Basics.pdf` (ID: `1UP0eJFIuQ07sg2nYiE9eLekBbcOm8gxf`) → C9–C10 Ch 2 QR-এ যুক্ত।
+- **অধ্যায়ভিত্তিক ফলাফল (`229/229 SymPy PASS`, `0 FAILED`, `0` বাংলা অঙ্ক):**
+  - **Class 06 (`MATH` / Ratio & Percentage):** 6 টাইপ, `48/48` SymPy PASS | `STU` 9p (DEC 10p), `TCH` 8p (DEC 8p)
+  - **Class 07 (`MATH` / Proportion & Profit-Loss):** 7 টাইপ, `48/48` SymPy PASS | `STU` 10p (DEC 10p), `TCH` 8p (DEC 8p)
+  - **Class 08 (`MATH` / Profit & Interest):** 6 টাইপ, `48/48` SymPy PASS | `STU` 9p (DEC 9p), `TCH` 7p (DEC 7p)
+  - **Class 09 (`GM` / Sets & Functions):** 7 টাইপ, `45/45` SymPy PASS | `STU` 10p (DEC 10p), `TCH` 8p (DEC 8p)
+  - **Class 10 (`GM` / Sets & Functions SSC Pack):** 6 টাইপ, `40/40` SymPy PASS | `STU` 8p (DEC 8p), `TCH` 5p (DEC 5p)
+- **স্ক্রিপ্ট ও টেমপ্লেট আপগ্রেড:**
+  - `scripts/verify_math.py`: `ratio_simplify`, `interest_calc`, `set_op`, `relation_check` সাপোর্ট যুক্ত।
+  - `scripts/build_pdf.py`: `venn_diagram`, `mapping_diagram`, `comparison_table` SVG/টেবিল ব্লক এবং `cheat_sheet.quick_values_bn` লিস্ট রেন্ডারিং বাগ ফিক্স।
+- **10টি EGM Dual-Goldfish অডিট (Student + Board Examiner) ও ভিজ্যুয়াল PNG অডিট:**
+  - সব 5টি অধ্যায়ে 10টি স্বতন্ত্র অডিট সম্পন্ন করে সব Critical ও প্রধান Major ইস্যু সংশোধন করা হয়েছে (সার্বিক সেট সীমাবদ্ধতা, MCQ কী সিডেড র্যান্ডম ব্যালেন্সিং, Casio MS/ES Plus/CW শর্টকাট টেবিল, ডোমেন শর্ত, `P(...)` পূর্ণ তালিকা, এবং C8 `পার্থক্য` ডুপ্লিকেট টাইপো ফিক্স)।
+  - ভিজ্যুয়াল PNG অডিটে `cheat_sheet.quick_values_bn` এর `['...']` লিস্ট প্রদর্শন সমস্যা ধরা পড়ে এবং `scripts/build_pdf.py`-এ ঠিক করে সব 20টি PDF রিবিল্ড ও পুনঃযাচাই করা হয়েছে।
+- **Google Drive 4-স্তর আর্কাইভ সিঙ্ক সম্পন্ন:** `scripts/sync_drive.py` দিয়ে `Normal Edition` (10 PDF) ও `Different Education Center` (10 ওয়াটারমার্কড PDF) — মোট 20টি A4 PDF আপলোড ও `sources/drive_qr_links.json`-এ ID সংরক্ষিত।
+
+
 
 

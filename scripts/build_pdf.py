@@ -212,6 +212,94 @@ def render_visual_block(vb: dict) -> str:
             cards.append(f'<div class="ms-card">{st}<table class="ms-table">{rows_html}</table>{mc}</div>')
         return f'<div class="box vis-box"><div class="box-title"><span>{title}</span>{DOODLE_COMPASS}</div><div class="ms-wrap">{"".join(cards)}</div>{caption}</div>'
 
+    elif kind == "venn_diagram":
+        w, h = 320, 140
+        shade = vb.get("shade", "")
+        pid = f"hatch_{abs(hash(title + shade)) % 100000}"
+        cx1, cx2, cy, r = 128, 192, 74, 46
+        la = esc(vb.get("label_a", "A"))
+        lb = esc(vb.get("label_b", "B"))
+        lu = esc(vb.get("label_u", "U"))
+        only_a = esc(vb.get("only_a", ""))
+        both = esc(vb.get("both", ""))
+        only_b = esc(vb.get("only_b", ""))
+        outside = esc(vb.get("outside", ""))
+        svg = [
+            f'<svg class="venn-svg" viewBox="0 0 {w} {h}" width="100%" xmlns="http://www.w3.org/2000/svg">',
+            f'<defs><pattern id="{pid}" width="6" height="6" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse"><line x1="0" y1="0" x2="0" y2="6" stroke="#333" stroke-width="1.0" stroke-opacity="0.35"/></pattern>',
+            f'<clipPath id="{pid}_ca"><circle cx="{cx1}" cy="{cy}" r="{r}"/></clipPath></defs>',
+            f'<rect x="14" y="10" width="{w-28}" height="{h-20}" rx="4" fill="{"url(#"+pid+")" if shade=="complement" else "#fff"}" stroke="#111" stroke-width="1.3"/>',
+            f'<text x="24" y="25" font-size="10" font-weight="700" font-family="Noto Sans Bengali, sans-serif" fill="#111">{lu}</text>',
+        ]
+        if shade == "union":
+            svg.append(f'<circle cx="{cx1}" cy="{cy}" r="{r}" fill="url(#{pid})"/>')
+            svg.append(f'<circle cx="{cx2}" cy="{cy}" r="{r}" fill="url(#{pid})"/>')
+        elif shade == "intersection":
+            svg.append(f'<circle cx="{cx2}" cy="{cy}" r="{r}" fill="url(#{pid})" clip-path="url(#{pid}_ca)"/>')
+        elif shade == "diff_ab":
+            svg.append(f'<circle cx="{cx1}" cy="{cy}" r="{r}" fill="url(#{pid})"/>')
+            svg.append(f'<circle cx="{cx2}" cy="{cy}" r="{r}" fill="#fff"/>')
+        elif shade == "complement":
+            svg.append(f'<circle cx="{cx1}" cy="{cy}" r="{r}" fill="#fff"/>')
+            svg.append(f'<circle cx="{cx2}" cy="{cy}" r="{r}" fill="#fff"/>')
+        svg.extend([
+            f'<circle cx="{cx1}" cy="{cy}" r="{r}" fill="none" stroke="#111" stroke-width="1.4"/>',
+            f'<circle cx="{cx2}" cy="{cy}" r="{r}" fill="none" stroke="#111" stroke-width="1.4"/>',
+            f'<text x="{cx1-24}" y="25" text-anchor="middle" font-size="10" font-weight="700" font-family="Noto Sans Bengali, sans-serif" fill="#111">{la}</text>',
+            f'<text x="{cx2+24}" y="25" text-anchor="middle" font-size="10" font-weight="700" font-family="Noto Sans Bengali, sans-serif" fill="#111">{lb}</text>',
+            f'<text x="{cx1-18}" y="{cy+4}" text-anchor="middle" font-size="9.5" font-weight="700" font-family="Noto Sans Bengali, sans-serif" fill="#111">{only_a}</text>',
+            f'<text x="{(cx1+cx2)//2}" y="{cy+4}" text-anchor="middle" font-size="9.5" font-weight="700" font-family="Noto Sans Bengali, sans-serif" fill="#111">{both}</text>',
+            f'<text x="{cx2+18}" y="{cy+4}" text-anchor="middle" font-size="9.5" font-weight="700" font-family="Noto Sans Bengali, sans-serif" fill="#111">{only_b}</text>',
+            f'<text x="{w-30}" y="{h-18}" text-anchor="end" font-size="9" font-family="Noto Sans Bengali, sans-serif" fill="#222">{outside}</text>',
+            '</svg>',
+        ])
+        return f'<div class="box vis-box"><div class="box-title"><span>{title}</span>{DOODLE_COMPASS}</div>{"".join(svg)}{caption}</div>'
+
+    elif kind == "mapping_diagram":
+        left_nodes = vb.get("left_nodes", [])
+        right_nodes = vb.get("right_nodes", [])
+        arrows = vb.get("arrows", [])
+        nmax = max(len(left_nodes), len(right_nodes), 2)
+        h = max(112, 34 + nmax * 24)
+        w = 320
+        lx, rx = 86, 234
+        top_y = 38
+        step_l = (h - 54) / max(len(left_nodes) - 1, 1) if len(left_nodes) > 1 else 0
+        step_r = (h - 54) / max(len(right_nodes) - 1, 1) if len(right_nodes) > 1 else 0
+        aid = f"arr_{abs(hash(title)) % 100000}"
+        svg = [
+            f'<svg class="map-svg" viewBox="0 0 {w} {h}" width="100%" xmlns="http://www.w3.org/2000/svg">',
+            f'<defs><marker id="{aid}" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#111"/></marker></defs>',
+            f'<text x="{lx}" y="15" text-anchor="middle" font-size="9.5" font-weight="700" font-family="Noto Sans Bengali, sans-serif" fill="#111">{esc(vb.get("left_title","ডোমেন"))}</text>',
+            f'<text x="{rx}" y="15" text-anchor="middle" font-size="9.5" font-weight="700" font-family="Noto Sans Bengali, sans-serif" fill="#111">{esc(vb.get("right_title","কোডোমেন"))}</text>',
+            f'<ellipse cx="{lx}" cy="{(h+16)//2}" rx="38" ry="{(h-30)//2}" fill="#fff" stroke="#111" stroke-width="1.3"/>',
+            f'<ellipse cx="{rx}" cy="{(h+16)//2}" rx="38" ry="{(h-30)//2}" fill="#fff" stroke="#111" stroke-width="1.3"/>',
+        ]
+        ly_pts = [top_y + i * step_l if len(left_nodes) > 1 else (h + 16) / 2 for i in range(len(left_nodes))]
+        ry_pts = [top_y + j * step_r if len(right_nodes) > 1 else (h + 16) / 2 for j in range(len(right_nodes))]
+        for i, lbl in enumerate(left_nodes):
+            svg.append(f'<circle cx="{lx+12}" cy="{ly_pts[i]:.1f}" r="2.2" fill="#111"/>')
+            svg.append(f'<text x="{lx+4}" y="{ly_pts[i]+3.5:.1f}" text-anchor="end" font-size="9.2" font-weight="700" font-family="Noto Sans Bengali, sans-serif" fill="#111">{esc(lbl)}</text>')
+        for j, lbl in enumerate(right_nodes):
+            svg.append(f'<circle cx="{rx-12}" cy="{ry_pts[j]:.1f}" r="2.2" fill="#111"/>')
+            svg.append(f'<text x="{rx-4}" y="{ry_pts[j]+3.5:.1f}" text-anchor="start" font-size="9.2" font-weight="700" font-family="Noto Sans Bengali, sans-serif" fill="#111">{esc(lbl)}</text>')
+        for pair in arrows:
+            i, j = int(pair[0]), int(pair[1])
+            if 0 <= i < len(ly_pts) and 0 <= j < len(ry_pts):
+                svg.append(f'<line x1="{lx+15}" y1="{ly_pts[i]:.1f}" x2="{rx-16}" y2="{ry_pts[j]:.1f}" stroke="#111" stroke-width="1.15" marker-end="url(#{aid})"/>')
+        svg.append('</svg>')
+        return f'<div class="box vis-box"><div class="box-title"><span>{title}</span>{DOODLE_BULB}</div>{"".join(svg)}{caption}</div>'
+
+    elif kind == "comparison_table":
+        headers = vb.get("headers", [])
+        rows = vb.get("rows", [])
+        th = "".join(f"<th>{safe_rich(h)}</th>" for h in headers)
+        tb = "".join("<tr>" + "".join(f"<td>{safe_rich(c)}</td>" for c in r) + "</tr>" for r in rows)
+        return (
+            f'<div class="box vis-box"><div class="box-title"><span>{title}</span>{DOODLE_STAR}</div>'
+            f'<table class="ct-table"><thead><tr>{th}</tr></thead><tbody>{tb}</tbody></table>{caption}</div>'
+        )
+
     return ""
 
 def make_css(is_dec: bool, author_name: str, author_phone: str, footer_chapter_label: str) -> str:
@@ -308,6 +396,10 @@ h1.doc-title {{ font-size: 13.5pt; margin: 1px 0 3px; line-height: 1.25; }}
 .diag-table {{ width: 100%; border-collapse: collapse; font-size: 6.8pt; margin: 3px 0; }}
 .diag-table th, .diag-table td {{ border: 0.6pt solid #444; padding: 2.5px 3px; text-align: center; }}
 .diag-table td:first-child {{ text-align: left; }}
+.ct-table {{ width: 100%; border-collapse: collapse; font-size: 7.0pt; margin: 3px 0; }}
+.ct-table th, .ct-table td {{ border: 0.65pt solid #444; padding: 2.8px 4px; text-align: center; line-height: 1.4; }}
+.ct-table th {{ font-weight: 700; border-bottom: 1pt solid #111; background: #f6f6f6; }}
+.venn-svg, .map-svg {{ display: block; margin: 2px auto; max-width: 100%; }}
 .motive {{ font-size: 7.2pt; font-style: italic; color: #222; text-align: center; border-top: 0.6pt dashed #888; border-bottom: 0.6pt dashed #888; padding: 3px 8px; margin: 6px 0; break-inside: avoid; }}
 .katex {{ font-size: 1.07em; line-height: 1.3; }}
 .katex-display {{ margin: 0.25em 0; }}
@@ -661,7 +753,12 @@ def render_edition(data: dict, mode: str, variant: str = "normal") -> str:
             trap = f'<div class="cheat-trap"><b>সতর্কতা:</b> {safe_rich(item["trap_bn"])}</div>' if item.get("trap_bn") else ""
             parts.append(f'<div class="cheat-card"><h3>{esc(item["heading_bn"])}</h3><div>{safe_rich(item["formula_bn"])}</div>{trap}</div>')
         if cs.get("quick_values_bn"):
-            parts.append(f'<div class="cheat-card"><h3>মুখস্থ / দ্রুত মান তালিকা</h3><div>{safe_rich(cs["quick_values_bn"])}</div></div>')
+            qv = cs["quick_values_bn"]
+            if isinstance(qv, list):
+                qv_html = "<br>".join((f"• {safe_rich(x)}" if len(qv) > 1 else safe_rich(x)) for x in qv)
+            else:
+                qv_html = safe_rich(qv)
+            parts.append(f'<div class="cheat-card"><h3>মুখস্থ / দ্রুত মান তালিকা</h3><div>{qv_html}</div></div>')
         parts.append('</div></div>')
 
     parts.append('</div>')  # close page-content
@@ -720,7 +817,11 @@ def main():
     if not ch_dir.is_absolute():
         ch_dir = REPO / ch_dir
 
-    content_path = ch_dir / "verified/ch01_content.json"
+    m_ch = re.search(r"ch-(\d{2})", ch_dir.name)
+    ch_tag = f"ch{m_ch.group(1)}" if m_ch else "ch01"
+    content_path = ch_dir / f"verified/{ch_tag}_content.json"
+    if not content_path.exists():
+        content_path = ch_dir / "verified/ch01_content.json"
     if not content_path.exists():
         print(f"Missing {content_path}", file=sys.stderr)
         sys.exit(1)

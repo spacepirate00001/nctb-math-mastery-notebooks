@@ -9,6 +9,7 @@ Usage:
 """
 import argparse
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -42,9 +43,14 @@ def main():
     if not ch_dir.is_absolute():
         ch_dir = REPO / ch_dir
 
-    anchor_path = ch_dir / "anchor/nctb_ch01_anchor.json"
+    m_ch = re.search(r"ch-(\d{2})", str(ch_dir.name))
+    ch_tag = f"ch{m_ch.group(1)}" if m_ch else "ch01"
+
+    anchor_path = ch_dir / f"anchor/nctb_{ch_tag}_anchor.json"
+    if not anchor_path.exists():
+        anchor_path = ch_dir / "anchor/nctb_ch01_anchor.json"
     raw_path = ch_dir / "raw_pool/harvested_questions.json"
-    out_path = ch_dir / "scored/ch01_scored_matrix.json"
+    out_path = ch_dir / f"scored/{ch_tag}_scored_matrix.json"
 
     if not anchor_path.exists():
         print(f"Missing anchor file: {anchor_path}", file=sys.stderr)

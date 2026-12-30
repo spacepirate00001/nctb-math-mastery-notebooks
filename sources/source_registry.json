@@ -759,6 +759,469 @@
       "source_category": "guide_or_online_note",
       "verified": true,
       "notes": "Observed x^2 - 3 = 2*sqrt(2) Class 9-10 algebra bridge and (7 - 4*sqrt(3)) square-root identity reference."
+    },
+    {
+      "source_id": "SRC-C6-CH02-001",
+      "category": "nctb_anchor",
+      "title": "NCTB 2026 Class 6 Mathematics Textbook Portal (Bangla & English Version Links)",
+      "url": "https://nctb.gov.bd/pages/static-pages/695b987ac4774958d7b7040b",
+      "notes": "Official NCTB portal indexing 2026 Class 6 Math PDFs: Bangla Drive (https://drive.google.com/file/d/1oqu8SmpC5WmAOy4kT4ETViYJCq02Oojm/view?usp=drive_link), Bangla eGovCloud (https://drive.egovcloud.gov.bd/index.php/s/8DLCm943XS8vu3L), English Drive (https://drive.google.com/file/d/1fj63KVxmVoaAOQ8IpbOCp8nJ2ewwkwi3/view?usp=drive_link).",
+      "accessible": "partially_accessible",
+      "chapter": "class-06/ch-02-ratio-percentage"
+    },
+    {
+      "source_id": "SRC-C6-CH02-002",
+      "category": "nctb_anchor",
+      "title": "Satt Academy — Class 6 Math Chapter 2 Full Textbook Sections (2.1-2.4), Ex 2.1, Ex 2.2 & Topic Banks",
+      "url": "https://sattacademy.com/guide/%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%AA%E0%A6%BE%E0%A6%A4-%E0%A6%93-%E0%A6%B6%E0%A6%A4%E0%A6%95%E0%A6%B0%E0%A6%BE",
+      "notes": "Publicly accessible textbook guide reproducing Chapter 2 learning outcomes, Sections 2.1-2.4, Worked Examples 1-12, Works, Ex 2.1 (1-16), Ex 2.2 (https://sattacademy.com/guide/%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%B6%E0%A7%80%E0%A6%B2%E0%A6%A8%E0%A7%80-84871), and CQ Question Bank (https://sattacademy.com/all-written/%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%AA%E0%A6%BE%E0%A6%A4-%E0%A6%93-%E0%A6%B6%E0%A6%A4%E0%A6%95%E0%A6%B0%E0%A6%BE). Portal indexes 198 MCQs and 260 CQs for Chapter 2.",
+      "accessible": "publicly_accessible",
+      "chapter": "class-06/ch-02-ratio-percentage"
+    },
+    {
+      "source_id": "SRC-C6-CH02-003",
+      "category": "nctb_anchor",
+      "title": "School Math BD — Class 6 Math Ex 2.1, Ex 2.2 & Ex 2.3 Full Textbook Solutions",
+      "url": "https://www.schoolmathbd.com/2021/01/Class%206%20Math%20BD-Chapter%202.1.html",
+      "notes": "Publicly accessible full exercise solutions: Ex 2.1 (1-16), Ex 2.2 (https://www.schoolmathbd.com/2021/01/Class%206%20Math%20BD-Chapter%202.2.html, 1-13), Ex 2.3 (https://www.schoolmathbd.com/2021/01/class-6-math-bd_15.html, 1-29 incl. matching #1, MCQs 2-14, descriptive 15-28, CQ 29). Editorial typos spotted and flagged via Fraction checks: Ex 2.1 Q10 stem writes 10:3 while solution uses 14:3 (=12 yrs); Ex 2.2 Q1(ঘ) prints 6(2/25) instead of 2(6/25) = 56/25 = 224%; Ex 2.3 Q15 writes 40x15=360 instead of 600; Ex 2.3 Q19 middle line writes 20x15 instead of 30x15.",
+      "accessible": "publicly_accessible",
+      "chapter": "class-06/ch-02-ratio-percentage"
+    },
+    {
+      "source_id": "SRC-C6-CH02-004",
+      "category": "board_exam",
+      "title": "PECE (Primary Education Completion Exam) 2018-2019 Q9 Percentage & Unitary Board Questions",
+      "url": "https://youtu.be/R72RDEi_NTw",
+      "notes": "Class 6 has no public SSC Board exam; PECE Ch 9 (Percentage/Profit-Loss/Simple Interest) & Unitary Board exams serve as the official national public benchmark. Verified via Amader School PECE 2019 Dhaka Zilla Set 648 Q9(a) (https://youtu.be/R72RDEi_NTw) and Q9(b) (https://youtu.be/6xthtg_wXOI) plus Teachers Portal PEC Math Guideline PDF (https://teachers.gov.bd/shared/contents/2019/November/22/megazine/file_372177_1574392441.pdf) and 2019 Shyampur village 52% female CQ.",
+      "accessible": "publicly_accessible",
+      "chapter": "class-06/ch-02-ratio-percentage"
+    },
+    {
+      "source_id": "SRC-C6-CH02-005",
+      "category": "top_school_or_cadet",
+      "title": "Suggestion BD — Cadet College Admission Question 2027 Solution (Held 26 Dec 2026)",
+      "url": "https://suggestion.bd/cadet-college-question-2027/",
+      "notes": "Publicly accessible full 200-mark Cadet College Admission Test 2027 (70 Math marks, based on Class 6 NCTB syllabus). Directly tests Ch 2 in 6 items: Q1(ঘ) equivalent ratio 52:60=x:15 (x=13), Q2(ঘ) mixed fraction 11(3/10) = 1130% (True), Q3(খ) 7:(4+x)=4:5 (x=19/4), Q3(গ) commission 95 on 125 Tk (24%), Q5(খ) net +7%-3% enrollment (650:676=25:26), and Q6 10-mark CQ combining crop fractions, percentage & profit-ratio (69:110).",
+      "accessible": "publicly_accessible",
+      "chapter": "class-06/ch-02-ratio-percentage"
+    },
+    {
+      "source_id": "SRC-C6-CH02-006",
+      "category": "top_school_or_cadet",
+      "title": "BD Math — Cadet College Admission Special Model Test 2025 Part 2",
+      "url": "https://bdmath.com/cadet-college-admission-special-model-test-2025-part-2/",
+      "notes": "Publicly accessible 34-question Cadet College Admission mock paper testing Ch 2 heavily: Q6 simple+inverse mixed ratio (=unit ratio 1:1), Q9 k/25 percentage (4k%), Q11 50%->75% (=30), Q19 guru ratio, Q22 4:5:6 with average 25 (max=30), Q23 8 workers 12 days (-2 workers -> +33 1/3% days), Q25 oil price +25% (consumption cut 20%), Q27 7.5% discount (SP 1017.50 -> MP 1100), Q30 A(30d)/B(40d) 700 Tk wage split (300 Tk).",
+      "accessible": "publicly_accessible",
+      "chapter": "class-06/ch-02-ratio-percentage"
+    },
+    {
+      "source_id": "SRC-C6-CH02-007",
+      "category": "top_school_or_cadet",
+      "title": "LessonKits — Class 6 Math CQ Question Full Sets 1-3 (2027 Annual Exam Blueprint)",
+      "url": "https://lessonkits.com/blog/post/class-6-mathematics-cq-question-full-set/",
+      "notes": "Publicly accessible 3 full 10-CQ model test papers aligned to 2027 annual marks distribution: Set 1 CQ2 (12 workers 15 days, 4 leave after 5 days -> +15 more days, 20 total), Set 2 CQ2 (200 pens @15 Tk, 20 damaged, 180 sold @18 Tk -> 8% profit, +20% target SP=20 Tk/pen), Set 3 CQ2 (54 km trip: speed ratio 18:36 = 1:2 inverse to time ratio 3:1.5 = 2:1, +50% speed for 2 hr).",
+      "accessible": "publicly_accessible",
+      "chapter": "class-06/ch-02-ratio-percentage"
+    },
+    {
+      "source_id": "SRC-C6-CH02-008",
+      "category": "guide_or_online_note",
+      "title": "Khan Academy Bangla — Class 6 NCTB Chapter 2: অনুপাত ও শতকরা",
+      "url": "https://bn.khanacademy.org/math/bn-sixth-grade-math-nctb-new/x8a526367f9e3dc86:2nd-ratio-and-percentage",
+      "notes": "Publicly accessible NCTB-aligned Bangla curriculum module covering 2.1 Ratio, 2.2 Various Ratios + Quiz 1, 2.3 Ratio & Percentage + Quiz 2, 2.4 Unitary Method + Quiz 3 + Chapter Test, with Agami Bangla video lessons (https://bn.khanacademy.org/.../v/basics-of-percentage, .../v/find-the-percentage, .../v/taking-a-percentage-example).",
+      "accessible": "publicly_accessible",
+      "chapter": "class-06/ch-02-ratio-percentage"
+    },
+    {
+      "source_id": "SRC-C6-CH02-009",
+      "category": "guide_or_online_note",
+      "title": "BD Math — Class 6 Math Ex 2.1, Ex 2.2 & Ex 2.3 Solutions and Creative Practice Sheets",
+      "url": "https://bdmath.com/%E0%A7%AC%E0%A6%B7%E0%A7%8D%E0%A6%A0-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A3%E0%A6%BF-%E0%A6%97%E0%A6%A3%E0%A6%BF%E0%A6%A4-class-six-math-%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%B6%E0%A7%80%E0%A6%B2-4/",
+      "notes": "Publicly accessible full solutions & CQ practice banks: Ex 2.1 (https://bdmath.com/class-6-%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%AA%E0%A6%BE%E0%A6%A4-2-1/), Ex 2.2 41 CQs (https://bdmath.com/%E0%A7%AC%E0%A6%B7%E0%A7%8D%E0%A6%A0-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A3%E0%A6%BF-%E0%A6%97%E0%A6%A3%E0%A6%BF%E0%A6%A4-class-six-math-%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%B6%E0%A7%80%E0%A6%B2-2/), Ex 2.3 solutions (https://bdmath.com/class-6-math-ex-2-3-solution/), and Ex 2.3 8 worked CQs + 11 practice CQs (main URL). Note: Ex 2.3 Q19 middle line typo 20x15 instead of 30x15 (final 22.5 days is right).",
+      "accessible": "publicly_accessible",
+      "chapter": "class-06/ch-02-ratio-percentage"
+    },
+    {
+      "source_id": "SRC-C6-CH02-010",
+      "category": "guide_or_online_note",
+      "title": "Courstika — Class 6 Math Chapter 2 Short Questions & Answers",
+      "url": "https://courstika.com/class-6-math-chapter-2-short-question-answer/",
+      "notes": "Publicly accessible 15 short questions across Ex 2.1-2.3 (ratio definitions, mixed/inverse ratio, 50 Tk of 100 Tk %, 50% to ratio, loss formula, 0.00035 of 6%, 60 Tk = 20% of ?, 4:20 to %, 200cm of 2%, men-boys conversion, rice cost). Editorial typos spotted: Q9 computes 0.00035*0.06 = 0.0000270 instead of 0.000021; Q15 stem writes 10 kg while solution uses 15.",
+      "accessible": "publicly_accessible",
+      "chapter": "class-06/ch-02-ratio-percentage"
+    },
+    {
+      "source_id": "SRC-C6-CH02-011",
+      "category": "guide_or_online_note",
+      "title": "Teachers Portal (শিক্ষক বাতায়ন) & Jashore Board Online Classroom — Ch 2 Lessons & CQs",
+      "url": "https://www.teachers.gov.bd/content/details/1736100",
+      "notes": "Publicly accessible government teacher lesson plans and CQ sessions: Teachers Portal Ratio-Percent Relation (https://www.teachers.gov.bd/content/details/1736100, note: Q1 in section 6 writes 3/(3+5)*100=37.5% confusing part-to-whole with part-to-part 3:5=60%), Teachers Portal Ex 2.1 9-16+CQ (https://teachers.gov.bd/content/details/550461), and Jashore Board Online Classroom Ch 2 CQ (https://www.jessoreboard.gov.bd/index.php/classroom/viewclass/83413).",
+      "accessible": "publicly_accessible",
+      "chapter": "class-06/ch-02-ratio-percentage"
+    },
+    {
+      "source_id": "SRC-C6-CH02-012",
+      "category": "guide_or_online_note",
+      "title": "ValoResult — Class 6 Math Ch 2 Interactive Guides, Textbook Examples 13/17/20 & Short Qs",
+      "url": "https://valoresult.com/class-6/mathematics/chapter-2/learn/percent/short-answer",
+      "notes": "Publicly accessible visual notes & textbook examples: Percentage Short Answers (main URL), Unitary Intro + Example 13 (https://valoresult.com/class-6/mathematics/chapter-2/learn/unitary/unitary-intro), Unitary Multi-Step + Example 17 & Example 20 Contractor 100km CQ (https://valoresult.com/class-6/mathematics/chapter-2/learn/unitary/multi-step).",
+      "accessible": "publicly_accessible",
+      "chapter": "class-06/ch-02-ratio-percentage"
+    },
+    {
+      "source_id": "SRC-C6-CH02-013",
+      "category": "guide_or_online_note",
+      "title": "Abswer.com (2027 Marks Blueprint) & Sattar365 (Ex 2.1 MCQ Bank)",
+      "url": "https://www.abswer.com/class-6-math-solution-book/",
+      "notes": "Abswer 2027 Class 6 Math assessment blueprint (100 marks = 70 CQ + 30 MCQ; 'ক' বিভাগ পাটিগণিত covers Ch 1 & Ch 2 with 2 of 3 CQs = 20 marks) plus Sattar365 Ex 2.1 solutions and 51-MCQ bank (https://www.sattar365.com/2022/01/mathematics-geometry.html).",
+      "accessible": "publicly_accessible",
+      "chapter": "class-06/ch-02-ratio-percentage"
+    },
+    {
+      "source_id": "SRC-C6-CH02-014",
+      "category": "drive_slide",
+      "title": "Selected Tutor Drive Class Notes & Project Prerequisite Fractions/Decimals PDF",
+      "url": "https://drive.google.com/file/d/1d_c1ebNmtoLtwA66H2cq5LhqBx2GESza/view?usp=drivesdk",
+      "notes": "Verified via gdrive readonly info: Rakib's Classroom Class 7 Ch 2 Note (20260928223413485.pdf, 21.2 MB, owner rakibclassroom@gmail.com), Fahad's Tutorial Rubaiet Sir Ch 11 Ratio/Proportion Slide (https://drive.google.com/file/d/1XH5II4ROJFQxudAhD1JzgNMTkqITYcbn/view?usp=drivesdk, 11.9 MB, owner fahadstutorial@gmail.com), and Project Prereq Fractions/Decimals PDF (https://drive.google.com/file/d/1wc98aP56f06lo637Ta1oiHvgA2oYNZA0/view?usp=drivesdk).",
+      "accessible": "publicly_accessible",
+      "chapter": "class-06/ch-02-ratio-percentage"
+    },
+    {
+      "source_id": "SRC-C6-CH02-015",
+      "category": "guide_or_online_note",
+      "title": "Selected YouTube Tutors — Rakib Bhai, Fahad Sir / FT / Amader School & Chamok Hasan",
+      "url": "https://youtu.be/6JiBrMNZXkY?t=141",
+      "notes": "Verified via yt-dlp & bn-orig json3 captions: Rakib's Classroom Class 7 Ch 2 bridge (6JiBrMNZXkY: t=141, 421, 967, 3561, 4979), Class 5 Unitary/Percent (zCjNUUdljRI: t=6042, 8660, 22602, 23187), SSC Ch 11 (M7D6xQv3Wsg: t=258); Amader School Towhid Sir (2Rx0qShPTtQ Class 5 % Part 1, R72RDEi_NTw & 6xthtg_wXOI PECE 2019 Q9, l4LAex40SfY JSC Profit/Loss) & Fahad's Tutorial Rubaiet Sir (kBTc5h8g7oI: t=114, 12925); Chamok Hasan base-10 & comparison intuition (XYhBKa5Cegk, ddJlIng4Kts, ecDE_dxyVec, 5NxmWRKbWBQ).",
+      "accessible": "publicly_accessible",
+      "chapter": "class-06/ch-02-ratio-percentage"
+    },
+    {
+      "source_id": "SRC-C7-CH02-001",
+      "category": "nctb_anchor",
+      "title": "NCTB Class 7 Mathematics Official Portal (সপ্তম শ্রেণির গণিত পাঠ্যপুস্তক পোর্টাল)",
+      "url": "https://nctb.gov.bd/pages/static-pages/695b9aeec4774958d7b70908",
+      "notes": "Official NCTB textbook landing page for Class 7 Bangla/English version chapters; Chapter 2 covers Proportion & Profit-Loss (Ex 2.1, 2.2, 2.3).",
+      "accessible": true,
+      "chapter": "class-07-ch-02"
+    },
+    {
+      "source_id": "SRC-C7-CH02-002",
+      "category": "guide_or_online_note",
+      "title": "Satt Academy — সপ্তম শ্রেণির গণিত অধ্যায় ২ (অনুচ্ছেদ ২.১, ২.২ ও অনুশীলনী ২.১)",
+      "url": "https://sattacademy.com/guide/%E0%A6%B8%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%81%E0%A6%AA%E0%A6%BE%E0%A6%A4-%E0%A6%93-%E0%A6%B2%E0%A6%BE%E0%A6%AD%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%A4%E0%A6%BF",
+      "notes": "Full NCTB Ch 2 Sec 2.1-2.2 theory, Examples 1-8, কাজ exercises, plus Ex 2.1 subpage (71275).",
+      "accessible": true,
+      "chapter": "class-07-ch-02"
+    },
+    {
+      "source_id": "SRC-C7-CH02-003",
+      "category": "guide_or_online_note",
+      "title": "Satt Academy — অনুচ্ছেদ ২.৩ লাভ-ক্ষতি ও ২.৪ গতি বিষয়ক সমস্যা এবং অনুশীলনী ২.৩",
+      "url": "https://sattacademy.com/guide/%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%B6%E0%A7%80%E0%A6%B2%E0%A6%A8%E0%A7%80-22019",
+      "notes": "Companion guides for Sec 2.3 Profit-Loss (10205, Examples 9-17 + VAT কাজ), Sec 2.4 Speed (গতি-বিষয়ক-সমস্যা, Examples 18-21), Ex 2.3 items 1-26, and 136-MCQ bank (all-mcq).",
+      "accessible": true,
+      "chapter": "class-07-ch-02"
+    },
+    {
+      "source_id": "SRC-C7-CH02-004",
+      "category": "guide_or_online_note",
+      "title": "Khan Academy Bangla — সপ্তম শ্রেণির গণিত অধ্যায় ২ (সমানুপাত ও লাভ-ক্ষতি)",
+      "url": "https://bn.khanacademy.org/math/bn-seventh-grade-math-nctb/xc9d61d3c08303dd4:proportion-profit-loss/xc9d61d3c08303dd4:proportion/e/word-problems-on-proportion",
+      "notes": "Interactive NCTB-aligned Bangla unit covering proportion word problems, profit-loss concepts, and unit test.",
+      "accessible": true,
+      "chapter": "class-07-ch-02"
+    },
+    {
+      "source_id": "SRC-C7-CH02-005",
+      "category": "guide_or_online_note",
+      "title": "School Math BD — Class 7 Math Ex 2.1, 2.2 & 2.3 Full Solutions",
+      "url": "https://www.schoolmathbd.com/2021/01/Class%207%20Math%20BD-%20%20%20%20-.%20-.html",
+      "notes": "Complete step-by-step Bangla solutions across Ex 2.1, 2.2, and 2.3 (audit flagged typo in Ex 2.2 #15 where 26700 is printed before 267000 and 1x87000/100 before 8700).",
+      "accessible": true,
+      "chapter": "class-07-ch-02"
+    },
+    {
+      "source_id": "SRC-C7-CH02-006",
+      "category": "guide_or_online_note",
+      "title": "Codehorse BD — ৭ম শ্রেণির গণিত অনুশীলনী ২.১ সমাধান",
+      "url": "https://codehorsebd.com/%E0%A7%AD%E0%A6%AE-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A3%E0%A6%BF%E0%A6%B0-%E0%A6%97%E0%A6%A3%E0%A6%BF%E0%A6%A4-%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%B6%E0%A7%80%E0%A6%B2%E0%A6%A8%E0%A7%80-2/",
+      "notes": "Verified step-by-step solutions for Ex 2.1 items 1-16 (multi-ratio, continued proportion, proportional division).",
+      "accessible": true,
+      "chapter": "class-07-ch-02"
+    },
+    {
+      "source_id": "SRC-C7-CH02-007",
+      "category": "guide_or_online_note",
+      "title": "Courstika — ৭ম শ্রেণির গণিত ২য় অধ্যায় (সমানুপাত ও লাভ-ক্ষতি)",
+      "url": "https://courstika.com/pdf-%E0%A7%AD%E0%A6%AE-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A3%E0%A6%BF%E0%A6%B0-%E0%A6%97%E0%A6%A3%E0%A6%BF%E0%A6%A4-%E0%A7%A8%E0%A7%9F-%E0%A6%85%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%AF/",
+      "notes": "BD student guide summarizing Chapter 2 formulas and exercise solutions.",
+      "accessible": true,
+      "chapter": "class-07-ch-02"
+    },
+    {
+      "source_id": "SRC-C7-CH02-008",
+      "category": "guide_or_online_note",
+      "title": "Medhabi — সমানুপাত ও লাভ-ক্ষতি: প্রশ্ন উত্তর, MCQ ও ৪টি সৃজনশীল",
+      "url": "https://medhabi.app/study/guide_0b4bf2cdcd5e-%E0%A6%B8%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%81%E0%A6%AA%E0%A6%BE%E0%A6%A4-%E0%A6%93-%E0%A6%B2%E0%A6%BE%E0%A6%AD-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%A4%E0%A6%BF",
+      "notes": "Contains 4 structured school-style Creative Questions (CQ 1-4: calculator+watch profit/loss, 190g alloy + zinc mixing, 3-pipe cistern + train platform, USD import + 10% tariff + 4% VAT) and 33 MCQs.",
+      "accessible": true,
+      "chapter": "class-07-ch-02"
+    },
+    {
+      "source_id": "SRC-C7-CH02-009",
+      "category": "top_school_or_cadet",
+      "title": "শিক্ষক বাতায়ন (Teachers Portal, a2i/GoB) — সপ্তম শ্রেণি অধ্যায় ২ শ্রেণি পাঠ ও মূল্যায়ন",
+      "url": "https://www.teachers.gov.bd/content/details/1723412",
+      "notes": "Government Teachers Portal school teacher content (plus items 1724914, 1724920, 1042295) covering Class 7 Chapter 2 school lessons and assessment items.",
+      "accessible": true,
+      "chapter": "class-07-ch-02"
+    },
+    {
+      "source_id": "SRC-C7-CH02-010",
+      "category": "top_school_or_cadet",
+      "title": "খবরের কাগজ শিক্ষা পাতা — সাধন সরকার (লৌহজং বালিকা পাইলট উচ্চ বিদ্যালয়) MCQ সিরিজ",
+      "url": "https://www.khaborerkagoj.com/education/860795",
+      "notes": "Published school-teacher exam MCQ series (parts 1, 2, 8, 13: 860795, 861148, 863176, 865094) for Class 7 Chapter 2.",
+      "accessible": true,
+      "chapter": "class-07-ch-02"
+    },
+    {
+      "source_id": "SRC-C7-CH02-011",
+      "category": "top_school_or_cadet",
+      "title": "Institution.bd — Cadet College Admission Math Syllabus & Question Pattern (2026-2027)",
+      "url": "https://institution.bd/blog/cadet-exam-question-2027-pdf-solution",
+      "notes": "Cadet admission syllabus heavily tests Class 6-7 ratio/proportion, profit-loss percentage, unitary work-time, pipes & cisterns, and boat-stream/train speed.",
+      "accessible": true,
+      "chapter": "class-07-ch-02"
+    },
+    {
+      "source_id": "SRC-C7-CH02-012",
+      "category": "top_school_or_cadet",
+      "title": "Scribd — ক্যাডেট পরীক্ষা ২০২৬ অনুপাত, লাভ-ক্ষতি ও ঐকিক প্রস্তুতি শিট",
+      "url": "https://www.scribd.com/document/938368033/%E0%A6%95-%E0%A6%AF%E0%A6%BE%E0%A6%A1%E0%A7%87%E0%A6%9F-%E0%A6%AA%E0%A6%B0%E0%A7%80%E0%A6%95-%E0%A6%B7%E0%A6%BE-%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AC",
+      "notes": "Cadet entrance practice questions focusing on continued proportion, conditional CP-SP, work-time, and boat-stream problems.",
+      "accessible": true,
+      "chapter": "class-07-ch-02"
+    },
+    {
+      "source_id": "SRC-C7-CH02-013",
+      "category": "drive_slide",
+      "title": "Rakib's Classroom — Class 7 Math Chapter 2 One-Shot Full Lecture (02:45:25)",
+      "url": "https://youtu.be/6JiBrMNZXkY",
+      "notes": "Complete 9925s Bangla lecture covering all 3 exercises via 8 smartboard problem types; bn-orig json3 captions extracted for verified timestamps.",
+      "accessible": true,
+      "chapter": "class-07-ch-02"
+    },
+    {
+      "source_id": "SRC-C7-CH02-014",
+      "category": "drive_slide",
+      "title": "Rakib Bhai Smartboard Class Note PDF — Class 7 Math Ch 2 (71 Slides)",
+      "url": "https://drive.google.com/file/d/1d_c1ebNmtoLtwA66H2cq5LhqBx2GESza/view?usp=sharing",
+      "notes": "Verified Google Drive link from 6JiBrMNZXkY video description; 71-page annotated smartboard PDF downloaded & visually inspected (21.2 MB).",
+      "accessible": true,
+      "chapter": "class-07-ch-02"
+    },
+    {
+      "source_id": "SRC-C7-CH02-015",
+      "category": "guide_or_online_note",
+      "title": "10MS Class 6-10 & Chamok Hasan Intuition References (Selected Tutors Check)",
+      "url": "https://youtu.be/_DLYUWNkDbo",
+      "notes": "10MS Class 6-10 Ch 2 micro-lesson (02.08 লাভক্ষতি, 155s) plus Chamok Hasan math-riddle video (https://youtu.be/5NxmWRKbWBQ, 299s) and Amader School Class 7 playlist check (only Ch 1 uploaded).",
+      "accessible": true,
+      "chapter": "class-07-ch-02"
+    },
+    {
+      "source_id": "SRC-C8-CH02-001",
+      "title": "NCTB Class 8 Mathematics Textbook — Chapter 2 (অনুশীলনী 2.1 ও 2.2)",
+      "category": "nctb_anchor",
+      "url": "https://accessiblebookbd.org/%E0%A6%97%E0%A6%A3%E0%A6%BF%E0%A6%A4-%E0%A6%85%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A6%AE-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A3%E0%A6%BF/",
+      "notes": "Core textbook syllabus inventory: simple interest, compound interest, installments & growth.",
+      "chapter": "class-08/ch-02-profit-interest"
+    },
+    {
+      "source_id": "SRC-C8-CH02-002",
+      "title": "Satt Academy — Class 8 Ex 2.1 CQ & MCQ Bank (মুনাফা)",
+      "category": "guide_or_online_note",
+      "url": "https://sattacademy.com/all-written/%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%B6%E0%A7%80%E0%A6%B2%E0%A6%A8%E0%A7%80-%E0%A7%A8%E0%A7%A7-97943",
+      "notes": "Complete Ex 2.1 Q6, Q8, Q9, Q11, Q13, Q14, Q15 problems and MCQ bank.",
+      "chapter": "class-08/ch-02-profit-interest"
+    },
+    {
+      "source_id": "SRC-C8-CH02-003",
+      "title": "Satt Academy — Class 8 Ex 2.2 CQ & MCQ Bank (65 MCQs, 13 CQs)",
+      "category": "guide_or_online_note",
+      "url": "https://sattacademy.com/all-written/%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%B6%E0%A7%80%E0%A6%B2%E0%A6%A8%E0%A7%80-%E0%A7%A8%E0%A7%A8",
+      "notes": "Includes Ex 2.2 CQ 13 (19500/20280) and CQ 14 (Shipra Barua 3000/3600).",
+      "chapter": "class-08/ch-02-profit-interest"
+    },
+    {
+      "source_id": "SRC-C8-CH02-004",
+      "title": "90 DEGREE Education — Class 8 Ch 2 Model Test (5 Full CQs)",
+      "category": "top_school_or_cadet",
+      "url": "https://90degreeeducation.com/476/model-test/",
+      "notes": "5 JSC-style creative questions covering simple profit, mango loss-gain, average rate, and dual-time.",
+      "chapter": "class-08/ch-02-profit-interest"
+    },
+    {
+      "source_id": "SRC-C8-CH02-005",
+      "title": "Satt Academy — Compound Profit CQ Question Bank (চক্রবৃদ্ধি মুনাফা)",
+      "category": "board_exam",
+      "url": "https://sattacademy.com/all-written/%E0%A6%9A%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A7%83%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%BF-%E0%A6%AE%E0%A7%81%E0%A6%A8%E0%A6%BE%E0%A6%AB%E0%A6%BE-compound-profit-41174",
+      "notes": "JSC-style multi-stage CQs comparing simple vs compound profit (3-year CI−SI difference, 8000 at 10%, 10000 at 8.5%).",
+      "chapter": "class-08/ch-02-profit-interest"
+    },
+    {
+      "source_id": "SRC-C8-CH02-006",
+      "title": "Courstika — Class 8 Math Ch 2 Solution PDF",
+      "category": "guide_or_online_note",
+      "url": "https://courstika.com/pdf-%E0%A7%AE%E0%A6%AE-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%A3%E0%A6%BF%E0%A6%B0-%E0%A6%97%E0%A6%A3%E0%A6%BF%E0%A6%A4-%E0%A7%A8%E0%A7%9F-%E0%A6%85%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A7%9F/",
+      "notes": "Supplementary Ex 2.1 & 2.2 worked guide.",
+      "chapter": "class-08/ch-02-profit-interest"
+    },
+    {
+      "source_id": "SRC-C8-CH02-007",
+      "title": "Amader School — JSC Math Ch 2.2 মুনাফা (e8lV2Ntz-qo)",
+      "category": "guide_or_online_note",
+      "url": "https://youtu.be/e8lV2Ntz-qo",
+      "notes": "User-selected tutor (Fahad Sir / Amader School) dedicated Ch 2.2 lesson.",
+      "chapter": "class-08/ch-02-profit-interest"
+    },
+    {
+      "source_id": "SRC-C8-CH02-008",
+      "title": "Fahad's Tutorial — Class 8 Junior Scholarship MCQ Series Ch 2 (m1hKLqTiNuE)",
+      "category": "guide_or_online_note",
+      "url": "https://youtu.be/m1hKLqTiNuE",
+      "notes": "User-selected tutor channel (FT, Aminul Sir) MCQ shortcuts for profit-loss & simple profit.",
+      "chapter": "class-08/ch-02-profit-interest"
+    },
+    {
+      "source_id": "SRC-C8-CH02-009",
+      "title": "JSC Board Archive 2015-2019 (Dhaka/Rajshahi/Sylhet/Barishal)",
+      "category": "board_exam",
+      "url": "https://www.youtube.com/watch?v=LaJbmmAcVIs",
+      "notes": "Verified JSC 2018-2019 board CQ themes: dual-time principal, CI vs SI, loan installment.",
+      "chapter": "class-08/ch-02-profit-interest"
+    },
+    {
+      "source_id": "SRC-C8-CH02-010",
+      "title": "Chamok Hasan — Arithmetic Money Logic & Comparison Intuition (5NxmWRKbWBQ)",
+      "category": "guide_or_online_note",
+      "url": "https://youtu.be/5NxmWRKbWBQ",
+      "notes": "User-selected tutor conceptual money-base & comparison sanity check.",
+      "chapter": "class-08/ch-02-profit-interest"
+    },
+    {
+      "source_id": "SRC-C9-CH02-001",
+      "title": "NCTB Class 9-10 General Math Ch 2 (Ex 2.1 & 2.2)",
+      "category": "nctb_anchor",
+      "url": "https://courstika.com/",
+      "notes": "Core NCTB syllabus inventory covering sets, Venn diagrams, ordered pairs, relations, and functions.",
+      "chapter": "class-09/ch-02-sets-functions"
+    },
+    {
+      "source_id": "SRC-C9-CH02-002",
+      "title": "Satt Academy — SSC Sets & Functions CQ Bank (266 CQs)",
+      "category": "board_exam",
+      "url": "https://sattacademy.com/all-written/%E0%A6%B8%E0%A7%87%E0%A6%9F-%E0%A6%93-%E0%A6%AB%E0%A6%BE%E0%A6%82%E0%A6%B6%E0%A6%A8",
+      "notes": "Harvested SSC Board 2023-2024 CQs (Dhaka, Rajshahi, Jessore, Sylhet, Cumilla, Dinajpur).",
+      "chapter": "class-09/ch-02-sets-functions"
+    },
+    {
+      "source_id": "SRC-C9-CH02-003",
+      "title": "Satt Academy — SSC Sets & Functions MCQ Bank (444 MCQs)",
+      "category": "board_exam",
+      "url": "https://sattacademy.com/all-mcq/%E0%A6%B8%E0%A7%87%E0%A6%9F-%E0%A6%93-%E0%A6%AB%E0%A6%BE%E0%A6%82%E0%A6%B6%E0%A6%A8",
+      "notes": "Harvested SSC Board 2023 MCQs (Dhaka, Rajshahi, Sylhet, Chattogram, Dinajpur).",
+      "chapter": "class-09/ch-02-sets-functions"
+    },
+    {
+      "source_id": "SRC-C9-CH02-004",
+      "title": "eNoteShare — 70 Sets & Functions Creative Solutions",
+      "category": "guide_or_online_note",
+      "url": "https://enoteshare.com/",
+      "notes": "70 worked CQ bank cached & analyzed.",
+      "chapter": "class-09/ch-02-sets-functions"
+    },
+    {
+      "source_id": "SRC-C9-CH02-005",
+      "title": "Rakib's Classroom — Calculator Hacks PDF (Ch 2 Sets & Functions, Kazi Rakibul Hasan)",
+      "category": "drive_slide",
+      "url": "https://youtu.be/gNmbEF_Lsdw",
+      "notes": "Verified SSC Board Casio MS/ES/CW MCQ hacks with board tags (2016-2023).",
+      "chapter": "class-09/ch-02-sets-functions"
+    },
+    {
+      "source_id": "SRC-C9-CH02-006",
+      "title": "Chamok Hasan — নবম-দশম শ্রেণির গণিত: সেট ও ফাংশন পাঠ 1 (nBN8pE0khts)",
+      "category": "guide_or_online_note",
+      "url": "https://youtu.be/nBN8pE0khts",
+      "notes": "User-selected tutor intuition for sets & notation.",
+      "chapter": "class-09/ch-02-sets-functions"
+    },
+    {
+      "source_id": "SRC-C9-CH02-007",
+      "title": "Chamok Hasan — সেট ও ফাংশন পাঠ 2: উপসেট 2^n ও সেট অপারেশন (gCe1DMMxAFk)",
+      "category": "guide_or_online_note",
+      "url": "https://youtu.be/gCe1DMMxAFk",
+      "notes": "User-selected tutor 16:57 video explaining why subset count is 2^n.",
+      "chapter": "class-09/ch-02-sets-functions"
+    },
+    {
+      "source_id": "SRC-C9-CH02-008",
+      "title": "Chamok Hasan — গণিতের গপ্পো 9: আমগাছ ও ফাংশন (yCCzPNvnXXw)",
+      "category": "guide_or_online_note",
+      "url": "https://youtu.be/yCCzPNvnXXw",
+      "notes": "User-selected tutor mango-tree analogy for function, domain & range.",
+      "chapter": "class-09/ch-02-sets-functions"
+    },
+    {
+      "source_id": "SRC-C9-CH02-009",
+      "title": "Fahad's Tutorial (Monir Sir) — 02. অন্বয়, ফাংশন, ডোমেন, রেঞ্জ (MzIvwgCqT-4)",
+      "category": "guide_or_online_note",
+      "url": "https://youtu.be/MzIvwgCqT-4",
+      "notes": "User-selected tutor channel dedicated Ex 2.2 domain/range class.",
+      "chapter": "class-09/ch-02-sets-functions"
+    },
+    {
+      "source_id": "SRC-C10-CH02-001",
+      "title": "Satt Academy — SSC Board 2023-2024 Sets & Functions CQs",
+      "category": "board_exam",
+      "url": "https://sattacademy.com/all-written/%E0%A6%B8%E0%A7%87%E0%A6%9F-%E0%A6%93-%E0%A6%AB%E0%A6%BE%E0%A6%82%E0%A6%B6%E0%A6%A8",
+      "notes": "Dhaka 2023, Rajshahi 2023, Jessore 2023, Sylhet 2023, Cumilla 2023, Dinajpur 2024.",
+      "chapter": "class-10/ch-02-sets-functions-ssc-pack"
+    },
+    {
+      "source_id": "SRC-C10-CH02-002",
+      "title": "Satt Academy — SSC Board 2023 Sets & Functions MCQs",
+      "category": "board_exam",
+      "url": "https://sattacademy.com/all-mcq/%E0%A6%B8%E0%A7%87%E0%A6%9F-%E0%A6%93-%E0%A6%AB%E0%A6%BE%E0%A6%82%E0%A6%B6%E0%A6%A8",
+      "notes": "Verified SSC 2023 MCQs across 5 boards.",
+      "chapter": "class-10/ch-02-sets-functions-ssc-pack"
+    },
+    {
+      "source_id": "SRC-C10-CH02-003",
+      "title": "Rakib's Classroom — Calculator Hacks PDF (Ch 2 Sets & Functions, Kazi Rakibul Hasan)",
+      "category": "drive_slide",
+      "url": "https://youtu.be/gNmbEF_Lsdw",
+      "notes": "EQN/CALC key hacks for ordered-pair equations & function evaluations (2016-2023 board MCQs).",
+      "chapter": "class-10/ch-02-sets-functions-ssc-pack"
+    },
+    {
+      "source_id": "SRC-C10-CH02-004",
+      "title": "Chamok Hasan — সেট ও ফাংশন পাঠ 2 (gCe1DMMxAFk)",
+      "category": "guide_or_online_note",
+      "url": "https://youtu.be/gCe1DMMxAFk",
+      "notes": "Deep proof intuition for 2^n subsets & set operations.",
+      "chapter": "class-10/ch-02-sets-functions-ssc-pack"
+    },
+    {
+      "source_id": "SRC-C10-CH02-005",
+      "title": "Fahad's Tutorial (Monir Sir) — অন্বয়, ফাংশন, ডোমেন ও রেঞ্জ (MzIvwgCqT-4)",
+      "category": "guide_or_online_note",
+      "url": "https://youtu.be/MzIvwgCqT-4",
+      "notes": "Exam-ready board steps for relations & functions.",
+      "chapter": "class-10/ch-02-sets-functions-ssc-pack"
     }
-  ]
+  ],
+  "total_sources": 143
 }
