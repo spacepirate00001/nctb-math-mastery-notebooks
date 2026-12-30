@@ -123,3 +123,19 @@
   - `build_pdf.py` এখন প্রতিটি QR-এর নিচে `▶ HH:MM:SS থেকে` (বা `▶ সরাসরি টপিক`) দেখাবে এবং `verify_math.py` স্বয়ংক্রিয়ভাবে playlist URL ও `?t=` বিহীন লং ভিডিও ব্লক করবে।
   - `tutor-pedagogy-extractor` ও `print-design-and-layout` স্কিলে এই নিয়ম স্থায়ীভাবে যুক্ত করা হয়েছে।
 
+---
+
+## 2026-12-30 — Phase 2 v1.3 PDF ব্যাচ বিল্ড, ভিজ্যুয়াল অডিট ও Google Drive পাবলিশ সম্পন্ন ✅
+- **মোট 20টি A4 (`594.96 × 841.92 pts`) ডুপ্লেক্স B&W PDF রেন্ডার সম্পন্ন:**
+  - **Class 6 Ch 1:** Student `8p` (567 KB) • Teacher `6p` (405 KB) *(Normal + DEC)*
+  - **Class 7 Ch 1:** Student `8p` (579 KB) • Teacher `6p` (405 KB) *(Normal + DEC)*
+  - **Class 8 Ch 1:** Student `10p` (642 KB) • Teacher `8p` (434 KB) *(Normal + DEC)*
+  - **Class 9 Ch 1:** Student `13p` (833 KB) • Teacher `12p` (619 KB) *(Normal + DEC — Drive-এ ইন-প্লেস আপডেট)*
+  - **Class 10 Ch 1 SSC Pack:** Student `8p` (601 KB) • Teacher `6p` (415 KB) *(Normal + DEC)*
+- **ভিজ্যুয়াল PNG অডিট (`115 DPI`):** সব 5 অধ্যায়ের প্রতিনিধিত্বমূলক পেজ (`c6`, `c7`, `c8`, `c9`, `c9 DEC`, `c10`) যাচাইকৃত — `tree_diagram`, `sqrt_division_grid`, `repeating_column_grid`, `number_line`, `side_note_bn`, 1 পাতার `cheat_sheet`, `▶ HH:MM:SS থেকে` QR লেবেল, এবং `DEC` ওয়াটারমার্ক (`42pt`, `rgba(0,0,0,0.15)`) ও কুষ্টিয়া ঠিকানা ফুটার একদম নিখুঁত।
+- **Google Drive আর্কাইভ (`NCTB Math Mastery Notebook`):**
+  - `Normal Edition` (`1ozye23hMzbPtAy9wLDBlbuz7us2iBrao`): ঠিক **10টি PDF** (কোনো ডুপ্লিকেট নেই)।
+  - `Different Education Center` (`1hg8fwaMPJ7ZOG18Sb-C08CfQZMhGFrFV`): ঠিক **10টি DEC PDF** (কোনো ডুপ্লিকেট নেই; `.gitignore`-এ প্রাইভেট রাখা হয়েছে)।
+- **GitHub:** কেবল 10টি `Normal` PDF ও ডকুমেন্টেশন `origin main`-এ পুশ করা হয়েছে।
+
+
