@@ -1,0 +1,1209 @@
+{
+  "schema_version": "1.0",
+  "chapter": {
+    "class": 9,
+    "subject": "General Mathematics (সাধারণ গণিত)",
+    "chapter_number": 1,
+    "chapter_title_bn": "বাস্তব সংখ্যা",
+    "chapter_title_en": "Real Numbers"
+  },
+  "generated_at": "2026-12-30T04:12:00Z",
+  "channels_discovered": [
+    {
+      "tutor": "Rakib Bhai (Kazi Rakibul Hasan)",
+      "channels": [
+        "https://www.youtube.com/@Rakibs_SSC",
+        "https://www.youtube.com/@RakibsClassroomSchool",
+        "https://www.youtube.com/c/mathsciencenerds"
+      ]
+    },
+    {
+      "tutor": "Fahad Sir (Fahad Hossain)",
+      "channels": [
+        "https://www.youtube.com/@FahadsTutorial",
+        "https://www.youtube.com/@FahadHossainEdutubebd"
+      ]
+    },
+    {
+      "tutor": "Chamok Hasan",
+      "channels": [
+        "https://www.youtube.com/@ChamokHasan",
+        "https://www.youtube.com/@chamokhasansongs"
+      ]
+    }
+  ],
+  "playlists": [
+    {
+      "tutor": "Rakib Bhai",
+      "title": "SSC General Math | Rakib's Classroom",
+      "url": "https://www.youtube.com/playlist?list=PLsmWY_iJRQwy1DrPA5zTNzRoYIaYLngcR"
+    },
+    {
+      "tutor": "Rakib Bhai",
+      "title": "General Math Calculator Hacks",
+      "url": "https://www.youtube.com/playlist?list=PLsmWY_iJRQww0CnRpD9C3iJx75cKvlILm"
+    },
+    {
+      "tutor": "Fahad Sir (Amader School)",
+      "title": "Real Numbers I বাস্তব সংখ্যা (16-part playlist)",
+      "url": "https://www.youtube.com/playlist?list=PLCreR8YWEKTyLltVX6iMFZ_8harEB0F_G"
+    },
+    {
+      "tutor": "Fahad Sir (Fahad's Tutorial)",
+      "title": "সাধারণ গণিত এক ক্লাসেই শেষ | One Shot",
+      "url": "https://www.youtube.com/playlist?list=PLF3FkU4uAmow"
+    },
+    {
+      "tutor": "Chamok Hasan",
+      "title": "পৌনঃপুনিকের জন্মকথা",
+      "url": "https://www.youtube.com/playlist?list=PLbMk9mX0JsP_eQRELlnDK0s7nGVpQxhJ-"
+    }
+  ],
+  "transcript_and_gemini_api_notes": {
+    "youtube_transcript_api": "RequestBlocked (YouTube IP block on cloud VM)",
+    "yt_dlp_subtitles": "HTTP 429 Too Many Requests on timedtext endpoint from cloud VM",
+    "gemini_rest_api_check": "Tested https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent; Authorization: Bearer $GEMINI_API_KEY returned HTTP 401 API_KEY_SERVICE_BLOCKED (Google endpoint expects OAuth2 token in Bearer header rather than API key, while proxy only swaps $GEMINI_API_KEY in Bearer header).",
+    "compensating_primary_evidence": "Downloaded and visually audited 155 actual smartboard slide pages from the tutors' own public Google Drive PDFs (Rakib Bhai 120-page Class Note + Fahad's Tutorial 35-page Class Slide) alongside full yt-dlp metadata, descriptions, and Google Search/Browse verification."
+  },
+  "harvested_drive_artifacts": [
+    {
+      "tutor_group": "Rakib Bhai",
+      "source_video_id": "92AoXvTET6w",
+      "drive_url": "https://drive.google.com/drive/folders/1rzcIjWKKuZvkYabTKpaXOTlBXMi5kcpO?usp=sharing",
+      "file_id": "1azeunzYk9ev-jRmyZNkVDT1LxTTG2to0",
+      "file_name": "Chapter 1 Real Number Class Note.pdf",
+      "file_url": "https://drive.google.com/file/d/1azeunzYk9ev-jRmyZNkVDT1LxTTG2to0/view",
+      "owner": "rakibclassroom@gmail.com",
+      "pages": 120,
+      "size_mb": 20.8,
+      "analyzed_visually": true,
+      "topic_page_map": {
+        "01-06": "সংখ্যা পরিচয় ও ধনাত্মক-ঋণাত্মক-অঋণাত্মক (Positive/Negative/Non-negative & 0)",
+        "07-12": "পূর্ণসংখ্যা (Z), স্বাভাবিক সংখ্যা (N), মৌলিক-যৌগিক-সহমৌলিক (1 মৌলিক বা যৌগিক নয়; 2 একমাত্র জোড় মৌলিক)",
+        "13-25": "দশমিক, সাধারণ ভগ্নাংশ (প্রকৃত/অপ্রকৃত), মূলদ (Q) বনাম অমূলদ (Q'), সম্পূর্ণ রিয়েল নাম্বার ট্রি ও ভেনচিত্র (N ⊂ Z ⊂ Q ⊂ R)",
+        "26-37": "বোর্ড MCQ অনুশীলন (MCQ-1 থেকে MCQ-11: মূলদ/অমূলদ যাচাই, রুট ক্যান্সেলেশন ট্র্যাপ)",
+        "38-41": "দুটি সংখ্যার মাঝে মূলদ ও অমূলদ সংখ্যা নির্ণয় (উদাহরণ ১, ময়মনসিংহ গার্লস ক্যাডেট কলেজ প্রশ্ন)",
+        "42-55": "বাস্তব সংখ্যার স্বীকার্য ও অসমতা (Closure, Associative, Distributive, Identity, Inverse, Trichotomy, c<0 চিহ্ন উল্টানো MCQ-13,14)",
+        "56-75": "আবৃত দশমিক (বিশুদ্ধ ও মিশ্র পৌনঃপুনিক), আবৃত <-> সাধারণ ভগ্নাংশ রূপান্তর ফর্মুলা ও ভিজ্যুয়াল অ্যানাটমি (P.67), MCQ-15 থেকে MCQ-21",
+        "76-84": "আবৃত দশমিকের গুণ ও ভাগ + বোর্ড MCQ-23 থেকে MCQ-25 + ময়মনসিংহ গার্লস ক্যাডেট কলেজ সৃজনশীল গ",
+        "85-98": "সদৃশ আবৃত দশমিক রূপান্তর (অনাবৃত=সর্বোচ্চ, আবৃত=লসাগু) ও যোগ-বিয়োগ (হাতে থাকা + ডানদিকের অতিরিক্ত অঙ্ক কলাম)",
+        "99-103": "আসন্ন মান ও ভাগ প্রক্রিয়ায় বর্গমূল নির্ণয় (√12, √5.1302)",
+        "104-107": "অমূলদ সংখ্যা প্রমাণ: √3 ও √12 অমূলদ (উভয় দিকে পূর্ণসংখ্যা বনাম ভগ্নাংশ বৈপরীত্য)",
+        "108-120": "জোড়-বিজোড় ও ক্রমিক সংখ্যার সৃজনশীল (n=2x-1 -> n^2 বিজোড় ও 8k+1; p(p+1)(p+2)(p+3)+1 পূর্ণবর্গ) ও MCQ-26 থেকে MCQ-29"
+      }
+    },
+    {
+      "tutor_group": "Rakib Bhai",
+      "source_video_id": "YpX87BmgtC0",
+      "drive_url": "https://drive.google.com/file/d/1qUGA0kKV5FK9VsItI9qzFqxtSod0yoda/view?usp=sharing",
+      "file_id": "1qUGA0kKV5FK9VsItI9qzFqxtSod0yoda",
+      "file_name": "class seven chapter 01.pdf",
+      "owner": "rakibclassroom@gmail.com",
+      "size_mb": 18.3,
+      "analyzed_visually": false,
+      "note": "Class 7 Ch 1 vertical bridge (মূলদ ও অমূলদ সংখ্যা, বর্গমূল)"
+    },
+    {
+      "tutor_group": "Rakib Bhai",
+      "source_video_id": "4OlgX3-iMrQ",
+      "drive_url": "https://drive.google.com/drive/folders/1UnryD2N-t2xfajKNUJ2pVh9ODWgY8-WI",
+      "file_id": "1tFHC5ts9YITLsz_VWs7wgKrkBx7jeV2Q",
+      "file_name": "General Math Calculator Hacks - SSC'26.pdf",
+      "owner": "rakibclassroom@gmail.com",
+      "pages": 173,
+      "size_mb": 9.9,
+      "analyzed_visually": true,
+      "note": "Contains Ch 2, 3, 7, 8, 9, 11, 16, 17 calculator hacks; Ch 1 calculator hacks are covered in video 4OlgX3-iMrQ."
+    },
+    {
+      "tutor_group": "Fahad Sir (Fahad's Tutorial - Rubaiet Sir)",
+      "source_video_id": "QgxwYO7YNXQ",
+      "drive_url": "https://drive.google.com/file/d/1J1vP_-vi5i6RuFhAd8bg0OvRK65I7uwi/view?usp=drive_link",
+      "file_id": "1J1vP_-vi5i6RuFhAd8bg0OvRK65I7uwi",
+      "file_name": "GM chapter-01.pdf",
+      "owner": "fahadstutorial@gmail.com",
+      "pages": 35,
+      "size_mb": 8.4,
+      "analyzed_visually": true,
+      "topic_page_map": {
+        "01": "কভার স্লাইড: SSC General Math — বাস্তব সংখ্যা (Rubaiet Sir, FT)",
+        "02-05": "আবৃত-অনাবৃত্ত ও সাধারণ ভগ্নাংশে রূপান্তর + বোর্ড MCQ (রা. বো. ২৪, ঢা. বো. ২০/১৯, দি. বো. ১৭)",
+        "06-09": "সদৃশ-বিসদৃশ আবৃত দশমিক (অনাবৃত্ত=সর্বোচ্চ, আবৃত=লসাগু) + বোর্ড MCQ",
+        "10-16": "মূলদ-অমূলদ শনাক্তকরণ (পূর্ণবর্গ তালিকা 1..100 + √ এর ভেতরে অপূর্ণবর্গ ট্র্যাপ) + বোর্ড MCQ (সি. বো. ২৪, চ. বো. ২০, কু. বো. ১৭/২৪, দি. বো. ২৪, রা. বো. ১৬)",
+        "17-20": "আবৃত দশমিকের যোগ-বিয়োগ (হাতে থাকা ১ বিয়োগের রুল MCQ সহ, P.20)",
+        "21-24": "আবৃত দশমিকের গুণ-ভাগ + বোর্ড MCQ (ঢা. বো. ২৪, কু. বো. ২০, সি. বো. ২০, য. বো. ১৯)",
+        "25-34": "TYPE-1 মাস্টার সৃজনশীল (৯টি উপপ্রশ্ন: সদৃশ যোগ, বর্গমূল ১.৩৪̇ -> ১.১৫৯/১.১৬, ৪ ক্রমিক সংখ্যার গুণ+১, n^2 বিজোড়, ৪ দ্বারা বিভাজ্যতা, √n বা √5 অমূলদ প্রমাণ, ৮ দ্বারা ভাগশেষ ১)"
+      }
+    }
+  ],
+  "videos": [
+    {
+      "video_id": "ufCizoFpCZs",
+      "url": "https://www.youtube.com/watch?v=ufCizoFpCZs",
+      "short_url": "https://youtu.be/ufCizoFpCZs",
+      "tutor_group": "Rakib Bhai",
+      "pedagogy_priority": 1,
+      "role": "primary_masterclass",
+      "class_level": "Class 9-10 (SSC)",
+      "title": "🔥 ৯ম-১০ম শ্রেণির বাস্তব সংখ্যা ১ ক্লাসেই ১০০% শেষ - সাধারণ গণিত PREMIUM MASTER CLASS! ✅",
+      "channel": "Rakib's Classroom",
+      "channel_id": "UC_mhHtoBG2DVjoGQvuPZbiA",
+      "uploader_id": "@Rakibs_SSC",
+      "channel_url": "https://www.youtube.com/channel/UC_mhHtoBG2DVjoGQvuPZbiA",
+      "duration_string": "4:58:36",
+      "duration_seconds": 17916,
+      "upload_date": "20261219",
+      "view_count": 40282,
+      "like_count": 735,
+      "chapters_provided_by_creator": false,
+      "transcript_status": {
+        "manual_subtitles": [],
+        "automatic_captions_listed": [
+          "bn-orig",
+          "bn",
+          "en"
+        ],
+        "download_status": "blocked_http_429_or_ip_block_from_vm",
+        "fallback_artifacts_analyzed": []
+      },
+      "harvested_links_in_description": [
+        "https://cutt.ly/dyXtyXu7"
+      ],
+      "description": "🔥 ৯ম-১০ম শ্রেণির বাস্তব সংখ্যা ১ ক্লাসেই ১০০% শেষ - সাধারণ গণিত PREMIUM MASTER CLASS! ✅\n\nষষ্ঠ থেকে দশম শ্রেণীর শিক্ষার্থীরা! ❤️\n\nবাংলাদেশের সেরা শিক্ষক প্যানেলের সাথে তোমার একাডেমিক প্রস্তুতি নিতে ক্লিক করো -\n\nhttps://rakibsclassroom.com/courses\n\nSSC'27 - চার মাসে শুন্য থেকে SSC এর কম্পলিট করো আমাদের মাস্টার কোর্সে:\n\nhttps://rakibsclassroom.com/courses/smc27\n\nClass Note: https://cutt.ly/dyXtyXu7\n\nSSC এর সব সাবজেক্টের ফ্রি কোর্স পেতে ক্লিক করোঃ \nhttps://rakibsclassroom.com\n\nSSC FB Group Link:\nhttps://www.facebook.com/groups/rakibs\n\nHSC FB group:\nhttps://www.facebook.com/groups/mathandsciencenerds\n\n\nসম্পূর্ণ ফ্রী তেই তোমার SSC এর পূর্ণাঙ্গ প্রিপারেশন কমপ্লিট করো এই প্লেলিস্ট গুলো থেকে -\n\nGeneral Math: https://youtube.com/playlist?list=PLsmWY_iJRQwy1DrPA5zTNzRoYIaYLngcR&si=4_cxPIxhofj5hRD6\nHigher Math: https://youtube.com/playlist?list=PLsmWY_iJRQwxN3SJKX9hxAiSsDptpiHoN&si=J8YA-qG2XMXvGW8K\nPhysics: https://youtube.com/playlist?list=PLsmWY_iJRQww20a8CVohXM1AUqFx_VJQd&si=jYaalXdvS24IJ4KC\nChemistry: https://youtube.com/playlist?list=PLsmWY_iJRQwwjtMjz6H5rR2-6PpDAM0As&si=XXJ93GYXUT4A7qHp\nBiology: https://youtube.com/playlist?list=PLsmWY_iJRQwyuq_LTmBAfYKW8l_MOrEiS&si=_dfeZ_ZB7Z6WWMgz\nICT: https://youtube.com/playlist?list=PLsmWY_iJRQwwcdPUSv28W68SVFmjKZUYf&si=J3-6fk-aCA2BkkK2\nBangla 1st paper: https://youtube.com/playlist?list=PLsmWY_iJRQwxH1csdtIUy0doVTGUwlIJh&si=VLxdBrMwJABdvK70\n\n \n\n#ssc #acs #class9 #class10\n━━━━━━━━━━━━━━━━━━━━\n🔗 আমাদের সাথে যুক্ত থাকুন\n━━━━━━━━━━━━━━━━━━━━\n🌐 আমাদের ওয়েবসাইট:\nhttps://rakibsclassroom.com/\n📘 Rakib’s Classroom SSC\nFacebook Page: https://www.facebook.com/Rakibbhaiaa\nFacebook Group: https://www.facebook.com/groups/rakibs\n🎓 Rakib’s Classroom HSC\nFacebook Page: https://www.facebook.com/RakibsClassroomHSC\nFacebook Group: https://www.facebook.com/groups/mathandsciencenerds\n👤 Rakib Bhaia\nFacebook Page: https://www.facebook.com/yourRakibBhaia\nFacebook ID: https://www.facebook.com/rakiiib.hasan\nInstagram: https://www.instagram.com/rakiiiib_hasan\n\n#SSC_Genera_Math_Chapter_1"
+    },
+    {
+      "video_id": "92AoXvTET6w",
+      "url": "https://www.youtube.com/watch?v=92AoXvTET6w",
+      "short_url": "https://youtu.be/92AoXvTET6w",
+      "tutor_group": "Rakib Bhai",
+      "pedagogy_priority": 1,
+      "role": "primary_oneshot",
+      "class_level": "Class 9-10 (SSC)",
+      "title": "🔥SSC General Math | বাস্তব সংখ্যা এক ক্লাসেই ১০০% শেষ - SSC'27, 28 | Rakib's Classroom ✅",
+      "channel": "Rakib's Classroom",
+      "channel_id": "UC_mhHtoBG2DVjoGQvuPZbiA",
+      "uploader_id": "@Rakibs_SSC",
+      "channel_url": "https://www.youtube.com/channel/UC_mhHtoBG2DVjoGQvuPZbiA",
+      "duration_string": "3:00:50",
+      "duration_seconds": 10850,
+      "upload_date": "20260329",
+      "view_count": 568662,
+      "like_count": 7189,
+      "chapters_provided_by_creator": false,
+      "transcript_status": {
+        "manual_subtitles": [],
+        "automatic_captions_listed": [
+          "bn-orig",
+          "bn",
+          "en"
+        ],
+        "download_status": "blocked_http_429_or_ip_block_from_vm",
+        "fallback_artifacts_analyzed": [
+          "Chapter 1 Real Number Class Note.pdf (120 slides visually audited)"
+        ]
+      },
+      "harvested_links_in_description": [
+        "https://drive.google.com/drive/folders/1rzcIjWKKuZvkYabTKpaXOTlBXMi5kcpO?usp=sharing"
+      ],
+      "description": "১ ক্লাসেই বাস্তব সংখ্যা ১০০% কমন (Basic + CQ + SQ + MCQ) | SSC'27, 28 । সাধারণ গণিত 🔥\n\nষষ্ঠ থেকে দশম শ্রেণীর শিক্ষার্থীরা! ❤️\n\nবাংলাদেশের সেরা শিক্ষক প্যানেলের সাথে তোমার একাডেমিক প্রস্তুতি নিতে ক্লিক করো -\n\nhttps://rakibsclassroom.com/courses\n\nSSC'27 - চার মাসে শুন্য থেকে SSC এর কম্পলিট করো আমাদের মাস্টার কোর্সে:\n\nhttps://rakibsclassroom.com/courses/smc27\n\nChapter 1\nBasic + SQ + MCQ + CQ\n\nSSC এর সব সাবজেক্টের ফ্রি কোর্স পেতে ক্লিক করোঃ \nhttps://rakibsclassroom.com\n\nHSC FB group:\nhttps://www.facebook.com/groups/mathandsciencenerds\n\nSSC Group:\nhttps://www.facebook.com/groups/rakibs\n\nSSC'27 - 28 সাধারণ গণিত ও উচ্চতর গণিত একদম ব্যাসিক থেকে এডভান্স পর্যন্ত প্রিপারেশন নিতে যুক্ত হয়ে যাও আমাদের কোর্সেঃ\nhttps://acsfs.com/academicprogram2026_social  \nএই লিংকে গিয়ে সাবজেক্টওয়াইজ কোর্স পাবে!\n\nClass Note:\nhttps://drive.google.com/drive/folders/1rzcIjWKKuZvkYabTKpaXOTlBXMi5kcpO?usp=sharing\n\nসম্পূর্ণ ফ্রী তেই তোমার SSC এর পূর্ণাঙ্গ প্রিপারেশন কমপ্লিট করো এই প্লেলিস্ট গুলো থেকে -\n\nGeneral Math: https://youtube.com/playlist?list=PLsmWY_iJRQwy1DrPA5zTNzRoYIaYLngcR&si=4_cxPIxhofj5hRD6\nHigher Math: https://youtube.com/playlist?list=PLsmWY_iJRQwxN3SJKX9hxAiSsDptpiHoN&si=J8YA-qG2XMXvGW8K\nPhysics: https://youtube.com/playlist?list=PLsmWY_iJRQww20a8CVohXM1AUqFx_VJQd&si=jYaalXdvS24IJ4KC\nChemistry: https://youtube.com/playlist?list=PLsmWY_iJRQwwjtMjz6H5rR2-6PpDAM0As&si=XXJ93GYXUT4A7qHp\nBiology: https://youtube.com/playlist?list=PLsmWY_iJRQwyuq_LTmBAfYKW8l_MOrEiS&si=_dfeZ_ZB7Z6WWMgz\nICT: https://youtube.com/playlist?list=PLsmWY_iJRQwwcdPUSv28W68SVFmjKZUYf&si=J3-6fk-aCA2BkkK2\nBangla 1st paper: https://youtube.com/playlist?list=PLsmWY_iJRQwxH1csdtIUy0doVTGUwlIJh&si=VLxdBrMwJABdvK70\n\n \n\n#ssc #acs\n━━━━━━━━━━━━━━━━━━━━\n🔗 আমাদের সাথে যুক্ত থাকুন\n━━━━━━━━━━━━━━━━━━━━\n🌐 আমাদের ওয়েবসাইট:\nhttps://rakibsclassroom.com/\n📘 Rakib’s Classroom SSC\nFacebook Page: https://www.facebook.com/Rakibbhaiaa\nFacebook Group: https://www.facebook.com/groups/rakibs\n🎓 Rakib’s Classroom HSC\nFacebook Page: https://www.facebook.com/RakibsClassroomHSC\nFacebook Group: https://www.facebook.com/groups/mathandsciencenerds\n👤 Rakib Bhaia\nFacebook Page: https://www.facebook.com/yourRakibBhaia\nFacebook ID: https://www.facebook.com/rakiiib.hasan\nInstagram: https://www.instagram.com/rakiiiib_hasan"
+    },
+    {
+      "video_id": "4OlgX3-iMrQ",
+      "url": "https://www.youtube.com/watch?v=4OlgX3-iMrQ",
+      "short_url": "https://youtu.be/4OlgX3-iMrQ",
+      "tutor_group": "Rakib Bhai",
+      "pedagogy_priority": 1,
+      "role": "calculator_hacks",
+      "class_level": "Class 9-10 (SSC)",
+      "title": "☠️ Calculator Hacks ☠️ - বাস্তব সংখ্যা - General Math Casio MS, ES/ES Plus, CW! 🔥",
+      "channel": "Rakib's Classroom",
+      "channel_id": "UC_mhHtoBG2DVjoGQvuPZbiA",
+      "uploader_id": "@Rakibs_SSC",
+      "channel_url": "https://www.youtube.com/channel/UC_mhHtoBG2DVjoGQvuPZbiA",
+      "duration_string": "47:10",
+      "duration_seconds": 2830,
+      "upload_date": "20260520",
+      "view_count": 178329,
+      "like_count": 1432,
+      "chapters_provided_by_creator": false,
+      "transcript_status": {
+        "manual_subtitles": [],
+        "automatic_captions_listed": [
+          "bn-orig",
+          "bn",
+          "en"
+        ],
+        "download_status": "blocked_http_429_or_ip_block_from_vm",
+        "fallback_artifacts_analyzed": []
+      },
+      "harvested_links_in_description": [],
+      "description": "☠️ Calculator Hacks ☠️ - বাস্তব সংখ্যা - General Math Casio MS, ES/ES Plus, CW! 🔥\n\nষষ্ঠ থেকে দশম শ্রেণীর শিক্ষার্থীরা! ❤️\n\nবাংলাদেশের সেরা শিক্ষক প্যানেলের সাথে তোমার একাডেমিক প্রস্তুতি নিতে ক্লিক করো -\n\nhttps://rakibsclassroom.com/courses\n\nSSC'27 - চার মাসে শুন্য থেকে SSC এর কম্পলিট করো আমাদের মাস্টার কোর্সে:\n\nhttps://rakibsclassroom.com/courses/smc27\n\nSSC এর সব সাবজেক্টের ফ্রি কোর্স পেতে ক্লিক করোঃ \nhttps://rakibsclassroom.com\n\nHSC FB group:\nhttps://www.facebook.com/groups/mathandsciencenerds\n\nSSC Group:\nhttps://www.facebook.com/groups/rakibs\n\nCalculator Hacks Playlist: https://youtube.com/playlist?list=PLsmWY_iJRQwwtVu9Hf46S0Jw76XClyVoF&si=DullWGkbw6SPV6gb\n\nসম্পূর্ণ ফ্রী তেই তোমার SSC এর পূর্ণাঙ্গ প্রিপারেশন কমপ্লিট করো এই প্লেলিস্ট গুলো থেকে -\n\nGeneral Math: https://youtube.com/playlist?list=PLsmWY_iJRQwy1DrPA5zTNzRoYIaYLngcR&si=4_cxPIxhofj5hRD6\nHigher Math: https://youtube.com/playlist?list=PLsmWY_iJRQwxN3SJKX9hxAiSsDptpiHoN&si=J8YA-qG2XMXvGW8K\nCalculator Hacks: https://youtube.com/playlist?list=PLsmWY_iJRQwwtVu9Hf46S0Jw76XClyVoF&si=DullWGkbw6SPV6gb\nPhysics: https://youtube.com/playlist?list=PLsmWY_iJRQww20a8CVohXM1AUqFx_VJQd&si=jYaalXdvS24IJ4KC\nChemistry: https://youtube.com/playlist?list=PLsmWY_iJRQwwjtMjz6H5rR2-6PpDAM0As&si=XXJ93GYXUT4A7qHp\nBiology: https://youtube.com/playlist?list=PLsmWY_iJRQwyuq_LTmBAfYKW8l_MOrEiS&si=_dfeZ_ZB7Z6WWMgz\nICT: https://youtube.com/playlist?list=PLsmWY_iJRQwwcdPUSv28W68SVFmjKZUYf&si=J3-6fk-aCA2BkkK2\nBangla 1st paper: https://youtube.com/playlist?list=PLsmWY_iJRQwxH1csdtIUy0doVTGUwlIJh&si=VLxdBrMwJABdvK70\n\nChapters:\n \n\n#ssc #acs #calculator_hacks\n━━━━━━━━━━━━━━━━━━━━\n🔗 আমাদের সাথে যুক্ত থাকুন\n━━━━━━━━━━━━━━━━━━━━\n🌐 আমাদের ওয়েবসাইট:\nhttps://rakibsclassroom.com/\n📘 Rakib’s Classroom SSC\nFacebook Page: https://www.facebook.com/Rakibbhaiaa\nFacebook Group: https://www.facebook.com/groups/rakibs\n🎓 Rakib’s Classroom HSC\nFacebook Page: https://www.facebook.com/RakibsClassroomHSC\nFacebook Group: https://www.facebook.com/groups/mathandsciencenerds\n👤 Rakib Bhaia\nFacebook Page: https://www.facebook.com/yourRakibBhaia\nFacebook ID: https://www.facebook.com/rakiiib.hasan\nInstagram: https://www.instagram.com/rakiiiib_hasan"
+    },
+    {
+      "video_id": "YpX87BmgtC0",
+      "url": "https://www.youtube.com/watch?v=YpX87BmgtC0",
+      "short_url": "https://youtu.be/YpX87BmgtC0",
+      "tutor_group": "Rakib Bhai",
+      "pedagogy_priority": 1,
+      "role": "vertical_bridge_class7",
+      "class_level": "Class 7 Ch 1",
+      "title": "🔥 Class 7 Math | অধ্যায় ১ : মূলদ ও অমূলদ সংখ্যা এক ক্লাসেই ১০০% শেষ  | Rakib's Classroom ✅",
+      "channel": "Rakib's Classroom 6-10",
+      "channel_id": "UCbtpB2AitLBCC1Yh33vL7Vw",
+      "uploader_id": "@RakibsClassroomSchool",
+      "channel_url": "https://www.youtube.com/channel/UCbtpB2AitLBCC1Yh33vL7Vw",
+      "duration_string": "3:27:44",
+      "duration_seconds": 12464,
+      "upload_date": "20261001",
+      "view_count": 11687,
+      "like_count": 188,
+      "chapters_provided_by_creator": false,
+      "transcript_status": {
+        "manual_subtitles": [],
+        "automatic_captions_listed": [
+          "bn-orig",
+          "bn",
+          "en"
+        ],
+        "download_status": "blocked_http_429_or_ip_block_from_vm",
+        "fallback_artifacts_analyzed": []
+      },
+      "harvested_links_in_description": [
+        "https://drive.google.com/file/d/1qUGA0kKV5FK9VsItI9qzFqxtSod0yoda/view?usp=sharing"
+      ],
+      "description": "🔥 Class 7 Math | অধ্যায় ১ : মূলদ ও অমূলদ সংখ্যা এক ক্লাসেই ১০০% শেষ  | Rakib's Classroom ✅\nClass note : https://drive.google.com/file/d/1qUGA0kKV5FK9VsItI9qzFqxtSod0yoda/view?usp=sharing"
+    },
+    {
+      "video_id": "oWWJgqEidmU",
+      "url": "https://www.youtube.com/watch?v=oWWJgqEidmU",
+      "short_url": "https://youtu.be/oWWJgqEidmU",
+      "tutor_group": "Fahad Sir",
+      "pedagogy_priority": 2,
+      "role": "pedagogy_reference_exponents",
+      "class_level": "Class 9-10 Higher Math (User Reference)",
+      "title": "সূচকের প্রাথমিক ধারণা । উচ্চতর গণিত । সূচক ও লগারিদম । Exponent and Logarithmic Function | Fahad Sir",
+      "channel": "Fahad's Tutorial",
+      "channel_id": "UC89PsEw-lR-76Q27ZyY-msQ",
+      "uploader_id": "@FahadsTutorial",
+      "channel_url": "https://www.youtube.com/channel/UC89PsEw-lR-76Q27ZyY-msQ",
+      "duration_string": "32:13",
+      "duration_seconds": 1933,
+      "upload_date": "20210924",
+      "view_count": 608732,
+      "like_count": 12145,
+      "chapters_provided_by_creator": false,
+      "transcript_status": {
+        "manual_subtitles": [],
+        "automatic_captions_listed": [
+          "bn",
+          "en"
+        ],
+        "download_status": "blocked_http_429_or_ip_block_from_vm",
+        "fallback_artifacts_analyzed": [
+          "Full structured Bangla formula/rule description audited"
+        ]
+      },
+      "harvested_links_in_description": [],
+      "description": "#সূচকওলগারিদম #সূচকেরধারণা #Fahad_Sir #Fahad'sTutorial \n\nবড় বড় সংখ্যা বা অনেক ছোট সংখ্যা মনে রাখা কষ্টসাধ্য ব্যাপার। সূচকের মাধ্যমে এই ধরণের সংখ্যাগুলোকে সহজে প্রকাশ করা যায়। এতে করে গণনা করা বা সূচকের গাণিতিক সমস্যাগুলো সহজে সমাধান করা যায়।\nআবার সূচকের মাধ্যমেই যেকোনো সংখ্যার বৈজ্ঞানিক রুপ বা আদর্শ রুপ প্রকাশ করা যায়।\nসূচক থেকেই লগারিদমের সৃষ্টি হয়েছে। সংখ্যার বা রাশির গুন, ভাগ বা সূচক সম্পর্কিত সমস্যাগুলো লগারিদমের সাহায্যে সহজে করা যায়। যখন কম্পিউটার বা ক্যালকুলেটর আবিষ্কার হয়নি তখন এই লগারিদমের সাহায্যেই অনেক সমস্যা সমাধান করা হতো, যা এখনও মাঝে মাঝে ব্যবহার করা হয়।\n\nসাধারণত সূচককে power বা শক্তি বলা হয়। যেমন: {a^n} এ n হলো a এর সূচক এবং এখানে a হচ্ছে ভিত্তি। দুটি রাশি গুণ আকারে থাকলে এবং তাদের ভিত্তি একই হলে তাদের power বা শক্তির যোগ হয়। যেমন: {a^m}×{a^n}={a^{m + n}}\n\nসূচকের ক্ষেত্রে নিচের নিয়মগুলো মনে রাখা দরকার: \n◘ কোনো একটি রাশিতে একই উৎপাদক যত বার গুণ  আকারে থাকে, সেই সংখ্যাকে উৎপাদকটির সূচক এবং উৎপাদকটিকে ভিত্তি বলা হয়।\n\n◘ একই ভিত্তির কতকগুলো রাশি বা সংখ্যা গুন আকারে থাকলে  সবগুলো ভিত্তি থেকে একটি ভিত্তি নিয়ে এবং এই ভিত্তির সূচক হবে রাশিগুলোর power এর যোগফল।\nযেমন: {a^2} \\times {a^3} \\times {a^5} = {a^{2 + 3 + 5}} = {a^{10}}\n\n◘ এই ভিত্তির কতকগুলো রাশি বা সংখ্যা ভাগ আকারে থাকলে সবগুলো ভিত্তি থেকে একটি ভিত্তি নিয়ে এবং এই ভিত্তির সূচক হবে প্রথম রাশির power থেকে পরের রাশিগুলোর power এর বিয়োগফল।\nযেমন: {a^8} \\div {a^3} \\div {a^2} = {a^{8 - 3 - 2}} = {a^{8 - 5}} = {a^3}\n\n◘ ভিত্তি ভিন্ন ভিন্ন হলে এবং power যদি একই হয় তাহলে সবগুলো ভিত্তির গুণফলের ঐ একই power হবে।\nযেমন: {a^3} \\times {b^3} \\times {c^3} = {\\left( {abc} \\right)^3}\n\n◘ কোনো সংখ্যার ঘাত বা শক্তির জায়গায় কিছু লেখা না থাকলে তার ঘাত বা শক্তির মান 1 . যেমন: a=1\n\n◘ কোনো রাশি বা সংখ্যার ঘাত বা শক্তির জায়গায় শূণ্য থাকলে সংখ্যাটির মান 1 হয়। যেমন: {a^0} = 1 বা, ক^0=1\n\n◘ যেকোনো ভিত্তির সূচক বা power বিয়োগ বোধক হলে ঐ ভিত্তিকে 1 এর নিচে লিখতে হয় এবং power হয় যোগবোধক।\nযেমন: {a^{ - 1}} = {1}{{{a^1}}} , {b^{ - 3}} = {1}{b^3} ইত্যাদি।\n\nসূচকের সূত্রাবলি:\n\nসূত্র-১ (গুণের): {a^m} \\ {a^n} = {a^{m + n}}\n\nসূত্র-২ (ভাগের): {a^m}/{a^n} = {a^{m - n}}\n\nসূত্র-৩ (গুণের ঘাত):{(ab)^n} = {a^n} {b^n}\n\nসূত্র-৪ (ভাগের ঘাত): {a}{b} \\right)^n} = {a^n}{b^n}\n\nসূত্র-৫ (ঘাতের ঘাত): {\\left( {{a^m}} \\right)^n} = {a^{mn}}\n\nসূত্র-৬: {a^0} = 1\n\nসূত্র-৭: {a^{ - 1}} = 1/a\n\nসূত্র-৮: {a^{ - n}} = \\{1}{{{a^n}}}"
+    },
+    {
+      "video_id": "QgxwYO7YNXQ",
+      "url": "https://www.youtube.com/watch?v=QgxwYO7YNXQ",
+      "short_url": "https://youtu.be/QgxwYO7YNXQ",
+      "tutor_group": "Fahad Sir (Fahad's Tutorial - Rubaiet Sir)",
+      "pedagogy_priority": 2,
+      "role": "primary_oneshot",
+      "class_level": "Class 9-10 (SSC)",
+      "title": "বাস্তব সংখ্যা – SSC গণিত অধ্যায় ১ | এক ক্লাসেই শেষ | Rubaiet Sir",
+      "channel": "Fahad's Tutorial",
+      "channel_id": "UC89PsEw-lR-76Q27ZyY-msQ",
+      "uploader_id": "@FahadsTutorial",
+      "channel_url": "https://www.youtube.com/channel/UC89PsEw-lR-76Q27ZyY-msQ",
+      "duration_string": "1:52:31",
+      "duration_seconds": 6751,
+      "upload_date": "20260806",
+      "view_count": 2618,
+      "like_count": 56,
+      "chapters_provided_by_creator": false,
+      "transcript_status": {
+        "manual_subtitles": [],
+        "automatic_captions_listed": [
+          "bn-orig",
+          "bn",
+          "en"
+        ],
+        "download_status": "blocked_http_429_or_ip_block_from_vm",
+        "fallback_artifacts_analyzed": [
+          "GM chapter-01.pdf (35 slides visually audited)"
+        ]
+      },
+      "harvested_links_in_description": [
+        "https://drive.google.com/file/d/1J1vP_-vi5i6RuFhAd8bg0OvRK65I7uwi/view?usp=drive_link"
+      ],
+      "description": "Class Slide: https://drive.google.com/file/d/1J1vP_-vi5i6RuFhAd8bg0OvRK65I7uwi/view?usp=drive_link\n\nSSC-এর অনেক স্টুডেন্টই গণিত নিয়ে ভয় পায়, আর সেই ভয়টা শুরু হয় প্রথম অধ্যায় বাস্তব সংখ্যা থেকেই। এই এক ক্লাসেই তোমার সব কনফিউশন দূর হয়ে যাবে, আর অধ্যায়টা একদম ফুল রেডি হয়ে যাবে। 💯\n\nএই ভিডিওতে যা যা পাবে:\n✅ বাস্তব সংখ্যার মূল ধারণা (মূলদ ও অমূলদ সংখ্যা)\n✅ গুরুত্বপূর্ণ সূত্র ও নিয়ম\n✅ অনুশীলনীর সব অংকের ধাপে ধাপে সমাধান\n✅ বোর্ড পরীক্ষায় কমন পড়ার মতো MCQ\n✅ গুরুত্বপূর্ণ সৃজনশীল প্রশ্ন ও উত্তর লেখার কৌশল\n\nRubaiet Sir একদম সহজ নিয়মে বুঝিয়েছেন, যাতে গণিতে দুর্বল স্টুডেন্টও এক দেখাতেই ধরতে পারে। শেষের দিকে পরীক্ষায় ভালো মার্কস তোলার কিছু স্পেশাল টিপস আছে — তাই ভিডিওটা মাঝপথে বন্ধ কোরো না, শেষ পর্যন্ত দেখো, নাহলে ইম্পরট্যান্ট পয়েন্ট মিস করবে।\n\n📌 কোন অংকটা বুঝতে সমস্যা হচ্ছে কমেন্টে লিখে জানাও, রিপ্লাই দেওয়ার চেষ্টা করব।\n\n👍 ভিডিওটা কাজে লাগলে অবশ্যই Like দাও\n💬 পরের কোন অধ্যায় চাও, কমেন্টে লিখে জানাও\n🔔 SSC-এর সব সাবজেক্টের ফুল ক্লাস পেতে Fahad's Tutorial চ্যানেলটা Subscribe করে বেল আইকন অন করে রাখো।\n\n—\n📖 অধ্যায়: বাস্তব সংখ্যা (অধ্যায় ১)\n📚 সাবজেক্ট: General Math | SSC\n👨‍🏫 ইন্সট্রাক্টর: Rubaiet Sir\n\n#SSC2026 #বাস্তবসংখ্যা #GeneralMath #SSCMath #FahadsTutorial"
+    },
+    {
+      "video_id": "Y1NWUpqk0t4",
+      "url": "https://www.youtube.com/watch?v=Y1NWUpqk0t4",
+      "short_url": "https://youtu.be/Y1NWUpqk0t4",
+      "tutor_group": "Fahad Sir (Fahad's Tutorial - Aminul Sir)",
+      "pedagogy_priority": 2,
+      "role": "mcq_solve",
+      "class_level": "Class 9-10 (SSC)",
+      "title": "SSC - 25 | বাস্তব সংখ্যা | MCQ Solve Series | Aminul Sir",
+      "channel": "Fahad's Tutorial",
+      "channel_id": "UC89PsEw-lR-76Q27ZyY-msQ",
+      "uploader_id": "@FahadsTutorial",
+      "channel_url": "https://www.youtube.com/channel/UC89PsEw-lR-76Q27ZyY-msQ",
+      "duration_string": "1:01:10",
+      "duration_seconds": 3670,
+      "upload_date": "20241126",
+      "view_count": 5007,
+      "like_count": 223,
+      "chapters_provided_by_creator": false,
+      "transcript_status": {
+        "manual_subtitles": [],
+        "automatic_captions_listed": [
+          "bn-orig",
+          "bn",
+          "en"
+        ],
+        "download_status": "blocked_http_429_or_ip_block_from_vm",
+        "fallback_artifacts_analyzed": []
+      },
+      "harvested_links_in_description": [],
+      "description": "আমাদের যেকোনো কোর্সে ভর্তি হতে ভিজিট করুনঃ www.ft.education \n\n⭐আমাদের চলমান কোর্স সমূহ-\n\n🎯SSC: \n\n►SSC 'Final Revision Course' FRC: https://www.ft.education/course/frcssc2025\n\n🎯HSC : \n\n►EBI 2.0: https://www.ft.education/course/ebi2\n\n►HSC EBI Final Revision Course: https://www.ft.education/course/frcebi25\n\n►HSC PCMB Final Revision Course: https://www.ft.education/course/frcpcmb25\n\n►HSC EBI + PCMB Final Revision Course:  https://www.ft.education/course/hscfrc25\n\n►HSC 2026 Cycle-2: https://www.ft.education/course/pcmbhsc26cycle2\n\n🎯Our Offline Programs: \n\n► SSC'25 Offline Model Test Program: https://youtu.be/P1LI-bO7sEE?si=-MYu7RNLqVSirwYM\n\n🏠︎ Our Location: House-7, Road-8, Block-C, Mirpur-10, Dhaka-1216\n🏠︎ Google Map Location: https://maps.app.goo.gl/BQoJRZS5ssszPdbz7\n\n🎯 Our Helpline Numbers: \n☎️01601-929244\n\n🎯Our Social Media Platforms: \n\n►Facebook Page: https://www.facebook.com/fahadstutorialofficial/\n►Facebook Profile: https://www.facebook.com/fahad.s.tutorial.2024\n►Facebook Public Group: https://www.facebook.com/groups/fahadstutorial\n\n►Instagram Profile: https://www.instagram.com/fahadstutorial.official\n\n►Tiktok Profile: https://www.tiktok.com/@fahadstutorial\n\n►'X' Profile: https://x.com/Fahadstutorial\n\nStay with 'Team FT' \nThank you."
+    },
+    {
+      "video_id": "EoRaCthvtms",
+      "url": "https://www.youtube.com/watch?v=EoRaCthvtms",
+      "short_url": "https://youtu.be/EoRaCthvtms",
+      "tutor_group": "Fahad Sir (Fahad's Tutorial - Afri Sir)",
+      "pedagogy_priority": 2,
+      "role": "oneshot_mcq",
+      "class_level": "Class 9-10 (SSC)",
+      "title": "One Shot MCQ | সেট ও ফাংশন,সসীম ধারা ও বাস্তব সংখ্যা | সাধারণ গণিত | আফ্রি স্যার | Fahad's Tutorial",
+      "channel": "Fahad's Tutorial",
+      "channel_id": "UC89PsEw-lR-76Q27ZyY-msQ",
+      "uploader_id": "@FahadsTutorial",
+      "channel_url": "https://www.youtube.com/channel/UC89PsEw-lR-76Q27ZyY-msQ",
+      "duration_string": "3:11:50",
+      "duration_seconds": 11510,
+      "upload_date": "20240105",
+      "view_count": 21871,
+      "like_count": 481,
+      "chapters_provided_by_creator": false,
+      "transcript_status": {
+        "manual_subtitles": [],
+        "automatic_captions_listed": [
+          "bn",
+          "en-orig",
+          "en"
+        ],
+        "download_status": "blocked_http_429_or_ip_block_from_vm",
+        "fallback_artifacts_analyzed": []
+      },
+      "harvested_links_in_description": [],
+      "description": "#ssc #hsc #maths #physics #chemistry #biology #fahadsir\n[Facebook Page] https://www.facebook.com/fahadstutorialofficial/ \n[Facebook Group] https://www.facebook.com/groups/fahadstutorial\n\nThanks in advanced !"
+    },
+    {
+      "video_id": "3ZqLsmSox6M",
+      "url": "https://www.youtube.com/watch?v=3ZqLsmSox6M",
+      "short_url": "https://youtu.be/3ZqLsmSox6M",
+      "tutor_group": "Fahad Sir (Amader School)",
+      "pedagogy_priority": 2,
+      "role": "chapter1_lecture",
+      "class_level": "Class 9-10 (SSC)",
+      "title": "এসএসসি।সাধারণ গণিত।বীজগণিত।অধ্যায়ঃ১ম ( বাস্তব সংখ্যা)",
+      "channel": "Amader School",
+      "channel_id": "UCd3hbXyjzICedKGy-_hNnqQ",
+      "uploader_id": "@FahadHossainEdutubebd",
+      "channel_url": "https://www.youtube.com/channel/UCd3hbXyjzICedKGy-_hNnqQ",
+      "duration_string": "40:29",
+      "duration_seconds": 2429,
+      "upload_date": "20201104",
+      "view_count": 5310,
+      "like_count": 166,
+      "chapters_provided_by_creator": false,
+      "transcript_status": {
+        "manual_subtitles": [],
+        "automatic_captions_listed": [
+          "bn",
+          "en-orig",
+          "en"
+        ],
+        "download_status": "blocked_http_429_or_ip_block_from_vm",
+        "fallback_artifacts_analyzed": []
+      },
+      "harvested_links_in_description": [],
+      "description": ""
+    },
+    {
+      "video_id": "Bs7rQ5IsSrw",
+      "url": "https://www.youtube.com/watch?v=Bs7rQ5IsSrw",
+      "short_url": "https://youtu.be/Bs7rQ5IsSrw",
+      "tutor_group": "Fahad Sir (Amader School)",
+      "pedagogy_priority": 2,
+      "role": "chapter1_lecture",
+      "class_level": "Class 9-10 (SSC)",
+      "title": "নবম, দশম ও এসএসসি।সাধারণ গণিত।অধ্যায়ঃ১ম।",
+      "channel": "Amader School",
+      "channel_id": "UCd3hbXyjzICedKGy-_hNnqQ",
+      "uploader_id": "@FahadHossainEdutubebd",
+      "channel_url": "https://www.youtube.com/channel/UCd3hbXyjzICedKGy-_hNnqQ",
+      "duration_string": "35:11",
+      "duration_seconds": 2111,
+      "upload_date": "20210521",
+      "view_count": 5097,
+      "like_count": 155,
+      "chapters_provided_by_creator": false,
+      "transcript_status": {
+        "manual_subtitles": [],
+        "automatic_captions_listed": [
+          "bn",
+          "en-orig",
+          "en"
+        ],
+        "download_status": "blocked_http_429_or_ip_block_from_vm",
+        "fallback_artifacts_analyzed": []
+      },
+      "harvested_links_in_description": [],
+      "description": "Stay connected with our Facebook page and Facebook group \n1. https://www.facebook.com/amaderschoolofficial/  (ফেসবুক পেইজ ) \n2. https://www.facebook.com/groups/ovinob/ (ফেসবুক গ্রুপ)"
+    },
+    {
+      "video_id": "Eq-RL_NksYw",
+      "url": "https://www.youtube.com/watch?v=Eq-RL_NksYw",
+      "short_url": "https://youtu.be/Eq-RL_NksYw",
+      "tutor_group": "Fahad Sir (Amader School)",
+      "pedagogy_priority": 2,
+      "role": "chapter1_lecture",
+      "class_level": "Class 9-10 (SSC)",
+      "title": "নবম, দশম ও SSC । সাধারণ গণিত।অধ্যায়ঃ১ম।",
+      "channel": "Amader School",
+      "channel_id": "UCd3hbXyjzICedKGy-_hNnqQ",
+      "uploader_id": "@FahadHossainEdutubebd",
+      "channel_url": "https://www.youtube.com/channel/UCd3hbXyjzICedKGy-_hNnqQ",
+      "duration_string": "36:07",
+      "duration_seconds": 2167,
+      "upload_date": "20210519",
+      "view_count": 7842,
+      "like_count": 269,
+      "chapters_provided_by_creator": false,
+      "transcript_status": {
+        "manual_subtitles": [],
+        "automatic_captions_listed": [
+          "bn",
+          "en-orig",
+          "en"
+        ],
+        "download_status": "blocked_http_429_or_ip_block_from_vm",
+        "fallback_artifacts_analyzed": []
+      },
+      "harvested_links_in_description": [],
+      "description": ""
+    },
+    {
+      "video_id": "0ChvMv7S7Jw",
+      "url": "https://www.youtube.com/watch?v=0ChvMv7S7Jw",
+      "short_url": "https://youtu.be/0ChvMv7S7Jw",
+      "tutor_group": "Fahad Sir (Amader School - Towhid Sir)",
+      "pedagogy_priority": 2,
+      "role": "exercise_part_01_intro",
+      "class_level": "Class 9 (General Math Ch 1)",
+      "title": "Amader School .Class 9 General   Math [ Chapter :1  ] (  Real Number . Part -1 ) . TOWHID SIR",
+      "channel": "Amader School",
+      "channel_id": "UCd3hbXyjzICedKGy-_hNnqQ",
+      "uploader_id": "@FahadHossainEdutubebd",
+      "channel_url": "https://www.youtube.com/channel/UCd3hbXyjzICedKGy-_hNnqQ",
+      "duration_string": "38:52",
+      "duration_seconds": 2332,
+      "upload_date": "20180612",
+      "view_count": 109609,
+      "like_count": 1925,
+      "chapters_provided_by_creator": false,
+      "transcript_status": {
+        "manual_subtitles": [],
+        "automatic_captions_listed": [],
+        "download_status": "blocked_http_429_or_ip_block_from_vm",
+        "fallback_artifacts_analyzed": []
+      },
+      "harvested_links_in_description": [],
+      "description": "Stay connected with our Facebook page and Facebook group \n1. https://www.facebook.com/amaderschoolofficial/  (ফেসবুক পেইজ ) \n2. https://www.facebook.com/groups/ovinob/ (ফেসবুক গ্রুপ)"
+    },
+    {
+      "video_id": "_9HUYx2S1lA",
+      "url": "https://www.youtube.com/watch?v=_9HUYx2S1lA",
+      "short_url": "https://youtu.be/_9HUYx2S1lA",
+      "tutor_group": "Fahad Sir (Amader School - Towhid Sir)",
+      "pedagogy_priority": 2,
+      "role": "exercise_part_02_q20",
+      "class_level": "Class 9 (General Math Ch 1)",
+      "title": "Class  9  General  Math [ Chap 1 ] ( Real Number EX:1 (Q no 20) ( Part -2 ) . TOWHID SIR",
+      "channel": "Amader School",
+      "channel_id": "UCd3hbXyjzICedKGy-_hNnqQ",
+      "uploader_id": "@FahadHossainEdutubebd",
+      "channel_url": "https://www.youtube.com/channel/UCd3hbXyjzICedKGy-_hNnqQ",
+      "duration_string": "22:50",
+      "duration_seconds": 1370,
+      "upload_date": "20180615",
+      "view_count": 14770,
+      "like_count": 242,
+      "chapters_provided_by_creator": false,
+      "transcript_status": {
+        "manual_subtitles": [],
+        "automatic_captions_listed": [
+          "bn",
+          "en-orig",
+          "en"
+        ],
+        "download_status": "blocked_http_429_or_ip_block_from_vm",
+        "fallback_artifacts_analyzed": []
+      },
+      "harvested_links_in_description": [],
+      "description": "Stay connected with our Facebook page and Facebook group \n1. https://www.facebook.com/amaderschoolofficial/  (ফেসবুক পেইজ ) \n2. https://www.facebook.com/groups/ovinob/ (ফেসবুক গ্রুপ)"
+    },
+    {
+      "video_id": "6ThSTuc0HzY",
+      "url": "https://www.youtube.com/watch?v=6ThSTuc0HzY",
+      "short_url": "https://youtu.be/6ThSTuc0HzY",
+      "tutor_group": "Fahad Sir (Amader School - Towhid Sir)",
+      "pedagogy_priority": 2,
+      "role": "exercise_part_03_q10_22",
+      "class_level": "Class 9 (General Math Ch 1)",
+      "title": "Class 9 General Math ( Algebra) [ Chap -1 Ex:1   Q no 10(a , b )& 22 (b) ( Part 3)] TOWHID SIR",
+      "channel": "Amader School",
+      "channel_id": "UCd3hbXyjzICedKGy-_hNnqQ",
+      "uploader_id": "@FahadHossainEdutubebd",
+      "channel_url": "https://www.youtube.com/channel/UCd3hbXyjzICedKGy-_hNnqQ",
+      "duration_string": "31:50",
+      "duration_seconds": 1910,
+      "upload_date": "20180613",
+      "view_count": 15471,
+      "like_count": 222,
+      "chapters_provided_by_creator": false,
+      "transcript_status": {
+        "manual_subtitles": [],
+        "automatic_captions_listed": [],
+        "download_status": "blocked_http_429_or_ip_block_from_vm",
+        "fallback_artifacts_analyzed": []
+      },
+      "harvested_links_in_description": [],
+      "description": "Stay connected with our Facebook page and Facebook group \n1. https://www.facebook.com/amaderschoolofficial/  (ফেসবুক পেইজ ) \n2. https://www.facebook.com/groups/ovinob/ (ফেসবুক গ্রুপ)"
+    },
+    {
+      "video_id": "xVRmJR8f39o",
+      "url": "https://www.youtube.com/watch?v=xVRmJR8f39o",
+      "short_url": "https://youtu.be/xVRmJR8f39o",
+      "tutor_group": "Fahad Sir (Amader School - Towhid Sir)",
+      "pedagogy_priority": 2,
+      "role": "exercise_part_04_q12",
+      "class_level": "Class 9 (General Math Ch 1)",
+      "title": "Class 9 General Math [ Capt 1( Real Number) EX:1 Q No:12 (Part-4)] TOWHID SIR",
+      "channel": "Amader School",
+      "channel_id": "UCd3hbXyjzICedKGy-_hNnqQ",
+      "uploader_id": "@FahadHossainEdutubebd",
+      "channel_url": "https://www.youtube.com/channel/UCd3hbXyjzICedKGy-_hNnqQ",
+      "duration_string": "27:58",
+      "duration_seconds": 1678,
+      "upload_date": "20180616",
+      "view_count": 6109,
+      "like_count": 94,
+      "chapters_provided_by_creator": false,
+      "transcript_status": {
+        "manual_subtitles": [],
+        "automatic_captions_listed": [],
+        "download_status": "blocked_http_429_or_ip_block_from_vm",
+        "fallback_artifacts_analyzed": []
+      },
+      "harvested_links_in_description": [],
+      "description": "Stay connected with our Facebook page and Facebook group \n1. https://www.facebook.com/amaderschoolofficial/  (ফেসবুক পেইজ ) \n2. https://www.facebook.com/groups/ovinob/ (ফেসবুক গ্রুপ)"
+    },
+    {
+      "video_id": "qIU6dhX-b0s",
+      "url": "https://www.youtube.com/watch?v=qIU6dhX-b0s",
+      "short_url": "https://youtu.be/qIU6dhX-b0s",
+      "tutor_group": "Fahad Sir (Amader School - Towhid Sir)",
+      "pedagogy_priority": 2,
+      "role": "exercise_part_05_q13",
+      "class_level": "Class 9 (General Math Ch 1)",
+      "title": "Class 9 General Math [ Chpt -1 ( Real Number)] [ Algebra(  Q no: 13)  ( Part -5) ] TOWHID SIR",
+      "channel": "Amader School",
+      "channel_id": "UCd3hbXyjzICedKGy-_hNnqQ",
+      "uploader_id": "@FahadHossainEdutubebd",
+      "channel_url": "https://www.youtube.com/channel/UCd3hbXyjzICedKGy-_hNnqQ",
+      "duration_string": "25:12",
+      "duration_seconds": 1512,
+      "upload_date": "20180616",
+      "view_count": 5490,
+      "like_count": 58,
+      "chapters_provided_by_creator": false,
+      "transcript_status": {
+        "manual_subtitles": [],
+        "automatic_captions_listed": [
+          "bn",
+          "en-orig",
+          "en"
+        ],
+        "download_status": "blocked_http_429_or_ip_block_from_vm",
+        "fallback_artifacts_analyzed": []
+      },
+      "harvested_links_in_description": [],
+      "description": "Stay connected with our Facebook page and Facebook group \n1. https://www.facebook.com/amaderschoolofficial/  (ফেসবুক পেইজ ) \n2. https://www.facebook.com/groups/ovinob/ (ফেসবুক গ্রুপ)"
+    },
+    {
+      "video_id": "M__tiXpq0Q8",
+      "url": "https://www.youtube.com/watch?v=M__tiXpq0Q8",
+      "short_url": "https://youtu.be/M__tiXpq0Q8",
+      "tutor_group": "Fahad Sir (Amader School - Towhid Sir)",
+      "pedagogy_priority": 2,
+      "role": "exercise_part_06_q13_14",
+      "class_level": "Class 9 (General Math Ch 1)",
+      "title": "Class 9 General Math [ Capt 1( Real Number) EX:1 Q No:13, 14 &Example (Part-6)] TOWHID SIR",
+      "channel": "Amader School",
+      "channel_id": "UCd3hbXyjzICedKGy-_hNnqQ",
+      "uploader_id": "@FahadHossainEdutubebd",
+      "channel_url": "https://www.youtube.com/channel/UCd3hbXyjzICedKGy-_hNnqQ",
+      "duration_string": "17:41",
+      "duration_seconds": 1061,
+      "upload_date": "20180616",
+      "view_count": 4709,
+      "like_count": 48,
+      "chapters_provided_by_creator": false,
+      "transcript_status": {
+        "manual_subtitles": [],
+        "automatic_captions_listed": [],
+        "download_status": "blocked_http_429_or_ip_block_from_vm",
+        "fallback_artifacts_analyzed": []
+      },
+      "harvested_links_in_description": [],
+      "description": "Stay connected with our Facebook page and Facebook group \n1. https://www.facebook.com/amaderschoolofficial/  (ফেসবুক পেইজ ) \n2. https://www.facebook.com/groups/ovinob/ (ফেসবুক গ্রুপ)"
+    },
+    {
+      "video_id": "AoOOjuWViZA",
+      "url": "https://www.youtube.com/watch?v=AoOOjuWViZA",
+      "short_url": "https://youtu.be/AoOOjuWViZA",
+      "tutor_group": "Fahad Sir (Amader School - Towhid Sir)",
+      "pedagogy_priority": 2,
+      "role": "exercise_part_07_q17_18",
+      "class_level": "Class 9 (General Math Ch 1)",
+      "title": "Class 9 General Math [ Capt 1( Real Number) EX:1 Q No:17, 18 &Example+ Work (Part-7)] TOWHID SIR",
+      "channel": "Amader School",
+      "channel_id": "UCd3hbXyjzICedKGy-_hNnqQ",
+      "uploader_id": "@FahadHossainEdutubebd",
+      "channel_url": "https://www.youtube.com/channel/UCd3hbXyjzICedKGy-_hNnqQ",
+      "duration_string": "25:31",
+      "duration_seconds": 1531,
+      "upload_date": "20180616",
+      "view_count": 4359,
+      "like_count": 53,
+      "chapters_provided_by_creator": true,
+      "transcript_status": {
+        "manual_subtitles": [],
+        "automatic_captions_listed": [
+          "bn",
+          "en-orig",
+          "en"
+        ],
+        "download_status": "blocked_http_429_or_ip_block_from_vm",
+        "fallback_artifacts_analyzed": []
+      },
+      "harvested_links_in_description": [],
+      "description": "Stay connected with our Facebook page and Facebook group \n1. https://www.facebook.com/amaderschoolofficial/  (ফেসবুক পেইজ ) \n2. https://www.facebook.com/groups/ovinob/ (ফেসবুক গ্রুপ)"
+    },
+    {
+      "video_id": "8xUm7FbmBV4",
+      "url": "https://www.youtube.com/watch?v=8xUm7FbmBV4",
+      "short_url": "https://youtu.be/8xUm7FbmBV4",
+      "tutor_group": "Fahad Sir (Amader School - Towhid Sir)",
+      "pedagogy_priority": 2,
+      "role": "exercise_part_08_q23",
+      "class_level": "Class 9 (General Math Ch 1)",
+      "title": "Class 9 General Math [ Capt 1( Real Number) Ex:1 Ques. No: 23 (a&b) (Part-8)] TOWHID SIR",
+      "channel": "Amader School",
+      "channel_id": "UCd3hbXyjzICedKGy-_hNnqQ",
+      "uploader_id": "@FahadHossainEdutubebd",
+      "channel_url": "https://www.youtube.com/channel/UCd3hbXyjzICedKGy-_hNnqQ",
+      "duration_string": "17:54",
+      "duration_seconds": 1074,
+      "upload_date": "20180616",
+      "view_count": 3586,
+      "like_count": 27,
+      "chapters_provided_by_creator": false,
+      "transcript_status": {
+        "manual_subtitles": [],
+        "automatic_captions_listed": [],
+        "download_status": "blocked_http_429_or_ip_block_from_vm",
+        "fallback_artifacts_analyzed": []
+      },
+      "harvested_links_in_description": [],
+      "description": "Stay connected with our Facebook page and Facebook group \n1. https://www.facebook.com/amaderschoolofficial/  (ফেসবুক পেইজ ) \n2. https://www.facebook.com/groups/ovinob/ (ফেসবুক গ্রুপ)"
+    },
+    {
+      "video_id": "S9FCP4xhv7Q",
+      "url": "https://www.youtube.com/watch?v=S9FCP4xhv7Q",
+      "short_url": "https://youtu.be/S9FCP4xhv7Q",
+      "tutor_group": "Fahad Sir (Amader School - Towhid Sir)",
+      "pedagogy_priority": 2,
+      "role": "exercise_part_09_q14",
+      "class_level": "Class 9 (General Math Ch 1)",
+      "title": "Class 9 General Math [ Capt 1( Real Number) Ex:1 Ques. No: 14 & Example&  Work (Part-9)] TOWHID SIR",
+      "channel": "Amader School",
+      "channel_id": "UCd3hbXyjzICedKGy-_hNnqQ",
+      "uploader_id": "@FahadHossainEdutubebd",
+      "channel_url": "https://www.youtube.com/channel/UCd3hbXyjzICedKGy-_hNnqQ",
+      "duration_string": "17:39",
+      "duration_seconds": 1059,
+      "upload_date": "20180618",
+      "view_count": 3595,
+      "like_count": 46,
+      "chapters_provided_by_creator": false,
+      "transcript_status": {
+        "manual_subtitles": [],
+        "automatic_captions_listed": [
+          "bn",
+          "en-orig",
+          "en"
+        ],
+        "download_status": "blocked_http_429_or_ip_block_from_vm",
+        "fallback_artifacts_analyzed": []
+      },
+      "harvested_links_in_description": [],
+      "description": "Stay connected with our Facebook page and Facebook group \n1. https://www.facebook.com/amaderschoolofficial/  (ফেসবুক পেইজ ) \n2. https://www.facebook.com/groups/ovinob/ (ফেসবুক গ্রুপ)"
+    },
+    {
+      "video_id": "SF9FzsIHVKQ",
+      "url": "https://www.youtube.com/watch?v=SF9FzsIHVKQ",
+      "short_url": "https://youtu.be/SF9FzsIHVKQ",
+      "tutor_group": "Fahad Sir (Amader School - Towhid Sir)",
+      "pedagogy_priority": 2,
+      "role": "exercise_part_10_q15",
+      "class_level": "Class 9 (General Math Ch 1)",
+      "title": "Class 9 General Math [ Capt 1( Real Number) Ex:1 Ques. No: 15 & Example&  Work (Part-10)] TOWHID SIR",
+      "channel": "Amader School",
+      "channel_id": "UCd3hbXyjzICedKGy-_hNnqQ",
+      "uploader_id": "@FahadHossainEdutubebd",
+      "channel_url": "https://www.youtube.com/channel/UCd3hbXyjzICedKGy-_hNnqQ",
+      "duration_string": "29:13",
+      "duration_seconds": 1753,
+      "upload_date": "20180618",
+      "view_count": 4084,
+      "like_count": 44,
+      "chapters_provided_by_creator": false,
+      "transcript_status": {
+        "manual_subtitles": [],
+        "automatic_captions_listed": [],
+        "download_status": "blocked_http_429_or_ip_block_from_vm",
+        "fallback_artifacts_analyzed": []
+      },
+      "harvested_links_in_description": [],
+      "description": "Stay connected with our Facebook page and Facebook group \n1. https://www.facebook.com/amaderschoolofficial/  (ফেসবুক পেইজ ) \n2. https://www.facebook.com/groups/ovinob/ (ফেসবুক গ্রুপ)"
+    },
+    {
+      "video_id": "EqJDUr07bOs",
+      "url": "https://www.youtube.com/watch?v=EqJDUr07bOs",
+      "short_url": "https://youtu.be/EqJDUr07bOs",
+      "tutor_group": "Fahad Sir (Amader School - Towhid Sir)",
+      "pedagogy_priority": 2,
+      "role": "exercise_part_11_q16",
+      "class_level": "Class 9 (General Math Ch 1)",
+      "title": "Class 9 General Math [ Capt 1( Real Number) Ex:1 Ques. No: 16& Example&  Work (Part-11)] TOWHID SIR",
+      "channel": "Amader School",
+      "channel_id": "UCd3hbXyjzICedKGy-_hNnqQ",
+      "uploader_id": "@FahadHossainEdutubebd",
+      "channel_url": "https://www.youtube.com/channel/UCd3hbXyjzICedKGy-_hNnqQ",
+      "duration_string": "16:22",
+      "duration_seconds": 982,
+      "upload_date": "20180618",
+      "view_count": 4049,
+      "like_count": 46,
+      "chapters_provided_by_creator": false,
+      "transcript_status": {
+        "manual_subtitles": [],
+        "automatic_captions_listed": [],
+        "download_status": "blocked_http_429_or_ip_block_from_vm",
+        "fallback_artifacts_analyzed": []
+      },
+      "harvested_links_in_description": [],
+      "description": "Stay connected with our Facebook page and Facebook group \n1. https://www.facebook.com/amaderschoolofficial/  (ফেসবুক পেইজ ) \n2. https://www.facebook.com/groups/ovinob/ (ফেসবুক গ্রুপ)"
+    },
+    {
+      "video_id": "IWuZPs08HVY",
+      "url": "https://www.youtube.com/watch?v=IWuZPs08HVY",
+      "short_url": "https://youtu.be/IWuZPs08HVY",
+      "tutor_group": "Fahad Sir (Amader School - Towhid Sir)",
+      "pedagogy_priority": 2,
+      "role": "exercise_part_12_q19",
+      "class_level": "Class 9 (General Math Ch 1)",
+      "title": "Class 9 General Math [ Ch -1 ( Real Number .Ex: 1.Q no:19, Example & Work ( Part -12) ] TOWHID SIR",
+      "channel": "Amader School",
+      "channel_id": "UCd3hbXyjzICedKGy-_hNnqQ",
+      "uploader_id": "@FahadHossainEdutubebd",
+      "channel_url": "https://www.youtube.com/channel/UCd3hbXyjzICedKGy-_hNnqQ",
+      "duration_string": "19:09",
+      "duration_seconds": 1149,
+      "upload_date": "20180619",
+      "view_count": 2932,
+      "like_count": 26,
+      "chapters_provided_by_creator": true,
+      "transcript_status": {
+        "manual_subtitles": [],
+        "automatic_captions_listed": [
+          "bn",
+          "en-orig",
+          "en"
+        ],
+        "download_status": "blocked_http_429_or_ip_block_from_vm",
+        "fallback_artifacts_analyzed": []
+      },
+      "harvested_links_in_description": [],
+      "description": "Stay connected with our Facebook page and Facebook group \n1. https://www.facebook.com/amaderschoolofficial/  (ফেসবুক পেইজ ) \n2. https://www.facebook.com/groups/ovinob/ (ফেসবুক গ্রুপ)"
+    },
+    {
+      "video_id": "xITBKbB3MVw",
+      "url": "https://www.youtube.com/watch?v=xITBKbB3MVw",
+      "short_url": "https://youtu.be/xITBKbB3MVw",
+      "tutor_group": "Fahad Sir (Amader School - Towhid Sir)",
+      "pedagogy_priority": 2,
+      "role": "exercise_part_13_q11a",
+      "class_level": "Class 9 (General Math Ch 1)",
+      "title": "Class 9 General Math [ Chap: 1 ( Real Number) Ex:1 Q No:11 (a) (Part-13)] TOWHID SIR",
+      "channel": "Amader School",
+      "channel_id": "UCd3hbXyjzICedKGy-_hNnqQ",
+      "uploader_id": "@FahadHossainEdutubebd",
+      "channel_url": "https://www.youtube.com/channel/UCd3hbXyjzICedKGy-_hNnqQ",
+      "duration_string": "27:15",
+      "duration_seconds": 1635,
+      "upload_date": "20180619",
+      "view_count": 3578,
+      "like_count": 36,
+      "chapters_provided_by_creator": false,
+      "transcript_status": {
+        "manual_subtitles": [],
+        "automatic_captions_listed": [
+          "bn",
+          "en-orig",
+          "en"
+        ],
+        "download_status": "blocked_http_429_or_ip_block_from_vm",
+        "fallback_artifacts_analyzed": []
+      },
+      "harvested_links_in_description": [],
+      "description": "Stay connected with our Facebook page and Facebook group \n1. https://www.facebook.com/amaderschoolofficial/  (ফেসবুক পেইজ ) \n2. https://www.facebook.com/groups/ovinob/ (ফেসবুক গ্রুপ)"
+    },
+    {
+      "video_id": "ZulHbaduDFM",
+      "url": "https://www.youtube.com/watch?v=ZulHbaduDFM",
+      "short_url": "https://youtu.be/ZulHbaduDFM",
+      "tutor_group": "Fahad Sir (Amader School - Towhid Sir)",
+      "pedagogy_priority": 2,
+      "role": "exercise_part_14_q11b",
+      "class_level": "Class 9 (General Math Ch 1)",
+      "title": "Class 9 General Math [ Cap: 1 ( Real Number) Ex:1 Q No:11 (b) (Part-14)] TOWHID SIR",
+      "channel": "Amader School",
+      "channel_id": "UCd3hbXyjzICedKGy-_hNnqQ",
+      "uploader_id": "@FahadHossainEdutubebd",
+      "channel_url": "https://www.youtube.com/channel/UCd3hbXyjzICedKGy-_hNnqQ",
+      "duration_string": "20:22",
+      "duration_seconds": 1222,
+      "upload_date": "20180619",
+      "view_count": 2814,
+      "like_count": 24,
+      "chapters_provided_by_creator": false,
+      "transcript_status": {
+        "manual_subtitles": [],
+        "automatic_captions_listed": [
+          "bn",
+          "en-orig",
+          "en"
+        ],
+        "download_status": "blocked_http_429_or_ip_block_from_vm",
+        "fallback_artifacts_analyzed": []
+      },
+      "harvested_links_in_description": [],
+      "description": "Stay connected with our Facebook page and Facebook group \n1. https://www.facebook.com/amaderschoolofficial/  (ফেসবুক পেইজ ) \n2. https://www.facebook.com/groups/ovinob/ (ফেসবুক গ্রুপ)"
+    },
+    {
+      "video_id": "xgCTjCN--BQ",
+      "url": "https://www.youtube.com/watch?v=xgCTjCN--BQ",
+      "short_url": "https://youtu.be/xgCTjCN--BQ",
+      "tutor_group": "Fahad Sir (Amader School - Towhid Sir)",
+      "pedagogy_priority": 2,
+      "role": "exercise_part_15_q21",
+      "class_level": "Class 9 (General Math Ch 1)",
+      "title": "Class 9 General Math [ Chp -1( Real Number)] [ Algebra. Ex: 1(  Q no: 21)  Solve ] TOWHID SIR",
+      "channel": "Amader School",
+      "channel_id": "UCd3hbXyjzICedKGy-_hNnqQ",
+      "uploader_id": "@FahadHossainEdutubebd",
+      "channel_url": "https://www.youtube.com/channel/UCd3hbXyjzICedKGy-_hNnqQ",
+      "duration_string": "15:44",
+      "duration_seconds": 944,
+      "upload_date": "20180619",
+      "view_count": 3705,
+      "like_count": 39,
+      "chapters_provided_by_creator": false,
+      "transcript_status": {
+        "manual_subtitles": [],
+        "automatic_captions_listed": [],
+        "download_status": "blocked_http_429_or_ip_block_from_vm",
+        "fallback_artifacts_analyzed": []
+      },
+      "harvested_links_in_description": [],
+      "description": "Stay connected with our Facebook page and Facebook group \n1. https://www.facebook.com/amaderschoolofficial/  (ফেসবুক পেইজ ) \n2. https://www.facebook.com/groups/ovinob/ (ফেসবুক গ্রুপ)"
+    },
+    {
+      "video_id": "2YgHklEwWc0",
+      "url": "https://www.youtube.com/watch?v=2YgHklEwWc0",
+      "short_url": "https://youtu.be/2YgHklEwWc0",
+      "tutor_group": "Fahad Sir (Amader School - Towhid Sir)",
+      "pedagogy_priority": 2,
+      "role": "exercise_part_16_proposition",
+      "class_level": "Class 9 (General Math Ch 1)",
+      "title": "Class 9 General Math [ Cap: 1 ( Real Number) Ex:1 Q No Prove  { Proposition} (Part-16)] TOWHID SIR",
+      "channel": "Amader School",
+      "channel_id": "UCd3hbXyjzICedKGy-_hNnqQ",
+      "uploader_id": "@FahadHossainEdutubebd",
+      "channel_url": "https://www.youtube.com/channel/UCd3hbXyjzICedKGy-_hNnqQ",
+      "duration_string": "21:04",
+      "duration_seconds": 1264,
+      "upload_date": "20180619",
+      "view_count": 3550,
+      "like_count": 44,
+      "chapters_provided_by_creator": false,
+      "transcript_status": {
+        "manual_subtitles": [],
+        "automatic_captions_listed": [
+          "bn",
+          "en-orig",
+          "en"
+        ],
+        "download_status": "blocked_http_429_or_ip_block_from_vm",
+        "fallback_artifacts_analyzed": []
+      },
+      "harvested_links_in_description": [],
+      "description": "Stay connected with our Facebook page and Facebook group \n1. https://www.facebook.com/amaderschoolofficial/  (ফেসবুক পেইজ ) \n2. https://www.facebook.com/groups/ovinob/ (ফেসবুক গ্রুপ)"
+    },
+    {
+      "video_id": "XYhBKa5Cegk",
+      "url": "https://www.youtube.com/watch?v=XYhBKa5Cegk",
+      "short_url": "https://youtu.be/XYhBKa5Cegk",
+      "tutor_group": "Chamok Hasan",
+      "pedagogy_priority": 3,
+      "role": "intuition_recurring_irrational_part1",
+      "class_level": "Conceptual / Ch 1",
+      "title": "পৌনঃপুনিক, অমূলদ- শেষ হয় না কেন? পর্ব -১ | চমক হাসান। Why irrationals never end | Chamok Hasan | 1/3",
+      "channel": "Chamok Hasan",
+      "channel_id": "UCNrmk-ZeYqauNyMDCEIqVCg",
+      "uploader_id": "@ChamokHasan",
+      "channel_url": "https://www.youtube.com/channel/UCNrmk-ZeYqauNyMDCEIqVCg",
+      "duration_string": "21:47",
+      "duration_seconds": 1307,
+      "upload_date": "20210927",
+      "view_count": 221586,
+      "like_count": 10715,
+      "chapters_provided_by_creator": false,
+      "transcript_status": {
+        "manual_subtitles": [],
+        "automatic_captions_listed": [
+          "bn",
+          "en"
+        ],
+        "download_status": "blocked_http_429_or_ip_block_from_vm",
+        "fallback_artifacts_analyzed": []
+      },
+      "harvested_links_in_description": [],
+      "description": "দশমিকের পরে পৌনঃপুনিক সংখ্যা কিংবা অমূলদ সংখ্যা কোনোদিন শেষ হয় না। কিন্তু কেন এমন হয়? এই প্রথম পর্বে ১০ ভিত্তিক সংখ্যা ব্যবস্থার কথা বলেছি কিছুটা।\nপরের পর্ব: https://youtu.be/ddJlIng4Kts"
+    },
+    {
+      "video_id": "ddJlIng4Kts",
+      "url": "https://www.youtube.com/watch?v=ddJlIng4Kts",
+      "short_url": "https://youtu.be/ddJlIng4Kts",
+      "tutor_group": "Chamok Hasan",
+      "pedagogy_priority": 3,
+      "role": "intuition_recurring_irrational_part2",
+      "class_level": "Conceptual / Ch 1",
+      "title": "পৌনঃপুনিক, অমূলদ- শেষ হয় না কেন? পর্ব-২ | চমক হাসান। Why irrationals never end | Chamok Hasan | 2/3",
+      "channel": "Chamok Hasan",
+      "channel_id": "UCNrmk-ZeYqauNyMDCEIqVCg",
+      "uploader_id": "@ChamokHasan",
+      "channel_url": "https://www.youtube.com/channel/UCNrmk-ZeYqauNyMDCEIqVCg",
+      "duration_string": "22:29",
+      "duration_seconds": 1349,
+      "upload_date": "20211004",
+      "view_count": 72703,
+      "like_count": 3117,
+      "chapters_provided_by_creator": false,
+      "transcript_status": {
+        "manual_subtitles": [],
+        "automatic_captions_listed": [
+          "bn",
+          "en-orig",
+          "en"
+        ],
+        "download_status": "blocked_http_429_or_ip_block_from_vm",
+        "fallback_artifacts_analyzed": []
+      },
+      "harvested_links_in_description": [],
+      "description": "আগের পর্ব: https://youtu.be/XYhBKa5Cegk\nদশমিকে প্রকাশ করলে ভগ্নাংশ কখন শেষ হয়ে যায়? আর শেষ না হলে কী হয়? ১০ ভিত্তিতে যেটা শেষ হয়ে যায় অন্য ভিত্তিতে তার কী অবস্থা হবে?"
+    },
+    {
+      "video_id": "p1A6iMvTetE",
+      "url": "https://www.youtube.com/watch?v=p1A6iMvTetE",
+      "short_url": "https://youtu.be/p1A6iMvTetE",
+      "tutor_group": "Chamok Hasan",
+      "pedagogy_priority": 3,
+      "role": "intuition_recurring_irrational_part3",
+      "class_level": "Conceptual / Ch 1",
+      "title": "পৌনঃপুনিক, অমূলদ- শেষ হয় না কেন? পর্ব-৩ | চমক হাসান। Why irrationals never end | Chamok Hasan | 3/3",
+      "channel": "Chamok Hasan",
+      "channel_id": "UCNrmk-ZeYqauNyMDCEIqVCg",
+      "uploader_id": "@ChamokHasan",
+      "channel_url": "https://www.youtube.com/channel/UCNrmk-ZeYqauNyMDCEIqVCg",
+      "duration_string": "29:23",
+      "duration_seconds": 1763,
+      "upload_date": "20211104",
+      "view_count": 98402,
+      "like_count": 3650,
+      "chapters_provided_by_creator": false,
+      "transcript_status": {
+        "manual_subtitles": [],
+        "automatic_captions_listed": [
+          "bn",
+          "en-orig",
+          "en"
+        ],
+        "download_status": "blocked_http_429_or_ip_block_from_vm",
+        "fallback_artifacts_analyzed": []
+      },
+      "harvested_links_in_description": [],
+      "description": "আগের পর্ব: https://youtu.be/ddJlIng4Kts\n0.999... এর মান কি ১ এর সমান? পৌনঃপুনিকের জন্মকথায় ৯ অঙ্কটা এত  গুরুত্বপূর্ণ কেন?"
+    },
+    {
+      "video_id": "2zcuoEjuVCs",
+      "url": "https://www.youtube.com/watch?v=2zcuoEjuVCs",
+      "short_url": "https://youtu.be/2zcuoEjuVCs",
+      "tutor_group": "Chamok Hasan",
+      "pedagogy_priority": 3,
+      "role": "intuition_pi_irrational",
+      "class_level": "Conceptual / Ch 1",
+      "title": "Goniter ronge গণিতের রঙ্গে-৭-প্রিয় পাই",
+      "channel": "Chamok Hasan",
+      "channel_id": "UCNrmk-ZeYqauNyMDCEIqVCg",
+      "uploader_id": "@ChamokHasan",
+      "channel_url": "https://www.youtube.com/channel/UCNrmk-ZeYqauNyMDCEIqVCg",
+      "duration_string": "13:45",
+      "duration_seconds": 825,
+      "upload_date": "20120314",
+      "view_count": 451773,
+      "like_count": 10795,
+      "chapters_provided_by_creator": false,
+      "transcript_status": {
+        "manual_subtitles": [],
+        "automatic_captions_listed": [
+          "bn",
+          "en-orig",
+          "en"
+        ],
+        "download_status": "blocked_http_429_or_ip_block_from_vm",
+        "fallback_artifacts_analyzed": []
+      },
+      "harvested_links_in_description": [],
+      "description": "পৃথিবীর সবচেয়ে সুন্দর সংখ্যার জন্য ভালোবাসা!\nআগের পর্ব: পর্ব ৬- মিস্টার বাটা- http://www.youtube.com/watch?v=uYWX2Dv6FH4\nপরের পর্ব: পর্ব ৮- অসীম ও কুমড়া- http://www.youtube.com/watch?v=6xTdzdGq_Zw"
+    },
+    {
+      "video_id": "4NAqwuM-28w",
+      "url": "https://www.youtube.com/watch?v=4NAqwuM-28w",
+      "short_url": "https://youtu.be/4NAqwuM-28w",
+      "tutor_group": "Chamok Hasan",
+      "pedagogy_priority": 3,
+      "role": "intuition_zero",
+      "class_level": "Conceptual / Ch 1",
+      "title": "Goniter Ronge গণিতের রঙ্গে-পর্ব ৩-হায়রে শূন্য!",
+      "channel": "Chamok Hasan",
+      "channel_id": "UCNrmk-ZeYqauNyMDCEIqVCg",
+      "uploader_id": "@ChamokHasan",
+      "channel_url": "https://www.youtube.com/channel/UCNrmk-ZeYqauNyMDCEIqVCg",
+      "duration_string": "11:05",
+      "duration_seconds": 665,
+      "upload_date": "20120118",
+      "view_count": 584023,
+      "like_count": 18099,
+      "chapters_provided_by_creator": false,
+      "transcript_status": {
+        "manual_subtitles": [],
+        "automatic_captions_listed": [
+          "bn",
+          "en-orig",
+          "en"
+        ],
+        "download_status": "blocked_http_429_or_ip_block_from_vm",
+        "fallback_artifacts_analyzed": []
+      },
+      "harvested_links_in_description": [],
+      "description": "আমি চমক হাসান, তুচ্ছ মানুষ। কিন্তু আমার ভালোবাসা তুচ্ছ না, এটা মনেপ্রাণে বিশ্বাস করি!\nপর্ব ২ দেখতে পাবেন এখানেঃ http://www.youtube.com/watch?v=ylGiGCTEOOs\nপর্ব ৪ দেখতে পাবেন এখানেঃhttp://www.youtube.com/watch?v=QssNj0UZWLs\nকিছু কথাঃ (নিচে দেখুন- না এলে youtube এ এই লেখার নিচের show more লেখা button টি চাপুন)\n\n ১. ব্যাবিলনের মানুষেরা শূন্যকে সংখ্যার মর্যাদা দিতে পারে নি কথাটার মানে কী? \n- ব্যাবিলনের মানুষেরা শূন্যকে ব্যবহার করত ফাঁকা ঘর পূরণের একটা সামান্য প্রতীক হিসেবে। যেমন আমরা বুঝি, ১১, ১০১, ১০০১ এই সংখ্যাগুলোর প্রত্যেকটিতেই দুটি করে ১ আছে, কিন্তু এরা আলাদা। এই আলাদা করার কাজটা করেছে মাঝের ফাঁকা জায়গাগুলো, যেগুলোকে আমরা ০ দিয়ে দেখিয়েছি। ব্যাবিলনীয়রা গুলতির হাতলের মতো দেখতে একরকম প্রতীক ব্যবহার করে এটাই দেখাত। কিন্তু ০ একাই যে একটা সংখ্যা হবার যোগ্যতা রাখে, শুধু ০ দিয়েই অন্য সংখ্যাকে যোগ, বিয়োগ, গুণ, ভাগ করা যেতে পারে এটা ওরা বুঝতে পারে নি। \n\n২.       ১ কে ০ দিয়ে ভাগ করলে কী ঝামেলা হয় সেটা আরও অনেকভাবে বোঝা যায়। মনে করুন একটা বালতিতে ১৫ লিটার পানি আঁটে। আর একটা মগে ৩ লিটার পানি আঁটে। তাহলে মগ দিয়ে সব পানি তুলে ফেলতে চাইলে ৫ বার তুলতে হবে। ১৫ ভাগ ৩ = ৫। ভাগকে এভাবে বোঝার চেষ্টা করি।\nঠিক একই ভাবে, বালতিতে যদি ২ লিটার পানি আঁটে আর মগে ১ লিটার, তাহলে সব পানি ওঠাতে চাইলে পানি তুলতে হবে ২ ভাগ ১= ২ বার।\nএবার ভাবুন, বালতিতে যদি ১ লিটার পানি থাকে, আর মগে যদি পানিই না আঁটে (মগের তলা পুরো ফাঁকা !)  অর্থাৎ মগে যদি ০ লিটার পানি আঁটে, তাহলে ঐ মগ দিয়ে সব পানি ওঠাতে চাইলে পানি তুলতে হবে ১ ভাগ ০ বার!! অমন মগে কি আদৌ পানি ওঠানো যাবে? যাবে না! এবং ১ ভাগ ০ এর মানও পাওয়া যাবে না।"
+    },
+    {
+      "video_id": "6xTdzdGq_Zw",
+      "url": "https://www.youtube.com/watch?v=6xTdzdGq_Zw",
+      "short_url": "https://youtu.be/6xTdzdGq_Zw",
+      "tutor_group": "Chamok Hasan",
+      "pedagogy_priority": 3,
+      "role": "intuition_infinity",
+      "class_level": "Conceptual / Ch 1",
+      "title": "goniter ronge গণিতের রঙ্গে-৮-অসীম ও কুমড়া",
+      "channel": "Chamok Hasan",
+      "channel_id": "UCNrmk-ZeYqauNyMDCEIqVCg",
+      "uploader_id": "@ChamokHasan",
+      "channel_url": "https://www.youtube.com/channel/UCNrmk-ZeYqauNyMDCEIqVCg",
+      "duration_string": "13:14",
+      "duration_seconds": 794,
+      "upload_date": "20120330",
+      "view_count": 334659,
+      "like_count": 7767,
+      "chapters_provided_by_creator": false,
+      "transcript_status": {
+        "manual_subtitles": [],
+        "automatic_captions_listed": [
+          "bn",
+          "en-orig",
+          "en"
+        ],
+        "download_status": "blocked_http_429_or_ip_block_from_vm",
+        "fallback_artifacts_analyzed": []
+      },
+      "harvested_links_in_description": [],
+      "description": "রহস্যময় অসীম নিয়ে কিছু কথা। \nআগের পর্ব- পর্ব-৭: প্রিয় 'পাই'-  http://www.youtube.com/watch?v=2zcuoEjuVCs\nপরের পর্ব- পর্ব ৯: ডিজে পিথাগোরাস - http://www.youtube.com/watch?v=JXJick4gC34"
+    },
+    {
+      "video_id": "JXJick4gC34",
+      "url": "https://www.youtube.com/watch?v=JXJick4gC34",
+      "short_url": "https://youtu.be/JXJick4gC34",
+      "tutor_group": "Chamok Hasan",
+      "pedagogy_priority": 3,
+      "role": "intuition_pythagoras_roots",
+      "class_level": "Conceptual / Vertical",
+      "title": "goniter ronge গণিতের রঙ্গে-৯-ডিজে পিথাগোরাস",
+      "channel": "Chamok Hasan",
+      "channel_id": "UCNrmk-ZeYqauNyMDCEIqVCg",
+      "uploader_id": "@ChamokHasan",
+      "channel_url": "https://www.youtube.com/channel/UCNrmk-ZeYqauNyMDCEIqVCg",
+      "duration_string": "12:20",
+      "duration_seconds": 740,
+      "upload_date": "20120511",
+      "view_count": 466457,
+      "like_count": 12488,
+      "chapters_provided_by_creator": false,
+      "transcript_status": {
+        "manual_subtitles": [],
+        "automatic_captions_listed": [
+          "bn-orig",
+          "bn",
+          "en"
+        ],
+        "download_status": "blocked_http_429_or_ip_block_from_vm",
+        "fallback_artifacts_analyzed": []
+      },
+      "harvested_links_in_description": [],
+      "description": "পিথাগোরাসের উপপাদ্য কোত্থেকে এল সেটা র‍্যাপ সঙ্গীত দিয়ে বোঝানোর অপচেষ্টা ☺। সেই সাথে উপপাদ্যটির একটি সুন্দর প্রমাণ।\nআগের পর্ব : পর্ব ৮: অসীম ও কুমড়া- http://www.youtube.com/watch?v=6xTdzdGq_Zw\nপরের পর্ব : পর্ব সাড়ে নয়- http://www.youtube.com/watch?v=yn2d5RvzFP4"
+    }
+  ]
+}

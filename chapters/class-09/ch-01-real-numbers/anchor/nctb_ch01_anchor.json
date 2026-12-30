@@ -1,0 +1,81 @@
+{
+  "chapter_id": "class-09/ch-01-real-numbers",
+  "textbook": "NCTB সাধারণ গণিত — নবম-দশম শ্রেণি (সর্বশেষ সংস্করণ, ২০২৬ যাচাইকৃত)",
+  "chapter_title_bn": "অধ্যায় ১: বাস্তব সংখ্যা (Real Numbers)",
+  "exercise": "অনুশীলনী ১",
+  "board_frequency_note": "EboiPro 2020-2026 audit (9 general boards + Dakhil, excl. 2021): avg 0.96 MCQ & 0.34 CQ parts/paper",
+  "core_types": [
+    {
+      "type_id": "T1_Classification",
+      "code": "টাইপ ১",
+      "title_bn": "বাস্তব সংখ্যার শ্রেণিবিন্যাস ও মৌলিক বিধি",
+      "nctb_refs": ["পাঠ ১.১–১.২", "কাজ (পৃ. ৩)", "অনুশীলনী ১: ১, ৩, ৪, ৫, ৮, ২০"],
+      "nctb_item_count": 8,
+      "isomorphic_merges": 12,
+      "baseline_observations": {"board_exam": 4, "top_school_or_cadet": 4, "guide_or_online_note": 99}
+    },
+    {
+      "type_id": "T2_IrrationalProof",
+      "code": "টাইপ ২",
+      "title_bn": "অমূলদ সংখ্যা প্রমাণ (√2, √3, √5, √7, √10 ও যৌগিক করণী)",
+      "nctb_refs": ["প্রতিজ্ঞা (√2)", "কাজ (√3)", "অনুশীলনী ১: ৯, ২২(গ)"],
+      "nctb_item_count": 6,
+      "isomorphic_merges": 8,
+      "baseline_observations": {"board_exam": 1, "top_school_or_cadet": 4, "guide_or_online_note": 16}
+    },
+    {
+      "type_id": "T3_BetweenNumbers",
+      "code": "টাইপ ৩",
+      "title_bn": "দুটি সংখ্যার মধ্যবর্তী মূলদ ও অমূলদ সংখ্যা নির্ণয়",
+      "nctb_refs": ["উদাহরণ ১", "অনুশীলনী ১: ১০(ক, খ), ২২(খ)"],
+      "nctb_item_count": 5,
+      "isomorphic_merges": 7,
+      "baseline_observations": {"board_exam": 0, "top_school_or_cadet": 2, "guide_or_online_note": 12}
+    },
+    {
+      "type_id": "T4_RepeatingToFraction",
+      "code": "টাইপ ৪",
+      "title_bn": "সাধারণ ভগ্নাংশ ↔ আবৃত (পৌনঃপুনিক) দশমিক রূপান্তর",
+      "nctb_refs": ["উদাহরণ ৩–৮", "অনুশীলনী ১: ১২–১৩"],
+      "nctb_item_count": 9,
+      "isomorphic_merges": 11,
+      "baseline_observations": {"board_exam": 1, "top_school_or_cadet": 2, "guide_or_online_note": 38}
+    },
+    {
+      "type_id": "T5_SimilarRepeating",
+      "code": "টাইপ ৫",
+      "title_bn": "সদৃশ আবৃত দশমিক ভগ্নাংশে রূপান্তর",
+      "nctb_refs": ["উদাহরণ ৯", "অনুশীলনী ১: ১৪(ক–ঘ)"],
+      "nctb_item_count": 4,
+      "isomorphic_merges": 5,
+      "baseline_observations": {"board_exam": 0, "top_school_or_cadet": 1, "guide_or_online_note": 18}
+    },
+    {
+      "type_id": "T6_RepeatingOps",
+      "code": "টাইপ ৬",
+      "title_bn": "আবৃত দশমিকের যোগ, বিয়োগ, গুণ, ভাগ ও সরল",
+      "nctb_refs": ["উদাহরণ ১০–১৯", "অনুশীলনী ১: ১৫–১৮, ২৩"],
+      "nctb_item_count": 10,
+      "isomorphic_merges": 12,
+      "baseline_observations": {"board_exam": 0, "top_school_or_cadet": 2, "guide_or_online_note": 45}
+    },
+    {
+      "type_id": "T7_SqrtApprox",
+      "code": "টাইপ ৭",
+      "title_bn": "বর্গমূল নির্ণয় ও নির্দিষ্ট দশমিক স্থান পর্যন্ত আসন্ন মান",
+      "nctb_refs": ["উদাহরণ ২০–২১", "অনুশীলনী ১: ১৯(ক–ঘ)"],
+      "nctb_item_count": 5,
+      "isomorphic_merges": 6,
+      "baseline_observations": {"board_exam": 1, "top_school_or_cadet": 2, "guide_or_online_note": 58}
+    },
+    {
+      "type_id": "T8_DivisibilityProof",
+      "code": "টাইপ ৮",
+      "title_bn": "বিজোড় বর্গ, ক্রমিক গুণফল ও বিভাজ্যতা প্রমাণ (mod 8, 6, 4)",
+      "nctb_refs": ["উদাহরণ ২", "অনুশীলনী ১: ২, ৬, ৭, ১১, ২১"],
+      "nctb_item_count": 6,
+      "isomorphic_merges": 6,
+      "baseline_observations": {"board_exam": 2, "top_school_or_cadet": 8, "guide_or_online_note": 14}
+    }
+  ]
+}

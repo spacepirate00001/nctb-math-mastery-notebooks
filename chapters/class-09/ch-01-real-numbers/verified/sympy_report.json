@@ -1,0 +1,538 @@
+{
+  "chapter": "class-09/ch-01-real-numbers",
+  "total_math_checks": 66,
+  "passed_checks": 66,
+  "failed_checks": 0,
+  "schema_errors": [],
+  "status": "PASS",
+  "details": [
+    {
+      "id": "V01",
+      "desc": "sqrt(5/80) = 1/4",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "1/4",
+      "expected": "Rational(1,4)"
+    },
+    {
+      "id": "V02",
+      "desc": "sqrt(27)/sqrt(48) = 3/4",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "3/4",
+      "expected": "Rational(3,4)"
+    },
+    {
+      "id": "V03",
+      "desc": "sqrt(12)/sqrt(3) = 2",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "2",
+      "expected": "2"
+    },
+    {
+      "id": "V04",
+      "desc": "cbrt(8) = 2",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "2",
+      "expected": "2"
+    },
+    {
+      "id": "V05",
+      "desc": "sqrt(0.4) irrational",
+      "kind": "is_irrational",
+      "passed": true,
+      "got": "True",
+      "expected": "True"
+    },
+    {
+      "id": "V06",
+      "desc": "sqrt(7) irrational",
+      "kind": "is_irrational",
+      "passed": true,
+      "got": "True",
+      "expected": "True"
+    },
+    {
+      "id": "V07",
+      "desc": "sqrt(8)/sqrt(7) irrational",
+      "kind": "is_irrational",
+      "passed": true,
+      "got": "True",
+      "expected": "True"
+    },
+    {
+      "id": "V08",
+      "desc": "pi irrational",
+      "kind": "is_irrational",
+      "passed": true,
+      "got": "True",
+      "expected": "True"
+    },
+    {
+      "id": "V09",
+      "desc": "7/20 terminating",
+      "kind": "is_terminating_fraction",
+      "passed": true,
+      "got": "True",
+      "expected": "True"
+    },
+    {
+      "id": "V10",
+      "desc": "3/25 terminating",
+      "kind": "is_terminating_fraction",
+      "passed": true,
+      "got": "True",
+      "expected": "True"
+    },
+    {
+      "id": "V11",
+      "desc": "5/12 repeating",
+      "kind": "is_terminating_fraction",
+      "passed": true,
+      "got": "False",
+      "expected": "False"
+    },
+    {
+      "id": "V12",
+      "desc": "sqrt(0.04) = 0.2",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "1/5",
+      "expected": "Rational(1,5)"
+    },
+    {
+      "id": "V13",
+      "desc": "sqrt(18/50) = 3/5",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "3/5",
+      "expected": "Rational(3,5)"
+    },
+    {
+      "id": "V14",
+      "desc": "(sqrt(5)+2)^2 = 9+4sqrt(5)",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "(2 + sqrt(5))**2",
+      "expected": "9 + 4*sqrt(5)"
+    },
+    {
+      "id": "V15",
+      "desc": "0.(3) = 1/3",
+      "kind": "repeating_to_fraction",
+      "passed": true,
+      "got": "1/3",
+      "expected": "1/3"
+    },
+    {
+      "id": "V16",
+      "desc": "0.(2) = 2/9",
+      "kind": "repeating_to_fraction",
+      "passed": true,
+      "got": "2/9",
+      "expected": "2/9"
+    },
+    {
+      "id": "V17",
+      "desc": "0.(9) = 1",
+      "kind": "repeating_to_fraction",
+      "passed": true,
+      "got": "1",
+      "expected": "1"
+    },
+    {
+      "id": "V18",
+      "desc": "0.(35) = 35/99",
+      "kind": "repeating_to_fraction",
+      "passed": true,
+      "got": "35/99",
+      "expected": "35/99"
+    },
+    {
+      "id": "V19",
+      "desc": "0.1(3) = 2/15",
+      "kind": "repeating_to_fraction",
+      "passed": true,
+      "got": "2/15",
+      "expected": "2/15"
+    },
+    {
+      "id": "V20",
+      "desc": "3.7(8) = 341/90",
+      "kind": "repeating_to_fraction",
+      "passed": true,
+      "got": "341/90",
+      "expected": "341/90"
+    },
+    {
+      "id": "V21",
+      "desc": "6.2(309) = 20749/3330",
+      "kind": "repeating_to_fraction",
+      "passed": true,
+      "got": "20749/3330",
+      "expected": "20749/3330"
+    },
+    {
+      "id": "V22",
+      "desc": "2.1(27) = 117/55",
+      "kind": "repeating_to_fraction",
+      "passed": true,
+      "got": "117/55",
+      "expected": "117/55"
+    },
+    {
+      "id": "V23",
+      "desc": "0.4(5) = 41/90",
+      "kind": "repeating_to_fraction",
+      "passed": true,
+      "got": "41/90",
+      "expected": "41/90"
+    },
+    {
+      "id": "V24",
+      "desc": "1/6 = 0.1(6)",
+      "kind": "repeating_decimal_digits",
+      "passed": true,
+      "got": "1/6",
+      "expected": "1/6"
+    },
+    {
+      "id": "V25",
+      "desc": "7/11 = 0.(63)",
+      "kind": "repeating_decimal_digits",
+      "passed": true,
+      "got": "7/11",
+      "expected": "7/11"
+    },
+    {
+      "id": "V26",
+      "desc": "53/15 = 3.5(3)",
+      "kind": "repeating_decimal_digits",
+      "passed": true,
+      "got": "53/15",
+      "expected": "53/15"
+    },
+    {
+      "id": "V27",
+      "desc": "0.(3) + 0.1(6) = 1/2",
+      "kind": "repeating_op",
+      "passed": true,
+      "got": "1/2",
+      "expected": "1/2"
+    },
+    {
+      "id": "V28",
+      "desc": "0.(3) * 0.8(3) = 5/18",
+      "kind": "repeating_op",
+      "passed": true,
+      "got": "5/18",
+      "expected": "5/18"
+    },
+    {
+      "id": "V29",
+      "desc": "0.3(5) / 0.0(8) = 4",
+      "kind": "repeating_op",
+      "passed": true,
+      "got": "4",
+      "expected": "4"
+    },
+    {
+      "id": "V30",
+      "desc": "0.(3) + 0.(6) = 1",
+      "kind": "repeating_op",
+      "passed": true,
+      "got": "1",
+      "expected": "1"
+    },
+    {
+      "id": "V31",
+      "desc": "0.(3) * 0.(6) = 2/9",
+      "kind": "repeating_op",
+      "passed": true,
+      "got": "2/9",
+      "expected": "2/9"
+    },
+    {
+      "id": "V32",
+      "desc": "0.(8) - 0.(3) = 5/9",
+      "kind": "repeating_op",
+      "passed": true,
+      "got": "5/9",
+      "expected": "5/9"
+    },
+    {
+      "id": "V33",
+      "desc": "0.(6) / 0.(2) = 3",
+      "kind": "repeating_op",
+      "passed": true,
+      "got": "3",
+      "expected": "3"
+    },
+    {
+      "id": "V34",
+      "desc": "0.5 * 0.(1) = 1/18",
+      "kind": "repeating_op",
+      "passed": true,
+      "got": "1/18",
+      "expected": "1/18"
+    },
+    {
+      "id": "V35",
+      "desc": "2.0(5) + 8.0(4) + 7.018 = 17.118",
+      "kind": "repeating_op",
+      "passed": true,
+      "got": "8559/500",
+      "expected": "8559/500"
+    },
+    {
+      "id": "V36",
+      "desc": "8.0(4) - 2.0(5) = 539/90",
+      "kind": "repeating_op",
+      "passed": true,
+      "got": "539/90",
+      "expected": "539/90"
+    },
+    {
+      "id": "V37",
+      "desc": "2.2(5) - 1.1(3) = 101/90",
+      "kind": "repeating_op",
+      "passed": true,
+      "got": "101/90",
+      "expected": "101/90"
+    },
+    {
+      "id": "V38",
+      "desc": "3.7(8) / 0.1(3) = 341/12",
+      "kind": "repeating_op",
+      "passed": true,
+      "got": "341/12",
+      "expected": "341/12"
+    },
+    {
+      "id": "V39",
+      "desc": "0.(8) - 0.3(4) = 49/90",
+      "kind": "repeating_op",
+      "passed": true,
+      "got": "49/90",
+      "expected": "49/90"
+    },
+    {
+      "id": "V40",
+      "desc": "0.3(5) - 0.0(8) = 4/15",
+      "kind": "repeating_op",
+      "passed": true,
+      "got": "4/15",
+      "expected": "4/15"
+    },
+    {
+      "id": "V41",
+      "desc": "0.(3)+0.8(3)-1/6 = 1",
+      "kind": "repeating_op",
+      "passed": true,
+      "got": "1",
+      "expected": "1"
+    },
+    {
+      "id": "V42",
+      "desc": "sqrt(12) to 4 places = 3.4641",
+      "kind": "sqrt_round",
+      "passed": true,
+      "got": "3.4641",
+      "expected": "3.4641"
+    },
+    {
+      "id": "V43",
+      "desc": "sqrt(12) to 3 places = 3.464",
+      "kind": "sqrt_round",
+      "passed": true,
+      "got": "3.464",
+      "expected": "3.464"
+    },
+    {
+      "id": "V44",
+      "desc": "sqrt(2) to 3 places = 1.414",
+      "kind": "sqrt_round",
+      "passed": true,
+      "got": "1.414",
+      "expected": "1.414"
+    },
+    {
+      "id": "V45",
+      "desc": "sqrt(3) to 3 places = 1.732",
+      "kind": "sqrt_round",
+      "passed": true,
+      "got": "1.732",
+      "expected": "1.732"
+    },
+    {
+      "id": "V46",
+      "desc": "sqrt(5) to 3 places = 2.236",
+      "kind": "sqrt_round",
+      "passed": true,
+      "got": "2.236",
+      "expected": "2.236"
+    },
+    {
+      "id": "V47",
+      "desc": "sqrt(7) to 3 places = 2.646",
+      "kind": "sqrt_round",
+      "passed": true,
+      "got": "2.646",
+      "expected": "2.646"
+    },
+    {
+      "id": "V48",
+      "desc": "sqrt(13) to 3 places = 3.606",
+      "kind": "sqrt_round",
+      "passed": true,
+      "got": "3.606",
+      "expected": "3.606"
+    },
+    {
+      "id": "V49",
+      "desc": "sqrt(0.4) to 3 places = 0.632",
+      "kind": "sqrt_round",
+      "passed": true,
+      "got": "0.632",
+      "expected": "0.632"
+    },
+    {
+      "id": "V50",
+      "desc": "sqrt(25/99) to 3 places = 0.503",
+      "kind": "sqrt_round",
+      "passed": true,
+      "got": "0.503",
+      "expected": "0.503"
+    },
+    {
+      "id": "V51",
+      "desc": "sqrt(133/99) to 3 places = 1.159",
+      "kind": "sqrt_round",
+      "passed": true,
+      "got": "1.159",
+      "expected": "1.159"
+    },
+    {
+      "id": "V52",
+      "desc": "sqrt(5.1(302)) to 4 places = 2.2650",
+      "kind": "sqrt_round",
+      "passed": true,
+      "got": "2.2650",
+      "expected": "2.2650"
+    },
+    {
+      "id": "V53",
+      "desc": "5.1(302) = 51251/9990",
+      "kind": "repeating_to_fraction",
+      "passed": true,
+      "got": "51251/9990",
+      "expected": "51251/9990"
+    },
+    {
+      "id": "V54",
+      "desc": "1.25 between 1/sqrt(3) and sqrt(3)",
+      "kind": "between_check",
+      "passed": true,
+      "got": "in_range=True, rational=True",
+      "expected": "expected_rational=True"
+    },
+    {
+      "id": "V55",
+      "desc": "2.5 between sqrt(5) and sqrt(7)",
+      "kind": "between_check",
+      "passed": true,
+      "got": "in_range=True, rational=True",
+      "expected": "expected_rational=True"
+    },
+    {
+      "id": "V56",
+      "desc": "1.0 between 1/sqrt(2) and sqrt(2)",
+      "kind": "between_check",
+      "passed": true,
+      "got": "in_range=True, rational=True",
+      "expected": "expected_rational=True"
+    },
+    {
+      "id": "V57",
+      "desc": "0.30 between 5/18 and 1/3",
+      "kind": "between_check",
+      "passed": true,
+      "got": "in_range=True, rational=True",
+      "expected": "expected_rational=True"
+    },
+    {
+      "id": "V58",
+      "desc": "(2n+1)^2 == 1 mod 8 for all n",
+      "kind": "odd_sq_mod8",
+      "passed": true,
+      "got": "all mod 8 == 1 for n in [-50..50]",
+      "expected": "1"
+    },
+    {
+      "id": "V59",
+      "desc": "3 consecutive product divisible by 6",
+      "kind": "consec_prod_div",
+      "passed": true,
+      "got": "all divisible by 6",
+      "expected": "0 mod divisor"
+    },
+    {
+      "id": "V60",
+      "desc": "2 consecutive even product divisible by 8",
+      "kind": "consec_even_prod_div8",
+      "passed": true,
+      "got": "all divisible by 8",
+      "expected": "0 mod 8"
+    },
+    {
+      "id": "V61",
+      "desc": "5*6*7*8+1 = 41^2",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "1681",
+      "expected": "41**2"
+    },
+    {
+      "id": "V62",
+      "desc": "1*2*3*4+1 = 5^2",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "25",
+      "expected": "5**2"
+    },
+    {
+      "id": "V63",
+      "desc": "2*3*4*5+1 = 11^2",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "121",
+      "expected": "11**2"
+    },
+    {
+      "id": "V64",
+      "desc": "(203/90)/(102/90) rounded check",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "203/102",
+      "expected": "Rational(203,102)"
+    },
+    {
+      "id": "V65",
+      "desc": "203/102 to 3 places = 1.990",
+      "kind": "sqrt_round",
+      "passed": true,
+      "got": "1.990",
+      "expected": "1.990"
+    },
+    {
+      "id": "V66",
+      "desc": "NCTB 23(a) full simplify = 9",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "9",
+      "expected": "9"
+    }
+  ]
+}

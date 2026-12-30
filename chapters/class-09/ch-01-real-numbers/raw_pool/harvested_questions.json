@@ -1,0 +1,471 @@
+{
+  "chapter": "class-09/ch-01-real-numbers",
+  "harvested_at": "2026-12-30T04:10:00Z",
+  "nctb_syllabus_inventory": {
+    "chapter_title_bn": "প্রথম অধ্যায়: বাস্তব সংখ্যা (Real Numbers)",
+    "exercise": "অনুশীলনী ১",
+    "definitions_and_concepts": [
+      "স্বাভাবিক সংখ্যা (Natural Numbers, ℕ = {1, 2, 3, ...})",
+      "মৌলিক সংখ্যা (Prime) ও যৌগিক সংখ্যা (Composite)",
+      "সহমৌলিক সংখ্যা (Co-prime: গ.সা.গু. = 1, যেমন 6 ও 35)",
+      "পূর্ণসংখ্যা (Integers, ℤ = {..., -2, -1, 0, 1, 2, ...})",
+      "ভগ্নাংশ সংখ্যা (p/q, q ≠ 0, q ≠ 1, q ∤ p): প্রকৃত (p < q) ও অপ্রকৃত (p > q)",
+      "মূলদ সংখ্যা (Rational, ℚ: p/q আকার যেখানে p, q ∈ ℤ, q ≠ 0)",
+      "অমূলদ সংখ্যা (Irrational, ℚ': p/q আকারে প্রকাশ অযোগ্য; অসীম অনাবৃত্ত দশমিক)",
+      "দশমিক ভগ্নাংশ: সসীম, অসীম আবৃত্ত/পৌনঃপুনিক (বিশুদ্ধ ও মিশ্র), অসীম অনাবৃত্ত",
+      "সদৃশ ও বিসদৃশ আবৃত্ত দশমিক ভগ্নাংশ",
+      "বাস্তব সংখ্যা (ℝ = ℚ ∪ ℚ'): ধনাত্মক (> 0), ঋণাত্মক (< 0), অঋণাত্মক (≥ 0)",
+      "বাস্তব সংখ্যার যোগ ও গুণনের মৌলিক বৈশিষ্ট্য (আবদ্ধতা, বিনিময়, সংযোগ, একক, বিপরীত, বণ্টন)",
+      "আসন্ন মান নির্ণয় (নির্দিষ্ট দশমিক স্থান পর্যন্ত মান বনাম আসন্ন মান)"
+    ],
+    "textbook_proposition_and_work": [
+      "প্রতিজ্ঞা: √2 একটি অমূলদ সংখ্যা",
+      "কাজ (পৃ. ৩): বাস্তব সংখ্যার শ্রেণিবিন্যাস",
+      "কাজ: প্রমাণ কর যে, √3 একটি অমূলদ সংখ্যা",
+      "কাজ (পৃ. ১০, ১১, ১৩, ১৪, ১৫, ১৬): আবৃত্ত দশমিক রূপান্তর, সদৃশীকরণ, যোগ-বিয়োগ-গুণ-ভাগ ও আসন্ন মান চর্চা"
+    ],
+    "textbook_examples_count": 21,
+    "textbook_exercise_mcqs": "প্রশ্ন ১–৮ (৮টি বহুনির্বাচনি)",
+    "textbook_exercise_descriptive_and_cq": "প্রশ্ন ৯–২৩ (১৫টি: অমূলদ প্রমাণ ৯, মধ্যবর্তী সংখ্যা ১০, বিজোড়/জোড় ধর্ম ১১ ও ২১, আবৃত্ত ভগ্নাংশ রূপান্তর ১২–১৪, যোগ-বিয়োগ-গুণ-ভাগ-সরল ১৫–১৮ ও ২৩, বর্গমূল ও আসন্ন মান ১৯, মূলদ-অমূলদ শনাক্তকরণ ২০, সৃজনশীল ২২)"
+  },
+  "board_frequency_benchmark": {
+    "source_id": "SRC-2026-008",
+    "scope": "2020-2026 SSC Math Papers across 9 General Boards + Madrasah Dakhil (excluding 2021)",
+    "avg_mcq_per_paper": 0.96,
+    "avg_cq_parts_per_paper": 0.34
+  },
+  "courstika_bank_summary": {
+    "source_id": "SRC-2026-009",
+    "total_items": 258,
+    "mcq_count": 238,
+    "short_count": 20,
+    "explicitly_tagged_top_school_items": 13
+  },
+  "entries": [
+    {
+      "pattern_id": "PAT-01",
+      "topic_slug": "real_number_classification",
+      "topic_bn": "বাস্তব সংখ্যার শ্রেণিবিন্যাস ও মৌলিক বিধি (স্বাভাবিক, পূর্ণ, মূলদ, অমূলদ, ধনাত্মক, ঋণাত্মক, অঋণাত্মক, সহমৌলিক)",
+      "source_category": "board_exam",
+      "source_ids": [
+        "SRC-2026-005",
+        "SRC-2026-007",
+        "SRC-2026-008"
+      ],
+      "question_format": "MCQ/Short",
+      "frequency_hits": 4,
+      "years": [
+        "2023",
+        "2024",
+        "2025"
+      ],
+      "boards_or_schools": [
+        "Dhaka Board 2024",
+        "Cumilla Board 2023",
+        "Sylhet Board 2025",
+        "Dinajpur Board 2016 (ক)"
+      ],
+      "sample_items": [
+        "সকল মূলদ ও অমূলদ সংখ্যার সেট নিয়ে নিচের কোনটি গঠিত হয়? [Dhaka Board 2024]",
+        "নিচের কোনটি অমূলদ সংখ্যা? (√7) [Cumilla Board 2023]",
+        "নিচের কোনটি অমূলদ সংখ্যা? [Sylhet Board 2025]",
+        "স্বাভাবিক সংখ্যা কী? [Dinajpur Board 2016 (ক)]"
+      ]
+    },
+    {
+      "pattern_id": "PAT-02",
+      "topic_slug": "real_number_classification",
+      "topic_bn": "বাস্তব সংখ্যার শ্রেণিবিন্যাস ও মৌলিক বিধি — শীর্ষ স্কুল ও NCTB অনুশীলনী",
+      "source_category": "top_school_or_cadet",
+      "source_ids": [
+        "SRC-2026-009"
+      ],
+      "question_format": "Short",
+      "frequency_hits": 4,
+      "years": [
+        "2020-2026"
+      ],
+      "boards_or_schools": [
+        "Govt. Coronation Girls' High School, Khulna",
+        "Govt. Muslim High School, Chattogram",
+        "Pabna Zilla School (2 items)"
+      ],
+      "sample_items": [
+        "a, b বাস্তব সংখ্যা হলে তাদের যোগ ও গুণন প্রক্রিয়ার দুইটি মৌলিক বিধি লেখো।",
+        "7/12 মূলদ সংখ্যা কি-না ব্যাখ্যা করো।",
+        "অমূলদ সংখ্যা কাকে বলে? উদাহরণ দাও।",
+        "ধনাত্মক সংখ্যা ও ঋণাত্মক সংখ্যা কাকে বলে?"
+      ]
+    },
+    {
+      "pattern_id": "PAT-03",
+      "topic_slug": "real_number_classification",
+      "topic_bn": "বাস্তব সংখ্যার শ্রেণিবিন্যাস ও মৌলিক বিধি — গাইড ও প্রশ্নব্যাংক (Courstika + NCTB Ex 1,3,4,5,8,20)",
+      "source_category": "guide_or_online_note",
+      "source_ids": [
+        "SRC-2026-002",
+        "SRC-2026-003",
+        "SRC-2026-009",
+        "SRC-2026-011",
+        "SRC-2026-015",
+        "SRC-2026-016"
+      ],
+      "question_format": "MCQ/Short/CQ",
+      "frequency_hits": 99,
+      "years": [
+        "2020-2026"
+      ],
+      "boards_or_schools": [
+        "Courstika (84 tagged MCQs across Natural/Integer/Fraction/Rational/Irrational/Real/Properties)",
+        "NCTB Ex 1,3,4,5,8,20",
+        "Edutrack BD",
+        "eNoteShare CQ 4,5,12,13"
+      ],
+      "sample_items": [
+        "NCTB Ex 1: নিচের কোনটি অমূলদ সংখ্যা? (5/√3)",
+        "NCTB Ex 3: 1 থেকে 10 পর্যন্ত মৌলিক সংখ্যা কয়টি? (4টি)",
+        "NCTB Ex 4: কোনটি সকল পূর্ণসংখ্যার সেট?",
+        "NCTB Ex 20 (ক-জ): 0.4̇, √9, √11, √6/3, √8/√7, √27/√48, (2/3)/(3/7), 5.6̇39̇ মূলদ না অমূলদ নির্ণয়"
+      ]
+    },
+    {
+      "pattern_id": "PAT-04",
+      "topic_slug": "irrationality_proofs",
+      "topic_bn": "অমূলদ সংখ্যার প্রমাণ (√2, √3, √5, √7, √10 এবং যৌগিক করণী √a - 2)",
+      "source_category": "board_exam",
+      "source_ids": [
+        "SRC-2026-006",
+        "SRC-2026-007"
+      ],
+      "question_format": "CQ",
+      "frequency_hits": 1,
+      "years": [
+        "2025"
+      ],
+      "boards_or_schools": [
+        "Cumilla Board 2025 (CQ গ)"
+      ],
+      "sample_items": [
+        "a = 9 + 4√5 হলে প্রমাণ কর যে, (√a - 2) এর মান একটি অমূলদ সংখ্যা। [Cumilla Board 2025]"
+      ]
+    },
+    {
+      "pattern_id": "PAT-05",
+      "topic_slug": "irrationality_proofs",
+      "topic_bn": "অমূলদ সংখ্যার প্রমাণ — NCTB প্রতিজ্ঞা/কাজ/অনুশীলনী ৯, ২২(গ) ও গাইড CQ",
+      "source_category": "guide_or_online_note",
+      "source_ids": [
+        "SRC-2026-002",
+        "SRC-2026-011",
+        "SRC-2026-012",
+        "SRC-2026-013",
+        "SRC-2026-014",
+        "SRC-2026-016"
+      ],
+      "question_format": "Short/CQ",
+      "frequency_hits": 16,
+      "years": [
+        "2020-2026"
+      ],
+      "boards_or_schools": [
+        "NCTB প্রতিজ্ঞা (√2), কাজ (√3), Ex 9 (√5, √7, √10), Ex 22(গ)",
+        "Edutrack BD (√2, √3, √5, √7, √8, √11)",
+        "eNoteShare CQ 1,3,4,11,12",
+        "Pathgriho CQ 1,7",
+        "Sottojibon CQ 2,3"
+      ],
+      "sample_items": [
+        "প্রতিজ্ঞা: √2 একটি অমূলদ সংখ্যা।",
+        "কাজ: প্রমাণ কর যে, √3 একটি অমূলদ সংখ্যা।",
+        "অনুশীলনী ৯: প্রমাণ কর যে, প্রতিটি সংখ্যা অমূলদ: (ক) √5, (খ) √7, (গ) √10।"
+      ]
+    },
+    {
+      "pattern_id": "PAT-06",
+      "topic_slug": "numbers_between_two",
+      "topic_bn": "দুইটি প্রদত্ত সংখ্যার মধ্যে মূলদ ও অমূলদ সংখ্যা নির্ণয় — শীর্ষ স্কুল",
+      "source_category": "top_school_or_cadet",
+      "source_ids": [
+        "SRC-2026-009"
+      ],
+      "question_format": "Short",
+      "frequency_hits": 2,
+      "years": [
+        "2020-2026"
+      ],
+      "boards_or_schools": [
+        "Rajuk Uttara Model College, Dhaka",
+        "Sylhet Govt. Pilot High School, Sylhet"
+      ],
+      "sample_items": [
+        "1/√3 ও √3 এর মাঝে দুইটি অমূলদ সংখ্যা নির্ণয় করো। [Rajuk Uttara Model College]",
+        "√7 ও √5 এর মধ্যে দুইটি অমূলদ সংখ্যা নির্ণয় করো। [Sylhet Govt. Pilot High School]"
+      ]
+    },
+    {
+      "pattern_id": "PAT-07",
+      "topic_slug": "numbers_between_two",
+      "topic_bn": "দুইটি প্রদত্ত সংখ্যার মধ্যে মূলদ ও অমূলদ সংখ্যা নির্ণয় — NCTB ও গাইড",
+      "source_category": "guide_or_online_note",
+      "source_ids": [
+        "SRC-2026-002",
+        "SRC-2026-011",
+        "SRC-2026-012",
+        "SRC-2026-013"
+      ],
+      "question_format": "Short/CQ",
+      "frequency_hits": 12,
+      "years": [
+        "2020-2026"
+      ],
+      "boards_or_schools": [
+        "NCTB Ex 1 (উদাহরণ ১), Ex 10(ক,খ), Ex 22(খ)",
+        "Edutrack BD",
+        "eNoteShare CQ 4,11,12,13",
+        "Pathgriho CQ 1"
+      ],
+      "sample_items": [
+        "উদাহরণ ১: √3 এবং 4 এর মধ্যে দুইটি অমূলদ সংখ্যা নির্ণয় কর।",
+        "অনুশীলনী ১০(ক): 0.31 এবং 0.12 এর মধ্যে দুইটি অমূলদ সংখ্যা নির্ণয় কর।",
+        "অনুশীলনী ১০(খ): 1/√2 এবং √2 এর মধ্যে একটি মূলদ ও একটি অমূলদ সংখ্যা নির্ণয় কর।"
+      ]
+    },
+    {
+      "pattern_id": "PAT-08",
+      "topic_slug": "repeating_decimal_conversion",
+      "topic_bn": "সাধারণ ভগ্নাংশ ↔ আবৃত্ত দশমিক রূপান্তর — বোর্ড পরীক্ষা",
+      "source_category": "board_exam",
+      "source_ids": [
+        "SRC-2026-005"
+      ],
+      "question_format": "MCQ",
+      "frequency_hits": 1,
+      "years": [
+        "2024"
+      ],
+      "boards_or_schools": [
+        "Rajshahi Board 2024"
+      ],
+      "sample_items": [
+        "0.3̇ (০.৩ পৌনঃপুনিক)-এর সাধারণ ভগ্নাংশ রূপ কোনটি? (1/3) [Rajshahi Board 2024]"
+      ]
+    },
+    {
+      "pattern_id": "PAT-09",
+      "topic_slug": "repeating_decimal_conversion",
+      "topic_bn": "সাধারণ ভগ্নাংশ ↔ আবৃত্ত দশমিক ও সদৃশ আবৃত্ত দশমিকে প্রকাশ — NCTB ও গাইড",
+      "source_category": "guide_or_online_note",
+      "source_ids": [
+        "SRC-2026-002",
+        "SRC-2026-009",
+        "SRC-2026-011",
+        "SRC-2026-012",
+        "SRC-2026-013",
+        "SRC-2026-014",
+        "SRC-2026-016"
+      ],
+      "question_format": "MCQ/Short/CQ",
+      "frequency_hits": 56,
+      "years": [
+        "2020-2026"
+      ],
+      "boards_or_schools": [
+        "Courstika (38 tagged MCQs across decimal classification, conversion, similar decimals)",
+        "NCTB Ex 12,13,14 & Examples 3-9",
+        "eNoteShare CQs",
+        "Sottojibon CQ 3"
+      ],
+      "sample_items": [
+        "উদাহরণ ৩-৯: আবৃত্ত দশমিক → সাধারণ ভগ্নাংশ ও সদৃশ আবৃত্ত দশমিক রূপান্তর",
+        "অনুশীলনী ১২ (ক-ঘ): 1/6, 7/11, 3(2/9), 3(8/15) কে আবৃত্ত দশমিকে প্রকাশ",
+        "অনুশীলনী ১৩ (ক-ঙ): 0.2̇, 0.3̇5̇, 0.13̇, 3.78̇, 6.23̇09̇ কে সাধারণ ভগ্নাংশে প্রকাশ",
+        "অনুশীলনী ১৪ (ক-ঘ): সদৃশ আবৃত্ত দশমিক ভগ্নাংশে প্রকাশ"
+      ]
+    },
+    {
+      "pattern_id": "PAT-10",
+      "topic_slug": "repeating_decimal_operations",
+      "topic_bn": "আবৃত্ত দশমিকের যোগ, বিয়োগ, গুণ, ভাগ ও সরল — শীর্ষ স্কুল",
+      "source_category": "top_school_or_cadet",
+      "source_ids": [
+        "SRC-2026-009"
+      ],
+      "question_format": "Short",
+      "frequency_hits": 2,
+      "years": [
+        "2020-2026"
+      ],
+      "boards_or_schools": [
+        "Cumilla Modern High School",
+        "Rajshahi Collegiate School"
+      ],
+      "sample_items": [
+        "যোগ করো : 2.05̇ + 8.04̇ + 7.018 [Cumilla Modern High School]",
+        "23.230̇15̇ – 15.78̇6̇ এর মান নির্ণয় করো। [Rajshahi Collegiate School]"
+      ]
+    },
+    {
+      "pattern_id": "PAT-11",
+      "topic_slug": "repeating_decimal_operations",
+      "topic_bn": "আবৃত্ত দশমিকের যোগ, বিয়োগ, গুণ, ভাগ ও সরল — NCTB ও গাইড",
+      "source_category": "guide_or_online_note",
+      "source_ids": [
+        "SRC-2026-002",
+        "SRC-2026-004",
+        "SRC-2026-009",
+        "SRC-2026-011",
+        "SRC-2026-012",
+        "SRC-2026-013"
+      ],
+      "question_format": "MCQ/Short/CQ",
+      "frequency_hits": 45,
+      "years": [
+        "2020-2026"
+      ],
+      "boards_or_schools": [
+        "Courstika (21 MCQs on repeating add/sub/mul/div)",
+        "NCTB Examples 10-19 & Ex 15,16,17,18,23",
+        "Edutrack BD",
+        "eNoteShare CQs 1,6,7,8,9,10,14"
+      ],
+      "sample_items": [
+        "অনুশীলনী ১৫ (ক-গ) যোগ, ১৬ (ক-ঘ) বিয়োগ, ১৭ (ক-ঘ) গুণ, ১৮ (ক-ঘ) ভাগ",
+        "অনুশীলনী ২৩(ক): (0.3̇ × 0.83̇) ÷ (0.5 × 0.1̇) + 0.35̇ ÷ 0.08̇",
+        "অনুশীলনী ২৩(খ): [(6.27 × 0.5) ÷ {(0.5 × 0.75) × 8.36}] ÷ {(0.25 × 0.1) × (0.75 × 21.3̇) × 0.5}"
+      ]
+    },
+    {
+      "pattern_id": "PAT-12",
+      "topic_slug": "sqrt_and_approximations",
+      "topic_bn": "বর্গমূল ও নির্দিষ্ট দশমিক স্থান পর্যন্ত আসন্ন মান — বোর্ড পরীক্ষা",
+      "source_category": "board_exam",
+      "source_ids": [
+        "SRC-2026-005"
+      ],
+      "question_format": "MCQ",
+      "frequency_hits": 1,
+      "years": [
+        "2024"
+      ],
+      "boards_or_schools": [
+        "Dinajpur Board 2024"
+      ],
+      "sample_items": [
+        "যত দশমিক স্থান পর্যন্ত আসন্ন মান বের করতে হবে, এর পরবর্তী স্থানে 5, 6, 7, 8 বা 9 হলে শেষ স্থানের সংখ্যার সাথে কত যোগ করতে হবে? [Dinajpur Board 2024]"
+      ]
+    },
+    {
+      "pattern_id": "PAT-13",
+      "topic_slug": "sqrt_and_approximations",
+      "topic_bn": "বর্গমূল ও নির্দিষ্ট দশমিক স্থান পর্যন্ত মান/আসন্ন মান — NCTB ও গাইড",
+      "source_category": "guide_or_online_note",
+      "source_ids": [
+        "SRC-2026-002",
+        "SRC-2026-009",
+        "SRC-2026-012",
+        "SRC-2026-013"
+      ],
+      "question_format": "MCQ/Short/CQ",
+      "frequency_hits": 58,
+      "years": [
+        "2020-2026"
+      ],
+      "boards_or_schools": [
+        "Courstika (49 MCQs tagged নির্দিষ্ট দশমিক স্থান পর্যন্ত মান ও আসন্ন মান)",
+        "NCTB Ex 19 & Examples 20-21",
+        "eNoteShare CQs 3,5,8,9,11,13,14"
+      ],
+      "sample_items": [
+        "উদাহরণ ২০: 13 এর বর্গমূল তিন দশমিক স্থান পর্যন্ত নির্ণয়।",
+        "উদাহরণ ২১: 4.4623845... এর 1,2,3,4,5 দশমিক স্থান পর্যন্ত মান ও আসন্ন মান।",
+        "অনুশীলনী ১৯ (ক-ঘ): 12, 0.2̇5̇, 1.3̇4̇, 5.13̇02̇ এর চার দশমিক স্থান পর্যন্ত বর্গমূল ও তিন দশমিক স্থান পর্যন্ত আসন্ন মান।"
+      ]
+    },
+    {
+      "pattern_id": "PAT-14",
+      "topic_slug": "integer_parity_divisibility_proofs",
+      "topic_bn": "বিজোড় সংখ্যার বর্গ, ক্রমিক সংখ্যার গুণফল ও বিভাজ্যতা (mod 8, mod 2, mod 4, mod 6, +1 পূর্ণবর্গ) — বোর্ড পরীক্ষা",
+      "source_category": "board_exam",
+      "source_ids": [
+        "SRC-2026-005",
+        "SRC-2026-011",
+        "SRC-2026-014"
+      ],
+      "question_format": "MCQ/CQ",
+      "frequency_hits": 2,
+      "years": [
+        "2016",
+        "2023"
+      ],
+      "boards_or_schools": [
+        "Dinajpur Board 2016 (CQ খ,গ)",
+        "Jashore Board 2023 (MCQ)"
+      ],
+      "sample_items": [
+        "n = 2x - 1 (x ∈ ℕ) হলে দেখাও যে n^2 বিজোড় এবং n^2 কে 8 দ্বারা ভাগ করলে ভাগশেষ 1 হবে। [Dinajpur Board 2016]",
+        "পরপর দুইটি ক্রমিক জোড় সংখ্যার গুণফল সর্বদা কোন সংখ্যা দ্বারা বিভাজ্য? (8) [Jashore Board 2023]"
+      ]
+    },
+    {
+      "pattern_id": "PAT-15",
+      "topic_slug": "integer_parity_divisibility_proofs",
+      "topic_bn": "বিজোড় বর্গ, ক্রমিক গুণফল ও বিভাজ্যতা প্রমাণ — শীর্ষ স্কুল ও ক্যাডেট",
+      "source_category": "top_school_or_cadet",
+      "source_ids": [
+        "SRC-2026-009",
+        "SRC-2026-010"
+      ],
+      "question_format": "Short/CQ",
+      "frequency_hits": 8,
+      "years": [
+        "2020-2026"
+      ],
+      "boards_or_schools": [
+        "Rajuk Uttara Model College, Dhaka",
+        "Govt. Laboratory High School, Dhaka",
+        "Cantonment Public School & College, Mymensingh",
+        "Rangpur Zilla School",
+        "Dinajpur Zilla School",
+        "Mymensingh Cadet College",
+        "Jhenaidah Cadet College",
+        "Pabna Cadet College"
+      ],
+      "sample_items": [
+        "প্রমাণ করো যে, যেকোনো বিজোড় পূর্ণসংখ্যার বর্গ একটি বিজোড় সংখ্যা। [Rajuk Uttara Model College]",
+        "প্রমাণ করো যে, যেকোনো বিজোড় স্বাভাবিক সংখ্যার বর্গকে 8 দ্বারা ভাগ করলে প্রতিক্ষেত্রে 1 অবশিষ্ট থাকে। [Cantonment Public Mymensingh]",
+        "দেখাও যে, চারটি ক্রমিক সংখ্যা n, n+1, n+2, n+3 এর গুণফলের সাথে 1 যোগ করলে পূর্ণবর্গ সংখ্যা হয়। [Govt. Laboratory High School, Dhaka]",
+        "প্রমাণ করো যে, দুইটি ক্রমিক স্বাভাবিক সংখ্যার গুণফল একটি জোড় সংখ্যা। [Rangpur Zilla School]",
+        "প্রমাণ করো যে, চারটি স্বাভাবিক সংখ্যার গুণফল সর্বদা 4 দ্বারা বিভাজ্য। [Dinajpur Zilla School]"
+      ]
+    },
+    {
+      "pattern_id": "PAT-16",
+      "topic_slug": "integer_parity_divisibility_proofs",
+      "topic_bn": "বিজোড় বর্গ ও ক্রমিক গুণফল/বিভাজ্যতা — NCTB ও গাইড",
+      "source_category": "guide_or_online_note",
+      "source_ids": [
+        "SRC-2026-002",
+        "SRC-2026-011",
+        "SRC-2026-012",
+        "SRC-2026-013",
+        "SRC-2026-014"
+      ],
+      "question_format": "MCQ/Short/CQ",
+      "frequency_hits": 14,
+      "years": [
+        "2020-2026"
+      ],
+      "boards_or_schools": [
+        "NCTB Ex 2,5,6,7,11,21 & Example 2",
+        "Edutrack BD (3n sum, 20160 divisibility, 4-consec+1)",
+        "eNoteShare CQ 1,2,6",
+        "Pathgriho CQ 3,4,6"
+      ],
+      "sample_items": [
+        "NCTB Ex 2: a,b,c,d চারটি ক্রমিক স্বাভাবিক সংখ্যা হলে নিচের কোনটি পূর্ণবর্গ? (abcd+1)",
+        "NCTB Ex 6: তিনটি ক্রমিক স্বাভাবিক সংখ্যার গুণফল সর্বদাই কোন সংখ্যা দ্বারা বিভাজ্য? (6)",
+        "NCTB Ex 11(ক,খ) ও Ex 21: বিজোড় পূর্ণসংখ্যার বর্গ বিজোড়; ক্রমিক জোড় সংখ্যার গুণফল 8 দ্বারা বিভাজ্য; (2x-1)^2 ≡ 1 (mod 8)"
+      ]
+    }
+  ]
+}

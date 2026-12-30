@@ -1,0 +1,174 @@
+{
+  "chapter": "class-09/ch-01-real-numbers",
+  "harvested_at": "2026-12-30T04:10:00Z",
+  "sources": [
+    {
+      "source_id": "SRC-2026-001",
+      "category": "nctb_anchor",
+      "title": "NCTB 2026 Class 9-10 Mathematics Textbook Page (Bangla & English Version Links)",
+      "url": "https://nctb.gov.bd/pages/static-pages/695b99afc4774958d7b70612",
+      "notes": "Official NCTB portal listing 2026 Class 9-10 Math Drive & eGovCloud PDFs (Bangla Drive ID: 1-Dj-9Y1Q79AWN7fViMR8fj4jvzDVNYYl, English Drive ID: 1QkznFQZy71k2xylde15XouVNxa-hVgKc; eGovCloud: https://drive.egovcloud.gov.bd/index.php/s/HwrCrAtDhb9K484 and .../xRY6S1rHN20EoMR). Drive returned Quota Exceeded; eGovCloud English PDF (75.5 MB) lacks HTTP Range resume and timed out at 20 MB.",
+      "accessible": "partially_accessible"
+    },
+    {
+      "source_id": "SRC-2026-002",
+      "category": "nctb_anchor",
+      "title": "NCTB Class 9-10 Math Chapter 1 Full Examples (1-21), Work, Theorem & Exercise (1-23) — eNoteShare",
+      "url": "https://enoteshare.com/2025/04/9-10-chapter-1.html",
+      "notes": "Publicly accessible in full with clean LaTeX/MathJax. Contains Example 1-21, Proposition (√2 irrational), Work (√3 irrational), and Exercise 1 items 1-23 (including 1-8 MCQs and 9-23 descriptive/creative). Note: minor site typo spotted on Ex 12(গ) output (2.2̇ instead of 3.2̇) and Ex 22(ক) (√5≈2.36067 instead of 2.236067)—verified against standard math.",
+      "accessible": "publicly_accessible"
+    },
+    {
+      "source_id": "SRC-2026-003",
+      "category": "nctb_anchor",
+      "title": "NCTB Class 9-10 Math Chapter 1 Textbook Definitions & Classification — Teachers Portal (শিক্ষক বাতায়ন)",
+      "url": "https://www.teachers.gov.bd/blog/details/831465",
+      "notes": "Publicly accessible teacher blog reproducing exact NCTB Chapter 1 historical intro, learning outcomes, and formal definitions (Natural, Prime, Composite, Co-prime, Integer, Proper/Improper Fraction, Rational, Irrational, Finite/Infinite/Recurring/Non-recurring Decimals, Real, Positive, Negative).",
+      "accessible": "publicly_accessible"
+    },
+    {
+      "source_id": "SRC-2026-004",
+      "category": "nctb_anchor",
+      "title": "School Math BD — Exercise 1 Full Solutions (Parts 1-13 & 14-23)",
+      "url": "https://www.schoolmathbd.com/2021/02/ssc-class-9-10-math-bd--%20%20%20%20-%20%20.html",
+      "notes": "Publicly accessible Exercise 1 items 1-13 (Part 2 at https://www.schoolmathbd.com/2021/02/SSC%20Class%209-10%20Math%20BD--%20%20%20%20-%20%20%20-%20.html covers items 14-22; item 23 marked 'Will be updated soon').",
+      "accessible": "publicly_accessible"
+    },
+    {
+      "source_id": "SRC-2026-005",
+      "category": "board_exam",
+      "title": "Obhyash — SSC General Math Chapter 1 Board MCQ Question Bank (2023-2024)",
+      "url": "https://obhyash.com/question-bank/ssc/general-math/ch01-real-numbers",
+      "notes": "First 5 Board MCQs publicly visible with explanations: Dhaka Board 2024, Cumilla Board 2023, Rajshahi Board 2024, Jashore Board 2023, Dinajpur Board 2024. Remaining 62 questions gated behind free user registration.",
+      "accessible": "partially_accessible"
+    },
+    {
+      "source_id": "SRC-2026-006",
+      "category": "board_exam",
+      "title": "Satt Academy — SSC Real Numbers CQ Question Bank (Cumilla Board 2025 + 35 Short Qs)",
+      "url": "https://sattacademy.com/all-written/%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%AC-%E0%A6%B8%E0%A6%82%E0%A6%96%E0%A7%8D%E0%A6%AF%E0%A6%BE",
+      "notes": "Publicly displays Cumilla Board 2025 CQ (combining Algebra + Real Numbers: prove √a-2 irrational where a=9+4√5) and 35 Short Questions. Site lists 41 CQs and 189 MCQs in bank, with full filter/answer views requiring login or paid model-test package.",
+      "accessible": "partially_accessible"
+    },
+    {
+      "source_id": "SRC-2026-007",
+      "category": "board_exam",
+      "title": "Smart Sohay — Sylhet Board 2025 & Cumilla Board 2025 SSC Math Questions",
+      "url": "https://smartsohay.com/question-bank/q/42699",
+      "notes": "Observed in Google search snippets: Sylhet Board 2025 Ch1 MCQ ('নিচের কোনটি অমূলদ সংখ্যা?') and Cumilla Board 2025 CQ Q85 ('প্রমাণ কর যে, (√a-2) একটি অমূলদ সংখ্যা'). Direct curl/browse renders SPA shell/blocked without JS execution.",
+      "accessible": "partially_accessible"
+    },
+    {
+      "source_id": "SRC-2026-008",
+      "category": "board_exam",
+      "title": "EboiPro — SSC Math Chapter-Wise Board Exam Frequency Analysis (2020-2026, 9 General Boards + Dakhil)",
+      "url": "https://eboipro.com/blog/ssc-gonit-kon-oddhay-theke-koto-number/",
+      "notes": "Publicly accessible quantitative analysis of SSC Math board papers (2020-2026, excluding 2021). Reports Chapter 1 (Real Numbers) averages 0.96 MCQs and 0.34 CQ parts per exam paper. Interactive Chapter 1 workbook (https://eboipro.com/ebooks/math-teacher-class-9-10/chapter-1/) is paid content.",
+      "accessible": "publicly_accessible"
+    },
+    {
+      "source_id": "SRC-2026-009",
+      "category": "top_school_or_cadet",
+      "title": "Courstika — SSC Math Chapter 1 Question Bank (258 Questions: 238 MCQs + 20 Short Qs)",
+      "url": "https://courstika.com/questions/ssc/%E0%A6%97%E0%A6%A3%E0%A6%BF%E0%A6%A4/%E0%A6%85%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A7%A7-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%AC-%E0%A6%B8%E0%A6%82%E0%A6%96%E0%A7%8D%E0%A6%AF%E0%A6%BE/",
+      "notes": "All 13 pages publicly accessible via HTTP. Contains 258 items (238 MCQs, 20 Short Qs) including 13 explicitly tagged top-school questions: Rajuk Uttara Model College Dhaka (2), Govt. Laboratory High School Dhaka (1), Govt. Muslim High School Chattogram (1), Cantonment Public School & College Mymensingh (1), Rajshahi Collegiate School (1), Cumilla Modern High School (1), Sylhet Govt. Pilot High School (1), Govt. Coronation Girls' High School Khulna (1), Pabna Zilla School (2), Rangpur Zilla School (1), Dinajpur Zilla School (1).",
+      "accessible": "publicly_accessible"
+    },
+    {
+      "source_id": "SRC-2026-010",
+      "category": "top_school_or_cadet",
+      "title": "Cadet College Chapter 1 Creative Question Lectures (Mymensingh, Jhenaidah, Pabna Cadet Colleges)",
+      "url": "https://www.youtube.com/watch?v=oL3L0mZXKfE",
+      "notes": "Public YouTube videos covering Cadet College test-paper CQs on Chapter 1: Mymensingh Cadet College (https://www.youtube.com/watch?v=oL3L0mZXKfE), Jhenaidah Cadet College (https://www.youtube.com/watch?v=ItIaAUqsIcA), Pabna Cadet College (https://www.youtube.com/watch?v=Wro2J1-4xXo). Note: Smart Sohay also indexes Viqarunnisa Noon School & College Dhaka 2020 MCQ/CQ (examSourceId=978) at exam level.",
+      "accessible": "publicly_accessible"
+    },
+    {
+      "source_id": "SRC-2026-011",
+      "category": "guide_or_online_note",
+      "title": "Edutrack BD — Real Numbers Creative Question (Dinajpur Board 2016) & 37 Short Questions",
+      "url": "https://edutrackbd.com/%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%AC-%E0%A6%B8%E0%A6%82%E0%A6%96%E0%A7%8D%E0%A6%AF%E0%A6%BE-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%B6%E0%A7%8D%E0%A6%A8/",
+      "notes": "Publicly accessible full page with Dinajpur Board 2016 CQ (n=2x-1) and 37 solved short questions covering irrationality proofs (√2, √3, √5, √7, √8, √11), repeating decimal arithmetic, intermediate irrationals, and 20160 divisibility.",
+      "accessible": "publicly_accessible"
+    },
+    {
+      "source_id": "SRC-2026-012",
+      "category": "guide_or_online_note",
+      "title": "eNoteShare — Chapter 1 Creative Questions Series (CQ 1 to CQ 14)",
+      "url": "https://enoteshare.com/2026/12/real-numbers-1.html",
+      "notes": "Publicly accessible 14 full Chapter 1 CQs (real-numbers-1.html through real-numbers-14.html) with step-by-step MathJax solutions covering Dinajpur 2016 variant, surd/repeating decimal combinations, consecutive product divisibility, and multi-decimal square root approximations.",
+      "accessible": "publicly_accessible"
+    },
+    {
+      "source_id": "SRC-2026-013",
+      "category": "guide_or_online_note",
+      "title": "Pathgriho — Class 9-10 Math Chapter 1: 7 Creative Questions",
+      "url": "https://www.pathgriho.com/2021/12/real-numbers-creative-question-with-answer.html",
+      "notes": "Publicly accessible 7 CQs covering irrationality of √5 and √10, repeating decimal add/sub/div, odd square, consecutive even product mod 8, consecutive 4-product+1, and 5-decimal square root.",
+      "accessible": "publicly_accessible"
+    },
+    {
+      "source_id": "SRC-2026-014",
+      "category": "guide_or_online_note",
+      "title": "Sottojibon's Blog — SSC Math Creative Questions on Real Numbers (4 CQs incl. Dinajpur 2016)",
+      "url": "https://sottojibon.wordpress.com/2020/05/05/%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%B8%E0%A6%B8%E0%A6%BF-%E0%A6%97%E0%A6%A3%E0%A6%BF%E0%A6%A4-%E0%A6%B8%E0%A7%83%E0%A6%9C%E0%A6%A8%E0%A6%B6%E0%A7%80%E0%A6%B2-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%8D/",
+      "notes": "Publicly accessible 4 CQs on Real Numbers (Dinajpur 2016 n=2x-1; √5 & 4; 1.23̇4̇ & √19; consecutive 4 natural numbers product + 1).",
+      "accessible": "publicly_accessible"
+    },
+    {
+      "source_id": "SRC-2026-015",
+      "category": "guide_or_online_note",
+      "title": "Khaborer Kagoj — Real Numbers 9 MCQs (Govt. Science High School, Tejgaon Senior Teacher)",
+      "url": "https://www.khaborerkagoj.com/education/849892",
+      "notes": "Publicly accessible 9 MCQs with answer key authored by Senior Teacher, Govt. Science High School, Tejgaon, Dhaka.",
+      "accessible": "publicly_accessible"
+    },
+    {
+      "source_id": "SRC-2026-016",
+      "category": "guide_or_online_note",
+      "title": "To Learn Team — Class 9-10 Math Chapter 1 Guide (Summary, Common Mistakes, 4 MCQs, 1 CQ)",
+      "url": "https://tolearnteam.com/class-9-10-math-chapter-01/",
+      "notes": "Publicly accessible Bangla tutorial covering core concepts, common student errors (0.23̇ vs 0.2̇3̇, π vs 22/7, √2×√2), 5 exercises, 4 MCQs, and 1 CQ.",
+      "accessible": "publicly_accessible"
+    },
+    {
+      "source_id": "SRC-2026-017",
+      "category": "drive_slide",
+      "title": "Udvash-Unmesh Parallel Text — Class 9 SSC 2027 General Math PDF (Chapter 1 Sample, Pages 1-15)",
+      "url": "https://udvash-unmesh.com/media/Files/Materials/ParallelText/Class9SSC27/Nine25GMathBV.pdf",
+      "notes": "Direct HTTP 200 PDF (2.9 MB, 15 sample pages covering start of Chapter 1: Real Numbers). Uses Bijoy ANSI font encoding in text layer.",
+      "accessible": "publicly_accessible"
+    },
+    {
+      "source_id": "SRC-2026-018",
+      "category": "drive_slide",
+      "title": "Institution.bd — SSC Math Test Paper 2027 Chapter 1 Google Drive PDF",
+      "url": "https://institution.bd/blog/ssc-math-test-paper-2027-pdf-download-all-chapters",
+      "notes": "Page lists 17 Drive PDFs; Chapter 1 Drive link (https://drive.google.com/file/d/1Rv2tZFMLA8Silz1spm9_ri6Nk0Hhb5fo/view) downloads publicly as a 3-page scanned image-only PDF (watermarked 'min.com'/'ibd.com', no extractable text layer).",
+      "accessible": "partially_accessible"
+    },
+    {
+      "source_id": "SRC-2026-019",
+      "category": "guide_or_online_note",
+      "title": "10 Minute School — Class 9-10 General Math Chapter 1 Resource (32-page PDF listing)",
+      "url": "https://10minuteschool.com/resource/single/164/",
+      "notes": "Resource metadata publicly visible ('অধ্যায় ১: বাস্তব সংখ্যা, 32 পৃষ্ঠা, 1 MB, PDF'); actual PDF download gated behind login/app flow.",
+      "accessible": "gated_login"
+    },
+    {
+      "source_id": "SRC-2026-020",
+      "category": "telegram_preview",
+      "title": "Telegram Web Preview — @abswerchat",
+      "url": "https://t.me/s/abswerchat",
+      "notes": "Public web preview inspected via curl -sL (10,934 bytes). Page title 'Telegram: View @abswerchat', description 'Discuss Only Study with Abswer.com'. Contains 0 visible messages in public /s/ preview (chat/group history not exposed publicly without Telegram client).",
+      "accessible": "empty_preview"
+    },
+    {
+      "source_id": "SRC-2026-021",
+      "category": "telegram_preview",
+      "title": "Telegram Web Preview — @educationblog24_official",
+      "url": "https://t.me/s/educationblog24_official",
+      "notes": "Public web preview inspected via curl -sL (122,297 bytes). Publicly accessible with 20 recent posts, including SSC General Math Suggestion 2027-28 link (https://www.educationblog24.com/2026/12/ssc-general-math-suggestion-2027-28-pdf.html -> Bondi Pathshala PDF via educationalpdf.com/?p=4400, password Educationblog24.com). No standalone Chapter 1 math sheet in the 20 visible posts.",
+      "accessible": "publicly_accessible"
+    }
+  ]
+}

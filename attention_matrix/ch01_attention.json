@@ -1,0 +1,75 @@
+{
+  "schema_version": "1.0",
+  "inspired_by": "Attention Is All You Need (Vaswani et al., 2017) — Scaled Cross-Concept Self-Attention",
+  "anchor_chapter": "class-09/ch-01-real-numbers",
+  "anchor_title_bn": "নবম শ্রেণি — সাধারণ গণিত, অধ্যায় ১: বাস্তব সংখ্যা",
+  "weight_scale": "0.0 (no link) to 1.0 (direct dependency / frequent co-occurrence in SSC CQs)",
+  "backward_prerequisites": [
+    {
+      "source_chapter": "class-06/ch-01",
+      "title_bn": "৬ষ্ঠ শ্রেণি, অধ্যায় ১: স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+      "attention_weight": 0.72,
+      "linked_types": ["Type 1", "Type 4", "Type 5"],
+      "bridge_reason_bn": "ভগ্নাংশ, মৌলিক-যৌগিক, সহমৌলিক সংখ্যা ও সাধারণ হর করার মূল ভিত্তি।",
+      "drive_note_key": "fractions_decimals"
+    },
+    {
+      "source_chapter": "class-07/ch-01",
+      "title_bn": "৭ম শ্রেণি, অধ্যায় ১: মূলদ ও অমূলদ সংখ্যা",
+      "attention_weight": 0.94,
+      "linked_types": ["Type 1", "Type 2", "Type 3", "Type 7"],
+      "bridge_reason_bn": "বর্গমূল নির্ণয়ের ভাগ প্রক্রিয়া, পূর্ণবর্গ সংখ্যা এবং মূলদ-অমূলদের প্রাথমিক পরিচয়।",
+      "drive_note_key": "squareroot_rational"
+    },
+    {
+      "source_chapter": "class-08/ch-01",
+      "title_bn": "৮ম শ্রেণি, অধ্যায় ১: প্যাটার্ন",
+      "attention_weight": 0.45,
+      "linked_types": ["Type 2", "Type 8"],
+      "bridge_reason_bn": "সংখ্যার ক্রম, বিজোড় সংখ্যার প্যাটার্ন ও যৌক্তিক প্রমাণ তৈরির দক্ষতা।",
+      "drive_note_key": "squareroot_rational"
+    }
+  ],
+  "forward_downstream": [
+    {
+      "target_chapter": "class-09/ch-02",
+      "title_bn": "৯ম শ্রেণি, অধ্যায় ২: সেট ও ফাংশন",
+      "attention_weight": 0.85,
+      "reason_bn": "বাস্তব সংখ্যার সেট N, Z, Q, R ব্যবহার করে সেট গঠন ও ফাংশনের ডোমেইন নির্ণয়।"
+    },
+    {
+      "target_chapter": "class-09/ch-03",
+      "title_bn": "৯ম শ্রেণি, অধ্যায় ৩: বীজগণিতীয় রাশি",
+      "attention_weight": 0.78,
+      "reason_bn": "পূর্ণবর্গ সূত্র (a+b)^2 ব্যবহার করে বিজোড় সংখ্যার বর্গ ও বিভাজ্যতার প্রমাণ (Type 8)।"
+    },
+    {
+      "target_chapter": "class-09/ch-04",
+      "title_bn": "৯ম শ্রেণি, অধ্যায় ৪: সূচক ও লগারিদম",
+      "attention_weight": 0.81,
+      "reason_bn": "অমূলদ সূচক, √2, √3, এবং বৈজ্ঞানিক আকার (a × 10^n) রূপান্তর।"
+    },
+    {
+      "target_chapter": "class-09/ch-13",
+      "title_bn": "৯ম শ্রেণি, অধ্যায় ১৩: সসীম ধারা",
+      "attention_weight": 0.62,
+      "reason_bn": "আবৃত দশমিককে গুণোত্তর ধারার অসীম সমষ্টি দিয়ে ভগ্নাংশে রূপান্তর (উচ্চতর সংযোগ)।"
+    },
+    {
+      "target_chapter": "class-09/higher-math-ch-01",
+      "title_bn": "উচ্চতর গণিত, অধ্যায় ১: সেট ও ফাংশন / বাস্তব সংখ্যা",
+      "attention_weight": 0.88,
+      "reason_bn": "অসমতা, পরমমান ও বাস্তব সংখ্যার স্বতঃসিদ্ধগুলোর উচ্চতর প্রয়োগ।"
+    }
+  ],
+  "intra_chapter_type_attention": {
+    "T1_Classification": {"T2_IrrationalProof": 0.82, "T3_BetweenNumbers": 0.74, "T4_RepeatingToFraction": 0.79},
+    "T2_IrrationalProof": {"T3_BetweenNumbers": 0.70, "T7_SqrtApprox": 0.68, "T8_DivisibilityProof": 0.61},
+    "T3_BetweenNumbers": {"T7_SqrtApprox": 0.86, "T1_Classification": 0.75},
+    "T4_RepeatingToFraction": {"T5_SimilarRepeating": 0.88, "T6_RepeatingOps": 0.92},
+    "T5_SimilarRepeating": {"T6_RepeatingOps": 0.95},
+    "T6_RepeatingOps": {"T4_RepeatingToFraction": 0.85, "T5_SimilarRepeating": 0.90},
+    "T7_SqrtApprox": {"T3_BetweenNumbers": 0.82, "T2_IrrationalProof": 0.65},
+    "T8_DivisibilityProof": {"T2_IrrationalProof": 0.55, "T1_Classification": 0.45}
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "chapter": "class-09/ch-01-real-numbers",
+  "title_bn": "বাস্তব সংখ্যা (Real Numbers)",
+  "weighting_policy": {
+    "board_exam": 3,
+    "top_school_or_cadet": 2,
+    "guide_or_online_note": 1,
+    "telegram_preview": 1,
+    "drive_slide": 1,
+    "nctb_anchor": 2
+  },
+  "ranked_types": [
+    {
+      "type_id": "T1_Classification",
+      "title_bn": "বাস্তব সংখ্যার শ্রেণিবিন্যাস ও মৌলিক বিধি",
+      "nctb_score": 16,
+      "board_count": 4,
+      "school_count": 4,
+      "guide_count": 99,
+      "weighted_score": 135,
+      "isomorphic_clusters_merged": 12,
+      "tier": "A",
+      "allocation": {
+        "label_bn": "অতি গুরুত্বপূর্ণ (Tier A)",
+        "target_mcq": 12,
+        "target_short": 6,
+        "target_cq": 3
+      }
+    },
+    {
+      "type_id": "T7_SqrtApprox",
+      "title_bn": "বর্গমূল নির্ণয় ও নির্দিষ্ট দশমিক স্থান পর্যন্ত আসন্ন মান",
+      "nctb_score": 10,
+      "board_count": 1,
+      "school_count": 2,
+      "guide_count": 58,
+      "weighted_score": 75,
+      "isomorphic_clusters_merged": 6,
+      "tier": "A",
+      "allocation": {
+        "label_bn": "অতি গুরুত্বপূর্ণ (Tier A)",
+        "target_mcq": 12,
+        "target_short": 6,
+        "target_cq": 3
+      }
+    },
+    {
+      "type_id": "T6_RepeatingOps",
+      "title_bn": "আবৃত দশমিকের যোগ, বিয়োগ, গুণ, ভাগ ও সরল",
+      "nctb_score": 20,
+      "board_count": 0,
+      "school_count": 2,
+      "guide_count": 45,
+      "weighted_score": 69,
+      "isomorphic_clusters_merged": 12,
+      "tier": "A",
+      "allocation": {
+        "label_bn": "অতি গুরুত্বপূর্ণ (Tier A)",
+        "target_mcq": 12,
+        "target_short": 6,
+        "target_cq": 3
+      }
+    },
+    {
+      "type_id": "T4_RepeatingToFraction",
+      "title_bn": "সাধারণ ভগ্নাংশ ↔ আবৃত (পৌনঃপুনিক) দশমিক রূপান্তর",
+      "nctb_score": 18,
+      "board_count": 1,
+      "school_count": 2,
+      "guide_count": 38,
+      "weighted_score": 63,
+      "isomorphic_clusters_merged": 11,
+      "tier": "B",
+      "allocation": {
+        "label_bn": "মধ্যম গুরুত্বপূর্ণ (Tier B)",
+        "target_mcq": 8,
+        "target_short": 5,
+        "target_cq": 2
+      }
+    },
+    {
+      "type_id": "T8_DivisibilityProof",
+      "title_bn": "বিজোড় বর্গ, ক্রমিক গুণফল ও বিভাজ্যতা প্রমাণ (mod 8, 6, 4)",
+      "nctb_score": 12,
+      "board_count": 2,
+      "school_count": 8,
+      "guide_count": 14,
+      "weighted_score": 48,
+      "isomorphic_clusters_merged": 6,
+      "tier": "B",
+      "allocation": {
+        "label_bn": "মধ্যম গুরুত্বপূর্ণ (Tier B)",
+        "target_mcq": 8,
+        "target_short": 5,
+        "target_cq": 2
+      }
+    },
+    {
+      "type_id": "T2_IrrationalProof",
+      "title_bn": "অমূলদ সংখ্যা প্রমাণ (√2, √3, √5, √7, √10 ও যৌগিক করণী)",
+      "nctb_score": 12,
+      "board_count": 1,
+      "school_count": 4,
+      "guide_count": 16,
+      "weighted_score": 39,
+      "isomorphic_clusters_merged": 8,
+      "tier": "B",
+      "allocation": {
+        "label_bn": "মধ্যম গুরুত্বপূর্ণ (Tier B)",
+        "target_mcq": 8,
+        "target_short": 5,
+        "target_cq": 2
+      }
+    },
+    {
+      "type_id": "T5_SimilarRepeating",
+      "title_bn": "সদৃশ আবৃত দশমিক ভগ্নাংশে রূপান্তর",
+      "nctb_score": 8,
+      "board_count": 0,
+      "school_count": 1,
+      "guide_count": 18,
+      "weighted_score": 28,
+      "isomorphic_clusters_merged": 5,
+      "tier": "C",
+      "allocation": {
+        "label_bn": "তুলনামূলক কম গুরুত্বপূর্ণ (Tier C)",
+        "target_mcq": 5,
+        "target_short": 4,
+        "target_cq": 1
+      }
+    },
+    {
+      "type_id": "T3_BetweenNumbers",
+      "title_bn": "দুটি সংখ্যার মধ্যবর্তী মূলদ ও অমূলদ সংখ্যা নির্ণয়",
+      "nctb_score": 10,
+      "board_count": 0,
+      "school_count": 2,
+      "guide_count": 12,
+      "weighted_score": 26,
+      "isomorphic_clusters_merged": 7,
+      "tier": "C",
+      "allocation": {
+        "label_bn": "তুলনামূলক কম গুরুত্বপূর্ণ (Tier C)",
+        "target_mcq": 5,
+        "target_short": 4,
+        "target_cq": 1
+      }
+    }
+  ]
+}
