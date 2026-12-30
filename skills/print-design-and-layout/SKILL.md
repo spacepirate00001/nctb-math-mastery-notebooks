@@ -20,7 +20,7 @@ Use this skill to compile verified chapter JSON into print-ready Student and Tea
    - **`normal` (Open MIT / GitHub + Drive):** Author `আব্দুল্লাহ আল মাহমুদ`, `মোবাইল: 01404-793202`, no watermark. Save in GitHub AND upload to private Google Drive subfolder **`NCTB Math Mastery Notebook/Normal Edition`** (`1ozye23hMzbPtAy9wLDBlbuz7us2iBrao`).
    - **`dec` (Different Education Center / Private Google Drive):**
      - Cover prominently displays **Different Education Center** (`ডিফারেন্ট এডুকেশন সেন্টার`) + `আব্দুল্লাহ আল মাহমুদ` + `মোবাইল: 01404-793202`.
-     - Light-gray diagonal center watermark (`Different Education Center`) on **EVERY page** (`position: fixed`, `rgba(0,0,0,0.065)`).
+     - Clearly visible diagonal center watermark (`Different Education Center`) on **EVERY page** (`position: fixed`, `42pt`, `font-weight: 800`, `rgba(0,0,0,0.15)`).
      - Full address in `@page` bottom-left footer AND bottom footer box: `আরসিআরসি রোড, কোর্টপাড়া, কুষ্টিয়া (বারো শরীফ দরবারের বিপরীত পাশে)`.
      - Upload privately to Google Drive subfolder **`NCTB Math Mastery Notebook/Different Education Center`** (`1hg8fwaMPJ7ZOG18Sb-C08CfQZMhGFrFV`) and gitignore from the public MIT repo (`chapters/**/output/dec/`).
    - Root Google Drive folder: **`NCTB Math Mastery Notebook`** (`1WdY8J9XwgRl0gIz99j4rMAZjsQDdxwu6`, private to owner).

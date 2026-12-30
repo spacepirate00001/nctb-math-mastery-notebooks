@@ -123,10 +123,10 @@ body {{
   left: 50%;
   transform: translate(-50%, -50%) rotate(-38deg);
   font-family: 'Noto Sans Bengali', sans-serif;
-  font-size: 38pt;
-  font-weight: 700;
+  font-size: 42pt;
+  font-weight: 800;
   letter-spacing: 2px;
-  color: rgba(0, 0, 0, 0.065);
+  color: rgba(0, 0, 0, 0.15);
   white-space: nowrap;
   pointer-events: none;
   z-index: 0;
