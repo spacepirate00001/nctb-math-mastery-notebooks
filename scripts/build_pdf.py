@@ -1,17 +1,18 @@
 #!/usr/bin/env python3
 """
-build_pdf.py
-Renders ink-saving, page-saving A4 duplex 2-column vertical-split B&W photocopy-friendly
+build_pdf.py (v1.1)
+Renders print-ready A4 duplex 2-column vertical-split B&W photocopy-friendly
 HTML + KaTeX + Playwright PDFs for BOTH:
-  1. Student Practice Edition (NO independent practice answers!)
-  2. Teacher Master Edition (Full step-by-step solutions + MCQ Option Elimination Tricks!)
+  1. Student Practice Edition (NO independent practice answers, NO hints in Mixed Challenge)
+  2. Teacher Master Edition (Full board-marks-ready step-by-step CQ solutions + MCQ shortcuts)
 
-Features:
-- A4 duplex-safe margins (@page :left / :right mirror gutters)
-- Crisp 2-column vertical layout with center divider line (column-rule)
-- Pure white background, thin borders/dashed boxes (zero heavy toner fills)
-- Fun study-themed stroke-only SVG doodles (pencil, pen, ruler, compass, bulb, star)
-- Real embedded QR codes (Google Drive prerequisite mini-notes + YouTube tutor links)
+Design Rules (persisted in print-design-and-layout skill):
+- Strictly A4 portrait with duplex mirror gutters
+- Author branding: আব্দুল্লাহ আল মাহমুদ • মোবাইল: ০১৪০৪-৭৯৩২০২
+- Clean natural Bangladeshi teacher Bangla (zero AI slop / no pilot badge / no printing slogans)
+- Larger scannable QR codes (40-44px) + GitHub contribution QR in footer
+- Crisp KaTeX (1.07em) & generous line-height (1.58-1.68) so roots, fractions & repeating dots are clear
+- Zero awkward blank column gaps (tall Model Problem boxes break cleanly between steps)
 """
 import base64
 import html
@@ -28,7 +29,8 @@ CONTENT_PATH = REPO / "chapters/class-09/ch-01-real-numbers/verified/ch01_conten
 OUT_DIR = REPO / "chapters/class-09/ch-01-real-numbers/output"
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 
-# Cache QR data URIs so identical URLs generate once
+GITHUB_REPO_URL = "https://github.com/spacepirate00001/nctb-math-mastery-notebooks"
+
 _QR_CACHE = {}
 
 def qr_data_uri(url: str) -> str:
@@ -36,7 +38,7 @@ def qr_data_uri(url: str) -> str:
         return ""
     if url in _QR_CACHE:
         return _QR_CACHE[url]
-    qr = qrcode.QRCode(version=1, error_correction=qrcode.constants.ERROR_CORRECT_L, box_size=4, border=1)
+    qr = qrcode.QRCode(version=1, error_correction=qrcode.constants.ERROR_CORRECT_M, box_size=6, border=1)
     qr.add_data(url)
     qr.make(fit=True)
     img = qr.make_image(fill_color="black", back_color="white")
@@ -63,18 +65,18 @@ DIFF_LABELS = {
 CSS = f"""
 @page {{
   size: A4 portrait;
-  margin: 10mm 9mm 10mm 9mm;
+  margin: 10mm 9mm 10.5mm 9mm;
   @bottom-left {{
-    content: "NCTB গণিত মাস্টারি • নবম শ্রেণি অধ্যায় ১ (বাস্তব সংখ্যা)";
+    content: "আব্দুল্লাহ আল মাহমুদ • ০১৪০৪-৭৯৩২০২ • নবম শ্রেণি, অধ্যায় ১ (বাস্তব সংখ্যা)";
     font-family: 'Noto Sans Bengali', sans-serif;
-    font-size: 7pt;
-    color: #555;
+    font-size: 6.9pt;
+    color: #444;
   }}
   @bottom-right {{
     content: "পৃষ্ঠা " counter(page) " / " counter(pages);
     font-family: 'Noto Sans Bengali', sans-serif;
     font-size: 7.2pt;
-    color: #333;
+    color: #222;
   }}
 }}
 @page :left {{
@@ -88,8 +90,8 @@ CSS = f"""
 * {{ box-sizing: border-box; }}
 body {{
   font-family: 'Noto Sans Bengali', 'Hind Siliguri', sans-serif;
-  font-size: 7.8pt;
-  line-height: 1.42;
+  font-size: 8.15pt;
+  line-height: 1.54;
   color: #111;
   background: #fff;
   margin: 0;
@@ -98,20 +100,21 @@ body {{
 .cover-banner {{
   border: 1.4pt solid #111;
   border-radius: 5px;
-  padding: 7px 11px;
-  margin-bottom: 7px;
+  padding: 8px 12px;
+  margin-bottom: 6px;
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 10px;
   page-break-inside: avoid;
 }}
 .cover-left {{ flex: 1; }}
 .badge-row {{
-  font-size: 6.8pt;
+  font-size: 6.9pt;
   font-weight: 700;
-  letter-spacing: 0.25px;
+  letter-spacing: 0.2px;
   color: #222;
-  margin-bottom: 2px;
+  margin-bottom: 3px;
   display: flex;
   align-items: center;
   gap: 5px;
@@ -120,28 +123,42 @@ body {{
 .pill {{
   border: 0.8pt solid #222;
   border-radius: 3px;
-  padding: 0.5px 4px;
+  padding: 0.5px 4.5px;
   font-size: 6.5pt;
   font-weight: 700;
   background: #fff;
 }}
 .pill.dash {{ border-style: dashed; }}
 h1.doc-title {{
-  font-size: 13pt;
-  margin: 1px 0 2px;
+  font-size: 13.5pt;
+  margin: 1px 0 3px;
   line-height: 1.25;
 }}
 .doc-sub {{
-  font-size: 7.4pt;
-  color: #333;
+  font-size: 7.8pt;
+  color: #222;
   margin: 0;
 }}
 .cover-right {{
   display: flex;
   flex-direction: column;
   align-items: flex-end;
-  gap: 3px;
-  padding-left: 8px;
+  gap: 2px;
+  padding-left: 10px;
+  border-left: 0.8pt dashed #777;
+  flex-shrink: 0;
+  text-align: right;
+}}
+.author-name {{
+  font-size: 8.4pt;
+  font-weight: 700;
+  color: #111;
+  line-height: 1.25;
+}}
+.author-phone {{
+  font-size: 7.5pt;
+  color: #222;
+  letter-spacing: 0.2px;
 }}
 .meta-strip {{
   display: flex;
@@ -150,8 +167,8 @@ h1.doc-title {{
   border: 0.8pt dashed #666;
   border-radius: 4px;
   padding: 4px 8px;
-  margin-bottom: 7px;
-  font-size: 7pt;
+  margin-bottom: 6px;
+  font-size: 7.3pt;
   justify-content: space-between;
   align-items: center;
 }}
@@ -164,179 +181,204 @@ h1.doc-title {{
 .type-header {{
   border: 1.2pt solid #111;
   border-radius: 4px;
-  padding: 4px 7px;
-  margin: 7px 0 4px;
+  padding: 5px 7px;
+  margin: 8px 0 5px;
   break-inside: avoid;
   break-after: avoid;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 4px;
+  gap: 6px;
 }}
 .type-header h2 {{
-  font-size: 8.9pt;
+  font-size: 9.2pt;
   margin: 0;
-  line-height: 1.25;
+  line-height: 1.28;
 }}
 .type-meta {{
-  font-size: 6.3pt;
+  font-size: 6.6pt;
   color: #333;
   display: flex;
   align-items: center;
   gap: 4px;
-  margin-top: 1px;
+  flex-wrap: wrap;
+  margin-top: 2px;
 }}
 .qr-mini {{
   display: flex;
+  flex-direction: column;
   align-items: center;
-  gap: 3px;
+  gap: 1px;
   flex-shrink: 0;
   text-align: center;
 }}
 .qr-mini img {{
-  width: 28px;
-  height: 28px;
-  border: 0.6pt solid #888;
-  padding: 1px;
+  width: 40px;
+  height: 40px;
+  border: 0.6pt solid #666;
+  padding: 1.5px;
   background: #fff;
 }}
 .qr-label {{
-  font-size: 5.5pt;
+  font-size: 5.8pt;
   line-height: 1.1;
   color: #222;
-  max-width: 42px;
 }}
 .box {{
   border: 0.8pt solid #444;
   border-radius: 3.5px;
-  padding: 4px 6px;
-  margin-bottom: 4.5px;
+  padding: 5px 7px;
+  margin-bottom: 5.5px;
   break-inside: avoid;
 }}
+.box.model-box {{
+  break-inside: auto;
+}}
 .box.dashed {{ border-style: dashed; border-color: #555; }}
-.box.trap {{ border: 0.9pt double #222; }}
+.box.trap {{ border: 0.95pt double #222; }}
 .box-title {{
-  font-size: 7.4pt;
+  font-size: 7.8pt;
   font-weight: 700;
-  margin: 0 0 2px;
-  padding-bottom: 1.5px;
+  margin: 0 0 3px;
+  padding-bottom: 2px;
   border-bottom: 0.5pt dotted #888;
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 4px;
+  break-after: avoid;
 }}
-.concept-line {{ margin: 1.5px 0; }}
+.concept-line {{
+  margin: 2.5px 0;
+  line-height: 1.62;
+}}
 .bridge-strip {{
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 4px;
-  border: 0.7pt dashed #666;
-  border-radius: 3px;
-  padding: 2.5px 5px;
-  margin-bottom: 4px;
-  font-size: 6.7pt;
+  gap: 6px;
+  border: 0.8pt dashed #555;
+  border-radius: 3.5px;
+  padding: 3.5px 6px;
+  margin-bottom: 5px;
+  font-size: 7pt;
+  line-height: 1.4;
   break-inside: avoid;
 }}
-.bridge-strip img {{
-  width: 24px;
-  height: 24px;
-  border: 0.5pt solid #888;
-  padding: 0.5px;
-  background: #fff;
+.bridge-qr-wrap {{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
   flex-shrink: 0;
+}}
+.bridge-strip img {{
+  width: 38px;
+  height: 38px;
+  border: 0.6pt solid #666;
+  padding: 1px;
+  background: #fff;
 }}
 .model-step {{
   display: grid;
-  grid-template-columns: 54% 46%;
-  gap: 4px;
-  padding: 2px 0;
-  border-bottom: 0.4pt dotted #bbb;
-  font-size: 7.1pt;
+  grid-template-columns: 52% 48%;
+  gap: 5px;
+  padding: 3.5px 0;
+  border-bottom: 0.45pt dotted #bbb;
+  font-size: 7.4pt;
+  line-height: 1.52;
   align-items: start;
+  break-inside: avoid;
 }}
 .model-step:last-child {{ border-bottom: none; }}
-.step-math {{ padding-right: 3px; border-right: 0.6pt solid #aaa; }}
-.step-why {{ font-size: 6.5pt; color: #222; line-height: 1.3; }}
+.step-math {{ padding-right: 4px; border-right: 0.6pt solid #aaa; }}
+.step-why {{ font-size: 6.9pt; color: #222; line-height: 1.45; }}
 .step-why b {{ font-weight: 700; }}
 .workspace {{
-  margin-top: 3px;
+  margin-top: 4px;
   border-top: 0.5pt dashed #888;
 }}
 .wline {{
-  height: 11px;
+  height: 13px;
   border-bottom: 0.45pt dotted #aaa;
 }}
 .sec-label {{
-  font-size: 7.2pt;
+  font-size: 7.7pt;
   font-weight: 700;
-  border-left: 2.2pt solid #222;
-  padding-left: 4px;
-  margin: 4.5px 0 2.5px;
+  border-left: 2.4pt solid #222;
+  padding-left: 5px;
+  margin: 6px 0 3px;
   break-after: avoid;
 }}
 .q-item {{
-  margin-bottom: 3.5px;
-  padding-bottom: 2.5px;
+  margin-bottom: 4.5px;
+  padding-bottom: 3.5px;
   border-bottom: 0.4pt dotted #ccc;
   break-inside: avoid;
-  font-size: 7.3pt;
+  font-size: 7.8pt;
+  line-height: 1.56;
 }}
 .q-item:last-child {{ border-bottom: none; }}
 .q-head {{
   display: flex;
   justify-content: space-between;
   align-items: flex-start;
-  gap: 3px;
+  gap: 4px;
 }}
 .q-text {{ flex: 1; }}
 .q-tags {{
-  font-size: 5.9pt;
+  font-size: 6.1pt;
   color: #333;
   white-space: nowrap;
   display: flex;
-  gap: 2px;
+  gap: 2.5px;
   align-items: center;
 }}
 .opts {{
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 1px 6px;
-  margin: 1.5px 0 0 11px;
-  font-size: 7pt;
+  gap: 3px 8px;
+  margin: 3px 0 0 11px;
+  font-size: 7.9pt;
+  line-height: 1.68;
 }}
 .hint {{
-  font-size: 6.4pt;
+  font-size: 6.8pt;
   color: #333;
-  margin: 1px 0 0 11px;
+  margin: 2.5px 0 0 11px;
   font-style: italic;
+  line-height: 1.48;
 }}
 .ans-box {{
-  border-left: 1.6pt solid #333;
-  padding: 2px 5px;
-  margin: 2px 0 0 8px;
-  font-size: 6.9pt;
+  border-left: 1.7pt solid #333;
+  padding: 3px 6px;
+  margin: 2.5px 0 0 8px;
+  font-size: 7.3pt;
+  line-height: 1.55;
   color: #111;
 }}
 .elim {{
-  font-size: 6.4pt;
+  font-size: 6.8pt;
   color: #222;
-  margin-top: 1px;
+  margin-top: 2px;
+  line-height: 1.45;
 }}
 .cq-box {{
-  border: 0.75pt solid #555;
-  border-radius: 3px;
-  padding: 3.5px 5.5px;
-  margin-bottom: 4px;
-  break-inside: avoid;
-  font-size: 7.1pt;
+  border: 0.8pt solid #555;
+  border-radius: 3.5px;
+  padding: 4.5px 6px;
+  margin-bottom: 5px;
+  break-inside: auto;
+  font-size: 7.5pt;
+  line-height: 1.54;
 }}
-.cq-part {{ margin: 1.5px 0 1.5px 6px; }}
+.cq-part {{
+  margin: 2.5px 0 2px 5px;
+  break-inside: avoid;
+}}
 .diag-table {{
   width: 100%;
   border-collapse: collapse;
-  font-size: 6.6pt;
+  font-size: 6.8pt;
   margin: 3px 0;
 }}
 .diag-table th, .diag-table td {{
@@ -345,51 +387,90 @@ h1.doc-title {{
   text-align: center;
 }}
 .diag-table td:first-child {{ text-align: left; }}
-.span-all {{
-  column-span: all;
-}}
 .motive {{
-  font-size: 6.6pt;
+  font-size: 7.2pt;
   font-style: italic;
-  color: #333;
+  color: #222;
   text-align: center;
-  border-top: 0.6pt dashed #999;
-  border-bottom: 0.6pt dashed #999;
-  padding: 2px 6px;
-  margin: 5px 0;
+  border-top: 0.6pt dashed #888;
+  border-bottom: 0.6pt dashed #888;
+  padding: 3px 8px;
+  margin: 6px 0;
   break-inside: avoid;
 }}
-.katex {{ font-size: 0.96em; }}
-.katex-display {{ margin: 0.2em 0; }}
+.katex {{ font-size: 1.07em; line-height: 1.3; }}
+.katex-display {{ margin: 0.25em 0; }}
 .doodle {{ vertical-align: middle; opacity: 0.85; }}
 .tutor-box {{
-  font-size: 6.8pt;
+  font-size: 7pt;
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
-  gap: 5px;
+  gap: 6px;
   margin-bottom: 6px;
 }}
 .tutor-card {{
-  border: 0.7pt dashed #666;
+  border: 0.8pt dashed #555;
   border-radius: 4px;
-  padding: 3px 5px;
+  padding: 4px 6px;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 4px;
+  gap: 5px;
 }}
-.tutor-card img {{ width: 26px; height: 26px; border: 0.5pt solid #888; }}
+.tutor-card img {{
+  width: 42px;
+  height: 42px;
+  border: 0.6pt solid #666;
+  padding: 1px;
+  flex-shrink: 0;
+}}
 .toc-grid {{
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 2px 10px;
-  font-size: 6.8pt;
+  gap: 2.5px 12px;
+  font-size: 7.1pt;
 }}
 .toc-row {{
   display: flex;
   justify-content: space-between;
+  align-items: center;
+  gap: 4px;
   border-bottom: 0.4pt dotted #bbb;
-  padding: 1px 0;
+  padding: 1.5px 0;
+}}
+.tier-legend {{
+  margin-top: 4px;
+  padding-top: 3px;
+  border-top: 0.5pt dashed #888;
+  font-size: 6.7pt;
+  color: #222;
+  line-height: 1.45;
+}}
+.gh-footer-box {{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  border: 0.8pt dashed #555;
+  border-radius: 4px;
+  padding: 5px 7px;
+  margin-top: 6px;
+  font-size: 6.6pt;
+  line-height: 1.45;
+  break-inside: avoid;
+}}
+.gh-footer-qr {{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-shrink: 0;
+}}
+.gh-footer-qr img {{
+  width: 44px;
+  height: 44px;
+  border: 0.6pt solid #555;
+  padding: 1.5px;
+  background: #fff;
 }}
 """
 
@@ -399,7 +480,6 @@ def esc(s: str) -> str:
 def safe_rich(s: str) -> str:
     """Escape raw < and > (e.g. inside LaTeX $2<x<3$) while preserving simple formatting tags."""
     out = str(s)
-    # Protect allowed tags temporarily
     tokens = {
         "<b>": "\x00B\x00", "</b>": "\x00/B\x00",
         "<i>": "\x00I\x00", "</i>": "\x00/I\x00",
@@ -423,11 +503,16 @@ def clean_rule(s: str) -> str:
 
 def render_edition(data: dict, mode: str) -> str:
     is_teacher = (mode == "teacher")
-    edition_label = "TEACHER MASTER EDITION (পূর্ণাঙ্গ উত্তর ও সমাধান)" if is_teacher else "STUDENT PRACTICE EDITION (স্বয়ংসম্পূর্ণ প্র্যাকটিস শিট)"
+    author_name = data.get("author_name_bn", "আব্দুল্লাহ আল মাহমুদ")
+    author_phone = data.get("author_phone_bn", "০১৪০৪-৭৯৩২০২")
+    repo_url = data.get("github_repo_url", GITHUB_REPO_URL)
+    gh_qr = qr_data_uri(repo_url)
+
+    edition_label = "TEACHER MASTER EDITION" if is_teacher else "STUDENT PRACTICE EDITION"
     subtitle = (
-        "শিক্ষকের জন্য মাস্টার উত্তরমালা: প্রতিটি প্রশ্নের ধাপে ধাপে সমাধান, MCQ অপশন এলিমিনেশন ট্রিক ও নম্বর বণ্টন নোট"
+        "শিক্ষকের পূর্ণাঙ্গ সমাধানপত্র: প্রতিটি প্রশ্নের ধাপে ধাপে বোর্ড-মানের উত্তর ও MCQ শর্টকাট"
         if is_teacher
-        else "লেকচার ছাড়াই প্রথমবার দেখে শেখা + সরাসরি প্র্যাকটিস • কালি ও পৃষ্ঠা সাশ্রয়ী ২-কলাম ডুপ্লেক্স সংস্করণ"
+        else "নিজে নিজে বুঝে নেওয়ার ও হাতে-কলমে চর্চার অনুশীলন খাতা"
     )
 
     parts = [f"""<!DOCTYPE html>
@@ -444,9 +529,9 @@ def render_edition(data: dict, mode: str) -> str:
 <div class="cover-banner">
   <div class="cover-left">
     <div class="badge-row">
-      <span class="pill">NCTB MATH MASTERY</span>
+      <span class="pill">NCTB গণিত চর্চা খাতা</span>
       <span class="pill dash">{esc(data['class_label_bn'])}</span>
-      <span class="pill">{'TEACHER' if is_teacher else 'STUDENT'}</span>
+      <span class="pill">{'শিক্ষক কপি' if is_teacher else 'শিক্ষার্থী কপি'}</span>
       {DOODLE_STAR} {DOODLE_PENCIL} {DOODLE_RULER}
     </div>
     <h1 class="doc-title">{esc(data['chapter_title_bn'])}</h1>
@@ -454,7 +539,8 @@ def render_edition(data: dict, mode: str) -> str:
   </div>
   <div class="cover-right">
     {DOODLE_COMPASS}
-    <div style="font-size:6.2pt;color:#333;">{esc(data['edition_code'])}</div>
+    <div class="author-name">{esc(author_name)}</div>
+    <div class="author-phone">মোবাইল: {esc(author_phone)}</div>
   </div>
 </div>
 
@@ -467,7 +553,7 @@ def render_edition(data: dict, mode: str) -> str:
 </div>
 """]
 
-    # Tutor strip with real QR codes
+    # Tutor strip with larger scannable QR codes
     parts.append('<div class="tutor-box">')
     for tutor in data.get("selected_tutors", []):
         qr_img = qr_data_uri(tutor.get("qr_url", ""))
@@ -475,22 +561,30 @@ def render_edition(data: dict, mode: str) -> str:
         <div class="tutor-card">
           <div>
             <b>{esc(tutor['name_bn'])}</b><br>
-            <span style="font-size:6pt;color:#333;">{esc(tutor['role_bn'])}</span>
+            <span style="font-size:6.2pt;color:#333;">{esc(tutor['role_bn'])}</span>
           </div>
           {'<img src="' + qr_img + '" alt="QR">' if qr_img else ''}
         </div>""")
     parts.append('</div>')
 
-    # Compact Type & Tier Map
-    parts.append('<div class="box" style="margin-bottom:6px;"><div class="box-title"><span>অধ্যায় রোডম্যাপ (Weighted Frequency Score ভিত্তিক ৮টি মূল টাইপ)</span>' + DOODLE_BULB + '</div><div class="toc-grid">')
+    # Compact Type & Tier Map WITH clear plain-Bangla Legend
+    parts.append('<div class="box" style="margin-bottom:6px;"><div class="box-title"><span>অধ্যায় রোডম্যাপ (পরীক্ষার গুরুত্ব অনুযায়ী ৮টি মূল টাইপ)</span>' + DOODLE_BULB + '</div><div class="toc-grid">')
     for t in data["types"]:
-        parts.append(f'<div class="toc-row"><span><b>{esc(t["code"])}:</b> {esc(t["title_bn"])}</span><span><span class="pill">{esc(t["tier"])}</span> স্কোর {t["weighted_score"]}</span></div>')
-    parts.append('</div></div>')
+        parts.append(f'<div class="toc-row"><span><b>{esc(t["code"])}:</b> {esc(t["title_bn"])}</span><span style="white-space:nowrap;"><span class="pill">{esc(t["tier"])}</span> মান {t["weighted_score"]}</span></div>')
+    parts.append("""</div>
+    <div class="tier-legend">
+      <b>টিয়ার ও গুরুত্বমানের অর্থ:</b>
+      <b>Tier A</b> = সর্বোচ্চ গুরুত্ব (পরীক্ষায় সবচেয়ে বেশি আসে) &nbsp;•&nbsp;
+      <b>Tier B</b> = মাঝারি গুরুত্ব (বোর্ড ও ভালো স্কুলের পছন্দের টপিক) &nbsp;•&nbsp;
+      <b>Tier C</b> = মৌলিক ভিত্তি (পরের টাইপ বোঝার জন্য দরকারি)।<br>
+      <i>গুরুত্বমান স্কোর হিসাব:</i> বোর্ড প্রশ্ন (×৩) + শীর্ষ স্কুল ও ক্যাডেট প্রশ্ন (×২) + মূল বইয়ের গুরুত্ব (×২) + গাইড ও অনলাইন প্রশ্নব্যাংক (×১)।
+    </div>
+    </div>""")
 
     if not is_teacher:
-        parts.append('<div class="motive">“গণিত মুখস্থ করার বিষয় নয়—প্রতিটি লাইন কীভাবে আসলো বুঝলেই অর্ধেক ভয় শেষ!” • এই শিটে অনুশীলনের উত্তর নেই; শেষ করে শিক্ষকের মাস্টার শিট দিয়ে মিলিয়ে নাও।</div>')
+        parts.append('<div class="motive">“অঙ্ক মুখস্থ করার দরকার নেই—প্রতিটি লাইন কীভাবে এলো একবার বুঝে নিলে পুরো অধ্যায়টাই সহজ হয়ে যাবে।” &nbsp;•&nbsp; অনুশীলনের উত্তর এই শিটে নেই; নিজে সমাধান করে শিক্ষকের কপি দিয়ে মিলিয়ে নিও।</div>')
     else:
-        parts.append('<div class="motive">গোপনীয় — শুধুমাত্র শিক্ষক/অভিভাবকের যাচাইয়ের জন্য। প্রতিটি MCQ-এর সাথে দ্রুত অপশন বাদ দেওয়ার ট্রিক যুক্ত আছে।</div>')
+        parts.append('<div class="motive">শিক্ষকের মূল সমাধানপত্র — প্রতিটি সৃজনশীল প্রশ্নের পূর্ণাঙ্গ ধাপে ধাপে সমাধান এবং MCQ দ্রুত সমাধানের কৌশল এখানে যুক্ত আছে।</div>')
 
     # Main 2-column vertical-split body
     parts.append('<div class="two-col">')
@@ -506,21 +600,21 @@ def render_edition(data: dict, mode: str) -> str:
             <h2>{esc(t['code'])}: {esc(t['title_bn'])}</h2>
             <div class="type-meta">
               <span class="pill">{esc(t['tier'])}</span>
-              <span>বোর্ড গুরুত্ব স্কোর: {t['weighted_score']}</span>
+              <span>পরীক্ষায় গুরুত্ব: মান {t['weighted_score']}</span>
               <span>• {esc(t['tutor_credit_bn'])}</span>
             </div>
           </div>
-          {'<div class="qr-mini"><div class="qr-label">টিউটর<br>ভিডিও</div><img src="' + tutor_qr + '" alt="Tutor QR"></div>' if tutor_qr else ''}
+          {'<div class="qr-mini"><img src="' + tutor_qr + '" alt="Tutor QR"><div class="qr-label">ভিডিও ক্লাস</div></div>' if tutor_qr else ''}
         </div>
         """)
 
         if not is_teacher:
-            # Prerequisite bridge strip (Drive QR)
+            # Prerequisite bridge strip with larger Drive QR
             if prereq:
                 parts.append(f"""
                 <div class="bridge-strip">
-                  <div><b>বেসিক ভুলে গেলে (স্ক্যান করো):</b> {esc(prereq['label_bn'])}</div>
-                  {'<img src="' + prereq_qr + '" alt="Prereq QR">' if prereq_qr else ''}
+                  <div><b>আগের শ্রেণির বেসিক ঝালাই করো:</b><br>{esc(prereq['label_bn'])}</div>
+                  {'<div class="bridge-qr-wrap"><img src="' + prereq_qr + '" alt="Prereq QR"><div class="qr-label">স্ক্যান করো</div></div>' if prereq_qr else ''}
                 </div>""")
 
             # Mini concept strip
@@ -531,18 +625,18 @@ def render_edition(data: dict, mode: str) -> str:
                 parts.append(f'<div class="concept-line">• {safe_rich(b)}</div>')
             parts.append('</div>')
 
-            # Annotated Model Problem (zero skipped steps!)
+            # Annotated Model Problem — break-inside: auto so columns fill without huge blank gaps!
             mp = t["model_problem"]
-            parts.append('<div class="box">')
+            parts.append('<div class="box model-box">')
             parts.append(f'<div class="box-title"><span>দেখে শেখো (পূর্ণাঙ্গ ভেঙে দেখানো উদাহরণ)</span><span class="pill dash">কোনো ধাপ বাদ নেই</span></div>')
-            parts.append(f'<div class="concept-line" style="margin-bottom:3px;"><b>প্রশ্ন:</b> {safe_rich(mp["question_bn"])}</div>')
+            parts.append(f'<div class="concept-line" style="margin-bottom:4px;"><b>প্রশ্ন:</b> {safe_rich(mp["question_bn"])}</div>')
             for idx, st in enumerate(mp["steps"], 1):
                 parts.append(f"""
                 <div class="model-step">
                   <div class="step-math"><b>{idx}.</b> {safe_rich(st['math_bn'])}</div>
                   <div class="step-why"><b>কীভাবে আসলো:</b> {clean_rule(st['rule_bn'])}</div>
                 </div>""")
-            parts.append(f'<div class="concept-line" style="margin-top:2px;"><b>উত্তর:</b> {safe_rich(mp["answer_bn"])}</div>')
+            parts.append(f'<div class="concept-line" style="margin-top:3px;"><b>উত্তর:</b> {safe_rich(mp["answer_bn"])}</div>')
             parts.append('</div>')
 
             # Half-Solved Bridge Problem
@@ -557,7 +651,6 @@ def render_edition(data: dict, mode: str) -> str:
             # Trap Alert
             parts.append(f'<div class="box trap"><div class="box-title"><span>সতর্কতা বক্স (যেখানে বেশি ভুল হয়)</span>{DOODLE_STAR}</div><div class="concept-line">{safe_rich(t["trap_alert_bn"])}</div></div>')
         else:
-            # In Teacher Edition, show Half-Solved Bridge final solution right at top of Type
             hb = t["half_solved_bridge"]
             parts.append(f'<div class="box dashed"><div class="box-title"><span>হাত ধরে করো — সমাধান</span></div><div class="concept-line"><b>প্রশ্ন:</b> {safe_rich(hb["question_bn"])}</div><div class="ans-box"><b>সমাধান:</b> {safe_rich(hb["teacher_solution_bn"])}</div></div>')
 
@@ -578,7 +671,7 @@ def render_edition(data: dict, mode: str) -> str:
                 if not is_teacher and q.get("hint_bn") and q["difficulty"] == "hard":
                     parts.append(f'<div class="hint">হিন্ট: {safe_rich(q["hint_bn"])}</div>')
                 if is_teacher:
-                    parts.append(f'<div class="ans-box"><b>সঠিক উত্তর: ({q["correct_option"]})</b> — {safe_rich(q["teacher_solution_bn"])}<div class="elim"><b>অপশন এলিমিনেশন ট্রিক:</b> {safe_rich(q["elimination_trick_bn"])}</div></div>')
+                    parts.append(f'<div class="ans-box"><b>সঠিক উত্তর: ({q["correct_option"]})</b> — {safe_rich(q["teacher_solution_bn"])}<div class="elim"><b>অপশন বাদ দেওয়ার কৌশল:</b> {safe_rich(q["elimination_trick_bn"])}</div></div>')
                 parts.append('</div>')
 
         # Short Questions
@@ -608,21 +701,21 @@ def render_edition(data: dict, mode: str) -> str:
                 parts.append('<div class="cq-box">')
                 parts.append(f'<div class="q-head"><div class="q-text">{"" if is_teacher else "☐ "}<b>{esc(q["id"])}. উদ্দীপক:</b> {safe_rich(q["stem_bn"])}</div><div class="q-tags"><span class="pill">{diff_bn}</span><span>{esc(q.get("time_target","18m"))}</span></div></div>')
                 for p_item in q["parts"]:
-                    parts.append(f'<div class="cq-part"><b>({p_item["label"]})</b> {safe_rich(p_item["question_bn"])} <span style="font-size:6pt;color:#444;">[{p_item["marks"]}]</span></div>')
+                    parts.append(f'<div class="cq-part"><b>({p_item["label"]})</b> {safe_rich(p_item["question_bn"])} <span style="font-size:6.2pt;color:#444;">[{p_item["marks"]}]</span>')
                     if is_teacher:
                         parts.append(f'<div class="ans-box">{safe_rich(p_item["teacher_solution_bn"])}</div>')
+                    parts.append('</div>')
                 if not is_teacher and q.get("hint_bn"):
                     parts.append(f'<div class="hint">হিন্ট: {safe_rich(q["hint_bn"])}</div>')
                 parts.append('</div>')
 
-        # Micro motivation after selected types
         if not is_teacher and t.get("motivation_bn"):
             parts.append(f'<div class="motive">{DOODLE_STAR} {esc(t["motivation_bn"])}</div>')
 
-    # Chapter Mixed Challenge Set
+    # Chapter Mixed Challenge Set — STRICTLY NO HINTS!
     mixed = data.get("mixed_challenge", {})
     if mixed:
-        parts.append(f'<div class="type-header"><div><h2>{esc(mixed["title_bn"])}</h2><div class="type-meta"><span class="pill">INTERLEAVED</span><span>একাধিক টাইপ মিশ্রিত পরীক্ষার প্রস্তুতি</span></div></div>{DOODLE_COMPASS}</div>')
+        parts.append(f'<div class="type-header"><div><h2>{esc(mixed["title_bn"])}</h2><div class="type-meta"><span class="pill">মিক্সড টেস্ট</span><span>সব টাইপ মিশিয়ে পরীক্ষার প্রস্তুতি (কোনো হিন্ট নেই)</span></div></div>{DOODLE_COMPASS}</div>')
         for q in mixed.get("mcqs", []):
             diff_bn = DIFF_LABELS.get(q["difficulty"], q["difficulty"])
             parts.append(f'<div class="q-item"><div class="q-head"><div class="q-text">{"" if is_teacher else "☐ "}<b>{esc(q["id"])}.</b> {safe_rich(q["stem_bn"])}</div><div class="q-tags"><span class="pill">{diff_bn}</span></div></div>')
@@ -633,22 +726,23 @@ def render_edition(data: dict, mode: str) -> str:
                 parts.append(f'<div style="{style}">({k}) {safe_rich(q["options"][k])}{mark}</div>')
             parts.append('</div>')
             if is_teacher:
-                parts.append(f'<div class="ans-box"><b>সঠিক উত্তর: ({q["correct_option"]})</b> — {safe_rich(q["teacher_solution_bn"])}<div class="elim"><b>অপশন এলিমিনেশন ট্রিক:</b> {safe_rich(q["elimination_trick_bn"])}</div></div>')
+                parts.append(f'<div class="ans-box"><b>সঠিক উত্তর: ({q["correct_option"]})</b> — {safe_rich(q["teacher_solution_bn"])}<div class="elim"><b>অপশন বাদ দেওয়ার কৌশল:</b> {safe_rich(q["elimination_trick_bn"])}</div></div>')
             parts.append('</div>')
         for q in mixed.get("cqs", []):
             diff_bn = DIFF_LABELS.get(q["difficulty"], q["difficulty"])
             parts.append(f'<div class="cq-box"><div class="q-head"><div class="q-text">{"" if is_teacher else "☐ "}<b>{esc(q["id"])}. উদ্দীপক:</b> {safe_rich(q["stem_bn"])}</div><div class="q-tags"><span class="pill">{diff_bn}</span></div></div>')
             for p_item in q["parts"]:
-                parts.append(f'<div class="cq-part"><b>({p_item["label"]})</b> {safe_rich(p_item["question_bn"])} <span style="font-size:6pt;color:#444;">[{p_item["marks"]}]</span></div>')
+                parts.append(f'<div class="cq-part"><b>({p_item["label"]})</b> {safe_rich(p_item["question_bn"])} <span style="font-size:6.2pt;color:#444;">[{p_item["marks"]}]</span>')
                 if is_teacher:
                     parts.append(f'<div class="ans-box">{safe_rich(p_item["teacher_solution_bn"])}</div>')
+                parts.append('</div>')
             parts.append('</div>')
 
     # Self-Diagnostic & Mistake Decoder (Student Sheet only!)
     if not is_teacher:
         parts.append("""
         <div class="box" style="margin-top:6px;">
-          <div class="box-title"><span>আমার দুর্বলতা ট্র্যাকার (Self-Diagnostic &amp; Mistake Decoder)</span>""" + DOODLE_BULB + """</div>
+          <div class="box-title"><span>আমার দুর্বলতা ট্র্যাকার (নিজেকে যাচাই করো)</span>""" + DOODLE_BULB + """</div>
           <table class="diag-table">
             <thead>
               <tr>
@@ -664,26 +758,29 @@ def render_edition(data: dict, mode: str) -> str:
             <tbody>
         """)
         for t in data["types"]:
-            parts.append(f'<tr><td><b>{esc(t["code"])}</b></td><td>☐</td><td>☐</td><td>☐</td><td style="font-size:5.7pt;">সূত্র / চিহ্ন / প্রশ্ন / সময়</td><td>___/___</td><td>___/___</td></tr>')
+            parts.append(f'<tr><td><b>{esc(t["code"])}</b></td><td>☐</td><td>☐</td><td>☐</td><td style="font-size:5.9pt;">সূত্র / চিহ্ন / প্রশ্ন / সময়</td><td>___/___</td><td>___/___</td></tr>')
         parts.append("""
             </tbody>
           </table>
-          <div style="font-size:6.4pt;margin-top:3px;"><b>ভুলের কোড:</b> (ক) সূত্র মনে ছিল না &nbsp; (খ) চিহ্ন/হিসাব ভুল &nbsp; (গ) প্রশ্ন বুঝতে ভুল &nbsp; (ঘ) সময় কম</div>
-          <div style="font-size:6.7pt;margin-top:5px;border-top:0.6pt dashed #777;padding-top:3px;"><b>শিক্ষকের কুইক চেক নোট:</b> _________________________________________________ &nbsp; <b>স্বাক্ষর:</b> ___________</div>
+          <div style="font-size:6.5pt;margin-top:3px;"><b>ভুলের কোড:</b> (ক) সূত্র মনে ছিল না &nbsp; (খ) চিহ্ন/হিসাব ভুল &nbsp; (গ) প্রশ্ন বুঝতে ভুল &nbsp; (ঘ) সময় কম</div>
+          <div style="font-size:6.8pt;margin-top:5px;border-top:0.6pt dashed #777;padding-top:3px;"><b>শিক্ষকের মন্তব্য:</b> _________________________________________________ &nbsp; <b>স্বাক্ষর:</b> ___________</div>
         </div>
         """)
 
-    # Footer attention summary strip (inside two-col to avoid orphan trailing page)
-    parts.append("""
-    <div class="box dashed" style="margin-top:5px;font-size:6.2pt;line-height:1.35;">
-      <b>Cross-Chapter Attention সংযোগ:</b>
-      অধ্যায় ২: সেট ও ফাংশন (0.85) • অধ্যায় ৩: বীজগণিতীয় রাশি (0.78) • অধ্যায় ৪: সূচক ও লগারিদম (0.81) • অধ্যায় ১৩: সসীম ধারা (0.62) • উচ্চতর গণিত অধ্যায় ১ (0.88)।
-      <br><b>লাইসেন্স:</b> MIT Open Education Resource • GitHub: <code>spacepirate00001/nctb-math-mastery-notebooks</code>
+    # Footer: Cross-Chapter Attention + MIT License + GitHub QR Code + Contribution Callout
+    parts.append(f"""
+    <div class="gh-footer-box">
+      <div>
+        <b>পরবর্তী যে অধ্যায়গুলোতে এই অধ্যায়টি কাজে লাগবে:</b>
+        অধ্যায় ২: সেট ও ফাংশন • অধ্যায় ৩: বীজগণিতীয় রাশি • অধ্যায় ৪: সূচক ও লগারিদম • অধ্যায় ১৩: সসীম ধারা • উচ্চতর গণিত অধ্যায় ১।<br>
+        <b>প্রস্তুতকারক:</b> {esc(author_name)} ({esc(author_phone)}) &nbsp;•&nbsp; <b>লাইসেন্স:</b> MIT Open Education Resource<br>
+        <b>নতুন উৎস বা নতুন নিয়ম সংযোজন করে সহযোগিতা করুন।</b>
+      </div>
+      {'<div class="gh-footer-qr"><img src="' + gh_qr + '" alt="GitHub QR"><div class="qr-label">GitHub স্ক্যান</div></div>' if gh_qr else ''}
     </div>
     """)
 
-    # Close two-col
-    parts.append('</div>')
+    parts.append('</div>')  # close two-col
 
     parts.append("""
 <script>
