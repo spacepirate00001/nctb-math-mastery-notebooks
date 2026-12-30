@@ -1,0 +1,11 @@
+{
+  "schema_version": "1.0",
+  "project": "nctb-math-mastery-notebooks",
+  "updated_at": "2026-12-30T04:00:00Z",
+  "weighting_policy": {
+    "board_exam": 3,
+    "top_school_or_cadet": 2,
+    "guide_or_online_note": 1
+  },
+  "sources": []
+}
