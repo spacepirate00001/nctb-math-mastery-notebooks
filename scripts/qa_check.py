@@ -1,22 +1,24 @@
 #!/usr/bin/env python3
 """
-qa_check.py (v2.0) — 1-Command Automated Quality Gate for NCTB Math Mastery Notebooks.
+qa_check.py (v2.2) — 1-Command Automated Quality Gate for NCTB Math Mastery Notebooks.
 
 Checks every chapter JSON (and optionally built PDFs) BEFORE publishing:
-  1. Zero Bengali digits (০–৯) anywhere in JSON.
+  1. Zero Bengali digits (০–৯) and zero full-width Unicode digits (０–９) anywhere in JSON.
   2. KaTeX '$' parity (no odd unescaped '$' in any string) + bare Bangla Unicode inside $...$ outside \\text{...}.
   3. Zero raw Markdown '**...**' outside verification_suite.
   4. Duplicate consecutive Bangla words (length >= 3), excluding valid Bangla reduplications.
   5. MCQ integrity: exact keys {ক, খ, গ, ঘ}, 4 distinct options, valid correct_option,
      no 3 identical consecutive keys, no 8-long deterministic ক,খ,গ,ঘ cycle,
-     balanced key distribution (max - min <= max(4, ceil(N * 0.14))).
-  6. Zero hints in mixed_challenge (hint_bn absent/empty).
-  7. Source & QR hygiene: every MCQ/SQ/CQ has a [...] source tag; no playlist?list= in per-type tutor_qr_url;
-     prerequisite_bridge.qr_url uses HTTPS when present.
-  8. v2.0 schema validation (when present): find_mistake, readiness_check, teacher_class_planner,
-     cheat_sheet.quick_values_bn, cheat_sheet.decision_flowchart, cumulative_review, visual_block.kind.
-  9. With --check-pdfs: verify all 4 canonical PDFs exist, A4 size (594.96 x 841.92 pts),
-     report page counts & even/odd parity, and confirm output/dec/ is gitignored.
+     balanced key distribution, valid distractor_traps_bn (no correct_option key inside traps),
+     and >= 2 multiple-completion (i, ii, iii) MCQs per chapter.
+  6. Per-Type over-starring cap: <= 50% of practice questions (MCQ + SQ + CQ) may have ★/★★.
+  7. Zero hints in mixed_challenge (hint_bn absent/empty).
+  8. Source & QR hygiene + global source quorum summary (nctb_anchor >= 1, Tier-2 >= 3).
+  9. v2.2 schema validation (find_mistake, readiness_check, teacher_class_planner,
+     cheat_sheet.quick_values_bn, cheat_sheet.decision_flowchart, cumulative_review, 25 visual kinds).
+ 10. With --check-pdfs: verify all 6 canonical PDFs (STU/TCH/SUG × Normal/DEC), A4 size,
+     exact 2 pages for SUG/SUG_DEC, zero Answer-Key leak on STU_DEC/SUG_DEC, even Student PDFs,
+     sparse-page check, and output/dec/ gitignore.
 """
 import argparse
 import collections
@@ -30,6 +32,7 @@ from pathlib import Path
 
 REPO = Path("/home/antigravity/nctb-math-mastery-notebooks")
 BN_DIGITS = set("০১২৩৪৫৬৭৮৯")
+FULLWIDTH_DIGIT_RE = re.compile(r"[\uFF10-\uFF19]")
 VALID_KEYS = {"ক", "খ", "গ", "ঘ"}
 ALLOWED_VISUAL_KINDS = {
     "tree_diagram",
@@ -44,6 +47,20 @@ ALLOWED_VISUAL_KINDS = {
     "algebra_area_model",
     "geometry_diagram",
     "decision_flowchart",
+    # v2.2 B&W parametric SVG renderers
+    "rect_with_border",
+    "cross_roads",
+    "nested_border",
+    "tile_grid",
+    "rect_with_diagonal",
+    "square_and_rect",
+    "triangle_height",
+    "cuboid_3d",
+    "power_chain",
+    "venn_three",
+    "histogram_svg",
+    "pie_chart_svg",
+    "linear_graph_svg",
 }
 VALID_BN_REDUPLICATIONS = {
     "মুখে", "ধাপে", "আলাদা", "একে", "ছোট", "বড়", "বড়", "এক", "সাথে", "পাশে",
@@ -106,8 +123,10 @@ def build_expected_pdf_names(data: dict, ch_dir: Path) -> dict[str, str]:
     return {
         "student_normal": f"STU_{c_tag}_{subj_code}_{ch_tag}_{short_title}.pdf",
         "teacher_normal": f"TCH_{c_tag}_{subj_code}_{ch_tag}_{short_title}.pdf",
+        "suggestion_normal": f"SUG_{c_tag}_{subj_code}_{ch_tag}_{short_title}.pdf",
         "student_dec": f"STU_{c_tag}_{subj_code}_{ch_tag}_DEC_{short_title}.pdf",
         "teacher_dec": f"TCH_{c_tag}_{subj_code}_{ch_tag}_DEC_{short_title}.pdf",
+        "suggestion_dec": f"SUG_{c_tag}_{subj_code}_{ch_tag}_DEC_{short_title}.pdf",
     }
 
 
@@ -123,10 +142,13 @@ def check_chapter(ch_dir: Path, check_pdfs: bool = False, strict_katex: bool = F
     raw_text = content_path.read_text(encoding="utf-8")
     data = json.loads(raw_text)
 
-    # 1. Zero Bengali digits anywhere in JSON
+    # 1. Zero Bengali digits & zero full-width digits anywhere in JSON
     bn_hits = sum(1 for c in raw_text if c in BN_DIGITS)
     if bn_hits:
         errors.append(f"Found {bn_hits} Bengali digit(s) (০–৯) in {content_path.name}")
+    fw_hits = len(FULLWIDTH_DIGIT_RE.findall(raw_text))
+    if fw_hits:
+        errors.append(f"Found {fw_hits} full-width Unicode digit(s) in {content_path.name}")
 
     # 2, 3, 4: KaTeX parity, bare Bangla in math, raw Markdown **, duplicate Bangla words
     odd_dollar_paths = []
@@ -189,6 +211,12 @@ def check_chapter(ch_dir: Path, check_pdfs: bool = False, strict_katex: bool = F
                 if not (1 <= fm["mistake_step"] <= len(fm["flawed_steps_bn"])):
                     errors.append(f"{tid}.find_mistake mistake_step={fm['mistake_step']} out of range")
 
+        type_qs = list(t.get("mcqs", [])) + list(t.get("short_questions", [])) + list(t.get("cqs", []))
+        if type_qs:
+            starred = sum(1 for q in type_qs if str(q.get("priority_badge") or "").strip() in ("★", "★★"))
+            if starred > 0 and (starred / len(type_qs)) > 0.50:
+                errors.append(f"{tid}: Over-starred ({starred}/{len(type_qs)} > 50% of questions have ★/★★)")
+
         for q in t.get("mcqs", []):
             all_mcqs.append((tid, q))
             if not SOURCE_TAG_RE.search(q.get("stem_bn", "")):
@@ -217,8 +245,9 @@ def check_chapter(ch_dir: Path, check_pdfs: bool = False, strict_katex: bool = F
         if q.get("hint_bn"):
             errors.append(f"Hint leaked in cumulative_review {q.get('id','?')}")
 
-    # MCQ integrity checks
+    # MCQ integrity checks (incl. distractor_traps_bn & i, ii, iii quota)
     seq = []
+    i3_count = 0
     for scope, q in all_mcqs:
         qid = q.get("id", "?")
         opts = q.get("options") or {}
@@ -233,6 +262,23 @@ def check_chapter(ch_dir: Path, check_pdfs: bool = False, strict_katex: bool = F
             errors.append(f"MCQ {qid} invalid correct_option: {ans!r}")
         else:
             seq.append(ans)
+        # Validate distractor_traps_bn when present as dict
+        traps = q.get("distractor_traps_bn")
+        if isinstance(traps, dict):
+            bad_k = set(traps.keys()) - VALID_KEYS
+            if bad_k:
+                errors.append(f"MCQ {qid} distractor_traps_bn has invalid keys: {sorted(bad_k)}")
+            if ans in traps:
+                errors.append(f"MCQ {qid} distractor_traps_bn includes correct_option '{ans}'")
+        # Count multiple-completion (i, ii, iii) MCQs
+        stmts = q.get("statements_bn")
+        stem = str(q.get("stem_bn", ""))
+        if (isinstance(stmts, list) and len(stmts) >= 3) or (("i." in stem or "(i)" in stem) and ("ii." in stem or "(ii)" in stem)):
+            i3_count += 1
+
+    info["i3_count"] = i3_count
+    if i3_count < 2:
+        errors.append(f"Multiple-completion (i, ii, iii) MCQ quota not met: found {i3_count}, need >= 2")
 
     if seq:
         counts = collections.Counter(seq)
@@ -288,7 +334,7 @@ def check_chapter(ch_dir: Path, check_pdfs: bool = False, strict_katex: bool = F
         if not df.get("branches") or not isinstance(df["branches"], list):
             errors.append("cheat_sheet.decision_flowchart must have non-empty branches list")
 
-    # 9. Optional PDF verification
+    # 10. Optional PDF verification (6 canonical PDFs)
     if check_pdfs:
         fnames = build_expected_pdf_names(data, ch_dir)
         out_dir = ch_dir / "output"
@@ -297,8 +343,10 @@ def check_chapter(ch_dir: Path, check_pdfs: bool = False, strict_katex: bool = F
         for label, path in [
             ("STU", out_dir / fnames["student_normal"]),
             ("TCH", out_dir / fnames["teacher_normal"]),
+            ("SUG", out_dir / fnames["suggestion_normal"]),
             ("STU_DEC", dec_dir / fnames["student_dec"]),
             ("TCH_DEC", dec_dir / fnames["teacher_dec"]),
+            ("SUG_DEC", dec_dir / fnames["suggestion_dec"]),
         ]:
             if not path.exists():
                 errors.append(f"Missing PDF: {path.name}")
@@ -312,50 +360,59 @@ def check_chapter(ch_dir: Path, check_pdfs: bool = False, strict_katex: bool = F
                 errors.append(f"Non-A4 PDF {path.name}: {psize}")
             pdf_summary.append(f"{label}={pages}p({'E' if pages%2==0 else 'O'})")
             is_student = label.startswith("STU")
+            is_sug = label.startswith("SUG")
             if is_student and pages % 2 == 1:
                 warnings.append(f"Odd Student PDF page count: {path.name} ({pages}p)")
-            # Fast sparse/mergeable page audit (non-final 1-col stubs & mergeable trailing pages)
-            try:
-                import tempfile
-                from PIL import Image
-                with tempfile.TemporaryDirectory() as tmp:
-                    pfx = str(Path(tmp) / "p")
-                    subprocess.run(["pdftoppm", "-png", "-r", "60", str(path), pfx], check=True)
-                    imgs = sorted(Path(tmp).glob("p*.png"))
-                    stats = []
-                    for idx, img_p in enumerate(imgs, 1):
-                        im = Image.open(img_p).convert("L")
-                        w, h = im.size
-                        crop = im.crop((0, int(h * 0.03), w, int(h * 0.93)))
-                        cw, ch = crop.size
-                        px = crop.load()
-                        l_max = 0
-                        r_max = 0
-                        max_y = 0
-                        for y in range(ch):
-                            lc = sum(1 for x in range(0, cw // 2 - 6, 3) if px[x, y] < 140)
-                            rc = sum(1 for x in range(cw // 2 + 6, cw, 3) if px[x, y] < 140)
-                            if lc >= 3:
-                                l_max = y
-                            if rc >= 3:
-                                r_max = y
-                            if lc + rc >= 4:
-                                max_y = y
-                        stats.append((idx, max_y / ch * 100.0, l_max / ch * 100.0, r_max / ch * 100.0))
-                    # Non-final 1-column stubs
-                    for pnum, _, lf, rf in stats[:-1]:
-                        if lf < 55.0 and rf < 10.0:
-                            warnings.append(f"Sparse 1-col stub in {path.name} p{pnum} (L={lf:.0f}%, R={rf:.0f}%)")
-                    # Mergeable trailing pair (skip if last page is a Dot-Grid Rough Sheet)
-                    if len(stats) >= 2:
-                        last_txt = subprocess.check_output(["pdftotext", "-f", str(pages), "-l", str(pages), str(path), "-"], text=True)
-                        if "Dot-Grid" not in last_txt:
-                            p1, y1, _, _ = stats[-2]
-                            p2, y2, _, _ = stats[-1]
-                            if (y1 + y2) <= 90.0:
-                                warnings.append(f"Mergeable trailing pages in {path.name}: p{p1}({y1:.0f}%)+p{p2}({y2:.0f}%)")
-            except Exception as exc:
-                warnings.append(f"Could not run sparsity check on {path.name}: {exc}")
+            if is_sug and pages != 2:
+                errors.append(f"SUG PDF must be exact 2 pages: {path.name} ({pages}p)")
+            # Strict DEC privacy check: zero Answer-Key QR or answer_key.md text
+            if label in ("STU_DEC", "SUG_DEC"):
+                dec_txt = subprocess.check_output(["pdftotext", str(path), "-"], text=True)
+                if "স্ব-যাচাই উত্তরপত্র" in dec_txt or "answer_key.md" in dec_txt:
+                    errors.append(f"DEC Answer-Key leak detected in {path.name}!")
+            # Fast sparse/mergeable page audit (skip SUG which uses fixed 2p grid)
+            if not is_sug:
+                try:
+                    import tempfile
+                    from PIL import Image
+                    with tempfile.TemporaryDirectory() as tmp:
+                        pfx = str(Path(tmp) / "p")
+                        subprocess.run(["pdftoppm", "-png", "-r", "60", str(path), pfx], check=True)
+                        imgs = sorted(Path(tmp).glob("p*.png"))
+                        stats = []
+                        for idx, img_p in enumerate(imgs, 1):
+                            im = Image.open(img_p).convert("L")
+                            w, h = im.size
+                            crop = im.crop((0, int(h * 0.03), w, int(h * 0.93)))
+                            cw, ch = crop.size
+                            px = crop.load()
+                            l_max = 0
+                            r_max = 0
+                            max_y = 0
+                            for y in range(ch):
+                                lc = sum(1 for x in range(0, cw // 2 - 6, 3) if px[x, y] < 140)
+                                rc = sum(1 for x in range(cw // 2 + 6, cw, 3) if px[x, y] < 140)
+                                if lc >= 3:
+                                    l_max = y
+                                if rc >= 3:
+                                    r_max = y
+                                if lc + rc >= 4:
+                                    max_y = y
+                            stats.append((idx, max_y / ch * 100.0, l_max / ch * 100.0, r_max / ch * 100.0))
+                        # Non-final 1-column stubs
+                        for pnum, _, lf, rf in stats[:-1]:
+                            if lf < 55.0 and rf < 10.0:
+                                warnings.append(f"Sparse 1-col stub in {path.name} p{pnum} (L={lf:.0f}%, R={rf:.0f}%)")
+                        # Mergeable trailing pair (skip if last page is a Dot-Grid Rough Sheet)
+                        if len(stats) >= 2:
+                            last_txt = subprocess.check_output(["pdftotext", "-f", str(pages), "-l", str(pages), str(path), "-"], text=True)
+                            if "Dot-Grid" not in last_txt:
+                                p1, y1, _, _ = stats[-2]
+                                p2, y2, _, _ = stats[-1]
+                                if (y1 + y2) <= 90.0:
+                                    warnings.append(f"Mergeable trailing pages in {path.name}: p{p1}({y1:.0f}%)+p{p2}({y2:.0f}%)")
+                except Exception as exc:
+                    warnings.append(f"Could not run sparsity check on {path.name}: {exc}")
         info["pdfs"] = " ".join(pdf_summary)
 
         # Ensure output/dec/ is gitignored if inside REPO
@@ -370,11 +427,23 @@ def check_chapter(ch_dir: Path, check_pdfs: bool = False, strict_katex: bool = F
     return errors, warnings, info
 
 
+def check_source_quorum() -> tuple[bool, str]:
+    reg_path = REPO / "sources/source_registry.json"
+    if not reg_path.exists():
+        return False, "Missing sources/source_registry.json"
+    sr = json.loads(reg_path.read_text(encoding="utf-8"))
+    srcs = sr.get("sources", [])
+    nctb = sum(1 for s in srcs if s.get("category") == "nctb_anchor")
+    tier2 = sum(1 for s in srcs if s.get("category") in ("board_exam", "top_school_or_cadet", "guide_or_online_note"))
+    ok = (nctb >= 1 and tier2 >= 3)
+    return ok, f"total={len(srcs)} | nctb_anchor={nctb} (>=1) | tier2_sources={tier2} (>=3)"
+
+
 def main():
     parser = argparse.ArgumentParser(description="Automated QA gate for NCTB Math Mastery Notebooks")
     parser.add_argument("--chapter-dir", help="Single chapter directory to check")
     parser.add_argument("--all", action="store_true", help="Check all chapters under chapters/")
-    parser.add_argument("--check-pdfs", action="store_true", help="Verify all 4 A4 PDFs and DEC gitignore")
+    parser.add_argument("--check-pdfs", action="store_true", help="Verify all 6 A4 PDFs, exact 2p SUG, DEC privacy, and DEC gitignore")
     parser.add_argument("--strict-katex", action="store_true", help="Treat bare Bangla in $...$ as errors")
     args = parser.parse_args()
 
@@ -401,14 +470,19 @@ def main():
         status = "PASS" if not errs else "FAIL"
         label = t.relative_to(REPO) if t.resolve().is_relative_to(REPO.resolve()) else t
         pdf_str = f" | {info['pdfs']}" if info.get("pdfs") else ""
-        mcq_str = f" | MCQs={info.get('mcq_count',0)}" if info.get("mcq_count") else ""
+        mcq_str = f" | MCQs={info.get('mcq_count',0)}(i3={info.get('i3_count',0)})" if info.get("mcq_count") else ""
         print(f"[{status}] {label}{mcq_str}{pdf_str} (err={len(errs)}, warn={len(warns)})")
         for e in errs:
             print(f"  [ERROR] {e}")
         for w in warns:
             print(f"  [WARN]  {w}")
 
-    print(f"\nQA SUMMARY: {len(targets)} chapter(s) checked | {total_errors} error(s) | {total_warnings} warning(s)")
+    q_ok, q_msg = check_source_quorum()
+    print(f"\nSOURCE QUORUM: {'PASS' if q_ok else 'FAIL'} | {q_msg}")
+    if not q_ok:
+        total_errors += 1
+
+    print(f"QA SUMMARY: {len(targets)} chapter(s) checked | {total_errors} error(s) | {total_warnings} warning(s)")
     sys.exit(1 if total_errors else 0)
 
 

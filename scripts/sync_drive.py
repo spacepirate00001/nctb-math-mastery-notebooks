@@ -187,10 +187,12 @@ def main():
     normal_pdfs = [
         out_dir / f"STU_{prefix_key}_{short_title}.pdf",
         out_dir / f"TCH_{prefix_key}_{short_title}.pdf",
+        out_dir / f"SUG_{prefix_key}_{short_title}.pdf",
     ]
     dec_pdfs = [
         out_dir / "dec" / f"STU_{prefix_key}_DEC_{short_title}.pdf",
         out_dir / "dec" / f"TCH_{prefix_key}_DEC_{short_title}.pdf",
+        out_dir / "dec" / f"SUG_{prefix_key}_DEC_{short_title}.pdf",
     ]
 
     reg = json.loads(REG_PATH.read_text(encoding="utf-8"))

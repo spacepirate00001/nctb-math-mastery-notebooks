@@ -1,7 +1,7 @@
 {
   "chapter": "class-08/ch-01-patterns",
-  "total_math_checks": 38,
-  "passed_checks": 38,
+  "total_math_checks": 42,
+  "passed_checks": 42,
   "failed_checks": 0,
   "schema_errors": [],
   "status": "PASS",
@@ -309,6 +309,38 @@
       "passed": true,
       "got": "613",
       "expected": "613"
+    },
+    {
+      "id": "C8-V39",
+      "desc": "M.5 (ii): 20th term of 4k+1 = 81",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "81",
+      "expected": "81"
+    },
+    {
+      "id": "C8-V40",
+      "desc": "M.5 (iii): sum first 10 terms of 4n+1 = 230",
+      "kind": "series_sum",
+      "passed": true,
+      "got": "230",
+      "expected": "230"
+    },
+    {
+      "id": "C8-V41",
+      "desc": "M.6 (iii): 65 = 1^2+8^2 = 4^2+7^2",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "0",
+      "expected": "0"
+    },
+    {
+      "id": "C8-V42",
+      "desc": "M.7 (ii): 10th Fibonacci term (0-indexed F_9) = 34",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "34",
+      "expected": "34"
     }
   ]
 }

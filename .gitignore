@@ -5,3 +5,4 @@ __pycache__/
 *.tmp
 scratch_png/
 chapters/**/output/dec/
+.telegram/

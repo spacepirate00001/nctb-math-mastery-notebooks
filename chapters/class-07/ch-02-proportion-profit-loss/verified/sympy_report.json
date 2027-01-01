@@ -1,7 +1,7 @@
 {
   "chapter": "class-07/ch-02-proportion-profit-loss",
-  "total_math_checks": 48,
-  "passed_checks": 48,
+  "total_math_checks": 55,
+  "passed_checks": 55,
   "failed_checks": 0,
   "schema_errors": [],
   "status": "PASS",
@@ -389,6 +389,62 @@
       "passed": true,
       "got": "360",
       "expected": "360"
+    },
+    {
+      "id": "C7-2-V49",
+      "desc": "M.7(iii): reverse 15:12:8 check",
+      "kind": "ratio_simplify",
+      "passed": true,
+      "got": "[15, 12, 8]",
+      "expected": "[15, 12, 8]"
+    },
+    {
+      "id": "C7-2-V50",
+      "desc": "M.8(ii): 1500 + 4% VAT = 1560",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "1560",
+      "expected": "1560"
+    },
+    {
+      "id": "C7-2-V51",
+      "desc": "M.8(iii): 105 - 90 = 15",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "15",
+      "expected": "15"
+    },
+    {
+      "id": "C7-2-V52",
+      "desc": "M.9(i): 54 * 5/18 = 15",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "15",
+      "expected": "15"
+    },
+    {
+      "id": "C7-2-V53",
+      "desc": "M.9(ii): 1/20 - 1/30 = 1/60",
+      "kind": "fraction_op",
+      "passed": true,
+      "got": "1/60",
+      "expected": "1/60"
+    },
+    {
+      "id": "C7-2-V54",
+      "desc": "T5 back_check: (36/5)*(1/24+1/16) + 4/16 = 1",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "1",
+      "expected": "1"
+    },
+    {
+      "id": "C7-2-V55",
+      "desc": "T6 back_check: 15/20 + 15/30 - 15/60 = 1",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "1",
+      "expected": "1"
     }
   ]
 }

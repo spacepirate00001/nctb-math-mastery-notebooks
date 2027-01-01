@@ -6,6 +6,7 @@
   "github_repo_url": "https://github.com/spacepirate00001/nctb-math-mastery-notebooks",
   "class_label_bn": "7ম শ্রেণি • গণিত",
   "chapter_title_bn": "অধ্যায় 1: মূলদ ও অমূলদ সংখ্যা",
+  "marks_distribution_2027_bn": "2027 মানবণ্টন (100): 50 CQ (5/8) + 20 SQ (10/15) + 30 MCQ • ক-বিভাগ: অধ্যায় 1 থেকে 1টি CQ, 4-5টি MCQ ও 2-3টি SQ",
   "selected_tutors": [
     {
       "name_bn": "রাকিব ভাই (Rakib's Classroom)",
@@ -93,7 +94,8 @@
             "rule_bn": "√576 = 24।"
           }
         ],
-        "answer_bn": "243 এবং 1000 পূর্ণবর্গ নয়।"
+        "answer_bn": "243 এবং 1000 পূর্ণবর্গ নয়।",
+        "back_check_bn": "$40^2 = 1600$ ও $24^2 = 576$ পূর্ণবর্গ; কিন্তু $15^2 = 225 < 243 < 256 = 16^2$ ও $31^2 = 961 < 1000 < 1024 = 32^2$।"
       },
       "half_solved_bridge": {
         "question_bn": "28900 সংখ্যাটির বর্গমূলে কয়টি অঙ্ক থাকবে? [অনুশীলন]",
@@ -118,7 +120,14 @@
           },
           "correct_option": "খ",
           "teacher_solution_bn": "পূর্ণবর্গ সংখ্যার একক স্থানে 2, 3, 7 বা 8 থাকে না।",
-          "elimination_trick_bn": "2²=4, 5²=25, 3²=9 — শুধু 7 বাকি!"
+          "elimination_trick_bn": "2²=4, 5²=25, 3²=9 — শুধু 7 বাকি!",
+          "priority_badge": "★★",
+          "is_tricky": false,
+          "distractor_traps_bn": {
+            "ক": "$2^2 = 4$ এবং $8^2 = 64$, তাই একক অঙ্ক 4 থাকতে পারে।",
+            "গ": "$3^2 = 9$ এবং $7^2 = 49$, তাই একক অঙ্ক 9 থাকতে পারে।",
+            "ঘ": "$5^2 = 25$, তাই একক অঙ্ক 5 থাকতে পারে।"
+          }
         },
         {
           "id": "1.2",
@@ -133,7 +142,14 @@
           },
           "correct_option": "গ",
           "teacher_solution_bn": "$13 \\times 13 = 169$।",
-          "elimination_trick_bn": "শেষ অঙ্ক $3\\times 3 = 9$!"
+          "elimination_trick_bn": "শেষ অঙ্ক $3\\times 3 = 9$!",
+          "priority_badge": "",
+          "is_tricky": false,
+          "distractor_traps_bn": {
+            "ক": "$14^2 = 196$, যা 169 থেকে বড়।",
+            "খ": "$12^2 = 144$, যা 169 থেকে ছোট।",
+            "ঘ": "$11^2 = 121$, যা 169 থেকে অনেক ছোট।"
+          }
         },
         {
           "id": "1.3",
@@ -148,7 +164,14 @@
           },
           "correct_option": "খ",
           "teacher_solution_bn": "জোড়া: 6 | 25 | 00 → 3টি দল → 3 অঙ্ক (250)।",
-          "elimination_trick_bn": "5 অঙ্কের সংখ্যার বর্গমূলে $(5+1)/2 = 3$ অঙ্ক!"
+          "elimination_trick_bn": "5 অঙ্কের সংখ্যার বর্গমূলে $(5+1)/2 = 3$ অঙ্ক!",
+          "priority_badge": "★",
+          "is_tricky": true,
+          "distractor_traps_bn": {
+            "ক": "এটি 62500-এর মোট অঙ্কসংখ্যা, বর্গমূলের অঙ্কসংখ্যা নয়।",
+            "গ": "5টি অঙ্ক থেকে ডান থেকে 4 জোড়া নয়, 3টি দল ($6|25|00$) হয়।",
+            "ঘ": "শেষের দুটি শূন্য ($00$) থেকে 1টি অঙ্ক আসে, বাদ দিলে ভুল হবে।"
+          }
         },
         {
           "id": "1.4",
@@ -163,7 +186,14 @@
           },
           "correct_option": "খ",
           "teacher_solution_bn": "$50^2 = 2500$।",
-          "elimination_trick_bn": "2000 (বিজোড় শূন্য), 35 ও 45 পূর্ণবর্গ নয়; শুধু 25 = 5²!"
+          "elimination_trick_bn": "2000 (বিজোড় শূন্য), 35 ও 45 পূর্ণবর্গ নয়; শুধু 25 = 5²!",
+          "priority_badge": "",
+          "is_tricky": true,
+          "distractor_traps_bn": {
+            "ক": "জোড় শূন্য থাকলেও 35 পূর্ণবর্গ নয় ($5^2 = 25 < 35 < 36 = 6^2$)।",
+            "গ": "শেষে 3টি (বিজোড়) শূন্য আছে, তাই পূর্ণবর্গ হতে পারে না।",
+            "ঘ": "জোড় শূন্য থাকলেও 45 পূর্ণবর্গ নয় ($6^2 = 36 < 45 < 49 = 7^2$)।"
+          }
         },
         {
           "id": "1.5",
@@ -178,7 +208,14 @@
           },
           "correct_option": "ক",
           "teacher_solution_bn": "6 অঙ্ক = 3 জোড়া → বর্গমূলে 3টি অঙ্ক।",
-          "elimination_trick_bn": "জোড় অঙ্কসংখ্যাকে 2 দিয়ে ভাগ: 6/2 = 3!"
+          "elimination_trick_bn": "জোড় অঙ্কসংখ্যাকে 2 দিয়ে ভাগ: 6/2 = 3!",
+          "priority_badge": "★",
+          "is_tricky": false,
+          "distractor_traps_bn": {
+            "খ": "2টি জোড়া কেবল 3 বা 4 অঙ্কের সংখ্যার জন্য; 6 অঙ্কে 3টি জোড়া হয়।",
+            "গ": "অঙ্কসংখ্যা 1 কমে 5 হয় না, বরং অর্ধেক ($6 \\div 2 = 3$) হয়।",
+            "ঘ": "4 অঙ্ক হলে বর্গটি 7 বা 8 অঙ্কের হতো।"
+          }
         },
         {
           "id": "1.6",
@@ -193,7 +230,14 @@
           },
           "correct_option": "ঘ",
           "teacher_solution_bn": "$14^2 = 196$ (শেষ অঙ্ক 6)।",
-          "elimination_trick_bn": "$4^2 = 16$ → শেষ অঙ্ক 6!"
+          "elimination_trick_bn": "$4^2 = 16$ → শেষ অঙ্ক 6!",
+          "priority_badge": "",
+          "is_tricky": true,
+          "distractor_traps_bn": {
+            "ক": "$13^2 = 169$, যার একক অঙ্ক 9 (6 নয়)।",
+            "খ": "$15^2 = 225$, যার একক অঙ্ক 5 (6 নয়)।",
+            "গ": "$12^2 = 144$, যার একক অঙ্ক 4 (6 নয়)।"
+          }
         }
       ],
       "short_questions": [
@@ -204,7 +248,9 @@
           "question_bn": "11 থেকে 15 পর্যন্ত সংখ্যাগুলোর বর্গ নির্ণয় করো। [অনুশীলন]",
           "workspace_lines": 1,
           "teacher_solution_bn": "$11^2=121, 12^2=144, 13^2=169, 14^2=196, 15^2=225$।",
-          "final_answer_bn": "$11^2=121, 12^2=144, 13^2=169, 14^2=196, 15^2=225$"
+          "final_answer_bn": "$11^2=121, 12^2=144, 13^2=169, 14^2=196, 15^2=225$",
+          "priority_badge": "",
+          "is_tricky": false
         },
         {
           "id": "1.S2",
@@ -213,7 +259,9 @@
           "question_bn": "147 সংখ্যাটি পূর্ণবর্গ নয় কেন? [NCTB 1.1 আদলে]",
           "workspace_lines": 2,
           "teacher_solution_bn": "এর একক অঙ্ক 7; আর কোনো পূর্ণবর্গ সংখ্যার একক অঙ্ক 2, 3, 7 বা 8 হতে পারে না।",
-          "final_answer_bn": "এর একক অঙ্ক 7; আর কোনো পূর্ণবর্গ সংখ্যার একক অঙ্ক 2, 3, 7 বা 8 হতে পারে না"
+          "final_answer_bn": "এর একক অঙ্ক 7; আর কোনো পূর্ণবর্গ সংখ্যার একক অঙ্ক 2, 3, 7 বা 8 হতে পারে না",
+          "priority_badge": "★",
+          "is_tricky": false
         },
         {
           "id": "1.S3",
@@ -222,7 +270,9 @@
           "question_bn": "1000-এর ঠিক পরের পূর্ণবর্গ সংখ্যাটি কত? [অনুশীলন]",
           "workspace_lines": 2,
           "teacher_solution_bn": "$31^2 = 961 < 1000 < 1024 = 32^2$; তাই উত্তর 1024।",
-          "final_answer_bn": "$31^2 = 961 < 1000 < 1024 = 32^2$; তাই উত্তর 1024"
+          "final_answer_bn": "$31^2 = 961 < 1000 < 1024 = 32^2$; তাই উত্তর 1024",
+          "priority_badge": "",
+          "is_tricky": true
         }
       ],
       "cqs": [
@@ -250,7 +300,9 @@
               "question_bn": "62500 ও 102400-এর বর্গমূলে কয়টি করে অঙ্ক থাকবে এবং মান কত?",
               "teacher_solution_bn": "62500 = 6|25|00 → 3টি দল → 3 অঙ্ক; মান $= 25 \\times 10 = \\mathbf{250}$।<br>102400 = 10|24|00 → 3টি দল → 3 অঙ্ক; মান $= 32 \\times 10 = \\mathbf{320}$।"
             }
-          ]
+          ],
+          "priority_badge": "★★",
+          "is_tricky": false
         }
       ],
       "motivation_bn": "চমৎকার শুরু! পূর্ণবর্গ চেনার এই নিয়মগুলো তোমার হিসাবের গতি দ্বিগুণ করবে।"
@@ -285,7 +337,8 @@
             "side_note_bn": "তাই 3 দিয়ে গুণ (441 = 21²) বা 3 দিয়ে ভাগ (49 = 7²) করলেই পূর্ণবর্গ!"
           }
         ],
-        "answer_bn": "ক্ষুদ্রতম সংখ্যা 3।"
+        "answer_bn": "ক্ষুদ্রতম সংখ্যা 3।",
+        "back_check_bn": "$147 \\times 3 = 441 = 21^2$ এবং $147 \\div 3 = 49 = 7^2$ — উভয় ক্ষেত্রেই পূর্ণসংখ্যা বর্গমূল মিলছে।"
       },
       "half_solved_bridge": {
         "question_bn": "2450 কে ক্ষুদ্রতম কোন সংখ্যা দ্বারা ভাগ করলে পূর্ণবর্গ হবে? [NCTB 1.1 আদলে]",
@@ -310,7 +363,14 @@
           },
           "correct_option": "ঘ",
           "teacher_solution_bn": "$12 = 2^2 \\times 3$; জোড়াবিহীন 3 → $12\\times 3 = 36$।",
-          "elimination_trick_bn": "$12\\times 3 = 36 = 6^2$!"
+          "elimination_trick_bn": "$12\\times 3 = 36 = 6^2$!",
+          "priority_badge": "",
+          "is_tricky": false,
+          "distractor_traps_bn": {
+            "ক": "$12 \\times 4 = 48$, যা পূর্ণবর্গ নয় ($6^2 = 36 < 48 < 49 = 7^2$)।",
+            "খ": "$12 \\times 6 = 72$, যা পূর্ণবর্গ নয় ($8^2 = 64 < 72 < 81 = 9^2$)।",
+            "গ": "$12 \\times 2 = 24$, এখানে 2 ও 3 উভয়ই জোড়াবিহীন থাকে।"
+          }
         },
         {
           "id": "2.2",
@@ -325,7 +385,14 @@
           },
           "correct_option": "গ",
           "teacher_solution_bn": "$72 = 2^2 \\times 3^2 \\times 2$; $72/2 = 36 = 6^2$।",
-          "elimination_trick_bn": "72/2 = 36 (পূর্ণবর্গ)!"
+          "elimination_trick_bn": "72/2 = 36 (পূর্ণবর্গ)!",
+          "priority_badge": "",
+          "is_tricky": false,
+          "distractor_traps_bn": {
+            "ক": "$72 \\div 6 = 12$, যা পূর্ণবর্গ নয়।",
+            "খ": "$72 \\div 3 = 24$, যা পূর্ণবর্গ নয়।",
+            "ঘ": "$72 \\div 4 = 18$, এতে এখনো একটি 2 জোড়াবিহীন থাকে।"
+          }
         },
         {
           "id": "2.3",
@@ -340,7 +407,14 @@
           },
           "correct_option": "ক",
           "teacher_solution_bn": "$147 = 3 \\times 7^2$ → নির্ণেয় ক্ষুদ্রতম গুণক 3।",
-          "elimination_trick_bn": "$147\\times 3 = 441 = 21^2$!"
+          "elimination_trick_bn": "$147\\times 3 = 441 = 21^2$!",
+          "priority_badge": "★★",
+          "is_tricky": false,
+          "distractor_traps_bn": {
+            "খ": "5 সংখ্যাটি 147-এর মৌলিক উৎপাদকই নয় ($147 = 3 \\times 7^2$)।",
+            "গ": "$147 \\times 21 = 3087$, যা পূর্ণবর্গ নয়; বরং 21 হলো 441-এর বর্গমূল।",
+            "ঘ": "7-এর জোড়া আগেই আছে; 7 দিয়ে গুণ করলে $147 \\times 7 = 1029$ পূর্ণবর্গ হয় না।"
+          }
         },
         {
           "id": "2.4",
@@ -355,7 +429,14 @@
           },
           "correct_option": "ঘ",
           "teacher_solution_bn": "$180 = 2^2 \\times 3^2 \\times 5$ → 5।",
-          "elimination_trick_bn": "$180\\times 5 = 900 = 30^2$!"
+          "elimination_trick_bn": "$180\\times 5 = 900 = 30^2$!",
+          "priority_badge": "",
+          "is_tricky": false,
+          "distractor_traps_bn": {
+            "ক": "$180 \\times 2 = 360$, এখনো 2 ও 5 জোড়াবিহীন থাকে।",
+            "খ": "$180 \\times 3 = 540$, এতে 3 ও 5 জোড়াবিহীন থাকে।",
+            "গ": "$180 \\times 6 = 1080$, যা পূর্ণবর্গ নয়।"
+          }
         },
         {
           "id": "2.5",
@@ -370,7 +451,14 @@
           },
           "correct_option": "গ",
           "teacher_solution_bn": "$300 = 3 \\times 100$ → 3 দিয়ে ভাগ করলে 100 = 10²।",
-          "elimination_trick_bn": "300/3 = 100 (পূর্ণবর্গ)!"
+          "elimination_trick_bn": "300/3 = 100 (পূর্ণবর্গ)!",
+          "priority_badge": "★",
+          "is_tricky": false,
+          "distractor_traps_bn": {
+            "ক": "$300 \\div 6 = 50$, যা পূর্ণবর্গ নয়।",
+            "খ": "$300 \\div 5 = 60$, এতে 3 ও 5 জোড়াবিহীন থাকে।",
+            "ঘ": "$300 \\div 2 = 150$, যা পূর্ণবর্গ নয়।"
+          }
         },
         {
           "id": "2.6",
@@ -385,7 +473,14 @@
           },
           "correct_option": "খ",
           "teacher_solution_bn": "$240 = 2^4 \\times 3 \\times 5$ → জোড়াবিহীন $3\\times 5 = 15$।",
-          "elimination_trick_bn": "$240\\times 15 = 3600 = 60^2$!"
+          "elimination_trick_bn": "$240\\times 15 = 3600 = 60^2$!",
+          "priority_badge": "★",
+          "is_tricky": true,
+          "distractor_traps_bn": {
+            "ক": "$240 \\times 20 = 4800$, যা পূর্ণবর্গ নয়।",
+            "গ": "$240 \\times 12 = 2880$, এতে 5 জোড়াবিহীন থেকে যায়।",
+            "ঘ": "$240 \\times 6 = 1440$, এতে 2 ও 5 জোড়াবিহীন থেকে যায়।"
+          }
         }
       ],
       "short_questions": [
@@ -396,7 +491,9 @@
           "question_bn": "মৌলিক গুণনীয়কের সাহায্যে 144-এর বর্গমূল বের করো। [NCTB 1.1 আদলে]",
           "workspace_lines": 2,
           "teacher_solution_bn": "$144 = (2\\times 2)(2\\times 2)(3\\times 3) \\implies \\sqrt{144} = 2\\times 2\\times 3 = 12$।",
-          "final_answer_bn": "$144 = (2\\times 2)(2\\times 2)(3\\times 3) \\implies \\sqrt{144} = 2\\times 2\\times 3 = 12$"
+          "final_answer_bn": "$144 = (2\\times 2)(2\\times 2)(3\\times 3) \\implies \\sqrt{144} = 2\\times 2\\times 3 = 12$",
+          "priority_badge": "",
+          "is_tricky": false
         },
         {
           "id": "2.S2",
@@ -405,7 +502,9 @@
           "question_bn": "972 কে ক্ষুদ্রতম কোন সংখ্যা দ্বারা ভাগ করলে পূর্ণবর্গ হবে? [অনুশীলন]",
           "workspace_lines": 2,
           "teacher_solution_bn": "$972 = 2^2 \\times 3^5$; জোড়াবিহীন উৎপাদক 3 → নির্ণেয় ক্ষুদ্রতম ভাজক (ভাগ করার সংখ্যা) 3 (ভাগফল $972/3 = 324 = 18^2$)।",
-          "final_answer_bn": "$972 = 2^2 \\times 3^5$..."
+          "final_answer_bn": "$972 = 2^2 \\times 3^5$...",
+          "priority_badge": "★",
+          "is_tricky": false
         },
         {
           "id": "2.S3",
@@ -414,7 +513,9 @@
           "question_bn": "162 কে ক্ষুদ্রতম কোন সংখ্যা দিয়ে গুণ করলে পূর্ণবর্গ হবে ও বর্গমূল কত? [অনুশীলন]",
           "workspace_lines": 2,
           "teacher_solution_bn": "$162 = 2 \\times 3^4$ → 2 দিয়ে গুণ করলে $324$, বর্গমূল 18।",
-          "final_answer_bn": "$162 = 2 \\times 3^4$ → 2 দিয়ে গুণ করলে $324$, বর্গমূল 18"
+          "final_answer_bn": "$162 = 2 \\times 3^4$ → 2 দিয়ে গুণ করলে $324$, বর্গমূল 18",
+          "priority_badge": "",
+          "is_tricky": true
         }
       ],
       "cqs": [
@@ -442,7 +543,9 @@
               "question_bn": "972 কে ক্ষুদ্রতম কোন সংখ্যা দিয়ে ভাগ করলে পূর্ণবর্গ হবে এবং ভাগফলের বর্গমূল কত?",
               "teacher_solution_bn": "$972 = 2^2 \\times 3^4 \\times 3$। এখানে একটি 3 জোড়াবিহীন।<br>তাই <b>3</b> দ্বারা ভাগ করলে ভাগফল পূর্ণবর্গ হবে।<br>ভাগফল $= 972 \\div 3 = 324$; বর্গমূল $= 2 \\times 3^2 = \\mathbf{18}$।"
             }
-          ]
+          ],
+          "priority_badge": "★★",
+          "is_tricky": false
         }
       ]
     },
@@ -515,7 +618,8 @@
             "rule_bn": "5605 + 20 = 5625 = 75²।"
           }
         ],
-        "answer_bn": "ক্ষুদ্রতম যোগফল সংখ্যা 20।"
+        "answer_bn": "ক্ষুদ্রতম যোগফল সংখ্যা 20।",
+        "back_check_bn": "$5605 + 20 = 5625 = 75^2$ এবং ঠিক আগের পূর্ণবর্গ $74^2 = 5476 < 5605 < 5625$।"
       },
       "half_solved_bridge": {
         "question_bn": "4639 থেকে কোন ক্ষুদ্রতম সংখ্যা বিয়োগ করলে বিয়োগফল পূর্ণবর্গ হবে? [NCTB 1.1 আদলে]",
@@ -540,7 +644,14 @@
           },
           "correct_option": "ঘ",
           "teacher_solution_bn": "$48^2 = 2304$।",
-          "elimination_trick_bn": "$50^2=2500$, কাছাকাছি ও শেষ অঙ্ক 4 → 48!"
+          "elimination_trick_bn": "$50^2=2500$, কাছাকাছি ও শেষ অঙ্ক 4 → 48!",
+          "priority_badge": "",
+          "is_tricky": false,
+          "distractor_traps_bn": {
+            "ক": "$42^2 = 1764$, যা 2304 থেকে অনেক ছোট।",
+            "খ": "$52^2 = 2704$, যা 2304 থেকে বড়।",
+            "গ": "$46^2 = 2116$, যার একক অঙ্ক 6 (4 নয়)।"
+          }
         },
         {
           "id": "3.2",
@@ -555,7 +666,14 @@
           },
           "correct_option": "খ",
           "teacher_solution_bn": "$20 - 4 = 16 = 4^2$।",
-          "elimination_trick_bn": "20-এর আগের পূর্ণবর্গ 16!"
+          "elimination_trick_bn": "20-এর আগের পূর্ণবর্গ 16!",
+          "priority_badge": "",
+          "is_tricky": false,
+          "distractor_traps_bn": {
+            "ক": "$20 - 3 = 17$, যা পূর্ণবর্গ নয়।",
+            "গ": "$20 - 5 = 15$, যা পূর্ণবর্গ নয়।",
+            "ঘ": "$20 - 2 = 18$, যা পূর্ণবর্গ নয়।"
+          }
         },
         {
           "id": "3.3",
@@ -570,7 +688,14 @@
           },
           "correct_option": "ঘ",
           "teacher_solution_bn": "$68^2=4624$; $4639-4624=15$।",
-          "elimination_trick_bn": "ভাগশেষ = 15!"
+          "elimination_trick_bn": "ভাগশেষ = 15!",
+          "priority_badge": "★",
+          "is_tricky": false,
+          "distractor_traps_bn": {
+            "ক": "$4639 - 18 = 4621$, যা পূর্ণবর্গ নয় ($68^2 = 4624$)।",
+            "খ": "$4639 - 21 = 4618$, যা শেষে 8 থাকায় পূর্ণবর্গ নয়।",
+            "গ": "$4639 - 12 = 4627$, যা শেষে 7 থাকায় পূর্ণবর্গ নয়।"
+          }
         },
         {
           "id": "3.4",
@@ -585,7 +710,14 @@
           },
           "correct_option": "ক",
           "teacher_solution_bn": "$75^2 - 5605 = 5625 - 5605 = 20$।",
-          "elimination_trick_bn": "129 হলো বিয়োগের উত্তর; যোগের উত্তর 20!"
+          "elimination_trick_bn": "129 হলো বিয়োগের উত্তর; যোগের উত্তর 20!",
+          "priority_badge": "★★",
+          "is_tricky": true,
+          "distractor_traps_bn": {
+            "খ": "$5605 + 25 = 5630$, যা পূর্ণবর্গ নয়।",
+            "গ": "129 হলো বিয়োগ করার উত্তর (ভাগশেষ); যোগ করতে হলে $75^2 - 5605 = 20$ লাগে।",
+            "ঘ": "$5605 + 15 = 5620$, যা 5625 থেকে 5 কম।"
+          }
         },
         {
           "id": "3.5",
@@ -600,7 +732,14 @@
           },
           "correct_option": "গ",
           "teacher_solution_bn": "$32^2=1024, 33^2=1089$; $1089-1040=49$।",
-          "elimination_trick_bn": "$33^2 = 1089$, তাই 49!"
+          "elimination_trick_bn": "$33^2 = 1089$, তাই 49!",
+          "priority_badge": "★",
+          "is_tricky": true,
+          "distractor_traps_bn": {
+            "ক": "16 হলো বিয়োগের উত্তর (ভাগশেষ: $1040 - 32^2 = 16$), যোগের নয়।",
+            "খ": "$1040 + 64 = 1104$, যা $33^2 = 1089$ অপেক্ষা বড়।",
+            "ঘ": "$1040 + 24 = 1064$, যা পূর্ণবর্গ নয়।"
+          }
         },
         {
           "id": "3.6",
@@ -615,7 +754,14 @@
           },
           "correct_option": "ক",
           "teacher_solution_bn": "$32^2 = 1024$।",
-          "elimination_trick_bn": "$30^2=900$, ঠিক পরেই 32!"
+          "elimination_trick_bn": "$30^2=900$, ঠিক পরেই 32!",
+          "priority_badge": "",
+          "is_tricky": false,
+          "distractor_traps_bn": {
+            "খ": "$34^2 = 1156$, যা 1024 থেকে বড়।",
+            "গ": "$36^2 = 1296$, যা 1024 থেকে অনেক বড়।",
+            "ঘ": "$28^2 = 784$, যা 1024 থেকে ছোট।"
+          }
         }
       ],
       "short_questions": [
@@ -626,7 +772,9 @@
           "question_bn": "ভাগ প্রক্রিয়ায় √1225 নির্ণয় করো। [NCTB 1.1 আদলে]",
           "workspace_lines": 2,
           "teacher_solution_bn": "$3^2=9$, বাকি 325; $65\\times 5=325 \\implies \\sqrt{1225} = 35$।",
-          "final_answer_bn": "$3^2=9$, বাকি 325; $65\\times 5=325 \\implies \\sqrt{1225} = 35$"
+          "final_answer_bn": "$3^2=9$, বাকি 325; $65\\times 5=325 \\implies \\sqrt{1225} = 35$",
+          "priority_badge": "",
+          "is_tricky": false
         },
         {
           "id": "3.S2",
@@ -635,7 +783,9 @@
           "question_bn": "4000-এর ঠিক আগের ও পরের পূর্ণবর্গ সংখ্যা নির্ণয় করো। [অনুশীলন]",
           "workspace_lines": 2,
           "teacher_solution_bn": "$63^2 = 3969 < 4000 < 4096 = 64^2$।",
-          "final_answer_bn": "$63^2 = 3969 < 4000 < 4096 = 64^2$"
+          "final_answer_bn": "$63^2 = 3969 < 4000 < 4096 = 64^2$",
+          "priority_badge": "",
+          "is_tricky": false
         },
         {
           "id": "3.S3",
@@ -644,7 +794,9 @@
           "question_bn": "300 থেকে কত বিয়োগ এবং কত যোগ করলে পূর্ণবর্গ হবে? [অনুশীলন]",
           "workspace_lines": 2,
           "teacher_solution_bn": "$17^2=289, 18^2=324$; বিয়োগ $11$, যোগ $24$।",
-          "final_answer_bn": "$17^2=289, 18^2=324$; বিয়োগ $11$, যোগ $24$"
+          "final_answer_bn": "$17^2=289, 18^2=324$; বিয়োগ $11$, যোগ $24$",
+          "priority_badge": "★",
+          "is_tricky": true
         }
       ],
       "cqs": [
@@ -672,7 +824,9 @@
               "question_bn": "$N$-এর সাথে ক্ষুদ্রতম কোন সংখ্যা যোগ করলে যোগফল পূর্ণবর্গ হবে?",
               "teacher_solution_bn": "(খ) হতে ভাগফল 74। পরবর্তী পূর্ণসংখ্যা $= 74 + 1 = 75$।<br>$75^2 = 5625$।<br>যোগ করতে হবে $= 5625 - 5605 = \\mathbf{20}$।"
             }
-          ]
+          ],
+          "priority_badge": "★★",
+          "is_tricky": true
         }
       ]
     },
@@ -705,7 +859,8 @@
             "rule_bn": "4র্থ অঙ্ক $2 < 5$, তাই কোনো $+1$ নেই।"
           }
         ],
-        "answer_bn": "$\\sqrt{10.24} = 3.2$, $\\sqrt{2} \\approx 1.414$।"
+        "answer_bn": "$\\sqrt{10.24} = 3.2$, $\\sqrt{2} \\approx 1.414$।",
+        "back_check_bn": "$3.2^2 = 10.24$ এবং $1.414^2 = 1.999396 < 2 < 2.002225 = 1.415^2$।"
       },
       "half_solved_bridge": {
         "question_bn": "$\\sqrt{0.0081}$ নির্ণয় করো। [অনুশীলন]",
@@ -730,7 +885,14 @@
           },
           "correct_option": "গ",
           "teacher_solution_bn": "$(0.3)^2 = 0.09$।",
-          "elimination_trick_bn": "1 জোড়া → 1 ঘর = 0.3!"
+          "elimination_trick_bn": "1 জোড়া → 1 ঘর = 0.3!",
+          "priority_badge": "",
+          "is_tricky": false,
+          "distractor_traps_bn": {
+            "ক": "$(0.9)^2 = 0.81$, 0.09 নয়।",
+            "খ": "$3^2 = 9$, দশমিক ঘর বাদ দিলে এই ভুল হয়।",
+            "ঘ": "$(0.03)^2 = 0.0009$; 1 জোড়া অঙ্কে দশমিকের পর 1টি ঘরই থাকে।"
+          }
         },
         {
           "id": "4.2",
@@ -745,7 +907,14 @@
           },
           "correct_option": "ক",
           "teacher_solution_bn": "2 জোড়া → 2 ঘর = 0.05।",
-          "elimination_trick_bn": "$(0.05)^2 = 0.0025$!"
+          "elimination_trick_bn": "$(0.05)^2 = 0.0025$!",
+          "priority_badge": "",
+          "is_tricky": true,
+          "distractor_traps_bn": {
+            "খ": "$(0.005)^2 = 0.000025$; 4 ঘরের বর্গমূলে 3 ঘর নয়, 2 ঘর হয়।",
+            "গ": "$(0.5)^2 = 0.25$, 0.0025 নয়।",
+            "ঘ": "$(0.25)^2 = 0.0625$; এটি 25-এর বর্গমূল নয়।"
+          }
         },
         {
           "id": "4.3",
@@ -760,7 +929,14 @@
           },
           "correct_option": "ঘ",
           "teacher_solution_bn": "$12^2 = 144 \\implies 1.2^2 = 1.44$।",
-          "elimination_trick_bn": "12 এর মাঝে দশমিক = 1.2!"
+          "elimination_trick_bn": "12 এর মাঝে দশমিক = 1.2!",
+          "priority_badge": "",
+          "is_tricky": false,
+          "distractor_traps_bn": {
+            "ক": "$(0.12)^2 = 0.0144$; দশমিকের পর 2 ঘর থেকে বর্গমূলে 1 ঘর হয়।",
+            "খ": "$12^2 = 144$, দশমিক বিন্দু বাদ পড়লে এই ভুল হয়।",
+            "গ": "$(1.4)^2 = 1.96$; 144-এর বর্গমূল 12, তাই উত্তর 1.2।"
+          }
         },
         {
           "id": "4.4",
@@ -775,7 +951,14 @@
           },
           "correct_option": "খ",
           "teacher_solution_bn": "$3.2^2 = 10.24$।",
-          "elimination_trick_bn": "$3^2=9$, শেষে 4 → 3.2!"
+          "elimination_trick_bn": "$3^2=9$, শেষে 4 → 3.2!",
+          "priority_badge": "★",
+          "is_tricky": false,
+          "distractor_traps_bn": {
+            "ক": "$(3.4)^2 = 11.56$, যা 10.24 থেকে বড়।",
+            "গ": "$(3.02)^2 = 9.1204$; অপ্রয়োজনীয় 0 বসানোয় ভুল হয়েছে।",
+            "ঘ": "$(0.32)^2 = 0.1024$, যা 10.24 থেকে 100 গুণ ছোট।"
+          }
         },
         {
           "id": "4.5",
@@ -790,7 +973,14 @@
           },
           "correct_option": "গ",
           "teacher_solution_bn": "$\\sqrt{0.40} = 0.6324... \\approx 0.63$।",
-          "elimination_trick_bn": "$0.63^2 = 0.3969 \\approx 0.40$!"
+          "elimination_trick_bn": "$0.63^2 = 0.3969 \\approx 0.40$!",
+          "priority_badge": "★★",
+          "is_tricky": true,
+          "distractor_traps_bn": {
+            "ক": "$(0.60)^2 = 0.36$, যা 0.40 থেকে বেশ দূরে।",
+            "খ": "এটি সবচেয়ে প্রচলিত ফাঁদ: $(0.20)^2 = 0.04$, 0.4 নয়!",
+            "ঘ": "3য় অঙ্ক $2 < 5$ ($0.6324\\dots$), তাই 0.63 বাড়িয়ে 0.64 করা যাবে না।"
+          }
         },
         {
           "id": "4.6",
@@ -805,7 +995,14 @@
           },
           "correct_option": "খ",
           "teacher_solution_bn": "4র্থ অঙ্ক $7 \\ge 5 \\implies 2.646$।",
-          "elimination_trick_bn": "7 ≥ 5 মানেই +1!"
+          "elimination_trick_bn": "7 ≥ 5 মানেই +1!",
+          "priority_badge": "",
+          "is_tricky": true,
+          "distractor_traps_bn": {
+            "ক": "এটি 2 দশমিক স্থানে রাউন্ডিং করে শেষে 0 বসানো (2.650), 3 স্থান নয়।",
+            "গ": "4র্থ অঙ্ক 7কে বাদ দিয়ে 5-কেও কমিয়ে 0 করা ভুল।",
+            "ঘ": "4র্থ অঙ্ক $7 \\ge 5$ হওয়ায় 3য় অঙ্ক 5-এর সাথে 1 যোগ করতে ভুলে যাওয়া হয়েছে।"
+          }
         },
         {
           "id": "4.7",
@@ -820,7 +1017,14 @@
           },
           "correct_option": "ক",
           "teacher_solution_bn": "$1.73205... \\implies 1.73$।",
-          "elimination_trick_bn": "3য় অঙ্ক $2 < 5$!"
+          "elimination_trick_bn": "3য় অঙ্ক $2 < 5$!",
+          "priority_badge": "★",
+          "is_tricky": false,
+          "distractor_traps_bn": {
+            "খ": "3য় অঙ্ক $2 < 5$ ($1.732\\dots$), তাই $+1$ যোগ করে 1.74 করা ভুল।",
+            "গ": "রাউন্ডিং-এ 1.732 কখনো 1.75 হতে পারে না।",
+            "ঘ": "$(1.72)^2 = 2.9584$, যা 1.73-এর তুলনায় 3 থেকে অনেক দূরে।"
+          }
         },
         {
           "id": "4.8",
@@ -835,7 +1039,14 @@
           },
           "correct_option": "ঘ",
           "teacher_solution_bn": "4 ঘর ÷ 2 = 2 ঘর → 0.01।",
-          "elimination_trick_bn": "দশমিকের পর ঘর অর্ধেক হয়!"
+          "elimination_trick_bn": "দশমিকের পর ঘর অর্ধেক হয়!",
+          "priority_badge": "★",
+          "is_tricky": true,
+          "distractor_traps_bn": {
+            "ক": "বর্গমূল করলে দশমিক ঘর অর্ধেক হয়; 0.0001 নিজেই থেকে যেতে পারে না।",
+            "খ": "$(0.001)^2 = 0.000001$, যা 0.0001 নয়।",
+            "গ": "$(0.1)^2 = 0.01$; 4 ঘরের বর্গমূলে 1 ঘর নয়, 2 ঘর থাকে।"
+          }
         }
       ],
       "short_questions": [
@@ -846,7 +1057,9 @@
           "question_bn": "বর্গমূল নির্ণয় করো: 0.36 ও 0.0049। [অনুশীলন]",
           "workspace_lines": 1,
           "teacher_solution_bn": "0.6 এবং 0.07।",
-          "final_answer_bn": "0.6 এবং 0.07"
+          "final_answer_bn": "0.6 এবং 0.07",
+          "priority_badge": "",
+          "is_tricky": false
         },
         {
           "id": "4.S2",
@@ -855,7 +1068,9 @@
           "question_bn": "$\\sqrt{5}$-এর 2 দশমিক স্থান পর্যন্ত আসন্ন মান বের করো। [NCTB 1.2 আদলে]",
           "workspace_lines": 2,
           "teacher_solution_bn": "$\\sqrt{5}=2.236... \\approx 2.24$ (কারণ 3য় অঙ্ক 6 ≥ 5)।",
-          "final_answer_bn": "$\\sqrt{5}=2.236... \\approx 2.24$ (কারণ 3য় অঙ্ক 6 ≥ 5)"
+          "final_answer_bn": "$\\sqrt{5}=2.236... \\approx 2.24$ (কারণ 3য় অঙ্ক 6 ≥ 5)",
+          "priority_badge": "★",
+          "is_tricky": false
         },
         {
           "id": "4.S3",
@@ -864,7 +1079,9 @@
           "question_bn": "$\\sqrt{0.4}$ কেন 0.2 নয়? [অনুশীলন]",
           "workspace_lines": 2,
           "teacher_solution_bn": "$(0.2)^2 = 0.04 \\neq 0.4$। প্রকৃতপক্ষে $\\sqrt{0.4} \\approx 0.632$।",
-          "final_answer_bn": "$(0.2)^2 = 0.04 \\neq 0.4$। প্রকৃতপক্ষে $\\sqrt{0.4} \\approx 0.632$"
+          "final_answer_bn": "$(0.2)^2 = 0.04 \\neq 0.4$। প্রকৃতপক্ষে $\\sqrt{0.4} \\approx 0.632$",
+          "priority_badge": "",
+          "is_tricky": true
         }
       ],
       "cqs": [
@@ -892,7 +1109,9 @@
               "question_bn": "0.4-এর 3 দশমিক স্থান পর্যন্ত আসন্ন বর্গমূল নির্ণয় করো।",
               "teacher_solution_bn": "$0.4 = 0.40\\,00\\,00\\,00$।<br>ভাগ প্রক্রিয়ায়: $6^2=36$, বাকি $400$; $123\\times 3=369$, বাকি $3100$; $1262\\times 2=2524$, বাকি $57600$; $12644\\times 4=50576$ → ভাগফল $0.6324\\dots$।<br>4র্থ অঙ্ক $4 < 5$ হওয়ায় 3 দশমিক স্থান পর্যন্ত আসন্ন মান $= \\mathbf{0.632}$।"
             }
-          ]
+          ],
+          "priority_badge": "★★",
+          "is_tricky": true
         }
       ],
       "find_mistake": {
@@ -936,7 +1155,8 @@
             "rule_bn": "আগে 2 দিয়ে কাটাকাটি করলাম; 9 ও 25 পূর্ণবর্গ!"
           }
         ],
-        "answer_bn": "$1\\frac{1}{4}$ এবং $\\frac{3}{5}$।"
+        "answer_bn": "$1\\frac{1}{4}$ এবং $\\frac{3}{5}$।",
+        "back_check_bn": "$\\left(\\frac{5}{4}\\right)^2 = \\frac{25}{16} = 1\\frac{9}{16}$ এবং $\\left(\\frac{3}{5}\\right)^2 = \\frac{9}{25} = \\frac{18}{50}$।"
       },
       "half_solved_bridge": {
         "question_bn": "$\\sqrt{2\\frac{1}{4}}$ নির্ণয় করো। [অনুশীলন]",
@@ -961,7 +1181,14 @@
           },
           "correct_option": "ঘ",
           "teacher_solution_bn": "$\\frac{\\sqrt{9}}{\\sqrt{16}} = \\frac{3}{4}$।",
-          "elimination_trick_bn": "3²=9, 4²=16 → 3/4!"
+          "elimination_trick_bn": "3²=9, 4²=16 → 3/4!",
+          "priority_badge": "",
+          "is_tricky": false,
+          "distractor_traps_bn": {
+            "ক": "লব 9-এর বর্গমূল না করে কেবল হর 16-এর বর্গমূল করা হয়েছে।",
+            "খ": "লব ও হর উল্টে ফেলা হয়েছে ($\\sqrt{16/9} = 4/3$)।",
+            "গ": "হর 16-এর বর্গমূল 4, অর্ধেক করে 8 লেখা ভুল।"
+          }
         },
         {
           "id": "5.2",
@@ -976,7 +1203,14 @@
           },
           "correct_option": "খ",
           "teacher_solution_bn": "$\\sqrt{\\frac{25}{16}} = \\frac{5}{4} = 1\\frac{1}{4}$।",
-          "elimination_trick_bn": "1 3/4 ফাঁদ এড়াও!"
+          "elimination_trick_bn": "1 3/4 ফাঁদ এড়াও!",
+          "priority_badge": "★★",
+          "is_tricky": true,
+          "distractor_traps_bn": {
+            "ক": "হর 16-এর বর্গমূল 4 না করে 16 রেখে দেওয়া হয়েছে।",
+            "গ": "পূর্ণ অংশ 1 বাদ দিয়ে কেবল $\\sqrt{9/16} = 3/4$ নেওয়া হয়েছে।",
+            "ঘ": "মিশ্রকে অপ্রকৃত না করে সরাসরি $\\sqrt{9/16} = 3/4$ বসিয়ে দেওয়া ভুল ($1.75^2 = 3.0625$)।"
+          }
         },
         {
           "id": "5.3",
@@ -991,7 +1225,14 @@
           },
           "correct_option": "ঘ",
           "teacher_solution_bn": "$\\sqrt{\\frac{9}{25}} = \\frac{3}{5}$।",
-          "elimination_trick_bn": "আগে 2 দিয়ে কাটো: 9/25 → 3/5!"
+          "elimination_trick_bn": "আগে 2 দিয়ে কাটো: 9/25 → 3/5!",
+          "priority_badge": "★",
+          "is_tricky": true,
+          "distractor_traps_bn": {
+            "ক": "কাটাকাটি করে $\\frac{9}{25}$ পাওয়ার পর বর্গমূল নিতে ভুলে যাওয়া হয়েছে।",
+            "খ": "25-এর বর্গমূল 5, কিন্তু দ্বিগুণ করে 10 লেখা হয়েছে।",
+            "গ": "18 ও 50 পূর্ণবর্গ নয় দেখেই অমূলদ বলা ভুল; কাটলে $\\frac{9}{25}$ পূর্ণবর্গ হয়।"
+          }
         },
         {
           "id": "5.4",
@@ -1006,7 +1247,14 @@
           },
           "correct_option": "খ",
           "teacher_solution_bn": "$\\sqrt{\\frac{4}{9}} = \\frac{2}{3}$ (8 দিয়ে কেটে)।",
-          "elimination_trick_bn": "32/72 = 4/9 → 2/3!"
+          "elimination_trick_bn": "32/72 = 4/9 → 2/3!",
+          "priority_badge": "",
+          "is_tricky": true,
+          "distractor_traps_bn": {
+            "ক": "$\\left(\\frac{3}{4}\\right)^2 = \\frac{9}{16} \\neq \\frac{32}{72}$।",
+            "গ": "8 দিয়ে কেটে $\\frac{4}{9}$ করার পর বর্গমূল করতে ভুলে যাওয়া হয়েছে।",
+            "ঘ": "32 ও 72 আলাদাভাবে পূর্ণবর্গ না হলেও কাটাকাটি করলে $\\frac{4}{9}$ পূর্ণবর্গ হয়।"
+          }
         },
         {
           "id": "5.5",
@@ -1021,7 +1269,14 @@
           },
           "correct_option": "ক",
           "teacher_solution_bn": "$\\sqrt{\\frac{25}{4}} = \\frac{5}{2} = 2.5$।",
-          "elimination_trick_bn": "$2.5^2 = 6.25 = 6\\frac{1}{4}$!"
+          "elimination_trick_bn": "$2.5^2 = 6.25 = 6\\frac{1}{4}$!",
+          "priority_badge": "★",
+          "is_tricky": false,
+          "distractor_traps_bn": {
+            "খ": "$(2.25)^2 = 5.0625$, যা 6.25 নয়।",
+            "গ": "$(2.05)^2 = 4.2025$; $\\frac{5}{2} = 2.5$, 2.05 নয়।",
+            "ঘ": "$(3.5)^2 = 12.25$, যা 6.25 থেকে অনেক বড়।"
+          }
         }
       ],
       "short_questions": [
@@ -1032,7 +1287,9 @@
           "question_bn": "বর্গমূল করো: $\\frac{49}{64}$। [অনুশীলন]",
           "workspace_lines": 1,
           "teacher_solution_bn": "$\\frac{7}{8}$।",
-          "final_answer_bn": "$\\frac{7}{8}$"
+          "final_answer_bn": "$\\frac{7}{8}$",
+          "priority_badge": "",
+          "is_tricky": false
         },
         {
           "id": "5.S2",
@@ -1041,7 +1298,9 @@
           "question_bn": "বর্গমূল করো: $2\\frac{7}{9}$। [NCTB 1.2 আদলে]",
           "workspace_lines": 2,
           "teacher_solution_bn": "$\\sqrt{\\frac{25}{9}} = \\frac{5}{3} = 1\\frac{2}{3}$।",
-          "final_answer_bn": "$\\sqrt{\\frac{25}{9}} = \\frac{5}{3} = 1\\frac{2}{3}$"
+          "final_answer_bn": "$\\sqrt{\\frac{25}{9}} = \\frac{5}{3} = 1\\frac{2}{3}$",
+          "priority_badge": "",
+          "is_tricky": false
         },
         {
           "id": "5.S3",
@@ -1050,7 +1309,9 @@
           "question_bn": "বর্গমূল করো: $\\frac{27}{48}$। [অনুশীলন]",
           "workspace_lines": 2,
           "teacher_solution_bn": "$\\sqrt{\\frac{9}{16}} = \\frac{3}{4}$ (3 দিয়ে কেটে)।",
-          "final_answer_bn": "$\\sqrt{\\frac{9}{16}} = \\frac{3}{4}$ (3 দিয়ে কেটে)"
+          "final_answer_bn": "$\\sqrt{\\frac{9}{16}} = \\frac{3}{4}$ (3 দিয়ে কেটে)",
+          "priority_badge": "",
+          "is_tricky": true
         }
       ],
       "cqs": [
@@ -1078,7 +1339,9 @@
               "question_bn": "প্রতি মিটারে 120 টাকা হিসাবে জমির চারদিকে বেড়া দিতে কত খরচ হবে?",
               "teacher_solution_bn": "পরিসীমা $= 4 \\times 2.5 = 10$ মিটার।<br>খরচ $= 10 \\times 120 = \\mathbf{1200}$ টাকা।"
             }
-          ]
+          ],
+          "priority_badge": "★★",
+          "is_tricky": false
         }
       ]
     },
@@ -1154,7 +1417,8 @@
             "rule_bn": "5 পূর্ণবর্গ নয়, তাই অসীম অনাবৃত দশমিক।"
           }
         ],
-        "answer_bn": "মূলদ: $0, \\sqrt{16}, \\frac{3}{7}$; অমূলদ: $\\sqrt{5}$।"
+        "answer_bn": "মূলদ: $0, \\sqrt{16}, \\frac{3}{7}$; অমূলদ: $\\sqrt{5}$।",
+        "back_check_bn": "$0 = \\frac{0}{1}$, $\\sqrt{16} = 4 = \\frac{4}{1}$ ও $\\frac{3}{7}$ মূলদ; কিন্তু $2^2 = 4 < 5 < 9 = 3^2$, তাই $\\sqrt{5}$ অমূলদ।"
       },
       "half_solved_bridge": {
         "question_bn": "সংখ্যারেখায় $\\sqrt{5}$ কোন দুটি পূর্ণসংখ্যার মাঝে বসবে? [অনুশীলন]",
@@ -1179,7 +1443,14 @@
           },
           "correct_option": "ঘ",
           "teacher_solution_bn": "3 পূর্ণবর্গ নয়, তাই $\\sqrt{3}$ অমূলদ।",
-          "elimination_trick_bn": "বাকি সব মূলদ!"
+          "elimination_trick_bn": "বাকি সব মূলদ!",
+          "priority_badge": "★",
+          "is_tricky": false,
+          "distractor_traps_bn": {
+            "ক": "$0 = \\frac{0}{1}$ আকারে লেখা যায়, তাই 0 মূলদ সংখ্যা।",
+            "খ": "$\\sqrt{4} = 2 = \\frac{2}{1}$, যা একটি পূর্ণসংখ্যা ও মূলদ।",
+            "গ": "$\\frac{1}{2}$ সরাসরি $\\frac{p}{q}$ আকার, তাই মূলদ।"
+          }
         },
         {
           "id": "6.2",
@@ -1194,7 +1465,14 @@
           },
           "correct_option": "ক",
           "teacher_solution_bn": "$0 = \\frac{0}{1}$ ($1 \\neq 0$), তাই মূলদ।",
-          "elimination_trick_bn": "0 লবে থাকতে পারে, হরে নয়!"
+          "elimination_trick_bn": "0 লবে থাকতে পারে, হরে নয়!",
+          "priority_badge": "★",
+          "is_tricky": true,
+          "distractor_traps_bn": {
+            "খ": "0-কে $\\frac{0}{1}$ লেখা যায়, তাই এটি অমূলদ নয়।",
+            "গ": "$\\frac{1}{0}$ অসংজ্ঞায়িত, কিন্তু 0 নিজে একটি সংজ্ঞায়িত মূলদ সংখ্যা।",
+            "ঘ": "মৌলিক সংখ্যা শুরু হয় 2 থেকে; 0 মৌলিক নয়।"
+          }
         },
         {
           "id": "6.3",
@@ -1209,7 +1487,14 @@
           },
           "correct_option": "ক",
           "teacher_solution_bn": "$1 < 3 < 4 \\implies 1 < \\sqrt{3} < 2$।",
-          "elimination_trick_bn": "$1.732$ তো 1 ও 2-এর মাঝে!"
+          "elimination_trick_bn": "$1.732$ তো 1 ও 2-এর মাঝে!",
+          "priority_badge": "",
+          "is_tricky": false,
+          "distractor_traps_bn": {
+            "খ": "0 ও 1-এর বর্গ 0 ও 1; 3 উভয়ের চেয়ে বড় ($1 < 3$)।",
+            "গ": "3 ও 4-এর বর্গ 9 ও 16; 3 এদের চেয়ে ছোট।",
+            "ঘ": "2 ও 3-এর বর্গ 4 ও 9; কিন্তু $3 < 4$, তাই $\\sqrt{3} < 2$।"
+          }
         },
         {
           "id": "6.4",
@@ -1224,7 +1509,14 @@
           },
           "correct_option": "গ",
           "teacher_solution_bn": "$\\sqrt{25} = 5$ (মূলদ)।",
-          "elimination_trick_bn": "25 পূর্ণবর্গ!"
+          "elimination_trick_bn": "25 পূর্ণবর্গ!",
+          "priority_badge": "",
+          "is_tricky": true,
+          "distractor_traps_bn": {
+            "ক": "$\\pi$ একটি অসীম অনাবৃত দশমিক, তাই অমূলদ সংখ্যা।",
+            "খ": "7 পূর্ণবর্গ নয়, তাই $\\sqrt{7}$ অমূলদ।",
+            "ঘ": "2 পূর্ণবর্গ নয়, তাই $\\sqrt{2}$ অমূলদ।"
+          }
         },
         {
           "id": "6.5",
@@ -1239,7 +1531,14 @@
           },
           "correct_option": "ঘ",
           "teacher_solution_bn": "$\\sqrt{10} \\approx 3.162$, যা 3-এর সবচেয়ে কাছে।",
-          "elimination_trick_bn": "10 সংখ্যাটি 9 (=3²)-এর একদম কাছে!"
+          "elimination_trick_bn": "10 সংখ্যাটি 9 (=3²)-এর একদম কাছে!",
+          "priority_badge": "★",
+          "is_tricky": true,
+          "distractor_traps_bn": {
+            "ক": "$\\sqrt{10} \\approx 3.162$; 2 থেকে দূরত্ব 1.162, যা 3 থেকে দূরত্ব 0.162 অপেক্ষা অনেক বেশি।",
+            "খ": "4 থেকে দূরত্ব $4 - 3.162 = 0.838$, যা 3 থেকে দূরত্বের চেয়ে বেশি।",
+            "গ": "$5^2 = 25$; 5 সংখ্যাটি $\\sqrt{10}$ থেকে অনেক দূরে।"
+          }
         }
       ],
       "short_questions": [
@@ -1250,7 +1549,9 @@
           "question_bn": "মূলদ সংখ্যার সংজ্ঞা উদাহরণসহ লেখো। [NCTB 1.2 আদলে]",
           "workspace_lines": 2,
           "teacher_solution_bn": "যা $\\frac{p}{q}$ ($p,q\\in\\mathbb{Z}, q\\neq 0$) আকারে লেখা যায়, তাই মূলদ। উদাহরণ: $0, 5, \\frac{2}{3}$।",
-          "final_answer_bn": "উদাহরণ: $0, 5, \\frac{2}{3}$"
+          "final_answer_bn": "উদাহরণ: $0, 5, \\frac{2}{3}$",
+          "priority_badge": "",
+          "is_tricky": false
         },
         {
           "id": "6.S2",
@@ -1259,7 +1560,9 @@
           "question_bn": "0.25 কেন মূলদ সংখ্যা? [অনুশীলন]",
           "workspace_lines": 2,
           "teacher_solution_bn": "$0.25 = \\frac{25}{100} = \\frac{1}{4}$, যা $\\frac{p}{q}$ আকার। তাই মূলদ।",
-          "final_answer_bn": "$0.25 = \\frac{25}{100} = \\frac{1}{4}$, যা $\\frac{p}{q}$ আকার। তাই মূলদ"
+          "final_answer_bn": "$0.25 = \\frac{25}{100} = \\frac{1}{4}$, যা $\\frac{p}{q}$ আকার। তাই মূলদ",
+          "priority_badge": "",
+          "is_tricky": false
         },
         {
           "id": "6.S3",
@@ -1268,7 +1571,9 @@
           "question_bn": "সংখ্যারেখায় $\\sqrt{6}$ ও 3-এর মধ্যে কোনটি ডানদিকে থাকবে? [অনুশীলন]",
           "workspace_lines": 2,
           "teacher_solution_bn": "$6 < 9 \\implies \\sqrt{6} < 3$। তাই 3 ডানদিকে থাকবে।",
-          "final_answer_bn": "$6 < 9 \\implies \\sqrt{6} < 3$। তাই 3 ডানদিকে থাকবে"
+          "final_answer_bn": "$6 < 9 \\implies \\sqrt{6} < 3$। তাই 3 ডানদিকে থাকবে",
+          "priority_badge": "",
+          "is_tricky": true
         }
       ],
       "cqs": [
@@ -1296,7 +1601,9 @@
               "question_bn": "$\\sqrt{3}$-এর 3 দশমিক স্থান পর্যন্ত আসন্ন মান নির্ণয় করো।",
               "teacher_solution_bn": "$3 = 3.00\\,00\\,00\\,00$।<br>ভাগ প্রক্রিয়ায়: $1^2=1$, বাকি $200$; $27\\times 7=189$, বাকি $1100$; $343\\times 3=1029$, বাকি $7100$; $3462\\times 2=6924$, বাকি $17600$; $34640\\times 0=0$ → ভাগফল $1.7320\\dots$।<br>4র্থ অঙ্ক $0 < 5$ হওয়ায় 3 দশমিক স্থান পর্যন্ত আসন্ন মান $= \\mathbf{1.732}$।"
             }
-          ]
+          ],
+          "priority_badge": "★★",
+          "is_tricky": false
         }
       ]
     },
@@ -1335,7 +1642,8 @@
             "rule_bn": "$45^2 = 2025$ (কারণ $4\\times 5 = 20$, পাশে $25$)।"
           }
         ],
-        "answer_bn": "শিক্ষার্থীর সংখ্যা 45 জন।"
+        "answer_bn": "শিক্ষার্থীর সংখ্যা 45 জন।",
+        "back_check_bn": "45 জন শিক্ষার্থী প্রত্যেকে 45 টাকা দিলে মোট চাঁদা $= 45 \\times 45 = 2025$ টাকা।"
       },
       "half_solved_bridge": {
         "question_bn": "দুটি ক্রমিক সংখ্যার বর্গের অন্তর 47 হলে সংখ্যা দুটি কী কী? [NCTB 1.2 আদলে]",
@@ -1360,7 +1668,14 @@
           },
           "correct_option": "গ",
           "teacher_solution_bn": "$\\sqrt{144} = 12$।",
-          "elimination_trick_bn": "$12^2 = 144$!"
+          "elimination_trick_bn": "$12^2 = 144$!",
+          "priority_badge": "",
+          "is_tricky": false,
+          "distractor_traps_bn": {
+            "ক": "$10^2 = 100 \\neq 144$।",
+            "খ": "$16^2 = 256 \\neq 144$।",
+            "ঘ": "$14^2 = 196 \\neq 144$।"
+          }
         },
         {
           "id": "7.2",
@@ -1375,7 +1690,14 @@
           },
           "correct_option": "খ",
           "teacher_solution_bn": "$\\frac{19-1}{2} = 9$ (বড়টি 10)।",
-          "elimination_trick_bn": "$10^2 - 9^2 = 100 - 81 = 19$!"
+          "elimination_trick_bn": "$10^2 - 9^2 = 100 - 81 = 19$!",
+          "priority_badge": "",
+          "is_tricky": false,
+          "distractor_traps_bn": {
+            "ক": "10 হলো বড় সংখ্যাটি ($\\frac{19+1}{2} = 10$), প্রশ্নে ছোট সংখ্যা চেয়েছে।",
+            "গ": "$9^2 - 8^2 = 81 - 64 = 17 \\neq 19$।",
+            "ঘ": "$11^2 - 10^2 = 121 - 100 = 21 \\neq 19$।"
+          }
         },
         {
           "id": "7.3",
@@ -1390,7 +1712,14 @@
           },
           "correct_option": "গ",
           "teacher_solution_bn": "$\\sqrt{625} = 25$ মিটার।",
-          "elimination_trick_bn": "$25^2 = 625$!"
+          "elimination_trick_bn": "$25^2 = 625$!",
+          "priority_badge": "",
+          "is_tricky": false,
+          "distractor_traps_bn": {
+            "ক": "$20^2 = 400 \\neq 625$।",
+            "খ": "$30^2 = 900 \\neq 625$।",
+            "ঘ": "$15^2 = 225 \\neq 625$।"
+          }
         },
         {
           "id": "7.4",
@@ -1405,7 +1734,14 @@
           },
           "correct_option": "ক",
           "teacher_solution_bn": "$\\sqrt{2025} = 45$ জন।",
-          "elimination_trick_bn": "শেষে 25 → $4\\times 5 = 20$ → 45!"
+          "elimination_trick_bn": "শেষে 25 → $4\\times 5 = 20$ → 45!",
+          "priority_badge": "★★",
+          "is_tricky": false,
+          "distractor_traps_bn": {
+            "খ": "$55^2 = 3025 \\neq 2025$।",
+            "গ": "$35^2 = 1225 \\neq 2025$।",
+            "ঘ": "$65^2 = 4225 \\neq 2025$।"
+          }
         },
         {
           "id": "7.5",
@@ -1420,7 +1756,14 @@
           },
           "correct_option": "খ",
           "teacher_solution_bn": "$\\frac{37+1}{2} = 19$।",
-          "elimination_trick_bn": "$(37+1)/2 = 19$!"
+          "elimination_trick_bn": "$(37+1)/2 = 19$!",
+          "priority_badge": "★",
+          "is_tricky": false,
+          "distractor_traps_bn": {
+            "ক": "$20^2 - 19^2 = 39 \\neq 37$।",
+            "গ": "18 হলো ছোট সংখ্যাটি ($\\frac{37-1}{2} = 18$), প্রশ্নে বড় সংখ্যা চেয়েছে।",
+            "ঘ": "$21^2 - 20^2 = 41 \\neq 37$।"
+          }
         },
         {
           "id": "7.6",
@@ -1436,7 +1779,14 @@
           "correct_option": "ঘ",
           "teacher_solution_bn": "$63^2 = 3969$; অবশিষ্ট $= 4005 - 3969 = 36$।",
           "elimination_trick_bn": "$63^2 = 3969$, বিয়োগ 36!",
-          "hint_bn": "ভাগ প্রক্রিয়ায় 4005-এর বর্গমূল বের করে দেখো কত ভাগশেষ থাকে।"
+          "hint_bn": "ভাগ প্রক্রিয়ায় 4005-এর বর্গমূল বের করে দেখো কত ভাগশেষ থাকে।",
+          "priority_badge": "★",
+          "is_tricky": true,
+          "distractor_traps_bn": {
+            "ক": "$4005 - 45 = 3960$, যা পূর্ণবর্গ নয় ($63^2 = 3969$)।",
+            "খ": "63 হলো প্রতি সারিতে সৈন্যসংখ্যা (ভাগফল), অবশিষ্ট সৈন্য নয়।",
+            "গ": "$4005 - 30 = 3975$, যা পূর্ণবর্গ নয়।"
+          }
         },
         {
           "id": "7.7",
@@ -1451,7 +1801,14 @@
           },
           "correct_option": "ক",
           "teacher_solution_bn": "$70^2 = 4900, 71^2 = 5041$; দরকার $= 5041 - 5000 = 41$টি।",
-          "elimination_trick_bn": "$71^2 = 5041$ → 41টি!"
+          "elimination_trick_bn": "$71^2 = 5041$ → 41টি!",
+          "priority_badge": "★",
+          "is_tricky": true,
+          "distractor_traps_bn": {
+            "খ": "100 হলো অতিরিক্ত (বিয়োগযোগ্য) চারাগাছ ($5000 - 70^2 = 100$), নতুন দরকারি সংখ্যা নয়।",
+            "গ": "$5000 + 16 = 5016$, যা পূর্ণবর্গ নয়।",
+            "ঘ": "$5000 + 24 = 5024$, যা $71^2 = 5041$ থেকে 17 কম।"
+          }
         },
         {
           "id": "7.8",
@@ -1466,7 +1823,14 @@
           },
           "correct_option": "গ",
           "teacher_solution_bn": "ধরি শিক্ষার্থী $x$ জন। শর্তানুসারে $x \\times 2x = 288 \\implies 2x^2 = 288 \\implies x^2 = 144 \\implies x = \\sqrt{144} = 12$ জন।",
-          "elimination_trick_bn": "$288 \\div 2 = 144$, আর $\\sqrt{144} = 12$!"
+          "elimination_trick_bn": "$288 \\div 2 = 144$, আর $\\sqrt{144} = 12$!",
+          "priority_badge": "",
+          "is_tricky": true,
+          "distractor_traps_bn": {
+            "ক": "$14 \\times 28 = 392 \\neq 288$।",
+            "খ": "$10 \\times 20 = 200 \\neq 288$।",
+            "ঘ": "288কে 2 দিয়ে ভাগ না করে 256-এর কাছাকাছি ধরে 16 নেওয়া ভুল ($16 \\times 32 = 512$)।"
+          }
         }
       ],
       "short_questions": [
@@ -1477,7 +1841,9 @@
           "question_bn": "12 ও 13-এর বর্গের অন্তর কত? [অনুশীলন]",
           "workspace_lines": 1,
           "teacher_solution_bn": "$13^2 - 12^2 = 169 - 144 = 25$ (অথবা সরাসরি $12 + 13 = 25$)।",
-          "final_answer_bn": "$13^2 - 12^2 = 169 - 144 = 25$ (অথবা সরাসরি $12 + 13 = 25$)"
+          "final_answer_bn": "$13^2 - 12^2 = 169 - 144 = 25$ (অথবা সরাসরি $12 + 13 = 25$)",
+          "priority_badge": "",
+          "is_tricky": false
         },
         {
           "id": "7.S2",
@@ -1486,7 +1852,9 @@
           "question_bn": "ক্রমিক দুটি সংখ্যার বর্গের অন্তর 47 হলে সংখ্যা দুটি নির্ণয় করো। [NCTB 1.2 আদলে]",
           "workspace_lines": 2,
           "teacher_solution_bn": "ছোট $= \\frac{47-1}{2} = 23$, বড় $= 24$।",
-          "final_answer_bn": "ছোট $= \\frac{47-1}{2} = 23$, বড় $= 24$"
+          "final_answer_bn": "ছোট $= \\frac{47-1}{2} = 23$, বড় $= 24$",
+          "priority_badge": "",
+          "is_tricky": false
         },
         {
           "id": "7.S3",
@@ -1495,7 +1863,9 @@
           "question_bn": "একটি বর্গক্ষেত্রের পরিসীমা 100 মিটার হলে ক্ষেত্রফল কত? [অনুশীলন]",
           "workspace_lines": 2,
           "teacher_solution_bn": "বাহু $= 100/4 = 25$ মি.; ক্ষেত্রফল $= 25^2 = 625$ বর্গমিটার।",
-          "final_answer_bn": "বাহু $= 100/4 = 25$ মি.; ক্ষেত্রফল $= 25^2 = 625$ বর্গমিটার"
+          "final_answer_bn": "বাহু $= 100/4 = 25$ মি.; ক্ষেত্রফল $= 25^2 = 625$ বর্গমিটার",
+          "priority_badge": "",
+          "is_tricky": true
         }
       ],
       "cqs": [
@@ -1523,7 +1893,9 @@
               "question_bn": "কমপক্ষে আর কতজন সৈন্য যোগ দিলে একটি পূর্ণ বর্গাকারে সাজানো যাবে?",
               "teacher_solution_bn": "ভাগফল 63। পরবর্তী পূর্ণসংখ্যা $= 63 + 1 = 64$।<br>$64^2 = 4096$।<br>প্রয়োজনীয় অতিরিক্ত সৈন্য $= 4096 - 4005 = \\mathbf{91}$ জন।"
             }
-          ]
+          ],
+          "priority_badge": "★★",
+          "is_tricky": true
         },
         {
           "id": "7.C2",
@@ -1549,7 +1921,9 @@
               "question_bn": "বড় সংখ্যাটির বর্গের সাথে কোন ক্ষুদ্রতম সংখ্যা যোগ করলে সেটি $25^2$-এর সমান হবে?",
               "teacher_solution_bn": "বড় সংখ্যার বর্গ $= 24^2 = 576$ এবং $25^2 = 625$।<br>যোগ করতে হবে $= 625 - 576 = \\mathbf{49}$। (মজার নিয়ম: $24 + 25 = 49$!)"
             }
-          ]
+          ],
+          "priority_badge": "★",
+          "is_tricky": false
         }
       ],
       "find_mistake": {
@@ -1616,7 +1990,14 @@
         },
         "correct_option": "গ",
         "teacher_solution_bn": "2430-এর শেষে 1টি (বিজোড়) শূন্য।",
-        "elimination_trick_bn": "বিজোড় শূন্য দেখলেই বাদ!"
+        "elimination_trick_bn": "বিজোড় শূন্য দেখলেই বাদ!",
+        "priority_badge": "",
+        "is_tricky": false,
+        "distractor_traps_bn": {
+          "ক": "$2025 = 45^2$, এটি পূর্ণবর্গ সংখ্যা।",
+          "খ": "$1024 = 32^2$, এটি পূর্ণবর্গ সংখ্যা।",
+          "ঘ": "$625 = 25^2$, এটি পূর্ণবর্গ সংখ্যা।"
+        }
       },
       {
         "id": "M.2",
@@ -1630,7 +2011,14 @@
         },
         "correct_option": "ক",
         "teacher_solution_bn": "$1.25 + 0.30 = 1.55$।",
-        "elimination_trick_bn": "$5/4 = 1.25$, যোগ $0.3 = 1.55$!"
+        "elimination_trick_bn": "$5/4 = 1.25$, যোগ $0.3 = 1.55$!",
+        "priority_badge": "★",
+        "is_tricky": true,
+        "distractor_traps_bn": {
+          "খ": "শুধু $\\sqrt{1\\frac{9}{16}} = 1.25$ বের করে $\\sqrt{0.09} = 0.30$ যোগ করতে ভুলে যাওয়া হয়েছে।",
+          "গ": "মিশ্র ভগ্নাংশে ভুল করে $\\sqrt{1\\frac{9}{16}} = 1\\frac{3}{4} = 1.75$ নিলে বা $\\sqrt{0.09} = 0.5$ ধরলে এই ভুল হয়।",
+          "ঘ": "দশমিক যোগে ভুল: $1.25 + 0.30 = 1.55$, 2.05 নয়।"
+        }
       },
       {
         "id": "M.3",
@@ -1644,7 +2032,14 @@
         },
         "correct_option": "খ",
         "teacher_solution_bn": "$12\\times 3 = 36 \\implies \\sqrt{36} = 6$।",
-        "elimination_trick_bn": "গুণফল 36, বর্গমূল 6!"
+        "elimination_trick_bn": "গুণফল 36, বর্গমূল 6!",
+        "priority_badge": "",
+        "is_tricky": false,
+        "distractor_traps_bn": {
+          "ক": "গুণক 3 ঠিক হলেও $\\sqrt{36} = 6$, 9 নয়।",
+          "গ": "$12 \\times 2 = 24$, যা পূর্ণবর্গ নয় ($6^2 = 36$)।",
+          "ঘ": "$12 \\times 4 = 48$, যা পূর্ণবর্গ নয়।"
+        }
       },
       {
         "id": "M.4",
@@ -1658,7 +2053,95 @@
         },
         "correct_option": "গ",
         "teacher_solution_bn": "$a^2-b^2 = (a+b)(a-b) = (a+b)\\cdot 1 = a+b = 25$।",
-        "elimination_trick_bn": "ক্রমিক সংখ্যার বর্গের অন্তর = তাদের যোগফলই!"
+        "elimination_trick_bn": "ক্রমিক সংখ্যার বর্গের অন্তর = তাদের যোগফলই!",
+        "priority_badge": "",
+        "is_tricky": true,
+        "distractor_traps_bn": {
+          "ক": "অন্তর 25-কে দ্বিগুণ করা ভুল; ক্রমিক সংখ্যার জন্য $(a+b)(a-b) = a+b$।",
+          "খ": "12 হলো ছোট সংখ্যাটি ($13^2 - 12^2 = 25$), যোগফল নয়।",
+          "ঘ": "13 হলো বড় সংখ্যাটি ($12 + 13 = 25$), যোগফল নয়।"
+        }
+      },
+      {
+        "id": "M.5",
+        "difficulty": "hard",
+        "time_target": "55s",
+        "priority_badge": "★",
+        "is_tricky": true,
+        "stem_bn": "পূর্ণবর্গ সংখ্যার বৈশিষ্ট্যের ক্ষেত্রে— [NCTB 1.1 আদলে]",
+        "statements_bn": [
+          "কোনো সংখ্যার একক স্থানে 7 থাকলে সেটি কখনোই পূর্ণবর্গ নয়",
+          "2500 একটি পূর্ণবর্গ সংখ্যা এবং এর বর্গমূল 50",
+          "2000 একটি পূর্ণবর্গ সংখ্যা কারণ এর শেষে জোড় সংখ্যক শূন্য আছে"
+        ],
+        "options": {
+          "ক": "i ও iii",
+          "খ": "ii ও iii",
+          "গ": "i, ii ও iii",
+          "ঘ": "i ও ii"
+        },
+        "correct_option": "ঘ",
+        "distractor_traps_bn": {
+          "ক": "iii ভুল, কারণ 2000-এর শেষে 3টি (বিজোড়) শূন্য আছে এবং $44^2 = 1936 < 2000 < 2025 = 45^2$।",
+          "খ": "i অবশ্যই সত্য (শেষে 2, 3, 7, 8 হলে পূর্ণবর্গ নয়), আর iii মিথ্যা।",
+          "গ": "iii-কে সত্য ধরে নেওয়া ভুল; 2000-এ জোড় নয় বরং 3টি বিজোড় শূন্য আছে।"
+        },
+        "teacher_solution_bn": "i সত্য (শেষে 2, 3, 7, 8 থাকলে পূর্ণবর্গ নয়)। ii সত্য ($50^2 = 2500$)। iii মিথ্যা (2000-এর শেষে 3টি বিজোড় শূন্য, তাই পূর্ণবর্গ নয়)। সুতরাং i ও ii সঠিক।",
+        "elimination_trick_bn": "2000-এ 3টি শূন্য দেখেই iii বাদ দাও — থাকে শুধু (ঘ)!"
+      },
+      {
+        "id": "M.6",
+        "difficulty": "hard",
+        "time_target": "60s",
+        "priority_badge": "",
+        "is_tricky": true,
+        "stem_bn": "দশমিক ও ভগ্নাংশের বর্গমূলের ক্ষেত্রে— [NCTB 1.2 আদলে]",
+        "statements_bn": [
+          "$\\sqrt{0.4} = 0.2$",
+          "$\\sqrt{1\\frac{9}{16}} = 1\\frac{1}{4}$",
+          "$\\sqrt{0.0081} = 0.09$"
+        ],
+        "options": {
+          "ক": "i ও ii",
+          "খ": "ii ও iii",
+          "গ": "i ও iii",
+          "ঘ": "i, ii ও iii"
+        },
+        "correct_option": "খ",
+        "distractor_traps_bn": {
+          "ক": "i ভুল, কারণ $(0.2)^2 = 0.04 \\neq 0.4$; প্রকৃতপক্ষে $\\sqrt{0.4} \\approx 0.632$।",
+          "গ": "i ভুল ($0.4 = 0.40$) এবং ii সঠিক ($\\sqrt{\\frac{25}{16}} = \\frac{5}{4} = 1\\frac{1}{4}$)।",
+          "ঘ": "i-কে সত্য ধরা একটি সাধারণ দশমিক ফাঁদ; $\\sqrt{0.04} = 0.2$, কিন্তু $\\sqrt{0.4} \\approx 0.632$।"
+        },
+        "teacher_solution_bn": "i মিথ্যা ($(0.2)^2 = 0.04$)। ii সত্য ($\\sqrt{\\frac{25}{16}} = \\frac{5}{4} = 1\\frac{1}{4}$)। iii সত্য ($(0.09)^2 = 0.0081$)। সুতরাং ii ও iii সঠিক।",
+        "elimination_trick_bn": "i ভুল ($0.2^2 = 0.04$) — তাই i থাকা (ক), (গ), (ঘ) বাদ, উত্তর (খ)!"
+      },
+      {
+        "id": "M.7",
+        "difficulty": "hard",
+        "time_target": "60s",
+        "priority_badge": "★",
+        "is_tricky": true,
+        "stem_bn": "মূলদ-অমূলদ ও ক্রমিক পূর্ণসংখ্যার বর্গের ক্ষেত্রে— [মিশ্র অনুশীলন]",
+        "statements_bn": [
+          "$0$ এবং $\\sqrt{25}$ উভয়ই মূলদ সংখ্যা",
+          "সংখ্যারেখায় $\\sqrt{5}$ সংখ্যাটি 1 ও 2-এর মাঝে অবস্থিত",
+          "দুটি ক্রমিক পূর্ণসংখ্যার বর্গের অন্তর 25 হলে সংখ্যা দুটি 12 ও 13"
+        ],
+        "options": {
+          "ক": "i ও iii",
+          "খ": "i ও ii",
+          "গ": "ii ও iii",
+          "ঘ": "i, ii ও iii"
+        },
+        "correct_option": "ক",
+        "distractor_traps_bn": {
+          "খ": "ii ভুল, কারণ $2^2 = 4 < 5 < 9 = 3^2$, তাই $\\sqrt{5}$ বসবে 2 ও 3-এর মাঝে।",
+          "গ": "ii ভুল এবং i অবশ্যই সত্য ($0 = \\frac{0}{1}$ ও $\\sqrt{25} = 5$ উভয়ই মূলদ)।",
+          "ঘ": "ii-কে সত্য ধরে ফেলা ভুল; $\\sqrt{5} \\approx 2.236$, যা 2-এর চেয়ে বড়।"
+        },
+        "teacher_solution_bn": "i সত্য ($0 = \\frac{0}{1}$, $\\sqrt{25} = 5$)। ii মিথ্যা ($2 < \\sqrt{5} < 3$)। iii সত্য ($13^2 - 12^2 = 169 - 144 = 25$)। সুতরাং i ও iii সঠিক।",
+        "elimination_trick_bn": "$5 > 2^2 = 4$ হওয়ায় ii বাদ — থাকে শুধু (ক)!"
       }
     ],
     "cqs": [
@@ -1685,7 +2168,9 @@
             "question_bn": "5000টি চারাগাছ বর্গাকারে লাগাতে কমপক্ষে আর কয়টি চারাগাছ প্রয়োজন হবে?",
             "teacher_solution_bn": "ভাগ প্রক্রিয়ায় $5000$: জোড়া $50\\,|\\,00$ → $7^2=49$, বাকি $100$; $7\\times 2=14$, $140\\times 0=0$ → ভাগফল 70 ও ভাগশেষ 100।<br>তাই $70^2 = 4900 < 5000 < 5041 = 71^2$।<br>প্রয়োজনীয় অতিরিক্ত চারাগাছ $= 5041 - 5000 = \\mathbf{41}$টি।"
           }
-        ]
+        ],
+        "priority_badge": "★★",
+        "is_tricky": false
       }
     ]
   },
@@ -2028,6 +2513,57 @@
       "desc": "sqrt(288/2) = 12",
       "expr": "sqrt(288/2)",
       "expected": "12"
+    },
+    {
+      "id": "C7-V40",
+      "kind": "is_perfect_square",
+      "desc": "M.5(iii): 2000 not perfect square",
+      "number": 2000,
+      "expected": false
+    },
+    {
+      "id": "C7-V41",
+      "kind": "sympy_eval",
+      "desc": "M.6(i): 0.2^2 = 0.04 != 0.4",
+      "expr": "Rational(2,10)**2",
+      "expected": "Rational(1,25)"
+    },
+    {
+      "id": "C7-V42",
+      "kind": "between_check",
+      "desc": "M.7(ii): sqrt(5) between 2 and 3",
+      "low": "2",
+      "high": "3",
+      "candidate": "sqrt(5)",
+      "rational": false
+    },
+    {
+      "id": "C7-V43",
+      "kind": "sympy_eval",
+      "desc": "M.7(iii): 13^2 - 12^2 = 25",
+      "expr": "13**2 - 12**2",
+      "expected": "25"
+    },
+    {
+      "id": "C7-V44",
+      "kind": "sympy_eval",
+      "desc": "T3 back_check: 74^2 = 5476",
+      "expr": "74**2",
+      "expected": "5476"
+    },
+    {
+      "id": "C7-V45",
+      "kind": "sympy_eval",
+      "desc": "T4 back_check: 1.414^2 = 1.999396",
+      "expr": "Rational(1414,1000)**2",
+      "expected": "Rational(1999396,1000000)"
+    },
+    {
+      "id": "C7-V46",
+      "kind": "sympy_eval",
+      "desc": "T4 back_check: 1.415^2 = 2.002225",
+      "expr": "Rational(1415,1000)**2",
+      "expected": "Rational(2002225,1000000)"
     }
   ],
   "subject_code": "MATH",

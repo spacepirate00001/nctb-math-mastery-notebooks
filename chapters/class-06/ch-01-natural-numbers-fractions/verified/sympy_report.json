@@ -1,7 +1,7 @@
 {
   "chapter": "class-06/ch-01-natural-numbers-fractions",
-  "total_math_checks": 36,
-  "passed_checks": 36,
+  "total_math_checks": 42,
+  "passed_checks": 42,
   "failed_checks": 0,
   "schema_errors": [],
   "status": "PASS",
@@ -293,6 +293,54 @@
       "passed": true,
       "got": "60",
       "expected": "60"
+    },
+    {
+      "id": "C6-V37",
+      "desc": "MCQ 3.9: gcd(18, 30) = 6",
+      "kind": "gcd_lcm",
+      "passed": true,
+      "got": "6",
+      "expected": "6"
+    },
+    {
+      "id": "C6-V38",
+      "desc": "MCQ 3.9: lcm(18, 30) = 90",
+      "kind": "gcd_lcm",
+      "passed": true,
+      "got": "90",
+      "expected": "90"
+    },
+    {
+      "id": "C6-V39",
+      "desc": "MCQ 7.9: 0.4 * 0.25 = 0.1",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "1/10",
+      "expected": "Rational(1,10)"
+    },
+    {
+      "id": "C6-V40",
+      "desc": "MCQ 7.9: 0.4 / 0.25 = 1.6 (not 0.16)",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "8/5",
+      "expected": "Rational(8,5)"
+    },
+    {
+      "id": "C6-V41",
+      "desc": "MCQ M.5: gcd(8, 15) = 1 (coprime)",
+      "kind": "gcd_lcm",
+      "passed": true,
+      "got": "1",
+      "expected": "1"
+    },
+    {
+      "id": "C6-V42",
+      "desc": "T2 back-check: 4572 / 9 = 508",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "508",
+      "expected": "508"
     }
   ]
 }

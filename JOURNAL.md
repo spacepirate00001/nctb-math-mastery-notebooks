@@ -211,3 +211,23 @@
   - `scripts/qa_check.py --all --strict-katex --check-pdfs`: **`10/10 PASS | 0 error(s) | 0 warning(s)`**।
   - **ভিজ্যুয়াল PNG অডিট:** `C06 Ch 01`, `C07 Ch 01`, `C07 Ch 02`, `C09 Ch 02` (Normal+DEC), `C10 Ch 02` (Normal+DEC+TCH) রেন্ডারড PNG-তে গাঢ় `#000` কালি, পরিষ্কার মার্জ, এবং DEC-এ ওয়াটারমার্ক ও Answer-Key QR অনুপস্থিতি যাচাই সম্পন্ন।
   - **Google Drive ইন-প্লেস সিঙ্ক:** `scripts/sync_drive.py` দিয়ে সব 10টি অধ্যায়ের 40টি PDF বিদ্যমান 4-স্তর ফোল্ডারে ইন-প্লেস আপডেট।
+
+## System Upgrade v2.2 (`study-builder` ইন্টিগ্রেশন, কোচিং ফোন, 25 SVG ও 2-পৃষ্ঠা `SUG_`) — 2027-01-01
+- **নতুন রিসার্চ অ্যাসেট ও টুলস:**
+  - `docs/marks_distribution_2027/`: Class 6, 7, 8 ও 9–10 SSC-এর 2027 মানবণ্টন (সব অঙ্ক ইংরেজি `0–9`, কোনো লোকাল `file:///F:/` পাথ নেই)।
+  - `sources/study_builder_archive_index.json`: পূর্বের `study-builder` Google Drive ফোল্ডার ID ইনডেক্স (Phase 4+ দ্রুত হারভেস্টিং; কোনো `.telegram` বা ক্রেডেনশিয়াল নেই)।
+  - `scripts/telegram_fetch.py`: `canDownload=true` + `%PDF` + `>100KB` যাচাইসহ নিরাপদ Telegram ফেচার (`.telegram/` gitignored)।
+- **`scripts/build_pdf.py` (v2.2):**
+  - **DEC কোচিং ফোন নম্বর যুক্ত:** হেডার ব্র্যান্ড বার ও ফুটারে `Different Education Center • আরসিআরসি রোড, কোর্টপাড়া, কুষ্টিয়া (বারো শরীফ দরবারের বিপরীত পাশে) • 01711-678818, 01716-057167`; কভারের ডানে ব্যক্তিগত লেখক `আব্দুল্লাহ আল মাহমুদ • 01404-793202` অক্ষুণ্ণ।
+  - **নতুন পেডাগজিক্যাল ফিচার:** Roadmap ও `SUG_` কভারে `2027 মানবণ্টন` বার, প্রশ্ন-ভিত্তিক `★★ / ★ / ⚡` ব্যাজ (`<=50%` প্রতি টাইপ ক্যাপ), `দেখে শেখো`-তে 1-লাইন **`যাচাই ✓`** (`back_check_bn`), Teacher MCQ-তে **`কেন বাকিগুলো নয়`** (`distractor_traps_bn`), এবং **`i, ii, iii` বহুপদী সমাপ্তিসূচক MCQ** ব্লক (`statements_bn`)।
+  - **13টি নতুন B&W Vector SVG (মোট 25টি ভিজ্যুয়াল রেন্ডারার):** `rect_with_border`, `cross_roads`, `nested_border`, `tile_grid`, `rect_with_diagonal`, `square_and_rect`, `triangle_height`, `cuboid_3d`, `power_chain`, `venn_three`, `histogram_svg`, `pie_chart_svg`, `linear_graph_svg` (`role="student"`-এ ছেদবিন্দু `(?, ?)` লুকানো, `role="teacher"`-এ দৃশ্যমান)।
+  - **অটো 2-পৃষ্ঠার `SUG_` চূড়ান্ত সাজেশন PDF (1 A4 পাতা ডুপ্লেক্স):** 2027 মানবণ্টন, টাইপ তালিকা, শীর্ষ 3 CQ + 6 MCQ (`i, ii, iii` নিশ্চিত) + 4 SQ, ফাঁদ, চেকলিস্ট, Decision Flowchart, দ্রুত মান তালিকা, 20-নম্বর স্কোরকার্ড, `5mm` vector SVG Dot-Grid ও QR স্ট্রিপ (Normal-এ `উত্তরমালা QR`, DEC-এ **নিষিদ্ধ**)।
+- **`scripts/qa_check.py` (v2.2) ও `scripts/sync_drive.py`:**
+  - `13` নতুন SVG, ফুল-উইডথ ডিজিট চেক, `<=50%` ওভার-স্টারিং ক্যাপ, `distractor_traps_bn` যাচাই, `>=2` `i, ii, iii` MCQ কোটা, সোর্স কোয়োরাম চেক (`nctb_anchor>=1, tier2>=3`), 6-PDF যাচাই (exact `2p` `SUG_`, DEC-এ `answer_key.md` লিক নিষিদ্ধ)।
+- **সব 10টি অধ্যায়ের রোলআউট ও যাচাই (60টি A4 PDF):**
+  - `SymPy`: **`512/512 PASSED, 0 FAILED`** (আগের 450 → +62 নতুন চেক)।
+  - মোট `573`টি MCQ (প্রতিটি অধ্যায়ে `3টি` করে মোট `30টি` `i, ii, iii` MCQ; প্রতিটি MCQ-তে 3-কী `distractor_traps_bn`) এবং কয়েকটি পুরনো টাইপো সংশোধন (`C08 Ch 02` `1900→9900`, `C09 Ch 01` `1.1/7.4/M.2` অপশন-লেটার, `C10 Ch 01` `1.3` অপশন-লেটার)।
+  - `qa_check.py --all --strict-katex --check-pdfs`: **`10/10 PASS | 0 error(s) | 0 warning(s)`**, `SOURCE QUORUM: PASS (143 total | nctb_anchor=19 | tier2=95)`, সব 20 `STU` জোড় পৃষ্ঠা (`E`), সব 20 `SUG` একদম `2p(E)`, DEC-এ 0 Answer-Key লিক।
+  - **ভিজ্যুয়াল PNG অডিট:** 13টি নতুন SVG শোকেস + `C06 Ch 01` `SUG` (p1–p2) + `C09 Ch 02` `STU_DEC` (p1), `SUG` Normal/DEC (p1–p2), `TCH` (p2), `STU` (p9) — সব `#000` গাঢ় কালি, এক-লাইন DEC হেডার/ফুটার, কোনো ওভারল্যাপ নেই।
+  - **স্কিল আপডেট:** `practice-notebook-author`, `print-design-and-layout`, `math-source-harvester` → v2.2।
+  - **Google Drive সিঙ্ক:** সব 10টি অধ্যায়ের **60টি PDF** (`40 [UPDATED]` + `20 [UPLOADED]`)।

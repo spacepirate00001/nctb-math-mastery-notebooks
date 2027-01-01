@@ -1,7 +1,7 @@
 {
   "chapter": "class-06/ch-02-ratio-percentage",
-  "total_math_checks": 48,
-  "passed_checks": 48,
+  "total_math_checks": 54,
+  "passed_checks": 54,
   "failed_checks": 0,
   "schema_errors": [],
   "status": "PASS",
@@ -389,6 +389,54 @@
       "passed": true,
       "got": "[13, 12]",
       "expected": "[13, 12]"
+    },
+    {
+      "id": "C6-2-V49",
+      "desc": "MCQ 3.8: 360 * 4/9 = 160",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "160",
+      "expected": "160"
+    },
+    {
+      "id": "C6-2-V50",
+      "desc": "MCQ 3.8: 360 * 5/9 = 200 (diff=40)",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "40",
+      "expected": "40"
+    },
+    {
+      "id": "C6-2-V51",
+      "desc": "MCQ 5.11: (500-400)/400 * 100 = 25%",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "25",
+      "expected": "25"
+    },
+    {
+      "id": "C6-2-V52",
+      "desc": "MCQ 5.11: 500 * 90/100 = 450",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "450",
+      "expected": "450"
+    },
+    {
+      "id": "C6-2-V53",
+      "desc": "MCQ M.7: inverse of 15:25 = 5:3",
+      "kind": "ratio_simplify",
+      "passed": true,
+      "got": "[5, 3]",
+      "expected": "[5, 3]"
+    },
+    {
+      "id": "C6-2-V54",
+      "desc": "MCQ M.7: 10*12/20 = 6 days",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "6",
+      "expected": "6"
     }
   ]
 }

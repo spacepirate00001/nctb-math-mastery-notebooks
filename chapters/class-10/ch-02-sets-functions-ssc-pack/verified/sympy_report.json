@@ -1,7 +1,7 @@
 {
   "chapter": "class-10/ch-02-sets-functions-ssc-pack",
-  "total_math_checks": 40,
-  "passed_checks": 40,
+  "total_math_checks": 46,
+  "passed_checks": 46,
   "failed_checks": 0,
   "schema_errors": [],
   "status": "PASS",
@@ -325,6 +325,54 @@
       "passed": true,
       "got": "58/5",
       "expected": "58/5"
+    },
+    {
+      "id": "C10-2-V41",
+      "desc": "MCQ 1.6(iii): proper subsets of {2,3,5,7} = 15",
+      "kind": "set_op",
+      "passed": true,
+      "got": "15",
+      "expected": "15"
+    },
+    {
+      "id": "C10-2-V42",
+      "desc": "MCQ 1.6(i,ii): count of primes <= 7 is 4 and primes <= 1 is 0",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "4",
+      "expected": "4"
+    },
+    {
+      "id": "C10-2-V43",
+      "desc": "MCQ 3.6(i): A∩B = empty",
+      "kind": "set_op",
+      "passed": true,
+      "got": "[]",
+      "expected": "[]"
+    },
+    {
+      "id": "C10-2-V44",
+      "desc": "MCQ 3.6(ii): A'∩B' = {6}",
+      "kind": "set_op",
+      "passed": true,
+      "got": "[6]",
+      "expected": "[6]"
+    },
+    {
+      "id": "C10-2-V45",
+      "desc": "MCQ 3.6(iii): A\\B = {1,3,5} not empty",
+      "kind": "set_op",
+      "passed": true,
+      "got": "[1, 3, 5]",
+      "expected": "[1, 3, 5]"
+    },
+    {
+      "id": "C10-2-V46",
+      "desc": "MCQ 4.8: R={(1,2),(2,4),(3,6)}, one-to-one",
+      "kind": "relation_check",
+      "passed": true,
+      "got": "pairs=[[1, 2], [2, 4], [3, 6]], dom=[1, 2, 3], rng=[2, 4, 6]",
+      "expected": "pairs=[[1, 2], [2, 4], [3, 6]], dom=[1, 2, 3], rng=[2, 4, 6]"
     }
   ]
 }

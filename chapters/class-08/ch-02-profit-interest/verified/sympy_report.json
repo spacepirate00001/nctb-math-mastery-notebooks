@@ -1,7 +1,7 @@
 {
   "chapter": "class-08/ch-02-profit-interest",
-  "total_math_checks": 48,
-  "passed_checks": 48,
+  "total_math_checks": 54,
+  "passed_checks": 54,
   "failed_checks": 0,
   "schema_errors": [],
   "status": "PASS",
@@ -389,6 +389,54 @@
       "passed": true,
       "got": "420",
       "expected": "420"
+    },
+    {
+      "id": "C8-2-V49",
+      "desc": "M.7 (i): 1st year CI-SI = 0",
+      "kind": "interest_calc",
+      "passed": true,
+      "got": "0",
+      "expected": "0"
+    },
+    {
+      "id": "C8-2-V50",
+      "desc": "M.7 (ii): 2y SI at 10% on 10000 = 2000",
+      "kind": "interest_calc",
+      "passed": true,
+      "got": "2000",
+      "expected": "2000"
+    },
+    {
+      "id": "C8-2-V51",
+      "desc": "M.8 (iii): 625 at 4% 2y CI-SI = 1",
+      "kind": "interest_calc",
+      "passed": true,
+      "got": "1",
+      "expected": "1"
+    },
+    {
+      "id": "C8-2-V52",
+      "desc": "M.9 (i): total 1y SI = 460",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "460",
+      "expected": "460"
+    },
+    {
+      "id": "C8-2-V53",
+      "desc": "M.8: 625 at 4% 2y C = 676",
+      "kind": "interest_calc",
+      "passed": true,
+      "got": "676",
+      "expected": "676"
+    },
+    {
+      "id": "C8-2-V54",
+      "desc": "M.9 (iii): 2y 6m = 2.5 years",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "5/2",
+      "expected": "5/2"
     }
   ]
 }

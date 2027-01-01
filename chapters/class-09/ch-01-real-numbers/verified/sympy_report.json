@@ -1,7 +1,7 @@
 {
   "chapter": "class-09/ch-01-real-numbers",
-  "total_math_checks": 66,
-  "passed_checks": 66,
+  "total_math_checks": 74,
+  "passed_checks": 74,
   "failed_checks": 0,
   "schema_errors": [],
   "status": "PASS",
@@ -533,6 +533,70 @@
       "passed": true,
       "got": "9",
       "expected": "9"
+    },
+    {
+      "id": "V67",
+      "desc": "M.5(i): 0.2(7) == 5/18",
+      "kind": "repeating_to_fraction",
+      "passed": true,
+      "got": "5/18",
+      "expected": "5/18"
+    },
+    {
+      "id": "V68",
+      "desc": "M.5(ii): sqrt(27/48) is rational",
+      "kind": "is_irrational",
+      "passed": true,
+      "got": "False",
+      "expected": "False"
+    },
+    {
+      "id": "V69",
+      "desc": "M.5(iii): 5/18 + 3/4 == 37/36",
+      "kind": "fraction_op",
+      "passed": true,
+      "got": "37/36",
+      "expected": "37/36"
+    },
+    {
+      "id": "V70",
+      "desc": "M.6(i): 0.(9) == 1",
+      "kind": "repeating_to_fraction",
+      "passed": true,
+      "got": "1",
+      "expected": "1"
+    },
+    {
+      "id": "V71",
+      "desc": "M.6(ii): 7/20 is terminating",
+      "kind": "is_terminating_fraction",
+      "passed": true,
+      "got": "True",
+      "expected": "True"
+    },
+    {
+      "id": "V72",
+      "desc": "M.6(iii): sqrt(25/99) rounded 3dp == 0.503",
+      "kind": "sqrt_round",
+      "passed": true,
+      "got": "0.503",
+      "expected": "0.503"
+    },
+    {
+      "id": "V73",
+      "desc": "M.7(i,ii): odd square == 1 mod 8",
+      "kind": "odd_sq_mod8",
+      "passed": true,
+      "got": "all mod 8 == 1 for n in [-50..50]",
+      "expected": "1"
+    },
+    {
+      "id": "V74",
+      "desc": "M.7(iii): a(a+1)(a+2)(a+3)+1 == (a**2+3*a+1)**2",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "a*(a + 1)*(a + 2)*(a + 3) + 1",
+      "expected": "(a**2+3*a+1)**2"
     }
   ]
 }

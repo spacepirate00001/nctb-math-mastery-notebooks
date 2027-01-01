@@ -1,7 +1,7 @@
 {
   "chapter": "class-07/ch-01-rational-irrational",
-  "total_math_checks": 39,
-  "passed_checks": 39,
+  "total_math_checks": 46,
+  "passed_checks": 46,
   "failed_checks": 0,
   "schema_errors": [],
   "status": "PASS",
@@ -317,6 +317,62 @@
       "passed": true,
       "got": "12",
       "expected": "12"
+    },
+    {
+      "id": "C7-V40",
+      "desc": "M.5(iii): 2000 not perfect square",
+      "kind": "is_perfect_square",
+      "passed": true,
+      "got": "False",
+      "expected": "False"
+    },
+    {
+      "id": "C7-V41",
+      "desc": "M.6(i): 0.2^2 = 0.04 != 0.4",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "1/25",
+      "expected": "Rational(1,25)"
+    },
+    {
+      "id": "C7-V42",
+      "desc": "M.7(ii): sqrt(5) between 2 and 3",
+      "kind": "between_check",
+      "passed": true,
+      "got": "in_range=True, rational=False",
+      "expected": "expected_rational=False"
+    },
+    {
+      "id": "C7-V43",
+      "desc": "M.7(iii): 13^2 - 12^2 = 25",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "25",
+      "expected": "25"
+    },
+    {
+      "id": "C7-V44",
+      "desc": "T3 back_check: 74^2 = 5476",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "5476",
+      "expected": "5476"
+    },
+    {
+      "id": "C7-V45",
+      "desc": "T4 back_check: 1.414^2 = 1.999396",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "499849/250000",
+      "expected": "Rational(1999396,1000000)"
+    },
+    {
+      "id": "C7-V46",
+      "desc": "T4 back_check: 1.415^2 = 2.002225",
+      "kind": "sympy_eval",
+      "passed": true,
+      "got": "80089/40000",
+      "expected": "Rational(2002225,1000000)"
     }
   ]
 }

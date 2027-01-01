@@ -1,0 +1,287 @@
+{
+  "description": "Index of user's previous study-builder Google Drive assets for Phase 4+ fast source harvesting (read-only reference, zero credentials).",
+  "root_folders": {
+    "suggetions_for_students": "1BExIgMeajKq_ptoWf-L3SnKx0k1P4m2B",
+    "study_builder": "1_6oVs-ralD-Jmkf4Z66lEK0RCPXm42F4",
+    "projects": "1dyfrMRQGu0FXNb8itdDMSILo1aWcxX76",
+    "templates": "1ZiIatkD4E3GXFDfYVm0BlXsqkLK6vPCd",
+    "math678": "1bPjm30Ot4h9o82H8uumHh2lzZNzPfSJe",
+    "class_projects": {
+      "class6": "1Fr_k2rn3_4GVHz665Qe6vxY6D95-pfKe",
+      "class7": "1SzTSjno-cFvmZRYJk8jg_CfDCLQbTbtN",
+      "class8": "1IFfOLx-7RwXrp9bc--iISmG1f27UZUEv",
+      "class9_10": "1j9JGV_oYadUv29uG2ebGyMCFb8oSWZ6I"
+    },
+    "raw_pdfs": {
+      "class6": "1S0Twb6HUZY2I4q_fsOu7KWfCCwvMQZkk",
+      "class7": "1l1qfK6i--uoUycB1dTzHCnaM1w6_7QYz",
+      "class8": "1qNSBw1YUV5iFHsuoVAByYQfQVQJvo6WK",
+      "class9_10": "1ZArr-7j6RN6u4PxcyodjnnB2u9FwzHnt"
+    }
+  },
+  "classes": {
+    "class6": [
+      {
+        "name": "ch01",
+        "id": "1sjfN1zBZgLpyfENjE10PccwdQ0KgJjua",
+        "type": "folder"
+      },
+      {
+        "name": "ch02",
+        "id": "1n3ovnqVoqgP0v1EEdRCeUDM72ERKrrd_",
+        "type": "folder"
+      },
+      {
+        "name": "ch03",
+        "id": "1K4CGftMQoTisckGZy6KUr_8Tyz7n6obO",
+        "type": "folder"
+      },
+      {
+        "name": "ch04",
+        "id": "1Qfm888lRipJ2fTCqnmoKPAcFdT6qQkx_",
+        "type": "folder"
+      },
+      {
+        "name": "ch05",
+        "id": "1erJQBlej5N4hiA2f1Q-1jsjS8kDAbunw",
+        "type": "folder"
+      },
+      {
+        "name": "ch06",
+        "id": "15gi_8PZXrH-atV0pP0kPgbPrs5TdquZE",
+        "type": "folder"
+      },
+      {
+        "name": "ch07",
+        "id": "1hOj9u_srVmarWh75WJUNHuOFBas22ev4",
+        "type": "folder"
+      },
+      {
+        "name": "ch08",
+        "id": "1xw1_3Wi_Say0aHcNUrVSbOLvbaNIBbc4",
+        "type": "folder"
+      },
+      {
+        "name": "marks_distribution_2027.md",
+        "id": "1tAcJOksHM3eqSlRj1uIiQKGZIdfsdd_-",
+        "type": "file"
+      },
+      {
+        "name": "raw_pdfs",
+        "id": "1S0Twb6HUZY2I4q_fsOu7KWfCCwvMQZkk",
+        "type": "folder"
+      }
+    ],
+    "class7": [
+      {
+        "name": "ch01",
+        "id": "1gIVlGnHWwDSTxcO321UH9fSAp2ajA6aE",
+        "type": "folder"
+      },
+      {
+        "name": "ch02",
+        "id": "1vOLb25a1HUPVfMIzpCMW24ktaqVnSdhA",
+        "type": "folder"
+      },
+      {
+        "name": "ch03",
+        "id": "1ZhNJG_mvBdVGFmdX71HBLJ_kuDz8A4yH",
+        "type": "folder"
+      },
+      {
+        "name": "ch04",
+        "id": "1drJeXij7jIAdjwMijEYgEolaTfJvAkok",
+        "type": "folder"
+      },
+      {
+        "name": "ch05",
+        "id": "1XMqyRomSz8mH20xmYJZPs_wfjp6_Ufjb",
+        "type": "folder"
+      },
+      {
+        "name": "ch06",
+        "id": "1mxQ5LBkDcA4OXaYMsUdAMyy5cH4_kw1h",
+        "type": "folder"
+      },
+      {
+        "name": "ch07",
+        "id": "1K6-mvVYT_tDe5UnwGX_leeItuAx1Mnqe",
+        "type": "folder"
+      },
+      {
+        "name": "ch08",
+        "id": "1_Vya6Gk1NVi4NdbcF99YNVWEjT5AkJm_",
+        "type": "folder"
+      },
+      {
+        "name": "ch09",
+        "id": "1mncJ21DEdtKYCsxU27QZb4vHZDy95nzg",
+        "type": "folder"
+      },
+      {
+        "name": "ch10",
+        "id": "1L5Gg_XF63bqcXYaIfbvufZ7t5wEoA-5-",
+        "type": "folder"
+      },
+      {
+        "name": "ch11",
+        "id": "1k3njGHM-NWCGBQw2RIh7Nx3s0NdKAfV9",
+        "type": "folder"
+      },
+      {
+        "name": "marks_distribution_2027.md",
+        "id": "1AQSr7rbcJ7a20YxcmJVwH9qnf2mSuuOe",
+        "type": "file"
+      },
+      {
+        "name": "raw_pdfs",
+        "id": "1l1qfK6i--uoUycB1dTzHCnaM1w6_7QYz",
+        "type": "folder"
+      }
+    ],
+    "class8": [
+      {
+        "name": "ch01",
+        "id": "1AMZmi3G6iXO7-Abeto3f4F-glferhRxQ",
+        "type": "folder"
+      },
+      {
+        "name": "ch02",
+        "id": "1VpNpz-tgpAnUDwJCHDJ-_pdLZ3U_J8ga",
+        "type": "folder"
+      },
+      {
+        "name": "ch03",
+        "id": "1JHOk5BSYRDgej4VBY_RTQlVQSWGuvxQm",
+        "type": "folder"
+      },
+      {
+        "name": "ch04",
+        "id": "1YeEKLj30iuz6KB_63MxCAWTGzzmK223G",
+        "type": "folder"
+      },
+      {
+        "name": "ch05",
+        "id": "1CTpu02hXHp13_rV6Fna_pmGWriXHoA9q",
+        "type": "folder"
+      },
+      {
+        "name": "ch06",
+        "id": "1QXpFPq0cqhL3Z0uWKYRvFHn4S64vMjiR",
+        "type": "folder"
+      },
+      {
+        "name": "ch07",
+        "id": "14qU8mZYNIPs_jAm1e86Q3yur3qzFXRgV",
+        "type": "folder"
+      },
+      {
+        "name": "ch08",
+        "id": "1zGvpUWyHxv3sbLf4veVQwctpv1U0ayA3",
+        "type": "folder"
+      },
+      {
+        "name": "ch09",
+        "id": "1Bmu-WjR4zjABPNgVR768VUJWd7taIxE1",
+        "type": "folder"
+      },
+      {
+        "name": "ch10",
+        "id": "1U-zv9gKDmBjXrcOl6DzjmbPKr_Qlj3b8",
+        "type": "folder"
+      },
+      {
+        "name": "ch11",
+        "id": "1sQMVX0NSMbwY79o6MlCviKtzGmkTxt50",
+        "type": "folder"
+      },
+      {
+        "name": "marks_distribution_2027.md",
+        "id": "1MtsB7yLgJ7rpW7OEO8fjJsSeglU654DZ",
+        "type": "file"
+      },
+      {
+        "name": "raw_pdfs",
+        "id": "1qNSBw1YUV5iFHsuoVAByYQfQVQJvo6WK",
+        "type": "folder"
+      }
+    ],
+    "class9_10": [
+      {
+        "name": "ch01",
+        "id": "1vantR7BPpLxLYb5tTKc04IYddAnDOfV3",
+        "type": "folder"
+      },
+      {
+        "name": "ch02",
+        "id": "1LOABLQYeTEisxV1_gCXp1HDmaJeM3P21",
+        "type": "folder"
+      },
+      {
+        "name": "ch03",
+        "id": "1XVeOgQwzYnOx44HI3BtHxF-7LbSuxDno",
+        "type": "folder"
+      },
+      {
+        "name": "ch04",
+        "id": "13qkCUnblfk9gSKjtgjFSqCOkm8a21q-M",
+        "type": "folder"
+      },
+      {
+        "name": "ch05",
+        "id": "12ZJKbkk2Get7Cf255YtCGjLOfaofj52L",
+        "type": "folder"
+      },
+      {
+        "name": "ch06",
+        "id": "1pNHTAj5q-ye2EwO4f4rxvD-Lii55m2EI",
+        "type": "folder"
+      },
+      {
+        "name": "ch07",
+        "id": "1UmEjHeVxEi7AGXYy9JToLOP7m_fIXFb3",
+        "type": "folder"
+      },
+      {
+        "name": "ch08",
+        "id": "1q9GDDMU7_Y4QZf7qWFuK3Jai_6Lfihg6",
+        "type": "folder"
+      },
+      {
+        "name": "ch09",
+        "id": "110s9jZWTNjbif2jOu6Mispagjtf61prT",
+        "type": "folder"
+      },
+      {
+        "name": "ch10",
+        "id": "1n5XP3It8l3bSLcyuMxgMeqFccXOsmJHW",
+        "type": "folder"
+      },
+      {
+        "name": "ch11",
+        "id": "1u2Jo8Un2ss4Wvjx7DPnbwm7of2k1KfR6",
+        "type": "folder"
+      },
+      {
+        "name": "ch16",
+        "id": "1JsGu12dvaFwuwI-doBGt3HoQ2z25REWj",
+        "type": "folder"
+      },
+      {
+        "name": "ch17",
+        "id": "1MVj0dGdlVdE4OB4sn-v6gIroJF0ksIA7",
+        "type": "folder"
+      },
+      {
+        "name": "marks_distribution_2027.md",
+        "id": "1-LDBwbgwrCN9xgMEVL3J80mS_IuaoEOI",
+        "type": "file"
+      },
+      {
+        "name": "raw_pdfs",
+        "id": "1ZArr-7j6RN6u4PxcyodjnnB2u9FwzHnt",
+        "type": "folder"
+      }
+    ]
+  }
+}

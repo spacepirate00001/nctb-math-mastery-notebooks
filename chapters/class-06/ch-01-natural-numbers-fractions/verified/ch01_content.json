@@ -6,6 +6,7 @@
   "github_repo_url": "https://github.com/spacepirate00001/nctb-math-mastery-notebooks",
   "class_label_bn": "6ষ্ঠ শ্রেণি • গণিত",
   "chapter_title_bn": "অধ্যায় 1: স্বাভাবিক সংখ্যা ও ভগ্নাংশ",
+  "marks_distribution_2027_bn": "2027 মানবণ্টন (100): 50 CQ (5/8) + 20 SQ (10/15) + 30 MCQ • ক-বিভাগ: অধ্যায় 1 থেকে 1টি CQ, 4-6টি MCQ ও 2-4টি SQ",
   "selected_tutors": [
     {
       "name_bn": "ফাহাদ স্যার (Amader School)",
@@ -107,7 +108,8 @@
             "rule_bn": "হাজারের ঘর পর্যন্ত দেশীয় ও আন্তর্জাতিক রীতি একই: থার্টি থাউজেন্ড ফাইভ হান্ড্রেড সেভেন্টি নাইন (ত্রিশ হাজার পাঁচশত ঊনআশি)।"
           }
         ],
-        "answer_bn": "ক্ষুদ্রতম সংখ্যা 30,579 (ত্রিশ হাজার পাঁচশত ঊনআশি)।"
+        "answer_bn": "ক্ষুদ্রতম সংখ্যা 30,579 (ত্রিশ হাজার পাঁচশত ঊনআশি)।",
+        "back_check_bn": "30579-এ 5, 0, 7, 3, 9 প্রতিটি অঙ্ক একবার করে আছে, মোট 5 অঙ্ক এবং 0-এর পর ক্ষুদ্রতম অঙ্ক 3 শুরুতে।"
       },
       "half_solved_bridge": {
         "question_bn": "50,00,000 সংখ্যাটি আন্তর্জাতিক রীতিতে কত মিলিয়ন? [NCTB অনুশীলনী 1.1 আদলে]",
@@ -132,7 +134,14 @@
           },
           "correct_option": "খ",
           "teacher_solution_bn": "1 মিলিয়ন = 1,000,000 = 10,00,000 = 10 লক্ষ।",
-          "elimination_trick_bn": "1-এর পর 6টি শূন্য, যা দেশীয় রীতিতে 10 লক্ষ!"
+          "elimination_trick_bn": "1-এর পর 6টি শূন্য, যা দেশীয় রীতিতে 10 লক্ষ!",
+          "distractor_traps_bn": {
+            "ক": "1 কোটির সমান, 1 মিলিয়ন নয়",
+            "গ": "1 শূন্য কম ধরা হয়েছে",
+            "ঘ": "10 কোটি (100 গুণ বেশি)"
+          },
+          "priority_badge": "★★",
+          "is_tricky": false
         },
         {
           "id": "1.2",
@@ -147,7 +156,14 @@
           },
           "correct_option": "ক",
           "teacher_solution_bn": "0 যে অবস্থানেই থাকুক, এর স্থানীয় মান সর্বদা 0।",
-          "elimination_trick_bn": "0 গুণ যা-ই হোক = 0!"
+          "elimination_trick_bn": "0 গুণ যা-ই হোক = 0!",
+          "distractor_traps_bn": {
+            "খ": "হাজারের স্থান ধরেছো ($0\\times 1000=0$)",
+            "গ": "অযুতের 4-কে হাজার ধরেছো",
+            "ঘ": "ভুল স্থান ধরে 100 লিখেছো"
+          },
+          "priority_badge": "",
+          "is_tricky": true
         },
         {
           "id": "1.3",
@@ -162,7 +178,14 @@
           },
           "correct_option": "গ",
           "teacher_solution_bn": "সবচেয়ে বড় অঙ্ক 9 চারবার বসালে 9999 হয়।",
-          "elimination_trick_bn": "অঙ্ক ভিন্ন না বললে সবগুলোই 9!"
+          "elimination_trick_bn": "অঙ্ক ভিন্ন না বললে সবগুলোই 9!",
+          "distractor_traps_bn": {
+            "ক": "অঙ্ক ভিন্ন বলেনি, সব 9 হবে",
+            "খ": "এটি তিন অঙ্কের বৃহত্তম",
+            "ঘ": "এটি চার অঙ্কের ক্ষুদ্রতম"
+          },
+          "priority_badge": "",
+          "is_tricky": false
         },
         {
           "id": "1.4",
@@ -177,7 +200,14 @@
           },
           "correct_option": "খ",
           "teacher_solution_bn": "1 বিলিয়ন = 1,000,000,000 = 100,00,00,000 = 100 কোটি।",
-          "elimination_trick_bn": "1 বিলিয়নে 9টি শূন্য; কোটিতে 7টি শূন্য; বাকি 2টি শূন্য মানে 100 কোটি!"
+          "elimination_trick_bn": "1 বিলিয়নে 9টি শূন্য; কোটিতে 7টি শূন্য; বাকি 2টি শূন্য মানে 100 কোটি!",
+          "distractor_traps_bn": {
+            "ক": "10 গুণ বেশি (10 বিলিয়ন)",
+            "গ": "100 গুণ কম (10 মিলিয়ন)",
+            "ঘ": "10 গুণ কম (100 মিলিয়ন)"
+          },
+          "priority_badge": "★★",
+          "is_tricky": true
         },
         {
           "id": "1.5",
@@ -192,7 +222,14 @@
           },
           "correct_option": "খ",
           "teacher_solution_bn": "স্থানীয় মান 8000, স্বকীয় মান 8; পার্থক্য $8000 - 8 = 7992$।",
-          "elimination_trick_bn": "শেষ অঙ্ক $10-8=2$ — কেবল (খ)-তে আছে!"
+          "elimination_trick_bn": "শেষ অঙ্ক $10-8=2$ — কেবল (খ)-তে আছে!",
+          "distractor_traps_bn": {
+            "ক": "বিয়োগের বদলে যোগ করেছো",
+            "গ": "স্বকীয় মান 8 বিয়োগ করোনি",
+            "ঘ": "8-এর বদলে কেবল 2 বিয়োগ"
+          },
+          "priority_badge": "★",
+          "is_tricky": true
         },
         {
           "id": "1.6",
@@ -208,7 +245,14 @@
           "correct_option": "গ",
           "teacher_solution_bn": "ক্ষুদ্রতম $= 1038$, বৃহত্তম $= 8310$; যোগফল $1038 + 8310 = 9348$।",
           "elimination_trick_bn": "1038 + 8310 → দশকের অঙ্ক $3+1=4$, শতকের $0+3=3$ → 9348!",
-          "hint_bn": "0-কে প্রথম স্থানে না বসিয়ে 2য় স্থানে রাখো।"
+          "hint_bn": "0-কে প্রথম স্থানে না বসিয়ে 2য় স্থানে রাখো।",
+          "distractor_traps_bn": {
+            "ক": "যোগে শতকের ঘরে 300 বেশি",
+            "খ": "0 শুরুতে রাখলে বা যোগে ভুল",
+            "ঘ": "দশক ও শতকের অঙ্ক অদলবদল"
+          },
+          "priority_badge": "★",
+          "is_tricky": true
         },
         {
           "id": "1.7",
@@ -223,7 +267,14 @@
           },
           "correct_option": "ঘ",
           "teacher_solution_bn": "1 কোটি = 10 মিলিয়ন, তাই 5 কোটি $= 5 \\times 10 = 50$ মিলিয়ন।",
-          "elimination_trick_bn": "কোটিকে 10 দিয়ে গুণ করলেই মিলিয়ন!"
+          "elimination_trick_bn": "কোটিকে 10 দিয়ে গুণ করলেই মিলিয়ন!",
+          "distractor_traps_bn": {
+            "ক": "1 কোটি = 1 মিলিয়ন ভেবেছো",
+            "খ": "10 দিয়ে গুণের বদলে ভাগ",
+            "গ": "10-এর বদলে 100 দিয়ে গুণ"
+          },
+          "priority_badge": "",
+          "is_tricky": true
         }
       ],
       "short_questions": [
@@ -234,7 +285,9 @@
           "question_bn": "7, 2, 0, 5 দিয়ে গঠিত বৃহত্তম সংখ্যাটি লেখো। [NCTB 1.1 আদলে]",
           "workspace_lines": 1,
           "teacher_solution_bn": "বড় থেকে ছোট সাজিয়ে পাই: 7520।",
-          "final_answer_bn": "বড় থেকে ছোট সাজিয়ে পাই: 7520"
+          "final_answer_bn": "বড় থেকে ছোট সাজিয়ে পাই: 7520",
+          "priority_badge": "",
+          "is_tricky": false
         },
         {
           "id": "1.S2",
@@ -243,7 +296,9 @@
           "question_bn": "দেশীয় রীতিতে 5,40,320 সংখ্যাটিকে কথায় লেখো। [অনুশীলন]",
           "workspace_lines": 2,
           "teacher_solution_bn": "পাঁচ লক্ষ চল্লিশ হাজার তিনশত বিশ।",
-          "final_answer_bn": "পাঁচ লক্ষ চল্লিশ হাজার তিনশত বিশ"
+          "final_answer_bn": "পাঁচ লক্ষ চল্লিশ হাজার তিনশত বিশ",
+          "priority_badge": "",
+          "is_tricky": false
         },
         {
           "id": "1.S3",
@@ -252,7 +307,9 @@
           "question_bn": "53907 সংখ্যাটিতে 9 ও 3-এর স্থানীয় মানের পার্থক্য নির্ণয় করো। [অনুশীলন]",
           "workspace_lines": 2,
           "teacher_solution_bn": "3-এর স্থানীয় মান 3000, 9-এর 900; পার্থক্য $3000 - 900 = 2100$।",
-          "final_answer_bn": "3-এর স্থানীয় মান 3000, 9-এর 900; পার্থক্য $3000 - 900 = 2100$"
+          "final_answer_bn": "3-এর স্থানীয় মান 3000, 9-এর 900; পার্থক্য $3000 - 900 = 2100$",
+          "priority_badge": "",
+          "is_tricky": false
         },
         {
           "id": "1.S4",
@@ -262,7 +319,9 @@
           "workspace_lines": 2,
           "hint_bn": "ডান থেকে 3 ঘর পর কমা দিয়ে পরে 2 ঘর পরপর কমা বসাও।",
           "teacher_solution_bn": "দেশীয় রীতিতে: 2,45,00,000 = 2 কোটি 45 লক্ষ।",
-          "final_answer_bn": "দেশীয় রীতিতে: 2,45,00,000 = 2 কোটি 45 লক্ষ"
+          "final_answer_bn": "দেশীয় রীতিতে: 2,45,00,000 = 2 কোটি 45 লক্ষ",
+          "priority_badge": "★",
+          "is_tricky": true
         }
       ],
       "cqs": [
@@ -290,7 +349,9 @@
               "question_bn": "বৃহত্তম ও ক্ষুদ্রতম সংখ্যা দুটির পার্থক্য নির্ণয় করে দেশীয় ও আন্তর্জাতিক রীতিতে কথায় লেখো।",
               "teacher_solution_bn": "পার্থক্য $= 97410 - 10479 = 86931$।<br><b>দেশীয় রীতিতে:</b> 86,931 (ছিয়াশি হাজার নয়শত একত্রিশ)।<br><b>আন্তর্জাতিক রীতিতে:</b> 86,931 (এইটি-সিক্স থাউজেন্ড নাইন হান্ড্রেড থার্টি-ওয়ান)।"
             }
-          ]
+          ],
+          "priority_badge": "★★",
+          "is_tricky": false
         }
       ],
       "motivation_bn": "দারুণ! সংখ্যা লেখার নিয়মটা পরিষ্কার হলেই বড় বড় অঙ্ক সহজ মনে হবে।"
@@ -333,7 +394,8 @@
             "side_note_bn": "মনে রাখো: 9 দ্বারা বিভাজ্য হলে তা এমনিতেই 3 দ্বারাও বিভাজ্য হয়।"
           }
         ],
-        "answer_bn": "খালি ঘরে ক্ষুদ্রতম অঙ্ক 7 (যা 3 ও 9 উভয় দ্বারা বিভাজ্য; কেবল 3 দ্বারা হলে 1)।"
+        "answer_bn": "খালি ঘরে ক্ষুদ্রতম অঙ্ক 7 (যা 3 ও 9 উভয় দ্বারা বিভাজ্য; কেবল 3 দ্বারা হলে 1)।",
+        "back_check_bn": "$4572 \\div 9 = 508$ এবং $4572 \\div 3 = 1524$ (উভয়ই নিঃশেষে বিভাজ্য, অঙ্কযোগফল $4+5+7+2 = 18$)।"
       },
       "half_solved_bridge": {
         "question_bn": "দেখাও যে 16 এবং 25 সংখ্যা দুটি পরস্পর সহমৌলিক। [NCTB অনুশীলনী 1.2 আদলে]",
@@ -358,7 +420,14 @@
           },
           "correct_option": "ঘ",
           "teacher_solution_bn": "2, 3, 5, 7, 11, 13, 17, 19 — মোট 8টি।",
-          "elimination_trick_bn": "1–10 এ 4টি, 11–20 এ 4টি → মোট 8টি!"
+          "elimination_trick_bn": "1–10 এ 4টি, 11–20 এ 4টি → মোট 8টি!",
+          "distractor_traps_bn": {
+            "ক": "1-কে ভুল করে মৌলিক ধরেছো",
+            "খ": "2 বা 19 বাদ পড়েছে",
+            "গ": "1 ও 9 বা 15 যোগ করেছো"
+          },
+          "priority_badge": "★",
+          "is_tricky": true
         },
         {
           "id": "2.2",
@@ -373,7 +442,14 @@
           },
           "correct_option": "ক",
           "teacher_solution_bn": "2 ছাড়া বাকি সব জোড় সংখ্যা 2 দ্বারা বিভাজ্য বলে যৌগিক।",
-          "elimination_trick_bn": "0 স্বাভাবিক নয়, 4 ও 6 যৌগিক।"
+          "elimination_trick_bn": "0 স্বাভাবিক নয়, 4 ও 6 যৌগিক।",
+          "distractor_traps_bn": {
+            "খ": "2 ছাড়া জোড়, তাই যৌগিক",
+            "গ": "স্বাভাবিক বা মৌলিক সংখ্যা নয়",
+            "ঘ": "2 ও 3 দিয়ে বিভাজ্য (যৌগিক)"
+          },
+          "priority_badge": "",
+          "is_tricky": true
         },
         {
           "id": "2.3",
@@ -388,7 +464,14 @@
           },
           "correct_option": "ঘ",
           "teacher_solution_bn": "144 জোড় (2 দিয়ে যায়) এবং অঙ্কের যোগফল $1+4+4=9$ (3 দিয়ে যায়)।",
-          "elimination_trick_bn": "135 বিজোড় (বাদ); 124 (যোগ 7) ও 152 (যোগ 8) 3 দিয়ে যায় না!"
+          "elimination_trick_bn": "135 বিজোড় (বাদ); 124 (যোগ 7) ও 152 (যোগ 8) 3 দিয়ে যায় না!",
+          "distractor_traps_bn": {
+            "ক": "অঙ্কযোগফল 7; 3 দিয়ে যায় না",
+            "খ": "বিজোড়; 2 দিয়ে যায় না",
+            "গ": "অঙ্কযোগফল 8; 3 দিয়ে যায় না"
+          },
+          "priority_badge": "★",
+          "is_tricky": false
         },
         {
           "id": "2.4",
@@ -403,7 +486,14 @@
           },
           "correct_option": "ঘ",
           "teacher_solution_bn": "16 ও 25-এর গ.সা.গু. $= 1$।",
-          "elimination_trick_bn": "বাকি জোড়াগুলোতে যথাক্রমে 6, 7, 3 কমন!"
+          "elimination_trick_bn": "বাকি জোড়াগুলোতে যথাক্রমে 6, 7, 3 কমন!",
+          "distractor_traps_bn": {
+            "ক": "সাধারণ গুণনীয়ক 3 আছে",
+            "খ": "সাধারণ গুণনীয়ক 7 আছে",
+            "গ": "সাধারণ গুণনীয়ক 6 আছে"
+          },
+          "priority_badge": "",
+          "is_tricky": true
         },
         {
           "id": "2.5",
@@ -419,7 +509,14 @@
           "correct_option": "খ",
           "teacher_solution_bn": "$3+5+4 = 12$; পরবর্তী 9-এর গুণিতক 18। তাই $* = 18 - 12 = 6$।",
           "elimination_trick_bn": "12 + 6 = 18 (9 দিয়ে বিভাজ্য)!",
-          "hint_bn": "অঙ্কগুলোর যোগফল বের করে দেখো পরবর্তী 9-এর গুণিতক হতে কত যোগ করতে হয়।"
+          "hint_bn": "অঙ্কগুলোর যোগফল বের করে দেখো পরবর্তী 9-এর গুণিতক হতে কত যোগ করতে হয়।",
+          "distractor_traps_bn": {
+            "ক": "যোগফল 20; 9 দিয়ে যায় না",
+            "গ": "যোগফল 19; 9 দিয়ে যায় না",
+            "ঘ": "যোগফল 15; 3 দিয়ে যায়, 9 নয়"
+          },
+          "priority_badge": "★★",
+          "is_tricky": true
         },
         {
           "id": "2.6",
@@ -434,7 +531,14 @@
           },
           "correct_option": "ক",
           "teacher_solution_bn": "516-এর শেষ দুই অঙ্ক 16 (4 দিয়ে যায়), কিন্তু যোগফল $5+1+6=12$ (9 দিয়ে যায় না)।",
-          "elimination_trick_bn": "216, 324, 720 — তিনটিরই অঙ্কযোগফল 9!"
+          "elimination_trick_bn": "216, 324, 720 — তিনটিরই অঙ্কযোগফল 9!",
+          "distractor_traps_bn": {
+            "খ": "যোগফল 9; 9 দিয়েও বিভাজ্য",
+            "গ": "যোগফল 9; 9 দিয়েও বিভাজ্য",
+            "ঘ": "যোগফল 9; 9 দিয়েও বিভাজ্য"
+          },
+          "priority_badge": "",
+          "is_tricky": true
         }
       ],
       "short_questions": [
@@ -445,7 +549,9 @@
           "question_bn": "11 থেকে 30 পর্যন্ত মৌলিক সংখ্যাগুলো লেখো। [NCTB 1.2 আদলে]",
           "workspace_lines": 1,
           "teacher_solution_bn": "11, 13, 17, 19, 23, 29 (মোট 6টি)।",
-          "final_answer_bn": "11, 13, 17, 19, 23, 29 (মোট 6টি)"
+          "final_answer_bn": "11, 13, 17, 19, 23, 29 (মোট 6টি)",
+          "priority_badge": "",
+          "is_tricky": false
         },
         {
           "id": "2.S2",
@@ -454,7 +560,9 @@
           "question_bn": "ভাগ না করেই দেখাও 2536 সংখ্যাটি 4 দ্বারা বিভাজ্য। [অনুশীলন]",
           "workspace_lines": 2,
           "teacher_solution_bn": "শেষ দুই অঙ্ক দিয়ে গঠিত সংখ্যা 36, যা $4 \\times 9 = 36$ (4 দ্বারা বিভাজ্য)। তাই 2536 সংখ্যাটিও 4 দ্বারা বিভাজ্য।",
-          "final_answer_bn": "তাই 2536 সংখ্যাটিও 4 দ্বারা বিভাজ্য"
+          "final_answer_bn": "তাই 2536 সংখ্যাটিও 4 দ্বারা বিভাজ্য",
+          "priority_badge": "",
+          "is_tricky": false
         },
         {
           "id": "2.S3",
@@ -463,7 +571,9 @@
           "question_bn": "48 এবং 63 সহমৌলিক কি না যাচাই করো। [NCTB 1.2 আদলে]",
           "workspace_lines": 2,
           "teacher_solution_bn": "$48 = 2^4 \\times 3$, $63 = 3^2 \\times 7$; সাধারণ মৌলিক উৎপাদক 3 (গ.সা.গু. $= 3 \\neq 1$)। তাই এরা সহমৌলিক নয়।",
-          "final_answer_bn": "তাই এরা সহমৌলিক নয়"
+          "final_answer_bn": "তাই এরা সহমৌলিক নয়",
+          "priority_badge": "★",
+          "is_tricky": true
         }
       ],
       "cqs": [
@@ -491,7 +601,9 @@
               "question_bn": "প্রমাণ করো 27 ও 40 পরস্পর সহমৌলিক, এবং 234 সংখ্যাটি 9 দ্বারা বিভাজ্য কি না দেখাও।",
               "teacher_solution_bn": "27-এর গুণনীয়ক: 1, 3, 9, 27।<br>40-এর গুণনীয়ক: 1, 2, 4, 5, 8, 10, 20, 40।<br>একমাত্র সাধারণ গুণনীয়ক 1 → তাই 27 ও 40 পরস্পর <b>সহমৌলিক</b>।<br>আবার 234-এর অঙ্কযোগফল $= 2+3+4 = 9$, যা 9 দ্বারা বিভাজ্য; তাই 234 সংখ্যাটি <b>9 দ্বারা বিভাজ্য</b>।"
             }
-          ]
+          ],
+          "priority_badge": "★★",
+          "is_tricky": false
         }
       ]
     },
@@ -530,7 +642,8 @@
             "rule_bn": "প্রতি ক্ষেত্রে 5 অবশিষ্ট রাখতে ল.সা.গু.-র সাথে 5 যোগ করলাম।"
           }
         ],
-        "answer_bn": "নির্ণেয় ক্ষুদ্রতম সংখ্যা 77।"
+        "answer_bn": "নির্ণেয় ক্ষুদ্রতম সংখ্যা 77।",
+        "back_check_bn": "$77 = 12\\times 6 + 5 = 18\\times 4 + 5 = 24\\times 3 + 5$; প্রতি ক্ষেত্রেই ভাগশেষ 5 থাকে।"
       },
       "half_solved_bridge": {
         "question_bn": "দুটি সংখ্যার গ.সা.গু. 6 ও ল.সা.গু. 72। একটি সংখ্যা 18 হলে অপর সংখ্যাটি কত? [NCTB 1.3 আদলে]",
@@ -555,7 +668,14 @@
           },
           "correct_option": "খ",
           "teacher_solution_bn": "12 ও 18-এর সবচেয়ে বড় সাধারণ ভাজক 6।",
-          "elimination_trick_bn": "36 হলো ল.সা.গু.; গ.সা.গু. কখনো সংখ্যার বড় হয় না।"
+          "elimination_trick_bn": "36 হলো ল.সা.গু.; গ.সা.গু. কখনো সংখ্যার বড় হয় না।",
+          "distractor_traps_bn": {
+            "ক": "এটি ল.সা.গু., গ.সা.গু. নয়",
+            "গ": "সাধারণ ভাজক, কিন্তু বৃহত্তম নয়",
+            "ঘ": "সবচেয়ে বড় সাধারণ ভাজক নয়"
+          },
+          "priority_badge": "",
+          "is_tricky": false
         },
         {
           "id": "3.2",
@@ -570,7 +690,14 @@
           },
           "correct_option": "ঘ",
           "teacher_solution_bn": "$2^2 \\times 3^2 = 36$।",
-          "elimination_trick_bn": "18-এর গুণিতক 18, 36 — 12 দিয়ে 36 যায়!"
+          "elimination_trick_bn": "18-এর গুণিতক 18, 36 — 12 দিয়ে 36 যায়!",
+          "distractor_traps_bn": {
+            "ক": "18 দিয়ে 24 বিভাজ্য নয়",
+            "খ": "এটি গ.সা.গু., ল.সা.গু. নয়",
+            "গ": "সাধারণ গুণিতক, কিন্তু ক্ষুদ্রতম নয়"
+          },
+          "priority_badge": "",
+          "is_tricky": false
         },
         {
           "id": "3.3",
@@ -585,7 +712,14 @@
           },
           "correct_option": "গ",
           "teacher_solution_bn": "সহমৌলিক সংখ্যার সংজ্ঞাই হলো গ.সা.গু. $= 1$।",
-          "elimination_trick_bn": "তাদের ল.সা.গু. হয় গুণফল, আর গ.সা.গু. = 1!"
+          "elimination_trick_bn": "তাদের ল.সা.গু. হয় গুণফল, আর গ.সা.গু. = 1!",
+          "distractor_traps_bn": {
+            "ক": "1 সর্বদা সাধারণ গুণনীয়ক",
+            "খ": "গুণফল হলো এদের ল.সা.গু.",
+            "ঘ": "ভাজক 2 থাকলে সহমৌলিক নয়"
+          },
+          "priority_badge": "",
+          "is_tricky": true
         },
         {
           "id": "3.4",
@@ -600,7 +734,14 @@
           },
           "correct_option": "খ",
           "teacher_solution_bn": "$\\frac{4 \\times 48}{12} = 4 \\times 4 = 16$।",
-          "elimination_trick_bn": "$48 \\div 12 = 4$, $4 \\times 4 = 16$!"
+          "elimination_trick_bn": "$48 \\div 12 = 4$, $4 \\times 4 = 16$!",
+          "distractor_traps_bn": {
+            "ক": "12-এর বদলে 8 দিয়ে ভাগ করেছো",
+            "গ": "সঠিক ফলের দ্বিগুণ নিয়েছো",
+            "ঘ": "12+4+4 ধরে ভুল হিসাব"
+          },
+          "priority_badge": "★",
+          "is_tricky": false
         },
         {
           "id": "3.5",
@@ -615,7 +756,14 @@
           },
           "correct_option": "ক",
           "teacher_solution_bn": "$\\text{ল.সা.গু.}(10, 15, 20) = 60$ মিনিট (1 ঘণ্টা)।",
-          "elimination_trick_bn": "20-এর গুণিতক 20, 40, 60; শুধু 60 যায় 15 দিয়ে!"
+          "elimination_trick_bn": "20-এর গুণিতক 20, 40, 60; শুধু 60 যায় 15 দিয়ে!",
+          "distractor_traps_bn": {
+            "খ": "সাধারণ গুণিতক, কিন্তু ক্ষুদ্রতম নয়",
+            "গ": "10 ও 20 দিয়ে বিভাজ্য নয়",
+            "ঘ": "20 দিয়ে 30 বিভাজ্য নয়"
+          },
+          "priority_badge": "★★",
+          "is_tricky": false
         },
         {
           "id": "3.6",
@@ -630,7 +778,14 @@
           },
           "correct_option": "গ",
           "teacher_solution_bn": "$27-3=24$, $40-4=36$; $\\text{গ.সা.গু.}(24,36)=12$।",
-          "elimination_trick_bn": "27 কে 12 দিয়ে ভাগ করলে ভাগশেষ 3, 40 কে 12 দিয়ে ভাগ করলে 4!"
+          "elimination_trick_bn": "27 কে 12 দিয়ে ভাগ করলে ভাগশেষ 3, 40 কে 12 দিয়ে ভাগ করলে 4!",
+          "distractor_traps_bn": {
+            "ক": "27÷9 ভাগশেষ 0, 3 নয়",
+            "খ": "27÷18 ভাগশেষ 9, 3 নয়",
+            "ঘ": "সাধারণ ভাজক, কিন্তু বৃহত্তম নয়"
+          },
+          "priority_badge": "★★",
+          "is_tricky": true
         },
         {
           "id": "3.7",
@@ -646,7 +801,14 @@
           "correct_option": "ক",
           "teacher_solution_bn": "$\\text{ল.সা.গু.}(6, 8, 12) = 24$; নির্ণেয় $= 24 + 3 = 27$।",
           "elimination_trick_bn": "24 তো নিঃশেষে বিভাজ্য; +3 করলেই 27!",
-          "hint_bn": "আগে 6, 8, 12-এর ল.সা.গু. বের করো।"
+          "hint_bn": "আগে 6, 8, 12-এর ল.সা.গু. বের করো।",
+          "distractor_traps_bn": {
+            "খ": "যোগের বদলে 3 বিয়োগ করেছো",
+            "গ": "ক্ষুদ্রতম নয় ($36+3$)",
+            "ঘ": "ভাগশেষ 3 যোগ করোনি"
+          },
+          "priority_badge": "",
+          "is_tricky": true
         },
         {
           "id": "3.8",
@@ -661,7 +823,41 @@
           },
           "correct_option": "খ",
           "teacher_solution_bn": "গ.সা.গু. $= 12$, ল.সা.গু. $= 144$; অনুপাত $12 : 144 = 1 : 12$।",
-          "elimination_trick_bn": "$144 \\div 12 = 12$ → 1 : 12!"
+          "elimination_trick_bn": "$144 \\div 12 = 12$ → 1 : 12!",
+          "distractor_traps_bn": {
+            "ক": "ল.সা.গু. ভুল করে 72 ধরেছো",
+            "গ": "গ.সা.গু. বা ল.সা.গু. নির্ণয়ে ভুল",
+            "ঘ": "ল.সা.গু. ভুল করে 96 ধরেছো"
+          },
+          "priority_badge": "",
+          "is_tricky": true
+        },
+        {
+          "id": "3.9",
+          "difficulty": "medium",
+          "time_target": "50s",
+          "priority_badge": "★",
+          "is_tricky": true,
+          "stem_bn": "18 এবং 30 সংখ্যা দুইটির ক্ষেত্রে— [NCTB অনু. 1.3 আদলে]",
+          "statements_bn": [
+            "গ.সা.গু. $= 6$",
+            "ল.সা.গু. $= 90$",
+            "সংখ্যা দুইটি পরস্পর সহমৌলিক"
+          ],
+          "options": {
+            "ক": "i ও ii",
+            "খ": "i ও iii",
+            "গ": "ii ও iii",
+            "ঘ": "i, ii ও iii"
+          },
+          "correct_option": "ক",
+          "teacher_solution_bn": "$18 = 2 \\times 3^2$, $30 = 2 \\times 3 \\times 5$। তাই গ.সা.গু. $= 2 \\times 3 = 6$ (i সঠিক) এবং ল.সা.গু. $= 2 \\times 3^2 \\times 5 = 90$ (ii সঠিক)। গ.সা.গু. $6 \\neq 1$ হওয়ায় এরা সহমৌলিক নয় (iii ভুল)।",
+          "elimination_trick_bn": "উভয়ই জোড় সংখ্যা, তাই কখনোই সহমৌলিক নয় → iii বাদ, উত্তর (ক)!",
+          "distractor_traps_bn": {
+            "খ": "iii ভুল (6 সাধারণ ভাজক); ii-ও সঠিক",
+            "গ": "iii ভুল (সহমৌলিক নয়); i-ও সঠিক",
+            "ঘ": "iii ভুল: গ.সা.গু. 6 হওয়ায় সহমৌলিক নয়"
+          }
         }
       ],
       "short_questions": [
@@ -672,7 +868,9 @@
           "question_bn": "16, 24 ও 32-এর গ.সা.গু. নির্ণয় করো। [NCTB 1.3 আদলে]",
           "workspace_lines": 2,
           "teacher_solution_bn": "$16=2^4, 24=2^3\\times 3, 32=2^5 \\implies$ গ.সা.গু. $= 2^3 = 8$।",
-          "final_answer_bn": "$16=2^4, 24=2^3\\times 3, 32=2^5 \\implies$ গ.সা.গু. $= 2^3 = 8$"
+          "final_answer_bn": "$16=2^4, 24=2^3\\times 3, 32=2^5 \\implies$ গ.সা.গু. $= 2^3 = 8$",
+          "priority_badge": "",
+          "is_tricky": false
         },
         {
           "id": "3.S2",
@@ -681,7 +879,9 @@
           "question_bn": "দুটি সংখ্যার গুণফল 288 ও গ.সা.গু. 6 হলে ল.সা.গু. কত? [অনুশীলন]",
           "workspace_lines": 2,
           "teacher_solution_bn": "ল.সা.গু. $= 288 \\div 6 = 48$।",
-          "final_answer_bn": "ল.সা.গু. $= 288 \\div 6 = 48$"
+          "final_answer_bn": "ল.সা.গু. $= 288 \\div 6 = 48$",
+          "priority_badge": "",
+          "is_tricky": false
         },
         {
           "id": "3.S3",
@@ -690,7 +890,9 @@
           "question_bn": "কোন ক্ষুদ্রতম সংখ্যা থেকে 5 বিয়োগ করলে বিয়োগফল 12, 18 ও 24 দ্বারা বিভাজ্য হবে? [ক্যাডেট আদলে]",
           "workspace_lines": 2,
           "teacher_solution_bn": "$\\text{ল.সা.গু.}(12, 18, 24) = 72$; নির্ণেয় সংখ্যা $= 72 + 5 = 77$।",
-          "final_answer_bn": "$\\text{ল.সা.গু.}(12, 18, 24) = 72$; নির্ণেয় সংখ্যা $= 72 + 5 = 77$"
+          "final_answer_bn": "$\\text{ল.সা.গু.}(12, 18, 24) = 72$; নির্ণেয় সংখ্যা $= 72 + 5 = 77$",
+          "priority_badge": "★",
+          "is_tricky": true
         }
       ],
       "cqs": [
@@ -718,7 +920,9 @@
               "question_bn": "যদি কোনো ক্ষুদ্রতম সংখ্যাকে 12, 18 ও 24 দিয়ে ভাগ করলে প্রতি ক্ষেত্রে 5 অবশিষ্ট থাকে, তবে সংখ্যাটি নির্ণয় করো এবং 5 মিনিটে লাইট তিনটি কতবার একসাথে জ্বলবে (শুরু বাদে)?",
               "teacher_solution_bn": "1ম অংশ: নির্ণেয় ক্ষুদ্রতম সংখ্যা $= \\text{ল.সা.গু.}(12,18,24) + 5 = 72 + 5 = \\mathbf{77}$।<br>2য় অংশ: 5 মিনিট $= 5 \\times 60 = 300$ সেকেন্ড।<br>$300 \\div 72 = 4$ (ভাগশেষ 12)। তাই শুরু বাদে একসাথে জ্বলবে <b>4 বার</b> (72, 144, 216 ও 288 সেকেন্ডে)।"
             }
-          ]
+          ],
+          "priority_badge": "★★",
+          "is_tricky": false
         },
         {
           "id": "3.C2",
@@ -744,7 +948,9 @@
               "question_bn": "কোন বৃহত্তম সংখ্যা দ্বারা 27 ও 40 কে ভাগ করলে যথাক্রমে 3 ও 4 অবশিষ্ট থাকবে?",
               "teacher_solution_bn": "প্রথমে ভাগশেষ বিয়োগ করি:<br>$27 - 3 = 24$ এবং $40 - 4 = 36$।<br>এখন $24 = 2^3 \\times 3$ এবং $36 = 2^2 \\times 3^2$।<br>গ.সা.গু. $= 2^2 \\times 3 = 12$।<br><b>নির্ণেয় বৃহত্তম সংখ্যা:</b> 12।"
             }
-          ]
+          ],
+          "priority_badge": "★★",
+          "is_tricky": true
         }
       ],
       "find_mistake": {
@@ -839,7 +1045,8 @@
             "rule_bn": "$17 - 10 = 7$; এটি লঘিষ্ঠ প্রকৃত ভগ্নাংশ।"
           }
         ],
-        "answer_bn": "$\\frac{7}{12}$"
+        "answer_bn": "$\\frac{7}{12}$",
+        "back_check_bn": "উল্টো যোগ: $\\frac{7}{12} + \\frac{5}{6} = \\frac{17}{12}$, আর $\\frac{2}{3} + \\frac{3}{4} = \\frac{17}{12}$ (মিলেছে)।"
       },
       "half_solved_bridge": {
         "question_bn": "$\\frac{5}{6}$ এবং $\\frac{7}{9}$-এর মধ্যে কোনটি বড়? [NCTB 1.4 আদলে]",
@@ -864,7 +1071,14 @@
           },
           "correct_option": "গ",
           "teacher_solution_bn": "$\\frac{2\\times 3}{5\\times 3} = \\frac{6}{15}$।",
-          "elimination_trick_bn": "লব-হরকে একই সংখ্যা 3 দিয়ে গুণ!"
+          "elimination_trick_bn": "লব-হরকে একই সংখ্যা 3 দিয়ে গুণ!",
+          "distractor_traps_bn": {
+            "ক": "লবে 2 গুণ, হরে 3 গুণ",
+            "খ": "সমতুল নয়, এটি বিপরীত ভগ্নাংশ",
+            "ঘ": "লব-হরে 1 যোগ ($1/2$ হয়)"
+          },
+          "priority_badge": "",
+          "is_tricky": false
         },
         {
           "id": "4.2",
@@ -879,7 +1093,14 @@
           },
           "correct_option": "ঘ",
           "teacher_solution_bn": "$\\frac{2+1}{4} = \\frac{3}{4}$।",
-          "elimination_trick_bn": "আধা + সিকি = পৌনে এক ($3/4$)!"
+          "elimination_trick_bn": "আধা + সিকি = পৌনে এক ($3/4$)!",
+          "distractor_traps_bn": {
+            "ক": "যোগের বদলে গুণ করেছো",
+            "খ": "লব+লব ও হর+হর করেছো",
+            "গ": "হর যোগ করে লব 1 রেখেছো"
+          },
+          "priority_badge": "",
+          "is_tricky": false
         },
         {
           "id": "4.3",
@@ -894,7 +1115,14 @@
           },
           "correct_option": "গ",
           "teacher_solution_bn": "আড়াআড়ি গুণ: $5\\times 9 = 45 > 6\\times 7 = 42 \\implies \\frac{5}{6}$ বড়।",
-          "elimination_trick_bn": "আড়াআড়ি গুণ ট্রিক: 45 > 42!"
+          "elimination_trick_bn": "আড়াআড়ি গুণ ট্রিক: 45 > 42!",
+          "distractor_traps_bn": {
+            "ক": "আড়াআড়ি গুণফল 45 ও 42 সমান নয়",
+            "খ": "সমহর বা আড়াআড়ি গুণেই হয়",
+            "ঘ": "লব বড় দেখেই বড় ভেবেছো"
+          },
+          "priority_badge": "★",
+          "is_tricky": true
         },
         {
           "id": "4.4",
@@ -909,7 +1137,14 @@
           },
           "correct_option": "খ",
           "teacher_solution_bn": "$\\frac{8+9-10}{12} = \\frac{7}{12}$।",
-          "elimination_trick_bn": "হর 12, লব $17-10=7$।"
+          "elimination_trick_bn": "হর 12, লব $17-10=7$।",
+          "distractor_traps_bn": {
+            "ক": "6/12 ধরে 1 কম এসেছে",
+            "গ": "লব যোগ-বিয়োগে 4 বেশি",
+            "ঘ": "লবে $17-10=7$, 5 নয়"
+          },
+          "priority_badge": "★",
+          "is_tricky": false
         },
         {
           "id": "4.5",
@@ -924,7 +1159,14 @@
           },
           "correct_option": "খ",
           "teacher_solution_bn": "$\\frac{7}{3} - \\frac{3}{2} = \\frac{14-9}{6} = \\frac{5}{6}$।",
-          "elimination_trick_bn": "$2.33 - 1.5 \\approx 0.83 \\approx 5/6$!"
+          "elimination_trick_bn": "$2.33 - 1.5 \\approx 0.83 \\approx 5/6$!",
+          "distractor_traps_bn": {
+            "ক": "পূর্ণ অংশ 1 বাদ পড়ে গেছে",
+            "গ": "1/6 বিয়োগ না করে 1-এ যোগ",
+            "ঘ": "ভগ্নাংশ উল্টে 1-এর সাথে রেখেছো"
+          },
+          "priority_badge": "",
+          "is_tricky": true
         }
       ],
       "short_questions": [
@@ -935,7 +1177,9 @@
           "question_bn": "$\\frac{18}{24}$ কে লঘিষ্ঠ আকারে প্রকাশ করো। [NCTB 1.4 আদলে]",
           "workspace_lines": 1,
           "teacher_solution_bn": "লব-হরকে 6 দিয়ে ভাগ করে: $\\frac{3}{4}$।",
-          "final_answer_bn": "লব-হরকে 6 দিয়ে ভাগ করে: $\\frac{3}{4}$"
+          "final_answer_bn": "লব-হরকে 6 দিয়ে ভাগ করে: $\\frac{3}{4}$",
+          "priority_badge": "",
+          "is_tricky": false
         },
         {
           "id": "4.S2",
@@ -944,7 +1188,9 @@
           "question_bn": "যোগ করো: $1\\frac{1}{2} + 2\\frac{2}{3}$। [অনুশীলন]",
           "workspace_lines": 2,
           "teacher_solution_bn": "$\\frac{3}{2} + \\frac{8}{3} = \\frac{9+16}{6} = \\frac{25}{6} = 4\\frac{1}{6}$।",
-          "final_answer_bn": "$\\frac{3}{2} + \\frac{8}{3} = \\frac{9+16}{6} = \\frac{25}{6} = 4\\frac{1}{6}$"
+          "final_answer_bn": "$\\frac{3}{2} + \\frac{8}{3} = \\frac{9+16}{6} = \\frac{25}{6} = 4\\frac{1}{6}$",
+          "priority_badge": "",
+          "is_tricky": false
         },
         {
           "id": "4.S3",
@@ -953,7 +1199,9 @@
           "question_bn": "মানের ঊর্ধ্বক্রমে সাজাও: $\\frac{2}{3}, \\frac{3}{4}, \\frac{5}{6}$। [NCTB 1.4 আদলে]",
           "workspace_lines": 2,
           "teacher_solution_bn": "সমহর 12 করলে $\\frac{8}{12}, \\frac{9}{12}, \\frac{10}{12}$ → $\\frac{2}{3} < \\frac{3}{4} < \\frac{5}{6}$।",
-          "final_answer_bn": "সমহর 12 করলে $\\frac{8}{12}, \\frac{9}{12}, \\frac{10}{12}$ → $\\frac{2}{3} < \\frac{3}{4} < \\frac{5}{6}$"
+          "final_answer_bn": "সমহর 12 করলে $\\frac{8}{12}, \\frac{9}{12}, \\frac{10}{12}$ → $\\frac{2}{3} < \\frac{3}{4} < \\frac{5}{6}$",
+          "priority_badge": "★",
+          "is_tricky": true
         }
       ],
       "cqs": [
@@ -981,7 +1229,9 @@
               "question_bn": "পানির ওপরে কত অংশ আছে এবং কোন অংশটি সবচেয়ে বড়?",
               "teacher_solution_bn": "সম্পূর্ণ বাঁশ $= 1$ অংশ।<br>পানির ওপরে $= 1 - \\frac{13}{20} = \\frac{20 - 13}{20} = \\mathbf{\\frac{7}{20}}$ অংশ।<br>তুলনা: $\\frac{5}{20} < \\frac{7}{20} < \\frac{8}{20}$; তাই <b>পানির অংশ ($\\frac{2}{5}$)</b> সবচেয়ে বড়।"
             }
-          ]
+          ],
+          "priority_badge": "★★",
+          "is_tricky": false
         }
       ],
       "visual_blocks": [
@@ -1055,7 +1305,8 @@
             "rule_bn": "ভাগের কাজ গুণের আগে করতে হয় ($\\frac{3}{4} \\div \\frac{3}{4} = 1$)।"
           }
         ],
-        "answer_bn": "$\\frac{2}{3}$"
+        "answer_bn": "$\\frac{2}{3}$",
+        "back_check_bn": "দশমিকে: $0.75 \\div (0.5 + 0.25) \\times \\frac{2}{3} = 0.75 \\div 0.75 \\times \\frac{2}{3} = 1 \\times \\frac{2}{3} = \\frac{2}{3}$।"
       },
       "half_solved_bridge": {
         "question_bn": "মান বের করো: $\\frac{2}{3}$ এর $\\frac{3}{4} \\div \\frac{1}{2}$। [NCTB 1.5 আদলে]",
@@ -1080,7 +1331,14 @@
           },
           "correct_option": "গ",
           "teacher_solution_bn": "লব ও হর অদলবদল করলে বিপরীত ভগ্নাংশ $\\frac{5}{3}$।",
-          "elimination_trick_bn": "গুণফল 1 হতে হবে!"
+          "elimination_trick_bn": "গুণফল 1 হতে হবে!",
+          "distractor_traps_bn": {
+            "ক": "যোগাত্মক বিপরীত, গুণাত্মক নয়",
+            "খ": "লব ও হর অদলবদল করোনি",
+            "ঘ": "এটি গুণফল, বিপরীত ভগ্নাংশ নয়"
+          },
+          "priority_badge": "",
+          "is_tricky": true
         },
         {
           "id": "5.2",
@@ -1095,7 +1353,14 @@
           },
           "correct_option": "ক",
           "teacher_solution_bn": "$3$ কেটে $\\frac{2}{4} = \\frac{1}{2}$।",
-          "elimination_trick_bn": "কোনাকুনি 3 কাটো, $2/4 = 1/2$!"
+          "elimination_trick_bn": "কোনাকুনি 3 কাটো, $2/4 = 1/2$!",
+          "distractor_traps_bn": {
+            "খ": "গুণের বদলে লব-হর যোগ",
+            "গ": "হরে গুণের বদলে যোগ করেছো",
+            "ঘ": "লব-হরের কাটাকাটিতে ভুল"
+          },
+          "priority_badge": "",
+          "is_tricky": false
         },
         {
           "id": "5.3",
@@ -1110,7 +1375,14 @@
           },
           "correct_option": "ঘ",
           "teacher_solution_bn": "$\\frac{3}{4} \\times \\frac{8}{3} = 2$।",
-          "elimination_trick_bn": "3 কেটে $8/4 = 2$!"
+          "elimination_trick_bn": "3 কেটে $8/4 = 2$!",
+          "distractor_traps_bn": {
+            "ক": "ভাজ্য ও ভাজক উল্টে ভাগ",
+            "খ": "কাটাকাটিতে 2-এর দ্বিগুণ",
+            "গ": "উল্টে না দিয়ে সরাসরি গুণ"
+          },
+          "priority_badge": "★",
+          "is_tricky": true
         },
         {
           "id": "5.4",
@@ -1125,7 +1397,14 @@
           },
           "correct_option": "গ",
           "teacher_solution_bn": "BODMAS অনুযায়ী প্রথমেই বন্ধনীর কাজ।",
-          "elimination_trick_bn": "B = Bracket (বন্ধনী)!"
+          "elimination_trick_bn": "B = Bracket (বন্ধনী)!",
+          "distractor_traps_bn": {
+            "ক": "বন্ধনী ও 'এর'-এর পরে ভাগ",
+            "খ": "বন্ধনী, 'এর' ও ভাগের পরে",
+            "ঘ": "BODMAS অনুযায়ী শেষের ধাপ"
+          },
+          "priority_badge": "",
+          "is_tricky": false
         },
         {
           "id": "5.5",
@@ -1140,7 +1419,14 @@
           },
           "correct_option": "ক",
           "teacher_solution_bn": "'এর' আগে: $\\frac{1}{2} \\div \\frac{1}{2} = 1$।",
-          "elimination_trick_bn": "$\\frac{2}{3}\\cdot\\frac{3}{4}=\\frac{1}{2}$, ভাগ $\\frac{1}{2} = 1$!"
+          "elimination_trick_bn": "$\\frac{2}{3}\\cdot\\frac{3}{4}=\\frac{1}{2}$, ভাগ $\\frac{1}{2} = 1$!",
+          "distractor_traps_bn": {
+            "খ": "শেষে 1/2 দিয়ে ভাগ করোনি",
+            "গ": "ভাগের বদলে 1/2 দিয়ে গুণ",
+            "ঘ": "কাটাকাটিতে 2 গুণ বেশি"
+          },
+          "priority_badge": "★★",
+          "is_tricky": true
         }
       ],
       "short_questions": [
@@ -1151,7 +1437,9 @@
           "question_bn": "গুণ করো: $2\\frac{1}{2} \\times \\frac{4}{5}$। [অনুশীলন]",
           "workspace_lines": 1,
           "teacher_solution_bn": "$\\frac{5}{2} \\times \\frac{4}{5} = 2$।",
-          "final_answer_bn": "$\\frac{5}{2} \\times \\frac{4}{5} = 2$"
+          "final_answer_bn": "$\\frac{5}{2} \\times \\frac{4}{5} = 2$",
+          "priority_badge": "",
+          "is_tricky": false
         },
         {
           "id": "5.S2",
@@ -1160,7 +1448,9 @@
           "question_bn": "ভাগ করো: $\\frac{5}{6} \\div \\frac{10}{9}$। [NCTB 1.5 আদলে]",
           "workspace_lines": 2,
           "teacher_solution_bn": "$\\frac{5}{6} \\times \\frac{9}{10} = \\frac{3}{4}$।",
-          "final_answer_bn": "$\\frac{5}{6} \\times \\frac{9}{10} = \\frac{3}{4}$"
+          "final_answer_bn": "$\\frac{5}{6} \\times \\frac{9}{10} = \\frac{3}{4}$",
+          "priority_badge": "",
+          "is_tricky": false
         },
         {
           "id": "5.S3",
@@ -1169,7 +1459,9 @@
           "question_bn": "মান নির্ণয় করো: $\\frac{3}{4} \\div \\left(\\frac{1}{2} + \\frac{1}{4}\\right) \\times \\frac{2}{3}$। [NCTB 1.5 আদলে]",
           "workspace_lines": 2,
           "teacher_solution_bn": "$\\frac{3}{4} \\div \\frac{3}{4} \\times \\frac{2}{3} = 1 \\times \\frac{2}{3} = \\frac{2}{3}$।",
-          "final_answer_bn": "$\\frac{3}{4} \\div \\frac{3}{4} \\times \\frac{2}{3} = 1 \\times \\frac{2}{3} = \\frac{2}{3}$"
+          "final_answer_bn": "$\\frac{3}{4} \\div \\frac{3}{4} \\times \\frac{2}{3} = 1 \\times \\frac{2}{3} = \\frac{2}{3}$",
+          "priority_badge": "★",
+          "is_tricky": true
         }
       ],
       "cqs": [
@@ -1197,7 +1489,9 @@
               "question_bn": "এখন ট্যাংকে কত অংশ পানি অবশিষ্ট আছে?",
               "teacher_solution_bn": "অবশিষ্ট পানি $= \\frac{3}{5} - \\frac{3}{10} = \\frac{6 - 3}{10} = \\mathbf{\\frac{3}{10}}$ অংশ।"
             }
-          ]
+          ],
+          "priority_badge": "★★",
+          "is_tricky": true
         }
       ]
     },
@@ -1231,7 +1525,8 @@
             "rule_bn": "উপরে ল.সা.গু., নিচে গ.সা.গু.।"
           }
         ],
-        "answer_bn": "গ.সা.গু. $= \\frac{2}{9}$, ল.সা.গু. $= \\frac{4}{3}$।"
+        "answer_bn": "গ.সা.গু. $= \\frac{2}{9}$, ল.সা.গু. $= \\frac{4}{3}$।",
+        "back_check_bn": "গ.সা.গু. $\\times$ ল.সা.গু. $= \\frac{2}{9} \\times \\frac{4}{3} = \\frac{8}{27}$, সংখ্যা দুটির গুণফল $= \\frac{2}{3} \\times \\frac{4}{9} = \\frac{8}{27}$ (সমান)।"
       },
       "half_solved_bridge": {
         "question_bn": "$\\frac{3}{4}$ এবং $\\frac{9}{10}$-এর গ.সা.গু. বের করো। [অনুশীলন]",
@@ -1256,7 +1551,14 @@
           },
           "correct_option": "গ",
           "teacher_solution_bn": "গ.সা.গু. $= \\frac{\\text{লবের গ.সা.গু.}}{\\text{হরের ল.সা.গু.}}$।",
-          "elimination_trick_bn": "যা চায় তা উপরে, উল্টোটা নিচে!"
+          "elimination_trick_bn": "যা চায় তা উপরে, উল্টোটা নিচে!",
+          "distractor_traps_bn": {
+            "ক": "এটি ল.সা.গু.-এর সূত্রে বসে",
+            "খ": "ভগ্নাংশের গ.সা.গু.-এ যোগ হয় না",
+            "ঘ": "কেবল সহমৌলিক হর হলে 1 হয়"
+          },
+          "priority_badge": "★",
+          "is_tricky": true
         },
         {
           "id": "6.2",
@@ -1271,7 +1573,14 @@
           },
           "correct_option": "খ",
           "teacher_solution_bn": "$\\frac{\\text{গ.সা.গু.}(2,4)}{\\text{ল.সা.গু.}(3,9)} = \\frac{2}{9}$।",
-          "elimination_trick_bn": "লব 2, হর 9 → 2/9!"
+          "elimination_trick_bn": "লব 2, হর 9 → 2/9!",
+          "distractor_traps_bn": {
+            "ক": "লবে গ.সা.গু. 2, 4 নয়",
+            "গ": "হরে ল.সা.গু. 9, 3 নয়",
+            "ঘ": "এটি এদের ল.সা.গু., গ.সা.গু. নয়"
+          },
+          "priority_badge": "",
+          "is_tricky": false
         },
         {
           "id": "6.3",
@@ -1286,7 +1595,14 @@
           },
           "correct_option": "গ",
           "teacher_solution_bn": "$\\frac{\\text{ল.সা.গু.}(2,4)}{\\text{গ.সা.গু.}(3,9)} = \\frac{4}{3}$।",
-          "elimination_trick_bn": "উপরে ল.সা.গু. 4, নিচে গ.সা.গু. 3!"
+          "elimination_trick_bn": "উপরে ল.সা.গু. 4, নিচে গ.সা.গু. 3!",
+          "distractor_traps_bn": {
+            "ক": "এটি এদের গ.সা.গু., ল.সা.গু. নয়",
+            "খ": "হরে গ.সা.গু. 3, 9 নয়",
+            "ঘ": "এটি সংখ্যা দুটির গুণফল"
+          },
+          "priority_badge": "",
+          "is_tricky": false
         },
         {
           "id": "6.4",
@@ -1301,7 +1617,14 @@
           },
           "correct_option": "খ",
           "teacher_solution_bn": "$\\frac{2}{9} \\times \\frac{4}{3} = \\frac{8}{27} = \\frac{2}{3} \\times \\frac{4}{9}$।",
-          "elimination_trick_bn": "ভগ্নাংশদ্বয়ের গুণফলের সমান ($8/27$)!"
+          "elimination_trick_bn": "ভগ্নাংশদ্বয়ের গুণফলের সমান ($8/27$)!",
+          "distractor_traps_bn": {
+            "ক": "লব 2 ও হর 3 বাদ পড়েছে",
+            "গ": "গুণের বদলে লব-হর যোগ",
+            "ঘ": "সংখ্যা দুটি দিয়ে ভুল কাটাকাটি"
+          },
+          "priority_badge": "",
+          "is_tricky": false
         },
         {
           "id": "6.5",
@@ -1316,7 +1639,14 @@
           },
           "correct_option": "ঘ",
           "teacher_solution_bn": "$\\frac{\\text{ল.সা.গু.}(1,2,3)}{\\text{গ.সা.গু.}(2,3,4)} = \\frac{6}{1} = 6$।",
-          "elimination_trick_bn": "লবের ল.সা.গু. 6, হরের গ.সা.গু. 1 → 6!"
+          "elimination_trick_bn": "লবের ল.সা.গু. 6, হরের গ.সা.গু. 1 → 6!",
+          "distractor_traps_bn": {
+            "ক": "হরে গ.সা.গু. 1, ল.সা.গু. নয়",
+            "খ": "এটি এদের গ.সা.গু., ল.সা.গু. নয়",
+            "গ": "লবে 1,2,3-এর ল.সা.গু. 6"
+          },
+          "priority_badge": "★★",
+          "is_tricky": true
         }
       ],
       "short_questions": [
@@ -1327,7 +1657,9 @@
           "question_bn": "ভগ্নাংশের গ.সা.গু. নির্ণয়ের সূত্রটি লেখো। [অনুশীলন]",
           "workspace_lines": 1,
           "teacher_solution_bn": "গ.সা.গু. $= \\frac{\\text{লবগুলোর গ.সা.গু.}}{\\text{হরগুলোর ল.সা.গু.}}$।",
-          "final_answer_bn": "গ.সা.গু. $= \\frac{\\text{লবগুলোর গ.সা.গু.}}{\\text{হরগুলোর ল.সা.গু.}}$"
+          "final_answer_bn": "গ.সা.গু. $= \\frac{\\text{লবগুলোর গ.সা.গু.}}{\\text{হরগুলোর ল.সা.গু.}}$",
+          "priority_badge": "",
+          "is_tricky": false
         },
         {
           "id": "6.S2",
@@ -1336,7 +1668,9 @@
           "question_bn": "$\\frac{3}{4}$ ও $\\frac{9}{10}$-এর ল.সা.গু. কত? [অনুশীলন]",
           "workspace_lines": 2,
           "teacher_solution_bn": "$\\frac{\\text{ল.সা.গু.}(3,9)}{\\text{গ.সা.গু.}(4,10)} = \\frac{9}{2} = 4\\frac{1}{2}$।",
-          "final_answer_bn": "$\\frac{\\text{ল.সা.গু.}(3,9)}{\\text{গ.সা.গু.}(4,10)} = \\frac{9}{2} = 4\\frac{1}{2}$"
+          "final_answer_bn": "$\\frac{\\text{ল.সা.গু.}(3,9)}{\\text{গ.সা.গু.}(4,10)} = \\frac{9}{2} = 4\\frac{1}{2}$",
+          "priority_badge": "",
+          "is_tricky": false
         },
         {
           "id": "6.S3",
@@ -1345,7 +1679,9 @@
           "question_bn": "দেখাও $\\frac{3}{4}$ ও $\\frac{9}{10}$-এর ক্ষেত্রে গ.সা.গু. $\\times$ ল.সা.গু. = গুণফল। [NCTB 1.5 আদলে]",
           "workspace_lines": 2,
           "teacher_solution_bn": "গ.সা.গু. $=\\frac{3}{20}$, ল.সা.গু. $=\\frac{9}{2}$; গুণফল $=\\frac{27}{40} = \\frac{3}{4}\\times\\frac{9}{10}$।",
-          "final_answer_bn": "গুণফল $=\\frac{27}{40} = \\frac{3}{4}\\times\\frac{9}{10}$"
+          "final_answer_bn": "গুণফল $=\\frac{27}{40} = \\frac{3}{4}\\times\\frac{9}{10}$",
+          "priority_badge": "★",
+          "is_tricky": false
         }
       ],
       "cqs": [
@@ -1373,7 +1709,9 @@
               "question_bn": "প্রমাণ করো গ.সা.গু. $\\times$ ল.সা.গু. = ভগ্নাংশ দুটির গুণফল।",
               "teacher_solution_bn": "বামপক্ষ $= \\text{গ.সা.গু.} \\times \\text{ল.সা.গু.} = \\frac{3}{20} \\times \\frac{9}{2} = \\frac{27}{40}$।<br>ডানপক্ষ (ক হতে) $= \\frac{27}{40}$।<br>বামপক্ষ = ডানপক্ষ। <b>(প্রমাণিত)</b>"
             }
-          ]
+          ],
+          "priority_badge": "★★",
+          "is_tricky": false
         }
       ]
     },
@@ -1407,7 +1745,8 @@
             "rule_bn": "ভাজককে পূর্ণসংখ্যা করতে লব-হর উভয়কে 100 দিয়ে গুণ করলাম।"
           }
         ],
-        "answer_bn": "(i) 0.1, (ii) 30।"
+        "answer_bn": "(i) 0.1, (ii) 30।",
+        "back_check_bn": "(i) $0.1 \\div 0.25 = 0.4$ এবং (ii) $30 \\times 0.12 = 3.6$ — উভয়ই মূল সংখ্যার সমান।"
       },
       "half_solved_bridge": {
         "question_bn": "মান নির্ণয় করো: $2.5 + 0.75 - 1.2$। [NCTB 1.6 আদলে]",
@@ -1432,7 +1771,14 @@
           },
           "correct_option": "খ",
           "teacher_solution_bn": "$2\\times 3=6$, মোট 2 ঘর → 0.06।",
-          "elimination_trick_bn": "1 ঘর + 1 ঘর = 2 ঘর!"
+          "elimination_trick_bn": "1 ঘর + 1 ঘর = 2 ঘর!",
+          "distractor_traps_bn": {
+            "ক": "মোট 2 ঘর, 3 ঘর নয়",
+            "গ": "মোট 2 ঘর, 1 ঘর নয়",
+            "ঘ": "দশমিক বিন্দু বসানো হয়নি"
+          },
+          "priority_badge": "",
+          "is_tricky": true
         },
         {
           "id": "7.2",
@@ -1447,7 +1793,14 @@
           },
           "correct_option": "ক",
           "teacher_solution_bn": "$0.50 + 0.25 = 0.75$।",
-          "elimination_trick_bn": "50 পয়সা + 25 পয়সা = 75 পয়সা!"
+          "elimination_trick_bn": "50 পয়সা + 25 পয়সা = 75 পয়সা!",
+          "distractor_traps_bn": {
+            "খ": "দশমিক ঘর 1 ডানে সরেছে",
+            "গ": "0.5-কে 0.05 ধরে যোগ",
+            "ঘ": "দশমিক ঘর 1 বামে সরেছে"
+          },
+          "priority_badge": "",
+          "is_tricky": false
         },
         {
           "id": "7.3",
@@ -1462,7 +1815,14 @@
           },
           "correct_option": "ক",
           "teacher_solution_bn": "$\\frac{15}{10} = \\frac{3}{2}$।",
-          "elimination_trick_bn": "দেড় মানেই $3/2$!"
+          "elimination_trick_bn": "দেড় মানেই $3/2$!",
+          "distractor_traps_bn": {
+            "খ": "1.5-কে 0.2 ভেবেছো",
+            "গ": "লব-হর উল্টে লিখেছো",
+            "ঘ": "দশমিকের পর 1 ঘর, 2 নয়"
+          },
+          "priority_badge": "",
+          "is_tricky": false
         },
         {
           "id": "7.4",
@@ -1477,7 +1837,14 @@
           },
           "correct_option": "ঘ",
           "teacher_solution_bn": "$\\frac{360}{12} = 30$।",
-          "elimination_trick_bn": "100 দিয়ে গুণ করলে 360/12 = 30!"
+          "elimination_trick_bn": "100 দিয়ে গুণ করলে 360/12 = 30!",
+          "distractor_traps_bn": {
+            "ক": "লবে 10 দিয়ে গুণ বাদ",
+            "খ": "দশমিক বিন্দু 2 ঘর বামে",
+            "গ": "হরে 10 দিয়ে বেশি গুণ"
+          },
+          "priority_badge": "★",
+          "is_tricky": true
         },
         {
           "id": "7.5",
@@ -1492,7 +1859,14 @@
           },
           "correct_option": "ক",
           "teacher_solution_bn": "$0.4 \\times 0.25 = 0.100 = 0.1$।",
-          "elimination_trick_bn": "$4 \\times 25 = 100$, 3 ঘর বামে = 0.1!"
+          "elimination_trick_bn": "$4 \\times 25 = 100$, 3 ঘর বামে = 0.1!",
+          "distractor_traps_bn": {
+            "খ": "0.100-এ অতিরিক্ত শূন্যের ভ্রম",
+            "গ": "দশমিক 1 ঘর ডানে সরেছে",
+            "ঘ": "দশমিক 2 ঘর বামে সরেছে"
+          },
+          "priority_badge": "",
+          "is_tricky": true
         },
         {
           "id": "7.6",
@@ -1507,7 +1881,14 @@
           },
           "correct_option": "গ",
           "teacher_solution_bn": "$\\frac{6}{10}$ ও $\\frac{9}{10}$-এর গ.সা.গু. $= \\frac{3}{10} = 0.3$।",
-          "elimination_trick_bn": "6 ও 9-এর গ.সা.গু. 3 → 0.3!"
+          "elimination_trick_bn": "6 ও 9-এর গ.সা.গু. 3 → 0.3!",
+          "distractor_traps_bn": {
+            "ক": "হরে 10, 100 নয়",
+            "খ": "6 দিয়ে 9 বিভাজ্য নয়",
+            "ঘ": "এটি ল.সা.গু., গ.সা.গু. নয়"
+          },
+          "priority_badge": "★★",
+          "is_tricky": true
         },
         {
           "id": "7.7",
@@ -1523,7 +1904,14 @@
           "correct_option": "ক",
           "teacher_solution_bn": "$\\frac{6}{10}$ ও $\\frac{9}{10}$-এর ল.সা.গু. $= \\frac{18}{10} = 1.8$।",
           "elimination_trick_bn": "6 ও 9-এর ল.সা.গু. 18 → 1.8!",
-          "hint_bn": "10 দিয়ে গুণ করে পূর্ণসংখ্যায় নিয়ে ল.সা.গু. করো, তারপর শেষে 10 দিয়ে ভাগ করে ফেরত আনো।"
+          "hint_bn": "10 দিয়ে গুণ করে পূর্ণসংখ্যায় নিয়ে ল.সা.গু. করো, তারপর শেষে 10 দিয়ে ভাগ করে ফেরত আনো।",
+          "distractor_traps_bn": {
+            "খ": "হরে 10, 100 নয়",
+            "গ": "সাধারণ গুণিতক, কিন্তু ক্ষুদ্রতম নয়",
+            "ঘ": "এটি গ.সা.গু., ল.সা.গু. নয়"
+          },
+          "priority_badge": "★",
+          "is_tricky": true
         },
         {
           "id": "7.8",
@@ -1538,7 +1926,41 @@
           },
           "correct_option": "ঘ",
           "teacher_solution_bn": "$3.25 - 1.20 = 2.05$।",
-          "elimination_trick_bn": "শেষ অঙ্ক $5 - 0 = 5$, দশমাংশ $2 - 2 = 0$ → 2.05!"
+          "elimination_trick_bn": "শেষ অঙ্ক $5 - 0 = 5$, দশমাংশ $2 - 2 = 0$ → 2.05!",
+          "distractor_traps_bn": {
+            "ক": "বিয়োগে 0.10 কম এসেছে",
+            "খ": "বিয়োগে 0.10 বেশি এসেছে",
+            "গ": "হিসাবে 0.45 বেশি এসেছে"
+          },
+          "priority_badge": "",
+          "is_tricky": false
+        },
+        {
+          "id": "7.9",
+          "difficulty": "hard",
+          "time_target": "50s",
+          "priority_badge": "★",
+          "is_tricky": true,
+          "stem_bn": "$0.4$ এবং $0.25$ দশমিক সংখ্যা দুইটির ক্ষেত্রে— [শীর্ষ স্কুল 2024 আদলে]",
+          "statements_bn": [
+            "$0.4 \\times 0.25 = 0.1$",
+            "$0.4 \\div 0.25 = 0.16$",
+            "সাধারণ ভগ্নাংশে এদের রূপ যথাক্রমে $\\frac{2}{5}$ ও $\\frac{1}{4}$"
+          ],
+          "options": {
+            "ক": "i ও ii",
+            "খ": "i ও iii",
+            "গ": "ii ও iii",
+            "ঘ": "i, ii ও iii"
+          },
+          "correct_option": "খ",
+          "teacher_solution_bn": "$0.4 \\times 0.25 = 0.100 = 0.1$ (i সঠিক)। $0.4 \\div 0.25 = \\frac{40}{25} = 1.6 \\neq 0.16$ (ii ভুল)। আবার $0.4 = \\frac{4}{10} = \\frac{2}{5}$ এবং $0.25 = \\frac{25}{100} = \\frac{1}{4}$ (iii সঠিক)।",
+          "elimination_trick_bn": "1-এর ছোট 0.25 দিয়ে ভাগ করলে মান বাড়ে ($1.6$), তাই ii বাদ!",
+          "distractor_traps_bn": {
+            "ক": "ii ভুল: ভাগফল 1.6 হবে, 0.16 নয়",
+            "গ": "ii ভুল (দশমিক ভুল); i-ও সঠিক",
+            "ঘ": "ii ভুল: $0.4 \\div 0.25 = 1.6$"
+          }
         }
       ],
       "short_questions": [
@@ -1549,7 +1971,9 @@
           "question_bn": "গুণ করো: $0.15 \\times 0.4$। [NCTB 1.6 আদলে]",
           "workspace_lines": 1,
           "teacher_solution_bn": "$15 \\times 4 = 60$, মোট 3 ঘর → $0.060 = 0.06$।",
-          "final_answer_bn": "$15 \\times 4 = 60$, মোট 3 ঘর → $0.060 = 0.06$"
+          "final_answer_bn": "$15 \\times 4 = 60$, মোট 3 ঘর → $0.060 = 0.06$",
+          "priority_badge": "",
+          "is_tricky": false
         },
         {
           "id": "7.S2",
@@ -1558,7 +1982,9 @@
           "question_bn": "ভাগ করো: $4.8 \\div 0.16$। [অনুশীলন]",
           "workspace_lines": 2,
           "teacher_solution_bn": "$\\frac{480}{16} = 30$।",
-          "final_answer_bn": "$\\frac{480}{16} = 30$"
+          "final_answer_bn": "$\\frac{480}{16} = 30$",
+          "priority_badge": "",
+          "is_tricky": false
         },
         {
           "id": "7.S3",
@@ -1567,7 +1993,9 @@
           "question_bn": "0.12 এবং 0.18-এর গ.সা.গু. নির্ণয় করো। [BD Math 1.6 আদলে]",
           "workspace_lines": 2,
           "teacher_solution_bn": "$\\frac{12}{100}$ ও $\\frac{18}{100}$-এর গ.সা.গু. $= \\frac{6}{100} = 0.06$।",
-          "final_answer_bn": "$\\frac{12}{100}$ ও $\\frac{18}{100}$-এর গ.সা.গু. $= \\frac{6}{100} = 0.06$"
+          "final_answer_bn": "$\\frac{12}{100}$ ও $\\frac{18}{100}$-এর গ.সা.গু. $= \\frac{6}{100} = 0.06$",
+          "priority_badge": "★",
+          "is_tricky": true
         }
       ],
       "cqs": [
@@ -1595,7 +2023,9 @@
               "question_bn": "তিনি দোকানদারকে 500 টাকার নোট দিলে কত টাকা ফেরত পাবেন?",
               "teacher_solution_bn": "মোট খরচ $= 151.25 + 90 = 241.25$ টাকা।<br>ফেরত পাবেন $= 500 - 241.25 = \\mathbf{258.75}$ টাকা।"
             }
-          ]
+          ],
+          "priority_badge": "★★",
+          "is_tricky": false
         },
         {
           "id": "7.C2",
@@ -1621,7 +2051,9 @@
               "question_bn": "যাচাই করো $A \\times B = \\text{গ.সা.গু.} \\times \\text{ল.সা.গু.}$।",
               "teacher_solution_bn": "বামপক্ষ $= 0.6 \\times 0.9 = \\mathbf{0.54}$।<br>ডানপক্ষ $= 0.3 \\times 1.8 = \\mathbf{0.54}$।<br>বামপক্ষ = ডানপক্ষ। <b>(যাচাইকৃত)</b>"
             }
-          ]
+          ],
+          "priority_badge": "★★",
+          "is_tricky": true
         }
       ],
       "find_mistake": {
@@ -1652,7 +2084,14 @@
         },
         "correct_option": "গ",
         "teacher_solution_bn": "$2 \\times 10 = 20$ লক্ষ।",
-        "elimination_trick_bn": "1 মিলিয়ন = 10 লক্ষ!"
+        "elimination_trick_bn": "1 মিলিয়ন = 10 লক্ষ!",
+        "distractor_traps_bn": {
+          "ক": "2 কোটি (10 গুণ বেশি)",
+          "খ": "20 কোটি (100 গুণ বেশি)",
+          "ঘ": "1 মিলিয়ন = 1 লক্ষ ধরেছো"
+        },
+        "priority_badge": "",
+        "is_tricky": false
       },
       {
         "id": "M.2",
@@ -1666,7 +2105,14 @@
         },
         "correct_option": "ঘ",
         "teacher_solution_bn": "$\\frac{1}{2} \\times \\frac{2}{5} = \\frac{1}{5} = 0.2$।",
-        "elimination_trick_bn": "2 কেটে $1/5 = 0.2$!"
+        "elimination_trick_bn": "2 কেটে $1/5 = 0.2$!",
+        "distractor_traps_bn": {
+          "ক": "2/5 গুণ না করেই রেখেছো",
+          "খ": "ভগ্নাংশ ও 0.5-এর ভুল গুণ",
+          "গ": "0.5-এর বদলে 1 ধরেছো"
+        },
+        "priority_badge": "",
+        "is_tricky": true
       },
       {
         "id": "M.3",
@@ -1680,7 +2126,14 @@
         },
         "correct_option": "ঘ",
         "teacher_solution_bn": "$\\text{ল.সা.গু.}(10,15)+4 = 30+4 = 34$।",
-        "elimination_trick_bn": "30 দিয়ে যায়, +4 = 34!"
+        "elimination_trick_bn": "30 দিয়ে যায়, +4 = 34!",
+        "distractor_traps_bn": {
+          "ক": "ভাগশেষ 4 যোগ করোনি",
+          "খ": "ক্ষুদ্রতম নয় ($60+4$)",
+          "গ": "যোগের বদলে 4 বিয়োগ"
+        },
+        "priority_badge": "★",
+        "is_tricky": true
       },
       {
         "id": "M.4",
@@ -1694,7 +2147,41 @@
         },
         "correct_option": "ক",
         "teacher_solution_bn": "$6 \\times \\frac{1}{2} = 3$।",
-        "elimination_trick_bn": "গ.সা.গু. 6-এর অর্ধেক = 3!"
+        "elimination_trick_bn": "গ.সা.গু. 6-এর অর্ধেক = 3!",
+        "distractor_traps_bn": {
+          "খ": "1/2 দিয়ে গুণ করোনি",
+          "গ": "ল.সা.গু. 36 ধরে অর্ধেক করেছো",
+          "ঘ": "ভুল গ.সা.গু. বা দ্বিগুণ"
+        },
+        "priority_badge": "",
+        "is_tricky": false
+      },
+      {
+        "id": "M.5",
+        "difficulty": "medium",
+        "time_target": "50s",
+        "priority_badge": "★★",
+        "is_tricky": true,
+        "stem_bn": "ভগ্নাংশ ও সংখ্যার ধর্ম অনুযায়ী— [NCTB অনু. 1.2 ও 1.5 আদলে]",
+        "statements_bn": [
+          "1 একটি মৌলিক সংখ্যা",
+          "$\\frac{3}{4}$ এর বিপরীত ভগ্নাংশ $\\frac{4}{3}$",
+          "8 ও 15 সংখ্যা দুইটি পরস্পর সহমৌলিক"
+        ],
+        "options": {
+          "ক": "i ও ii",
+          "খ": "i ও iii",
+          "গ": "ii ও iii",
+          "ঘ": "i, ii ও iii"
+        },
+        "correct_option": "গ",
+        "teacher_solution_bn": "1 মৌলিকও নয়, যৌগিকও নয় (i ভুল)। $\\frac{3}{4}$-এর লব-হর উল্টালে $\\frac{4}{3}$ (ii সঠিক)। 8 ও 15-এর গ.সা.গু. $= 1$, তাই এরা সহমৌলিক (iii সঠিক)।",
+        "elimination_trick_bn": "1 কখনো মৌলিক নয় → i থাকলেই বাদ, সরাসরি (গ)!",
+        "distractor_traps_bn": {
+          "ক": "i ভুল: 1 মৌলিকও নয়, যৌগিকও নয়",
+          "খ": "i ভুল (1 মৌলিক নয়); ii-ও সঠিক",
+          "ঘ": "i ভুল: 1-এর মাত্র একটি গুণনীয়ক"
+        }
       }
     ],
     "cqs": [
@@ -1721,7 +2208,9 @@
             "question_bn": "ল.সা.গু.-এর $\\frac{3}{4}$ অংশের সাথে গ.সা.গু. যোগ করলে কত হবে?",
             "teacher_solution_bn": "ল.সা.গু.-এর $\\frac{3}{4}$ অংশ $= 72 \\times \\frac{3}{4} = 54$।<br>যোগফল $= 54 + 6 = \\mathbf{60}$।"
           }
-        ]
+        ],
+        "priority_badge": "★★",
+        "is_tricky": true
       }
     ]
   },
@@ -2152,6 +2641,60 @@
       "desc": "72 * 3/4 + 6 = 60",
       "expr": "72*Rational(3,4)+6",
       "expected": "60"
+    },
+    {
+      "id": "C6-V37",
+      "kind": "gcd_lcm",
+      "desc": "MCQ 3.9: gcd(18, 30) = 6",
+      "numbers": [
+        18,
+        30
+      ],
+      "mode": "gcd",
+      "expected": 6
+    },
+    {
+      "id": "C6-V38",
+      "kind": "gcd_lcm",
+      "desc": "MCQ 3.9: lcm(18, 30) = 90",
+      "numbers": [
+        18,
+        30
+      ],
+      "mode": "lcm",
+      "expected": 90
+    },
+    {
+      "id": "C6-V39",
+      "kind": "sympy_eval",
+      "desc": "MCQ 7.9: 0.4 * 0.25 = 0.1",
+      "expr": "Rational(2,5)*Rational(1,4)",
+      "expected": "Rational(1,10)"
+    },
+    {
+      "id": "C6-V40",
+      "kind": "sympy_eval",
+      "desc": "MCQ 7.9: 0.4 / 0.25 = 1.6 (not 0.16)",
+      "expr": "Rational(2,5)/Rational(1,4)",
+      "expected": "Rational(8,5)"
+    },
+    {
+      "id": "C6-V41",
+      "kind": "gcd_lcm",
+      "desc": "MCQ M.5: gcd(8, 15) = 1 (coprime)",
+      "numbers": [
+        8,
+        15
+      ],
+      "mode": "gcd",
+      "expected": 1
+    },
+    {
+      "id": "C6-V42",
+      "kind": "sympy_eval",
+      "desc": "T2 back-check: 4572 / 9 = 508",
+      "expr": "4572/9",
+      "expected": "508"
     }
   ],
   "subject_code": "MATH",
