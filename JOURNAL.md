@@ -172,6 +172,18 @@
   - ভিজ্যুয়াল PNG অডিটে `cheat_sheet.quick_values_bn` এর `['...']` লিস্ট প্রদর্শন সমস্যা ধরা পড়ে এবং `scripts/build_pdf.py`-এ ঠিক করে সব 20টি PDF রিবিল্ড ও পুনঃযাচাই করা হয়েছে।
 - **Google Drive 4-স্তর আর্কাইভ সিঙ্ক সম্পন্ন:** `scripts/sync_drive.py` দিয়ে `Normal Edition` (10 PDF) ও `Different Education Center` (10 ওয়াটারমার্কড PDF) — মোট 20টি A4 PDF আপলোড ও `sources/drive_qr_links.json`-এ ID সংরক্ষিত।
 
+## System Upgrade v2.0 (Student-Friendly ও Print-Quality আপগ্রেড) — 2027-01-01
+- **`scripts/build_pdf.py` (v2.0):**
+  - **গাঢ় `#000` ফটোকপি কালি, কমপ্যাক্ট মার্জিন ও বড় ফন্ট:** `8.5mm/9.5mm/8mm/10.5mm` A4 ডুপ্লেক্স মার্জিন, বডি `8.4pt`, MCQ `8.2pt`, ক্ষুদ্র লেবেল ফ্লোর `6.8pt` bold `#000`, এবং DEC কভার ব্র্যান্ড বার এক লাইনে (`9.8pt`)।
+  - **নতুন পেডাগজিক্যাল ব্লক (সব 100% backward-compatible):** `Readiness Check` (2-মিনিটের প্রস্তুতি যাচাই + QR), ইংরেজি **`Find Mistake`** বক্স, `হাত ধরে করো`-তে প্রফেশনাল **`যৌক্তিক ব্যাখ্যা`** শূন্যস্থান, `mixed_challenge`-এ **`Cumulative Review`** (কোনো হিন্ট ছাড়া), CQ-তে **`board_marking_tip_bn`**, চিট-শিটের নিচে **`Decision Flowchart`**, এবং Teacher কপির 1ম পাতায় **`শিক্ষকের ক্লাস প্ল্যানার`** (`বোর্ড • CW • HW • দুর্বল জায়গা`)।
+  - **নতুন Split-Attention-মুক্ত SVG ভিজ্যুয়াল রেন্ডারার:** `bar_model` (Singapore Bar Model), `algebra_area_model` (2×2 ক্ষেত্রফল প্রমাণ), `geometry_diagram` (সরাসরি ছবির ভেতরে বাংলা লেবেল), `decision_flowchart`।
+  - **Normal-only স্ব-যাচাই উত্তরমালা QR:** `output/answer_key.md` (শুধু চূড়ান্ত উত্তর, সমাধান নয়) তৈরি ও কেবল `Normal Edition`-এ QR যুক্ত (`DEC Edition`-এ কখনো নয়)।
+  - **অটো জোড়-পৃষ্ঠা ডুপ্লেক্স + 20-নম্বর স্কোরকার্ড:** বিজোড় পৃষ্ঠা হলেই স্বয়ংক্রিয়ভাবে `5mm` গাঢ় Dot-Grid রাফ শিট ও `20-নম্বরের মিনি ক্লাস-টেস্ট স্কোরকার্ড` যুক্ত হয় (`--no-even-pad` অপশনসহ)।
+- **`scripts/qa_check.py` (নতুন 1-কমান্ড কোয়ালিটি গেট):** বাংলা অঙ্ক লিক, KaTeX `$` প্যারিটি, রা-মার্কডাউন `**`, ডুপ্লিকেট বাংলা শব্দ, MCQ অপশন-কী ব্যালেন্স, মিক্সড হিন্ট লিক, সোর্স/QR হাইজিন, v2.0 স্কিমা এবং A4/gitignore যাচাই।
+  - সব 10টি পুরনো অধ্যায়ে (Ch 1–2) চালিয়ে **`0` error** পাওয়া গেছে (Ch 1-এ 5টি অধ্যায়ে MCQ অপশন-কী অসমতা warning হিসেবে চিহ্নিত: `খ`/`গ` বেশি)।
+- **স্কিল আপডেট ও ভিজ্যুয়াল ডেমো অডিট:** `practice-notebook-author` ও `print-design-and-layout` স্কিল v2.0-এ আপডেটেড; `/tmp/v2_showcase`-এ সব 11টি ফিচার রেন্ডার ও PNG ভিজ্যুয়াল অডিটে 100% উত্তীর্ণ (DEC কভার 1-লাইন ফিক্স ও Dot-Grid ডট গাঢ়করণসহ)।
+
+
 
 
 

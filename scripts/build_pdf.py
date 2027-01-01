@@ -1,18 +1,26 @@
 #!/usr/bin/env python3
 """
-build_pdf.py (v1.3)
+build_pdf.py (v2.0)
 Renders print-ready A4 duplex 2-column vertical-split B&W photocopy-friendly
-HTML + KaTeX + Playwright PDFs for BOTH brand editions (normal & dec), now supporting:
+HTML + KaTeX + Playwright PDFs for BOTH brand editions (normal & dec), supporting:
   - --chapter-dir <path> (works for Class 6-10!)
   - --dry-run-html (validates HTML + visuals + zero Bengali digits in memory, writes NO PDFs!)
+  - --no-even-pad (disables automatic odd-page Dot-Grid Rough Sheet padding)
+  - Darker photocopy-grade #000 ink, compact margins & larger readable fonts (8.4pt body)
   - visual_block renderers:
-      * tree_diagram (stroke-only B&W SVG hierarchy tree)
-      * number_line (stroke-only B&W SVG number line with interval bounds & markers)
-      * sqrt_division_grid (authentic Bangladeshi exam-notebook long-division sqrt grid)
-      * repeating_column_grid (labeled 3-zone column table with carry/borrow arrows)
-      * magic_square_grid (crisp n×n magic square grid for Class 8)
-  - side_note_bn (টীকা) pills on hard proof steps
-  - 1-page 'এক নজরে পুরো অধ্যায়' cheat_sheet at end of Student Edition
+      * tree_diagram, number_line, sqrt_division_grid, repeating_column_grid, magic_square_grid
+      * venn_diagram, mapping_diagram, comparison_table
+      * bar_model, algebra_area_model, geometry_diagram, decision_flowchart (v2.0)
+  - v2.0 pedagogical modules (all optional / backward-compatible):
+      * 2-minute Diagnostic Readiness Check (readiness_check)
+      * English 'Find Mistake' erroneous-example box (find_mistake)
+      * Professional Self-Explanation blank in half_solved_bridge
+      * Spaced Cumulative Review in mixed_challenge (cumulative_review)
+      * Board Marking Tips on CQs (board_marking_tip_bn)
+      * Cheat-sheet Decision Flowchart (cheat_sheet.decision_flowchart)
+      * Teacher 1-page compact Class Planner (teacher_class_planner)
+      * Normal-only answer_key.md + self-check Answer QR (never on DEC)
+      * Auto even-page duplex Dot-Grid Rough Sheet + 20-mark Mini Scorecard
 """
 import argparse
 import base64
@@ -20,6 +28,7 @@ import html
 import io
 import json
 import re
+import subprocess
 import sys
 from pathlib import Path
 import qrcode
@@ -65,12 +74,12 @@ def qr_topic_label(url: str) -> str:
             return f"▶ {ts} থেকে"
     return "▶ সরাসরি টপিক"
 
-DOODLE_PENCIL = """<svg class="doodle" width="38" height="14" viewBox="0 0 60 22" fill="none" stroke="#333" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11L13 5H52C54 5 56 7 56 11C56 15 54 17 52 17H13L4 11Z"/><path d="M13 5V17M47 5V17M4 11L8 9V13L4 11Z"/><path d="M13 9H47M13 13H47" stroke-width="0.7" stroke-dasharray="2 2"/></svg>"""
-DOODLE_COMPASS = """<svg class="doodle" width="22" height="22" viewBox="0 0 32 32" fill="none" stroke="#333" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="7" r="2.5"/><path d="M16 2V4.5M14.5 9L7 29M17.5 9L25 29M9.5 21H22.5"/><path d="M16 14V18" stroke-dasharray="1.5 1.5"/></svg>"""
-DOODLE_RULER = """<svg class="doodle" width="44" height="14" viewBox="0 0 70 20" fill="none" stroke="#333" stroke-width="1.3" stroke-linecap="round"><rect x="2" y="3" width="66" height="14" rx="2"/><path d="M10 3V8M18 3V6M26 3V8M34 3V6M42 3V8M50 3V6M58 3V8"/></svg>"""
-DOODLE_BULB = """<svg class="doodle" width="16" height="18" viewBox="0 0 24 28" fill="none" stroke="#333" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3A7 7 0 0 0 7 15c1 1.2 1.5 2.4 1.5 4h7c0-1.6.5-2.8 1.5-4A7 7 0 0 0 12 3Z"/><path d="M9 22h6M10 25h4M12 0v1.5M3 10H1M23 10h-2M5 4L3.8 2.8M19 4l1.2-1.2"/></svg>"""
-DOODLE_STAR = """<svg class="doodle" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#333" stroke-width="1.5" stroke-linejoin="round"><polygon points="12,2 15,9 22,9.5 16.5,14 18.2,21 12,17.2 5.8,21 7.5,14 2,9.5 9,9"/></svg>"""
-DOODLE_PEN = """<svg class="doodle" width="28" height="14" viewBox="0 0 48 20" fill="none" stroke="#333" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10L14 4L42 7L45 10L42 13L14 16L4 10Z"/><path d="M14 4V16M39 7V13M4 10H10"/></svg>"""
+DOODLE_PENCIL = """<svg class="doodle" width="38" height="14" viewBox="0 0 60 22" fill="none" stroke="#111" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11L13 5H52C54 5 56 7 56 11C56 15 54 17 52 17H13L4 11Z"/><path d="M13 5V17M47 5V17M4 11L8 9V13L4 11Z"/><path d="M13 9H47M13 13H47" stroke-width="0.7" stroke-dasharray="2 2"/></svg>"""
+DOODLE_COMPASS = """<svg class="doodle" width="22" height="22" viewBox="0 0 32 32" fill="none" stroke="#111" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="7" r="2.5"/><path d="M16 2V4.5M14.5 9L7 29M17.5 9L25 29M9.5 21H22.5"/><path d="M16 14V18" stroke-dasharray="1.5 1.5"/></svg>"""
+DOODLE_RULER = """<svg class="doodle" width="44" height="14" viewBox="0 0 70 20" fill="none" stroke="#111" stroke-width="1.3" stroke-linecap="round"><rect x="2" y="3" width="66" height="14" rx="2"/><path d="M10 3V8M18 3V6M26 3V8M34 3V6M42 3V8M50 3V6M58 3V8"/></svg>"""
+DOODLE_BULB = """<svg class="doodle" width="16" height="18" viewBox="0 0 24 28" fill="none" stroke="#111" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3A7 7 0 0 0 7 15c1 1.2 1.5 2.4 1.5 4h7c0-1.6.5-2.8 1.5-4A7 7 0 0 0 12 3Z"/><path d="M9 22h6M10 25h4M12 0v1.5M3 10H1M23 10h-2M5 4L3.8 2.8M19 4l1.2-1.2"/></svg>"""
+DOODLE_STAR = """<svg class="doodle" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#111" stroke-width="1.5" stroke-linejoin="round"><polygon points="12,2 15,9 22,9.5 16.5,14 18.2,21 12,17.2 5.8,21 7.5,14 2,9.5 9,9"/></svg>"""
+DOODLE_PEN = """<svg class="doodle" width="28" height="14" viewBox="0 0 48 20" fill="none" stroke="#111" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10L14 4L42 7L45 10L42 13L14 16L4 10Z"/><path d="M14 4V16M39 7V13M4 10H10"/></svg>"""
 
 DIFF_LABELS = {"easy": "সহজ", "medium": "মধ্যম", "hard": "কঠিন"}
 
@@ -300,7 +309,136 @@ def render_visual_block(vb: dict) -> str:
             f'<table class="ct-table"><thead><tr>{th}</tr></thead><tbody>{tb}</tbody></table>{caption}</div>'
         )
 
+    elif kind == "bar_model":
+        bars = vb.get("bars", [])
+        rows_html = []
+        for b in bars:
+            lbl = safe_rich(b.get("label_bn", ""))
+            total = f'<div class="bm-total">{safe_rich(b["total_bn"])}</div>' if b.get("total_bn") else ""
+            segs_html = []
+            for seg in b.get("segments", []):
+                flex = seg.get("flex", 1)
+                shade = " bm-shade" if seg.get("shade") else ""
+                segs_html.append(f'<div class="bm-seg{shade}" style="flex:{flex};">{safe_rich(seg.get("text_bn",""))}</div>')
+            rows_html.append(
+                f'<div class="bm-row">'
+                f'<div class="bm-label">{lbl}</div>'
+                f'<div class="bm-track-wrap"><div class="bm-track">{"".join(segs_html)}</div>{total}</div>'
+                f'</div>'
+            )
+        return f'<div class="box vis-box"><div class="box-title"><span>{title}</span>{DOODLE_RULER}</div><div class="bm-wrap">{"".join(rows_html)}</div>{caption}</div>'
+
+    elif kind == "algebra_area_model":
+        top_labels = vb.get("top_labels", ["a", "b"])
+        left_labels = vb.get("left_labels", ["a", "b"])
+        cells = vb.get("cells", [])
+        t0 = safe_rich(top_labels[0]) if len(top_labels) > 0 else "a"
+        t1 = safe_rich(top_labels[1]) if len(top_labels) > 1 else "b"
+        l0 = safe_rich(left_labels[0]) if len(left_labels) > 0 else "a"
+        l1 = safe_rich(left_labels[1]) if len(left_labels) > 1 else "b"
+        def cell_html(r_idx, c_idx):
+            cell = cells[r_idx][c_idx] if r_idx < len(cells) and c_idx < len(cells[r_idx]) else {}
+            shade = " am-shade" if cell.get("shade") else ""
+            sub = f'<div class="am-sub">{safe_rich(cell["sub_bn"])}</div>' if cell.get("sub_bn") else ""
+            return f'<td class="am-cell{shade}"><div class="am-lbl">{safe_rich(cell.get("label_bn",""))}</div>{sub}</td>'
+        grid_html = (
+            f'<table class="am-table">'
+            f'<thead><tr><th class="am-corner"></th><th class="am-top">{t0}</th><th class="am-top">{t1}</th></tr></thead>'
+            f'<tbody>'
+            f'<tr><th class="am-side">{l0}</th>{cell_html(0,0)}{cell_html(0,1)}</tr>'
+            f'<tr><th class="am-side">{l1}</th>{cell_html(1,0)}{cell_html(1,1)}</tr>'
+            f'</tbody></table>'
+        )
+        return f'<div class="box vis-box"><div class="box-title"><span>{title}</span>{DOODLE_COMPASS}</div><div class="am-wrap">{grid_html}</div>{caption}</div>'
+
+    elif kind == "geometry_diagram":
+        w = int(vb.get("width", 280))
+        h = int(vb.get("height", 150))
+        svg = [f'<svg class="geo-svg" viewBox="0 0 {w} {h}" width="100%" style="max-width:{w}px;" xmlns="http://www.w3.org/2000/svg">']
+        for poly in vb.get("polygons", []):
+            pts = " ".join(f"{float(p[0]):.1f},{float(p[1]):.1f}" for p in poly.get("points", []))
+            fill = poly.get("fill", "none")
+            sw = poly.get("stroke_width", 1.5)
+            dash = ' stroke-dasharray="4 3"' if poly.get("dashed") else ""
+            svg.append(f'<polygon points="{pts}" fill="{esc(fill)}" stroke="#000" stroke-width="{sw}" stroke-linejoin="round"{dash}/>')
+        for c in vb.get("circles", []):
+            fill = c.get("fill", "none")
+            dash = ' stroke-dasharray="4 3"' if c.get("dashed") else ""
+            svg.append(f'<circle cx="{float(c["cx"]):.1f}" cy="{float(c["cy"]):.1f}" r="{float(c["r"]):.1f}" fill="{esc(fill)}" stroke="#000" stroke-width="{c.get("stroke_width", 1.4)}"{dash}/>')
+        for a in vb.get("arcs", []):
+            # Draw arc path via SVG path d attribute directly if provided, else center/radius/angles
+            if a.get("d"):
+                svg.append(f'<path d="{esc(a["d"])}" fill="none" stroke="#000" stroke-width="1.15"/>')
+            else:
+                import math
+                cx, cy, r = float(a["cx"]), float(a["cy"]), float(a["r"])
+                s_deg, e_deg = float(a["start_deg"]), float(a["end_deg"])
+                sr, er = math.radians(s_deg), math.radians(e_deg)
+                x1, y1 = cx + r * math.cos(sr), cy - r * math.sin(sr)
+                x2, y2 = cx + r * math.cos(er), cy - r * math.sin(er)
+                diff = (e_deg - s_deg) % 360
+                large = 1 if diff > 180 else 0
+                sweep = 0 if a.get("ccw", True) else 1
+                svg.append(f'<path d="M {x1:.1f} {y1:.1f} A {r:.1f} {r:.1f} 0 {large} {sweep} {x2:.1f} {y2:.1f}" fill="none" stroke="#000" stroke-width="1.15"/>')
+        for ra in vb.get("right_angles", []):
+            pts = " ".join(f"{float(p[0]):.1f},{float(p[1]):.1f}" for p in ra.get("points", []))
+            svg.append(f'<polyline points="{pts}" fill="none" stroke="#000" stroke-width="1.1"/>')
+        for ln in vb.get("lines", []):
+            x1, y1, x2, y2 = float(ln["x1"]), float(ln["y1"]), float(ln["x2"]), float(ln["y2"])
+            dash = ' stroke-dasharray="4 3"' if ln.get("dashed") else ""
+            sw = ln.get("stroke_width", 1.4)
+            svg.append(f'<line x1="{x1:.1f}" y1="{y1:.1f}" x2="{x2:.1f}" y2="{y2:.1f}" stroke="#000" stroke-width="{sw}"{dash}/>')
+            if ln.get("tick"):
+                import math
+                mx, my = (x1 + x2) / 2, (y1 + y2) / 2
+                dx, dy = x2 - x1, y2 - y1
+                L = max(math.hypot(dx, dy), 1e-6)
+                nx, ny = -dy / L * 4.2, dx / L * 4.2
+                svg.append(f'<line x1="{mx-nx:.1f}" y1="{my-ny:.1f}" x2="{mx+nx:.1f}" y2="{my+ny:.1f}" stroke="#000" stroke-width="1.2"/>')
+        for pt in vb.get("points", []):
+            px, py = float(pt["x"]), float(pt["y"])
+            svg.append(f'<circle cx="{px:.1f}" cy="{py:.1f}" r="2.3" fill="#000"/>')
+            if pt.get("label_bn"):
+                dx, dy = float(pt.get("dx", 0)), float(pt.get("dy", -7))
+                svg.append(f'<text x="{px+dx:.1f}" y="{py+dy:.1f}" text-anchor="middle" font-size="9.2" font-weight="700" font-family="Noto Sans Bengali, sans-serif" fill="#000" style="paint-order:stroke;stroke:#fff;stroke-width:3px;">{esc(pt["label_bn"])}</text>')
+        for lb in vb.get("labels", []):
+            lx, ly = float(lb["x"]), float(lb["y"])
+            anchor = lb.get("anchor", "middle")
+            fsize = lb.get("font_size", 8.6)
+            svg.append(f'<text x="{lx:.1f}" y="{ly:.1f}" text-anchor="{esc(anchor)}" font-size="{fsize}" font-weight="700" font-family="Noto Sans Bengali, sans-serif" fill="#000" style="paint-order:stroke;stroke:#fff;stroke-width:3px;">{esc(lb["text_bn"])}</text>')
+        svg.append('</svg>')
+        return f'<div class="box vis-box"><div class="box-title"><span>{title}</span>{DOODLE_COMPASS}</div>{"".join(svg)}{caption}</div>'
+
+    elif kind == "decision_flowchart":
+        inner = render_decision_flowchart_html(vb)
+        return f'<div class="box vis-box"><div class="box-title"><span>{title}</span>{DOODLE_BULB}</div>{inner}{caption}</div>'
+
     return ""
+
+def render_decision_flowchart_html(df: dict) -> str:
+    """Render a crisp B&W decision flowchart (question cue -> formula/type)."""
+    if not df:
+        return ""
+    root = safe_rich(df.get("root_bn", "প্রশ্নটি ভালোভাবে পড়ে দেখো কী দেওয়া আছে"))
+    branches = df.get("branches", [])
+    cards = []
+    for br in branches:
+        tag = f'<span class="pill df-tag">{esc(br["type_tag"])}</span>' if br.get("type_tag") else ""
+        cards.append(
+            f'<div class="df-card">'
+            f'<div class="df-stem"></div>'
+            f'<div class="df-cue">যদি {safe_rich(br.get("cue_bn",""))}</div>'
+            f'<div class="df-arrow">↓</div>'
+            f'<div class="df-act">{tag} {safe_rich(br.get("action_bn",""))}</div>'
+            f'</div>'
+        )
+    return (
+        f'<div class="df-wrap">'
+        f'<div class="df-root">{root}</div>'
+        f'<div class="df-trunk"></div>'
+        f'<div class="df-grid">{"".join(cards)}</div>'
+        f'</div>'
+    )
 
 def make_css(is_dec: bool, author_name: str, author_phone: str, footer_chapter_label: str) -> str:
     if is_dec:
@@ -311,151 +449,282 @@ def make_css(is_dec: bool, author_name: str, author_phone: str, footer_chapter_l
     return f"""
 @page {{
   size: A4 portrait;
-  margin: 10mm 9mm 11mm 9mm;
+  margin: 8.5mm 8mm 9.5mm 8mm;
   @bottom-left {{
     content: "{bottom_left}";
     font-family: 'Noto Sans Bengali', sans-serif;
-    font-size: 6.4pt;
-    color: #444;
+    font-size: 7.2pt;
+    font-weight: 600;
+    color: #000;
   }}
   @bottom-right {{
     content: "পৃষ্ঠা " counter(page) " / " counter(pages);
     font-family: 'Noto Sans Bengali', sans-serif;
-    font-size: 7pt;
-    color: #222;
+    font-size: 7.2pt;
+    font-weight: 700;
+    color: #000;
   }}
 }}
-@page :left {{ margin-left: 9mm; margin-right: 12mm; }}
-@page :right {{ margin-left: 12mm; margin-right: 9mm; }}
+@page :left {{ margin-left: 8mm; margin-right: 10.5mm; }}
+@page :right {{ margin-left: 10.5mm; margin-right: 8mm; }}
 * {{ box-sizing: border-box; }}
 body {{
   font-family: 'Noto Sans Bengali', 'Hind Siliguri', sans-serif;
-  font-size: 8.15pt; line-height: 1.54; color: #111; background: #fff; margin: 0; padding: 0;
+  font-size: 8.4pt; line-height: 1.48; color: #000; background: #fff; margin: 0; padding: 0;
 }}
 .dec-watermark {{
   position: fixed; top: 50%; left: 50%;
   transform: translate(-50%, -50%) rotate(-38deg);
   font-family: 'Noto Sans Bengali', sans-serif;
   font-size: 42pt; font-weight: 800; letter-spacing: 2px;
-  color: rgba(0, 0, 0, 0.15); white-space: nowrap; pointer-events: none; z-index: 0;
+  color: rgba(0, 0, 0, 0.16); white-space: nowrap; pointer-events: none; z-index: 0;
 }}
 .page-content {{ position: relative; z-index: 1; }}
 .dec-brand-bar {{
-  border-bottom: 1pt dashed #444; padding-bottom: 3px; margin-bottom: 4px;
-  display: flex; justify-content: space-between; align-items: baseline; gap: 8px;
+  border-bottom: 1.1pt dashed #000; padding-bottom: 2px; margin-bottom: 3px;
+  display: flex; justify-content: space-between; align-items: center; gap: 6px; flex-wrap: nowrap;
 }}
-.dec-brand-title {{ font-size: 11.2pt; font-weight: 700; color: #111; }}
-.dec-brand-sub {{ font-size: 7.2pt; color: #333; }}
-.cover-banner {{ border: 1.4pt solid #111; border-radius: 5px; padding: 8px 12px; margin-bottom: 6px; page-break-inside: avoid; }}
+.dec-brand-title {{ font-size: 9.8pt; font-weight: 800; color: #000; white-space: nowrap; }}
+.dec-brand-sub {{ font-size: 6.8pt; font-weight: 600; color: #111; text-align: right; }}
+.cover-banner {{ border: 1.4pt solid #000; border-radius: 5px; padding: 7px 10px; margin-bottom: 5px; page-break-inside: avoid; }}
 .cover-main {{ display: flex; justify-content: space-between; align-items: center; gap: 10px; }}
 .cover-left {{ flex: 1; }}
-.badge-row {{ font-size: 6.9pt; font-weight: 700; color: #222; margin-bottom: 3px; display: flex; align-items: center; gap: 5px; flex-wrap: wrap; }}
-.pill {{ border: 0.8pt solid #222; border-radius: 3px; padding: 0.5px 4.5px; font-size: 6.5pt; font-weight: 700; background: transparent; }}
+.badge-row {{ font-size: 7.1pt; font-weight: 700; color: #000; margin-bottom: 2.5px; display: flex; align-items: center; gap: 5px; flex-wrap: wrap; }}
+.pill {{ border: 0.9pt solid #000; border-radius: 3px; padding: 0.5px 4.5px; font-size: 7.0pt; font-weight: 700; background: transparent; color: #000; }}
 .pill.dash {{ border-style: dashed; }}
-h1.doc-title {{ font-size: 13.5pt; margin: 1px 0 3px; line-height: 1.25; }}
-.doc-sub {{ font-size: 7.8pt; color: #222; margin: 0; }}
-.cover-right {{ display: flex; flex-direction: column; align-items: flex-end; gap: 2px; padding-left: 10px; border-left: 0.8pt dashed #777; flex-shrink: 0; text-align: right; }}
-.author-name {{ font-size: 8.4pt; font-weight: 700; color: #111; }}
-.author-phone {{ font-size: 7.5pt; color: #222; }}
-.meta-strip {{ display: flex; gap: 6px; flex-wrap: wrap; border: 0.8pt dashed #666; border-radius: 4px; padding: 4px 8px; margin-bottom: 6px; font-size: 7.3pt; justify-content: space-between; align-items: center; }}
-.two-col {{ column-count: 2; column-gap: 7mm; column-rule: 0.75pt solid #777; column-fill: auto; }}
-.type-header {{ border: 1.2pt solid #111; border-radius: 4px; padding: 5px 7px; margin: 8px 0 5px; break-inside: avoid; break-after: avoid; display: flex; justify-content: space-between; align-items: center; gap: 6px; }}
-.type-header h2 {{ font-size: 9.2pt; margin: 0; line-height: 1.28; }}
-.type-meta {{ font-size: 6.6pt; color: #333; display: flex; align-items: center; gap: 4px; flex-wrap: wrap; margin-top: 2px; }}
+h1.doc-title {{ font-size: 13.8pt; font-weight: 800; margin: 1px 0 2.5px; line-height: 1.24; color: #000; }}
+.doc-sub {{ font-size: 8.0pt; color: #111; margin: 0; font-weight: 600; }}
+.cover-right {{ display: flex; flex-direction: column; align-items: flex-end; gap: 2px; padding-left: 10px; border-left: 0.9pt dashed #111; flex-shrink: 0; text-align: right; }}
+.author-name {{ font-size: 8.6pt; font-weight: 800; color: #000; }}
+.author-phone {{ font-size: 7.8pt; font-weight: 700; color: #000; }}
+.meta-strip {{ display: flex; gap: 6px; flex-wrap: wrap; border: 0.9pt dashed #000; border-radius: 4px; padding: 3.5px 8px; margin-bottom: 5px; font-size: 7.5pt; color: #000; justify-content: space-between; align-items: center; }}
+.two-col {{ column-count: 2; column-gap: 5.5mm; column-rule: 0.85pt solid #222; column-fill: auto; }}
+.type-header {{ border: 1.35pt solid #000; border-radius: 4px; padding: 4.5px 6.5px; margin: 7px 0 4.5px; break-inside: avoid; break-after: avoid; display: flex; justify-content: space-between; align-items: center; gap: 6px; background: #fff; }}
+.type-header h2 {{ font-size: 9.4pt; font-weight: 800; margin: 0; line-height: 1.26; color: #000; }}
+.type-meta {{ font-size: 7.0pt; font-weight: 600; color: #111; display: flex; align-items: center; gap: 4px; flex-wrap: wrap; margin-top: 2px; }}
 .qr-mini {{ display: flex; flex-direction: column; align-items: center; gap: 1px; flex-shrink: 0; text-align: center; }}
-.qr-mini img {{ width: 40px; height: 40px; border: 0.6pt solid #666; padding: 1.5px; background: #fff; }}
-.qr-label {{ font-size: 5.8pt; line-height: 1.1; color: #222; }}
-.box {{ border: 0.8pt solid #444; border-radius: 3.5px; padding: 5px 7px; margin-bottom: 5.5px; break-inside: avoid; }}
+.qr-mini img {{ width: 41px; height: 41px; border: 0.85pt solid #000; padding: 1.5px; background: #fff; }}
+.qr-label {{ font-size: 6.8pt; font-weight: 700; line-height: 1.12; color: #000; }}
+.box {{ border: 0.9pt solid #000; border-radius: 3.5px; padding: 4.5px 6.5px; margin-bottom: 4.8px; break-inside: avoid; color: #000; }}
 .box.model-box {{ break-inside: auto; }}
-.box.dashed {{ border-style: dashed; border-color: #555; }}
-.box.trap {{ border: 0.95pt double #222; }}
-.box-title {{ font-size: 7.8pt; font-weight: 700; margin: 0 0 3px; padding-bottom: 2px; border-bottom: 0.5pt dotted #888; display: flex; align-items: center; justify-content: space-between; gap: 4px; break-after: avoid; }}
-.concept-line {{ margin: 2.5px 0; line-height: 1.62; }}
-.bridge-strip {{ display: flex; align-items: center; justify-content: space-between; gap: 6px; border: 0.8pt dashed #555; border-radius: 3.5px; padding: 3.5px 6px; margin-bottom: 5px; font-size: 7pt; line-height: 1.4; break-inside: avoid; }}
+.box.dashed {{ border-style: dashed; border-color: #000; }}
+.box.trap {{ border: 1.3pt double #000; }}
+.box-title {{ font-size: 8.2pt; font-weight: 800; margin: 0 0 2.5px; padding-bottom: 2px; border-bottom: 0.6pt dotted #333; display: flex; align-items: center; justify-content: space-between; gap: 4px; break-after: avoid; color: #000; }}
+.concept-line {{ margin: 2px 0; line-height: 1.52; color: #000; }}
+.bridge-strip {{ display: flex; align-items: center; justify-content: space-between; gap: 6px; border: 0.9pt dashed #000; border-radius: 3.5px; padding: 3.5px 6px; margin-bottom: 4.5px; font-size: 7.4pt; line-height: 1.38; color: #000; break-inside: avoid; }}
 .bridge-qr-wrap {{ display: flex; flex-direction: column; align-items: center; flex-shrink: 0; }}
-.bridge-strip img {{ width: 38px; height: 38px; border: 0.6pt solid #666; padding: 1px; background: #fff; }}
-.model-step {{ display: grid; grid-template-columns: 52% 48%; gap: 5px; padding: 3.5px 0; border-bottom: 0.45pt dotted #bbb; font-size: 7.4pt; line-height: 1.52; align-items: start; break-inside: avoid; }}
+.bridge-strip img {{ width: 39px; height: 39px; border: 0.85pt solid #000; padding: 1px; background: #fff; }}
+.model-step {{ display: grid; grid-template-columns: 52% 48%; gap: 5px; padding: 3px 0; border-bottom: 0.55pt dotted #333; font-size: 7.9pt; line-height: 1.48; align-items: start; break-inside: avoid; color: #000; }}
 .model-step:last-child {{ border-bottom: none; }}
-.step-math {{ padding-right: 4px; border-right: 0.6pt solid #aaa; }}
-.step-why {{ font-size: 6.9pt; color: #222; line-height: 1.45; }}
-.side-note {{ display: inline-block; margin-top: 2px; padding: 1px 4px; border: 0.6pt dashed #444; border-radius: 3px; font-size: 6.3pt; color: #222; background: #fafafa; line-height: 1.35; }}
-.workspace {{ margin-top: 4px; border-top: 0.5pt dashed #888; }}
-.wline {{ height: 13px; border-bottom: 0.45pt dotted #aaa; }}
-.sec-label {{ font-size: 7.7pt; font-weight: 700; border-left: 2.4pt solid #222; padding-left: 5px; margin: 6px 0 3px; break-after: avoid; }}
-.q-item {{ margin-bottom: 4.5px; padding-bottom: 3.5px; border-bottom: 0.4pt dotted #ccc; break-inside: avoid; font-size: 7.8pt; line-height: 1.56; }}
+.step-math {{ padding-right: 4px; border-right: 0.75pt solid #222; }}
+.step-why {{ font-size: 7.5pt; color: #111; line-height: 1.44; }}
+.side-note {{ display: inline-block; margin-top: 2px; padding: 1px 4px; border: 0.75pt dashed #000; border-radius: 3px; font-size: 7.1pt; color: #000; background: #f5f5f5; line-height: 1.35; }}
+.self-exp {{ margin-top: 3.5px; padding: 3px 5px; border: 0.75pt dashed #111; border-radius: 3px; font-size: 7.5pt; color: #000; background: #f7f7f7; line-height: 1.42; }}
+.find-mistake-box {{ border: 1.4pt double #000; border-radius: 3.5px; padding: 4.5px 6.5px; margin-bottom: 4.8px; break-inside: avoid; font-size: 7.9pt; line-height: 1.48; color: #000; }}
+.fm-step {{ padding: 1.5px 0 1.5px 6px; border-left: 1.4pt solid #000; margin: 2px 0; }}
+.board-tip {{ margin-top: 3px; padding: 2px 5px; border-left: 2pt solid #000; background: #f5f5f5; font-size: 7.2pt; font-weight: 600; color: #000; line-height: 1.38; }}
+.workspace {{ margin-top: 3.5px; border-top: 0.6pt dashed #222; }}
+.wline {{ height: 13.5px; border-bottom: 0.6pt dotted #444; }}
+.sec-label {{ font-size: 8.2pt; font-weight: 800; border-left: 2.6pt solid #000; padding-left: 5px; margin: 5.5px 0 3px; break-after: avoid; color: #000; }}
+.q-item {{ margin-bottom: 4px; padding-bottom: 3px; border-bottom: 0.5pt dotted #333; break-inside: avoid; font-size: 8.2pt; line-height: 1.50; color: #000; }}
 .q-item:last-child {{ border-bottom: none; }}
 .q-head {{ display: flex; justify-content: space-between; align-items: flex-start; gap: 4px; }}
 .q-text {{ flex: 1; }}
-.q-tags {{ font-size: 6.1pt; color: #333; white-space: nowrap; display: flex; gap: 2.5px; align-items: center; }}
-.opts {{ display: grid; grid-template-columns: 1fr 1fr; gap: 3px 8px; margin: 3px 0 0 11px; font-size: 7.9pt; line-height: 1.68; }}
-.hint {{ font-size: 6.8pt; color: #333; margin: 2.5px 0 0 11px; font-style: italic; line-height: 1.48; }}
-.ans-box {{ border-left: 1.7pt solid #333; padding: 3px 6px; margin: 2.5px 0 0 8px; font-size: 7.3pt; line-height: 1.55; color: #111; }}
-.elim {{ font-size: 6.8pt; color: #222; margin-top: 2px; line-height: 1.45; }}
-.cq-box {{ border: 0.8pt solid #555; border-radius: 3.5px; padding: 4.5px 6px; margin-bottom: 5px; break-inside: auto; font-size: 7.5pt; line-height: 1.54; }}
-.cq-part {{ margin: 2.5px 0 2px 5px; break-inside: avoid; }}
-.diag-table {{ width: 100%; border-collapse: collapse; font-size: 6.8pt; margin: 3px 0; }}
-.diag-table th, .diag-table td {{ border: 0.6pt solid #444; padding: 2.5px 3px; text-align: center; }}
+.q-tags {{ font-size: 6.8pt; font-weight: 700; color: #000; white-space: nowrap; display: flex; gap: 2.5px; align-items: center; }}
+.opts {{ display: grid; grid-template-columns: 1fr 1fr; gap: 2.5px 8px; margin: 2.5px 0 0 10px; font-size: 8.2pt; line-height: 1.58; color: #000; }}
+.hint {{ font-size: 7.4pt; color: #111; margin: 2px 0 0 10px; font-style: italic; line-height: 1.44; }}
+.ans-box {{ border-left: 2pt solid #000; padding: 3px 6px; margin: 2.5px 0 0 7px; font-size: 7.8pt; line-height: 1.50; color: #000; }}
+.elim {{ font-size: 7.4pt; color: #111; margin-top: 2px; line-height: 1.42; }}
+.cq-box {{ border: 0.9pt solid #000; border-radius: 3.5px; padding: 4.5px 6px; margin-bottom: 4.5px; break-inside: auto; font-size: 8.0pt; line-height: 1.48; color: #000; }}
+.cq-part {{ margin: 2px 0 1.8px 5px; break-inside: avoid; }}
+.diag-table {{ width: 100%; border-collapse: collapse; font-size: 7.3pt; margin: 3px 0; color: #000; }}
+.diag-table th, .diag-table td {{ border: 0.8pt solid #000; padding: 2.5px 3px; text-align: center; }}
 .diag-table td:first-child {{ text-align: left; }}
-.ct-table {{ width: 100%; border-collapse: collapse; font-size: 7.0pt; margin: 3px 0; }}
-.ct-table th, .ct-table td {{ border: 0.65pt solid #444; padding: 2.8px 4px; text-align: center; line-height: 1.4; }}
-.ct-table th {{ font-weight: 700; border-bottom: 1pt solid #111; background: #f6f6f6; }}
-.venn-svg, .map-svg {{ display: block; margin: 2px auto; max-width: 100%; }}
-.motive {{ font-size: 7.2pt; font-style: italic; color: #222; text-align: center; border-top: 0.6pt dashed #888; border-bottom: 0.6pt dashed #888; padding: 3px 8px; margin: 6px 0; break-inside: avoid; }}
-.katex {{ font-size: 1.07em; line-height: 1.3; }}
-.katex-display {{ margin: 0.25em 0; }}
-.doodle {{ vertical-align: middle; opacity: 0.85; }}
-.tutor-box {{ font-size: 7pt; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 6px; margin-bottom: 6px; }}
-.tutor-card {{ border: 0.8pt dashed #555; border-radius: 4px; padding: 4px 6px; display: flex; align-items: center; justify-content: space-between; gap: 5px; }}
-.tutor-card img {{ width: 42px; height: 42px; border: 0.6pt solid #666; padding: 1px; flex-shrink: 0; }}
-.toc-grid {{ display: grid; grid-template-columns: 1fr 1fr; gap: 2.5px 12px; font-size: 7.1pt; }}
-.toc-row {{ display: flex; justify-content: space-between; align-items: center; gap: 4px; border-bottom: 0.4pt dotted #bbb; padding: 1.5px 0; }}
-.tier-legend {{ margin-top: 4px; padding-top: 3px; border-top: 0.5pt dashed #888; font-size: 6.7pt; color: #222; line-height: 1.48; }}
-.gh-footer-box {{ display: flex; align-items: center; justify-content: space-between; gap: 8px; border: 0.8pt dashed #555; border-radius: 4px; padding: 5px 7px; margin-top: 6px; font-size: 6.6pt; line-height: 1.45; break-inside: avoid; }}
+.ct-table {{ width: 100%; border-collapse: collapse; font-size: 7.5pt; margin: 2.5px 0; color: #000; }}
+.ct-table th, .ct-table td {{ border: 0.8pt solid #000; padding: 2.8px 4px; text-align: center; line-height: 1.38; }}
+.ct-table th {{ font-weight: 800; border-bottom: 1.2pt solid #000; background: #efefef; }}
+.planner-box {{ border: 1.2pt solid #000; border-radius: 4px; padding: 4.5px 6.5px; margin-bottom: 5.5px; page-break-inside: avoid; }}
+.planner-table {{ width: 100%; border-collapse: collapse; font-size: 7.3pt; margin-top: 2px; color: #000; }}
+.planner-table th, .planner-table td {{ border: 0.8pt solid #000; padding: 2.4px 4px; text-align: left; vertical-align: top; line-height: 1.35; }}
+.planner-table th {{ background: #efefef; font-weight: 800; text-align: center; }}
+.readiness-box {{ border: 1.1pt dashed #000; border-radius: 4px; padding: 4.5px 7px; margin-bottom: 5.5px; page-break-inside: avoid; }}
+.readiness-body {{ display: flex; justify-content: space-between; align-items: center; gap: 8px; }}
+.readiness-grid {{ display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; flex: 1; margin-top: 2.5px; }}
+.readiness-item {{ border: 0.8pt solid #000; border-radius: 3px; padding: 3px 5px; font-size: 7.6pt; line-height: 1.40; color: #000; background: #fff; }}
+.cum-rev-box {{ border: 1.1pt dashed #000; border-radius: 4px; padding: 4.5px 6px; margin-top: 5px; break-inside: avoid; }}
+.venn-svg, .map-svg, .geo-svg {{ display: block; margin: 2px auto; max-width: 100%; }}
+.motive {{ font-size: 7.6pt; font-style: italic; font-weight: 600; color: #000; text-align: center; border-top: 0.75pt dashed #111; border-bottom: 0.75pt dashed #111; padding: 2.8px 8px; margin: 5px 0; break-inside: avoid; }}
+.katex {{ font-size: 1.07em; line-height: 1.3; color: #000; }}
+.katex-display {{ margin: 0.22em 0; }}
+.doodle {{ vertical-align: middle; opacity: 0.95; }}
+.tutor-box {{ font-size: 7.4pt; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 5px; margin-bottom: 5px; color: #000; }}
+.tutor-card {{ border: 0.9pt dashed #000; border-radius: 4px; padding: 3.5px 5.5px; display: flex; align-items: center; justify-content: space-between; gap: 5px; }}
+.tutor-card img {{ width: 42px; height: 42px; border: 0.8pt solid #000; padding: 1px; flex-shrink: 0; }}
+.toc-grid {{ display: grid; grid-template-columns: 1fr 1fr; gap: 2.2px 10px; font-size: 7.5pt; color: #000; }}
+.toc-row {{ display: flex; justify-content: space-between; align-items: center; gap: 4px; border-bottom: 0.5pt dotted #333; padding: 1.5px 0; }}
+.tier-legend {{ margin-top: 3.5px; padding-top: 2.5px; border-top: 0.6pt dashed #111; font-size: 7.0pt; font-weight: 600; color: #111; line-height: 1.42; }}
+.gh-footer-box {{ display: flex; align-items: center; justify-content: space-between; gap: 8px; border: 0.9pt dashed #000; border-radius: 4px; padding: 4.5px 6.5px; margin-top: 5px; font-size: 7.1pt; line-height: 1.42; color: #000; break-inside: avoid; }}
 .gh-footer-qr {{ display: flex; flex-direction: column; align-items: center; flex-shrink: 0; }}
-.gh-footer-qr img {{ width: 44px; height: 44px; border: 0.6pt solid #555; padding: 1.5px; background: #fff; }}
-/* Visual Diagram & Grid Styles (v1.3) */
+.gh-footer-qr img {{ width: 44px; height: 44px; border: 0.85pt solid #000; padding: 1.5px; background: #fff; }}
+.ans-qr-box {{ display: flex; align-items: center; justify-content: space-between; gap: 8px; border: 1.1pt solid #000; border-radius: 4px; padding: 4.5px 8px; margin-top: 6px; font-size: 7.4pt; line-height: 1.4; color: #000; break-inside: avoid; }}
+.ans-qr-box img {{ width: 44px; height: 44px; border: 0.85pt solid #000; padding: 1.5px; background: #fff; flex-shrink: 0; }}
+/* Visual Diagram & Grid Styles (v1.3 + v2.0) */
 .vis-box {{ break-inside: avoid; }}
-.vis-cap {{ font-size: 6.4pt; color: #333; margin-top: 3px; font-style: italic; line-height: 1.38; }}
-.sub-vis-title {{ font-size: 6.8pt; font-weight: 700; margin: 3px 0 2px; color: #111; }}
+.vis-cap {{ font-size: 7.0pt; color: #111; margin-top: 2.5px; font-style: italic; line-height: 1.38; }}
+.sub-vis-title {{ font-size: 7.2pt; font-weight: 700; margin: 2.5px 0 1.5px; color: #000; }}
 .tree-root {{ text-align: center; padding: 2px 0; }}
 .tn-wrap {{ display: flex; flex-direction: column; align-items: center; }}
-.tn-box {{ border: 0.8pt solid #222; border-radius: 3px; padding: 2px 5px; font-size: 6.4pt; font-weight: 700; background: #fff; line-height: 1.25; }}
-.tn-parent {{ border-width: 1pt; }}
-.tn-sub {{ font-size: 5.7pt; font-weight: 400; color: #333; }}
-.tn-stem {{ width: 1pt; height: 6px; background: #333; }}
-.tn-kids {{ display: flex; justify-content: center; gap: 4px; border-top: 0.8pt solid #333; padding-top: 5px; width: 100%; }}
+.tn-box {{ border: 0.95pt solid #000; border-radius: 3px; padding: 2px 5px; font-size: 7.0pt; font-weight: 700; background: #fff; line-height: 1.25; color: #000; }}
+.tn-parent {{ border-width: 1.2pt; }}
+.tn-sub {{ font-size: 6.8pt; font-weight: 400; color: #111; }}
+.tn-stem {{ width: 1.1pt; height: 6px; background: #000; }}
+.tn-kids {{ display: flex; justify-content: center; gap: 4px; border-top: 1pt solid #000; padding-top: 5px; width: 100%; }}
 .tn-leaf {{ flex: 1; display: flex; flex-direction: column; align-items: center; }}
 .nl-svg {{ display: block; margin: 2px auto; }}
-.sd-table {{ width: 100%; border-collapse: collapse; font-family: 'DejaVu Sans Mono', monospace; font-size: 7pt; margin: 2px 0; }}
+.sd-table {{ width: 100%; border-collapse: collapse; font-family: 'DejaVu Sans Mono', monospace; font-size: 7.4pt; margin: 2px 0; color: #000; }}
 .sd-table td {{ padding: 1.5px 4px; vertical-align: top; }}
-.sd-left {{ width: 22%; text-align: right; border-right: 1pt solid #111; font-weight: 700; }}
+.sd-left {{ width: 22%; text-align: right; border-right: 1.2pt solid #000; font-weight: 700; }}
 .sd-mid {{ width: 34%; text-align: left; padding-left: 5px; }}
-.sd-right {{ width: 44%; text-align: left; font-family: 'Noto Sans Bengali', sans-serif; font-size: 6.3pt; color: #222; border-left: 0.6pt dashed #999; }}
-.sd-sub .sd-mid {{ border-bottom: 0.9pt solid #111; }}
-.sd-note {{ margin-left: 3px; color: #333; }}
-.sd-res {{ font-size: 6.8pt; margin-top: 2px; border-top: 0.5pt dotted #888; padding-top: 2px; }}
-.rc-table {{ width: 100%; border-collapse: collapse; font-size: 6.9pt; margin: 2px 0; }}
-.rc-table th {{ border: 0.6pt solid #444; background: #f4f4f4; padding: 2px 3px; font-size: 6.2pt; }}
-.rc-table td {{ border: 0.6pt solid #777; padding: 1.8px 4px; text-align: center; font-family: 'DejaVu Sans Mono', monospace; }}
+.sd-right {{ width: 44%; text-align: left; font-family: 'Noto Sans Bengali', sans-serif; font-size: 7.0pt; color: #111; border-left: 0.75pt dashed #333; }}
+.sd-sub .sd-mid {{ border-bottom: 1pt solid #000; }}
+.sd-note {{ margin-left: 3px; color: #111; }}
+.sd-res {{ font-size: 7.2pt; margin-top: 2px; border-top: 0.6pt dotted #333; padding-top: 2px; }}
+.rc-table {{ width: 100%; border-collapse: collapse; font-size: 7.3pt; margin: 2px 0; color: #000; }}
+.rc-table th {{ border: 0.8pt solid #000; background: #efefef; padding: 2px 3px; font-size: 6.8pt; }}
+.rc-table td {{ border: 0.75pt solid #222; padding: 1.8px 4px; text-align: center; font-family: 'DejaVu Sans Mono', monospace; }}
 .rc-op {{ width: 8%; font-weight: 700; border-right: none; }}
-.rc-rep {{ border-left: 1.1pt solid #222; border-right: 1.1pt solid #222; }}
-.rc-res td {{ border-top: 1.2pt solid #111; font-weight: 700; background: #fafafa; }}
-.rc-arrow {{ font-size: 6.4pt; color: #111; margin: 2px 0 4px; padding: 2px 5px; border-left: 1.8pt solid #333; background: #fafafa; }}
+.rc-rep {{ border-left: 1.3pt solid #000; border-right: 1.3pt solid #000; }}
+.rc-res td {{ border-top: 1.3pt solid #000; font-weight: 700; background: #f2f2f2; }}
+.rc-arrow {{ font-size: 7.0pt; color: #000; margin: 2px 0 3.5px; padding: 2px 5px; border-left: 2pt solid #000; background: #f5f5f5; }}
 .ms-wrap {{ display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; }}
 .ms-card {{ flex: 1; min-width: 105px; }}
-.ms-table {{ width: 100%; border-collapse: collapse; margin: 2px auto; font-size: 7.4pt; }}
-.ms-table td {{ border: 0.8pt solid #222; text-align: center; padding: 3px; font-weight: 700; }}
+.ms-table {{ width: 100%; border-collapse: collapse; margin: 2px auto; font-size: 7.6pt; color: #000; }}
+.ms-table td {{ border: 0.95pt solid #000; text-align: center; padding: 3px; font-weight: 700; }}
+/* Singapore Bar Model (v2.0) */
+.bm-wrap {{ display: flex; flex-direction: column; gap: 5px; padding: 2px 0; }}
+.bm-row {{ display: flex; align-items: center; gap: 6px; }}
+.bm-label {{ width: 64px; font-size: 7.3pt; font-weight: 700; color: #000; text-align: right; flex-shrink: 0; line-height: 1.25; }}
+.bm-track-wrap {{ flex: 1; display: flex; align-items: center; gap: 4px; }}
+.bm-track {{ flex: 1; display: flex; border: 1.1pt solid #000; border-radius: 2px; overflow: hidden; min-height: 21px; }}
+.bm-seg {{ display: flex; align-items: center; justify-content: center; padding: 2px 4px; font-size: 7.2pt; font-weight: 700; color: #000; border-right: 0.9pt solid #000; text-align: center; line-height: 1.2; background: #fff; }}
+.bm-seg:last-child {{ border-right: none; }}
+.bm-seg.bm-shade {{ background: #e8e8e8; }}
+.bm-total {{ font-size: 7.1pt; font-weight: 700; color: #000; white-space: nowrap; border-left: 1.2pt solid #000; padding-left: 4px; }}
+/* Algebra Area Model (v2.0) */
+.am-wrap {{ display: flex; justify-content: center; padding: 2px 0; }}
+.am-table {{ border-collapse: collapse; width: 92%; max-width: 245px; }}
+.am-corner {{ border: none; width: 28px; }}
+.am-top {{ border: none; font-size: 8.2pt; font-weight: 800; text-align: center; padding: 0 0 3px; color: #000; border-bottom: 1.3pt solid #000; }}
+.am-side {{ border: none; font-size: 8.2pt; font-weight: 800; text-align: right; padding: 0 5px 0 0; color: #000; border-right: 1.3pt solid #000; }}
+.am-cell {{ border: 1.1pt solid #000; text-align: center; padding: 10px 6px; vertical-align: middle; background: #fff; }}
+.am-cell.am-shade {{ background: #ededed; }}
+.am-lbl {{ font-size: 9.0pt; font-weight: 800; color: #000; }}
+.am-sub {{ font-size: 6.9pt; font-weight: 600; color: #111; margin-top: 2px; }}
+/* Decision Flowchart (v2.0) */
+.df-wrap {{ display: flex; flex-direction: column; align-items: center; padding: 2px 0; }}
+.df-root {{ border: 1.3pt solid #000; border-radius: 4px; padding: 3.5px 10px; font-size: 7.9pt; font-weight: 800; color: #000; background: #f2f2f2; text-align: center; }}
+.df-trunk {{ width: 1.2pt; height: 8px; background: #000; }}
+.df-grid {{ display: grid; grid-template-columns: repeat(auto-fit, minmax(125px, 1fr)); gap: 5px; width: 100%; border-top: 1.2pt solid #000; padding-top: 5px; }}
+.df-card {{ display: flex; flex-direction: column; align-items: center; text-align: center; border: 0.9pt solid #000; border-radius: 3.5px; padding: 3.5px 4.5px; background: #fff; break-inside: avoid; }}
+.df-stem {{ display: none; }}
+.df-cue {{ font-size: 7.2pt; font-weight: 700; color: #000; line-height: 1.32; }}
+.df-arrow {{ font-size: 8.5pt; font-weight: 800; line-height: 1.1; color: #000; margin: 1px 0; }}
+.df-act {{ font-size: 7.2pt; font-weight: 600; color: #000; line-height: 1.32; }}
+.df-tag {{ font-size: 6.8pt; padding: 0 3.5px; margin-right: 2px; }}
 /* 1-Page Quick Revision Cheat Sheet */
 .cheat-page {{ page-break-before: always; break-before: page; }}
-.cheat-banner {{ border: 1.4pt solid #111; border-radius: 5px; padding: 6px 10px; margin-bottom: 6px; display: flex; justify-content: space-between; align-items: center; }}
-.cheat-banner h2 {{ font-size: 11.5pt; margin: 0; }}
-.cheat-grid {{ column-count: 2; column-gap: 6mm; column-rule: 0.7pt dashed #666; }}
-.cheat-card {{ border: 0.8pt solid #333; border-radius: 4px; padding: 4px 6px; margin-bottom: 5px; break-inside: avoid; font-size: 7.2pt; line-height: 1.48; }}
-.cheat-card h3 {{ font-size: 7.7pt; margin: 0 0 2px; border-bottom: 0.6pt dotted #888; padding-bottom: 1.5px; }}
-.cheat-trap {{ font-size: 6.6pt; color: #222; margin-top: 2px; border-left: 1.5pt solid #444; padding-left: 4px; }}
+.cheat-banner {{ border: 1.4pt solid #000; border-radius: 5px; padding: 5.5px 10px; margin-bottom: 5.5px; display: flex; justify-content: space-between; align-items: center; }}
+.cheat-banner h2 {{ font-size: 11.6pt; font-weight: 800; margin: 0; color: #000; }}
+.cheat-grid {{ column-count: 2; column-gap: 5.5mm; column-rule: 0.8pt dashed #222; }}
+.cheat-card {{ border: 0.9pt solid #000; border-radius: 4px; padding: 4px 6px; margin-bottom: 4.5px; break-inside: avoid; font-size: 7.6pt; line-height: 1.45; color: #000; }}
+.cheat-card h3 {{ font-size: 8.0pt; font-weight: 800; margin: 0 0 2px; border-bottom: 0.7pt dotted #333; padding-bottom: 1.5px; color: #000; }}
+.cheat-trap {{ font-size: 7.2pt; color: #111; margin-top: 2px; border-left: 1.8pt solid #000; padding-left: 4px; }}
+/* Mini 20-Mark Class Test Scorecard & Duplex Rough Dot-Grid Page (v2.0) */
+.mini-scorecard {{ border: 1.2pt solid #000; border-radius: 4px; padding: 4.5px 7px; margin-top: 6px; break-inside: avoid; }}
+.mini-scorecard table {{ width: 100%; border-collapse: collapse; font-size: 7.6pt; margin-top: 2.5px; color: #000; }}
+.mini-scorecard th, .mini-scorecard td {{ border: 0.85pt solid #000; padding: 4px 5px; text-align: center; }}
+.mini-scorecard th {{ background: #efefef; font-weight: 800; }}
+.rough-page {{ page-break-before: always; break-before: page; display: flex; flex-direction: column; height: 274mm; }}
+.dot-grid {{ flex: 1; margin-top: 6px; border: 1.1pt solid #000; border-radius: 4px; background-image: radial-gradient(#222 0.9px, transparent 0.9px); background-size: 5mm 5mm; position: relative; }}
+.dot-grid-hdr {{ background: #fff; border-bottom: 0.85pt dashed #000; padding: 3px 8px; font-size: 7.8pt; font-weight: 700; color: #000; display: flex; justify-content: space-between; }}
 """
 
-def render_edition(data: dict, mode: str, variant: str = "normal") -> str:
+def generate_answer_key_md(data: dict) -> str:
+    """Generate Normal-only self-check answer key Markdown (final answers ONLY, zero steps)."""
+    lines = [
+        f"# উত্তরমালা (শুধু চূড়ান্ত উত্তর) — {data.get('class_label_bn', '')}",
+        f"## {data.get('chapter_title_bn', '')}",
+        "",
+        "> এটি শুধুমাত্র স্ব-যাচাইয়ের জন্য চূড়ান্ত উত্তরমালা (কোনো ধাপে ধাপে সমাধান নেই)।",
+        "",
+    ]
+    rc = data.get("readiness_check")
+    if rc and rc.get("items"):
+        lines.append("### প্রস্তুতি যাচাই (Readiness Check)")
+        for i, item in enumerate(rc["items"], 1):
+            ans = item.get("answer_bn", "")
+            if ans:
+                lines.append(f"- **{i}.** {ans}")
+        lines.append("")
+
+    for t in data.get("types", []):
+        lines.append(f"### {t.get('code', '')}: {t.get('title_bn', '')}")
+        mcqs = t.get("mcqs", [])
+        if mcqs:
+            keys = ", ".join(f"`{q['id']}` ({q['correct_option']})" for q in mcqs if q.get("correct_option"))
+            lines.append(f"- **MCQ:** {keys}")
+        fm = t.get("find_mistake")
+        if fm and fm.get("mistake_step"):
+            lines.append(f"- **Find Mistake:** ভুল ধাপ = ধাপ {fm['mistake_step']}")
+        shorts = t.get("short_questions", [])
+        if shorts:
+            sq_ans = []
+            for q in shorts:
+                fa = q.get("final_answer_bn") or q.get("answer_bn")
+                if fa:
+                    sq_ans.append(f"`{q['id']}`: {fa}")
+            if sq_ans:
+                lines.append(f"- **সংক্ষিপ্ত প্রশ্ন:** " + " | ".join(sq_ans))
+        lines.append("")
+
+    mixed = data.get("mixed_challenge", {})
+    if mixed:
+        m_mcqs = mixed.get("mcqs", [])
+        if m_mcqs:
+            keys = ", ".join(f"`{q['id']}` ({q['correct_option']})" for q in m_mcqs if q.get("correct_option"))
+            lines.append("### মিক্সড চ্যালেঞ্জ")
+            lines.append(f"- **MCQ:** {keys}")
+        cr = mixed.get("cumulative_review") or []
+        if cr:
+            cr_ans = []
+            for q in cr:
+                fa = q.get("final_answer_bn") or q.get("answer_bn")
+                if fa:
+                    cr_ans.append(f"`{q['id']}`: {fa}")
+            if cr_ans:
+                lines.append(f"- **স্মৃতি যাচাই (Cumulative Review):** " + " | ".join(cr_ans))
+        lines.append("")
+
+    lines.append("---")
+    lines.append(f"*প্রস্তুতকারক: {data.get('author_name_bn', 'আব্দুল্লাহ আল মাহমুদ')} ({data.get('author_phone_bn', '01404-793202')}) • MIT Open Education Resource*")
+    return bn_to_en_digits("\n".join(lines) + "\n")
+
+def render_mini_scorecard_html() -> str:
+    return """
+    <div class="mini-scorecard">
+      <div class="box-title" style="border-bottom:0.7pt dotted #333;margin-bottom:2px;"><span>মিনি ক্লাস-টেস্ট স্কোরকার্ড (মোট নম্বর: 20)</span><span class="pill">মূল্যায়ন ছক</span></div>
+      <table>
+        <thead>
+          <tr><th>MCQ (10)</th><th>SQ (4)</th><th>CQ (6)</th><th>মোট (20)</th><th>তারিখ</th><th>শিক্ষকের স্বাক্ষর</th></tr>
+        </thead>
+        <tbody>
+          <tr><td style="height:22px;">_____ / 10</td><td>_____ / 4</td><td>_____ / 6</td><td>_____ / 20</td><td>___/___/___</td><td>_________________</td></tr>
+        </tbody>
+      </table>
+    </div>
+    """
+
+def render_edition(data: dict, mode: str, variant: str = "normal", ch_dir: Path | None = None, include_rough_page: bool = False) -> str:
     is_teacher = (mode == "teacher")
     is_dec = (variant == "dec")
     author_name = data.get("author_name_bn", "আব্দুল্লাহ আল মাহমুদ")
@@ -463,6 +732,21 @@ def render_edition(data: dict, mode: str, variant: str = "normal") -> str:
     repo_url = data.get("github_repo_url", GITHUB_REPO_URL)
     gh_qr = qr_data_uri(repo_url)
     footer_ch = f"{data.get('class_label_bn', '')} • {data.get('chapter_title_bn', '')}"
+
+    # Normal-only self-check answer key QR URL (NEVER rendered on DEC edition!)
+    answer_key_qr = ""
+    if not is_teacher and not is_dec:
+        if data.get("normal_answer_qr_url"):
+            ak_url = data["normal_answer_qr_url"]
+        else:
+            rel_ch = "chapters"
+            if ch_dir is not None:
+                try:
+                    rel_ch = ch_dir.resolve().relative_to(REPO.resolve()).as_posix()
+                except ValueError:
+                    rel_ch = f"chapters/{ch_dir.parent.name}/{ch_dir.name}"
+            ak_url = f"{repo_url}/blob/main/{rel_ch}/output/answer_key.md"
+        answer_key_qr = qr_data_uri(ak_url)
 
     edition_label = "TEACHER MASTER EDITION" if is_teacher else "STUDENT PRACTICE EDITION"
     subtitle = (
@@ -556,6 +840,54 @@ def render_edition(data: dict, mode: str, variant: str = "normal") -> str:
     else:
         parts.append('<div class="motive">শিক্ষকের মূল সমাধানপত্র — প্রতিটি সৃজনশীল প্রশ্নের পূর্ণাঙ্গ ধাপে ধাপে সমাধান এবং MCQ দ্রুত সমাধানের কৌশল এখানে যুক্ত আছে।</div>')
 
+    # v2.0 Teacher 1-Page Compact Class Planner (Teacher Master Edition ONLY)
+    planner = data.get("teacher_class_planner")
+    if is_teacher and planner:
+        p_rows = []
+        for row in planner:
+            p_rows.append(
+                f"<tr>"
+                f"<td><b>{esc(row.get('type_code',''))}</b></td>"
+                f"<td>{safe_rich(row.get('board_examples_bn',''))}</td>"
+                f"<td>{safe_rich(row.get('cw_bn',''))}</td>"
+                f"<td>{safe_rich(row.get('hw_bn',''))}</td>"
+                f"<td>{safe_rich(row.get('common_stick_bn',''))}</td>"
+                f"</tr>"
+            )
+        parts.append(f"""
+        <div class="planner-box">
+          <div class="box-title"><span>শিক্ষকের ক্লাস প্ল্যানার (বোর্ড • CW • HW • দুর্বল জায়গা)</span>{DOODLE_PEN}</div>
+          <table class="planner-table">
+            <thead>
+              <tr><th style="width:11%;">টাইপ</th><th style="width:20%;">বোর্ডে উদাহরণ</th><th style="width:20%;">ক্লাসওয়ার্ক (CW)</th><th style="width:20%;">হোমওয়ার্ক (HW)</th><th style="width:29%;">শিক্ষার্থীরা যেখানে আটকায়</th></tr>
+            </thead>
+            <tbody>{"".join(p_rows)}</tbody>
+          </table>
+        </div>""")
+
+    # v2.0 Chapter-Start 2-Minute Diagnostic Readiness Check (readiness_check)
+    rc = data.get("readiness_check")
+    if rc and rc.get("items"):
+        rc_title = esc(rc.get("title_bn", "2-মিনিটের প্রস্তুতি যাচাই (Readiness Check)"))
+        rc_inst = safe_rich(rc.get("instruction_bn", "3টির মধ্যে 2টির কম পারলে ডানপাশের QR স্ক্যান করে আগে আগের শ্রেণির বেসিক ঝালাই করে নাও।"))
+        rc_qr = qr_data_uri(rc.get("qr_url", ""))
+        items_html = []
+        for idx, it in enumerate(rc["items"], 1):
+            ans_line = f'<div style="margin-top:2px;font-weight:700;border-top:0.6pt dotted #333;padding-top:1px;">উত্তর: {safe_rich(it["answer_bn"])}</div>' if (is_teacher and it.get("answer_bn")) else ""
+            items_html.append(f'<div class="readiness-item"><b>{idx}.</b> {safe_rich(it.get("question_bn",""))}{ans_line}</div>')
+        qr_html = f'<div class="bridge-qr-wrap"><img src="{rc_qr}" alt="Readiness QR" style="width:42px;height:42px;border:0.85pt solid #000;padding:1px;background:#fff;"><div class="qr-label">বেসিক ঝালাই</div></div>' if rc_qr else ""
+        parts.append(f"""
+        <div class="readiness-box">
+          <div class="box-title"><span>{rc_title}</span><span class="pill">প্রাক-প্রস্তুতি</span></div>
+          <div class="readiness-body">
+            <div style="flex:1;">
+              <div style="font-size:7.2pt;font-weight:600;color:#111;">{rc_inst}</div>
+              <div class="readiness-grid">{"".join(items_html)}</div>
+            </div>
+            {qr_html}
+          </div>
+        </div>""")
+
     parts.append('<div class="two-col">')
 
     for t in data["types"]:
@@ -620,12 +952,38 @@ def render_edition(data: dict, mode: str, variant: str = "normal") -> str:
             parts.append(f'<div class="concept-line"><b>প্রশ্ন:</b> {safe_rich(hb["question_bn"])}</div>')
             parts.append(f'<div class="concept-line"><b>শুরুর ধাপ:</b> {safe_rich(hb["starter_bn"])}</div>')
             parts.append('<div class="workspace">' + '<div class="wline"></div>' * hb.get("workspace_lines", 3) + '</div>')
+            if hb.get("self_explanation_prompt_bn"):
+                parts.append(f'<div class="self-exp"><b>যৌক্তিক ব্যাখ্যা:</b> {safe_rich(hb["self_explanation_prompt_bn"])}<div class="wline" style="height:14px;"></div></div>')
             parts.append('</div>')
 
             parts.append(f'<div class="box trap"><div class="box-title"><span>সতর্কতা বক্স (যেখানে বেশি ভুল হয়)</span>{DOODLE_STAR}</div><div class="concept-line">{safe_rich(t["trap_alert_bn"])}</div></div>')
+
+            fm = t.get("find_mistake")
+            if fm:
+                fm_steps = "".join(f'<div class="fm-step"><b>ধাপ {i}:</b> {safe_rich(st)}</div>' for i, st in enumerate(fm.get("flawed_steps_bn", []), 1))
+                fm_prompt = safe_rich(fm.get("prompt_bn", "উপরের সমাধানে কোন ধাপে ভুল রয়েছে এবং সঠিক যুক্তি কী? সংক্ষেপে লেখো।"))
+                parts.append(
+                    f'<div class="find-mistake-box">'
+                    f'<div class="box-title"><span>Find Mistake</span><span class="pill">ত্রুটি শনাক্তকরণ</span></div>'
+                    f'<div class="concept-line"><b>প্রশ্ন:</b> {safe_rich(fm.get("question_bn",""))}</div>'
+                    f'{fm_steps}'
+                    f'<div class="concept-line" style="margin-top:2.5px;"><b>নির্দেশনা:</b> {fm_prompt}</div>'
+                    f'<div class="workspace"><div class="wline"></div><div class="wline"></div></div>'
+                    f'</div>'
+                )
         else:
             hb = t["half_solved_bridge"]
-            parts.append(f'<div class="box dashed"><div class="box-title"><span>হাত ধরে করো — সমাধান</span></div><div class="concept-line"><b>প্রশ্ন:</b> {safe_rich(hb["question_bn"])}</div><div class="ans-box"><b>সমাধান:</b> {safe_rich(hb["teacher_solution_bn"])}</div></div>')
+            se_ans = f'<div style="margin-top:2px;font-size:7.3pt;"><b>যৌক্তিক ব্যাখ্যার উত্তর:</b> {safe_rich(hb["self_explanation_answer_bn"])}</div>' if hb.get("self_explanation_answer_bn") else ""
+            parts.append(f'<div class="box dashed"><div class="box-title"><span>হাত ধরে করো — সমাধান</span></div><div class="concept-line"><b>প্রশ্ন:</b> {safe_rich(hb["question_bn"])}</div><div class="ans-box"><b>সমাধান:</b> {safe_rich(hb["teacher_solution_bn"])}{se_ans}</div></div>')
+            fm = t.get("find_mistake")
+            if fm:
+                parts.append(
+                    f'<div class="find-mistake-box">'
+                    f'<div class="box-title"><span>Find Mistake — সমাধান</span><span class="pill">ভুল ধাপ: ধাপ {esc(fm.get("mistake_step",""))}</span></div>'
+                    f'<div class="concept-line"><b>প্রশ্ন:</b> {safe_rich(fm.get("question_bn",""))}</div>'
+                    f'<div class="ans-box"><b>সংশোধন ও ব্যাখ্যা:</b> {safe_rich(fm.get("correction_bn",""))}</div>'
+                    f'</div>'
+                )
 
         mcqs = t.get("mcqs", [])
         if mcqs:
@@ -678,6 +1036,9 @@ def render_edition(data: dict, mode: str, variant: str = "normal") -> str:
                     parts.append('</div>')
                 if not is_teacher and q.get("hint_bn"):
                     parts.append(f'<div class="hint">হিন্ট: {safe_rich(q["hint_bn"])}</div>')
+                if q.get("board_marking_tip_bn"):
+                    tip_lbl = "বোর্ড পরীক্ষকের নম্বর বণ্টন:" if is_teacher else "নম্বর সংরক্ষণের টিপস:"
+                    parts.append(f'<div class="board-tip"><b>{tip_lbl}</b> {safe_rich(q["board_marking_tip_bn"])}</div>')
                 parts.append('</div>')
 
         if not is_teacher and t.get("motivation_bn"):
@@ -703,9 +1064,28 @@ def render_edition(data: dict, mode: str, variant: str = "normal") -> str:
             diff_bn = DIFF_LABELS.get(q["difficulty"], q["difficulty"])
             parts.append(f'<div class="cq-box"><div class="q-head"><div class="q-text">{"" if is_teacher else "☐ "}<b>{esc(q["id"])}. উদ্দীপক:</b> {safe_rich(q["stem_bn"])}</div><div class="q-tags"><span class="pill">{diff_bn}</span></div></div>')
             for p_item in q["parts"]:
-                parts.append(f'<div class="cq-part"><b>({p_item["label"]})</b> {safe_rich(p_item["question_bn"])} <span style="font-size:6.2pt;color:#444;">[{p_item["marks"]}]</span>')
+                parts.append(f'<div class="cq-part"><b>({p_item["label"]})</b> {safe_rich(p_item["question_bn"])} <span style="font-size:6.8pt;color:#111;font-weight:600;">[{p_item["marks"]}]</span>')
                 if is_teacher:
                     parts.append(f'<div class="ans-box">{safe_rich(p_item["teacher_solution_bn"])}</div>')
+                parts.append('</div>')
+            if q.get("board_marking_tip_bn"):
+                tip_lbl = "বোর্ড পরীক্ষকের নম্বর বণ্টন:" if is_teacher else "নম্বর সংরক্ষণের টিপস:"
+                parts.append(f'<div class="board-tip"><b>{tip_lbl}</b> {safe_rich(q["board_marking_tip_bn"])}</div>')
+            parts.append('</div>')
+
+        cum_rev = mixed.get("cumulative_review") or []
+        if cum_rev:
+            parts.append('<div class="cum-rev-box">')
+            parts.append('<div class="box-title"><span>আগের অধ্যায় থেকে স্মৃতি যাচাই (Cumulative Review)</span><span class="pill">Spaced Review</span></div>')
+            for q in cum_rev:
+                src_tag = f' <span class="pill dash">{esc(q["source_chapter_bn"])}</span>' if q.get("source_chapter_bn") else ""
+                parts.append(f'<div class="q-item"><div class="q-head"><div class="q-text">{"" if is_teacher else "☐ "}<b>{esc(q["id"])}.</b> {safe_rich(q.get("question_bn",""))}{src_tag}</div></div>')
+                if not is_teacher:
+                    wl = q.get("workspace_lines", 2)
+                    if wl > 0:
+                        parts.append('<div class="workspace">' + '<div class="wline"></div>' * wl + '</div>')
+                else:
+                    parts.append(f'<div class="ans-box"><b>সমাধান:</b> {safe_rich(q.get("teacher_solution_bn",""))}</div>')
                 parts.append('</div>')
             parts.append('</div>')
 
@@ -720,23 +1100,27 @@ def render_edition(data: dict, mode: str, variant: str = "normal") -> str:
             <tbody>
         """)
         for t in data["types"]:
-            parts.append(f'<tr><td><b>{esc(t["code"])}</b></td><td>☐</td><td>☐</td><td>☐</td><td style="font-size:5.9pt;">সূত্র / চিহ্ন / প্রশ্ন / সময়</td><td>___/___</td><td>___/___</td></tr>')
+            parts.append(f'<tr><td><b>{esc(t["code"])}</b></td><td>☐</td><td>☐</td><td>☐</td><td style="font-size:6.8pt;">সূত্র / চিহ্ন / প্রশ্ন / সময়</td><td>___/___</td><td>___/___</td></tr>')
         parts.append("""
             </tbody>
           </table>
-          <div style="font-size:6.5pt;margin-top:3px;"><b>ভুলের কোড:</b> (ক) সূত্র মনে ছিল না &nbsp; (খ) চিহ্ন/হিসাব ভুল &nbsp; (গ) প্রশ্ন বুঝতে ভুল &nbsp; (ঘ) সময় কম</div>
-          <div style="font-size:6.8pt;margin-top:5px;border-top:0.6pt dashed #777;padding-top:3px;"><b>শিক্ষকের মন্তব্য:</b> _________________________________________________ &nbsp; <b>স্বাক্ষর:</b> ___________</div>
+          <div style="font-size:7.1pt;margin-top:3px;color:#000;"><b>ভুলের কোড:</b> (ক) সূত্র মনে ছিল না &nbsp; (খ) চিহ্ন/হিসাব ভুল &nbsp; (গ) প্রশ্ন বুঝতে ভুল &nbsp; (ঘ) সময় কম</div>
+          <div style="font-size:7.3pt;margin-top:4.5px;border-top:0.75pt dashed #111;padding-top:3px;color:#000;"><b>শিক্ষকের মন্তব্য:</b> ___________________________________________ &nbsp; <b>স্বাক্ষর:</b> ___________</div>
         </div>
         """)
 
     dec_footer_line = f'<b>{DEC_NAME_EN}</b> • ঠিকানা: {DEC_ADDRESS_BN}<br>' if is_dec else ""
+    inline_ak_qr = ""
+    if not is_teacher and not is_dec and not data.get("cheat_sheet") and answer_key_qr:
+        inline_ak_qr = f'<div class="gh-footer-qr"><img src="{answer_key_qr}" alt="Answer Key QR"><div class="qr-label">উত্তরমালা QR</div></div>'
     parts.append(f"""
     <div class="gh-footer-box">
-      <div>
+      <div style="flex:1;">
         {dec_footer_line}
         <b>প্রস্তুতকারক:</b> {esc(author_name)} ({esc(author_phone)}) &nbsp;•&nbsp; <b>লাইসেন্স:</b> MIT Open Education Resource<br>
         <b>নতুন উৎস বা নতুন নিয়ম সংযোজন করে সহযোগিতা করুন।</b>
       </div>
+      {inline_ak_qr}
       {'<div class="gh-footer-qr"><img src="' + gh_qr + '" alt="GitHub QR"><div class="qr-label">GitHub স্ক্যান</div></div>' if gh_qr else ''}
     </div>
     """)
@@ -747,7 +1131,7 @@ def render_edition(data: dict, mode: str, variant: str = "normal") -> str:
     cs = data.get("cheat_sheet")
     if not is_teacher and cs:
         parts.append('<div class="cheat-page">')
-        parts.append(f'<div class="cheat-banner"><div><h2>{esc(cs["title_bn"])}</h2><div style="font-size:7.2pt;color:#333;">{esc(cs.get("subtitle_bn", "পরীক্ষার আগে 5 মিনিটে দ্রুত রিভিশন"))}</div></div>{DOODLE_STAR}</div>')
+        parts.append(f'<div class="cheat-banner"><div><h2>{esc(cs["title_bn"])}</h2><div style="font-size:7.6pt;color:#111;font-weight:600;">{esc(cs.get("subtitle_bn", "পরীক্ষার আগে 5 মিনিটে দ্রুত রিভিশন"))}</div></div>{DOODLE_STAR}</div>')
         parts.append('<div class="cheat-grid">')
         for item in cs.get("items", []):
             trap = f'<div class="cheat-trap"><b>সতর্কতা:</b> {safe_rich(item["trap_bn"])}</div>' if item.get("trap_bn") else ""
@@ -759,7 +1143,33 @@ def render_edition(data: dict, mode: str, variant: str = "normal") -> str:
             else:
                 qv_html = safe_rich(qv)
             parts.append(f'<div class="cheat-card"><h3>মুখস্থ / দ্রুত মান তালিকা</h3><div>{qv_html}</div></div>')
-        parts.append('</div></div>')
+        parts.append('</div>')
+        if cs.get("decision_flowchart"):
+            df_title = esc(cs["decision_flowchart"].get("title_bn", "প্রশ্ন চেনার ডিসিশন ফ্লোচার্ট (কোন প্রশ্ন দেখলে কোন সূত্র?)"))
+            parts.append(f'<div class="box" style="margin-top:6px;"><div class="box-title"><span>{df_title}</span>{DOODLE_COMPASS}</div>{render_decision_flowchart_html(cs["decision_flowchart"])}</div>')
+        if not is_dec and answer_key_qr:
+            parts.append(f"""
+            <div class="ans-qr-box">
+              <div>
+                <b>স্ব-যাচাই উত্তরপত্র (শুধু উত্তর):</b> অনুশীলনী শেষ করার পর এই QR স্ক্যান করে চূড়ান্ত উত্তর মিলিয়ে নাও।<br>
+                <span style="font-size:6.9pt;color:#111;">(এখানে শুধু চূড়ান্ত উত্তর রয়েছে — ধাপে ধাপে সমাধান নয়।)</span>
+              </div>
+              <div class="gh-footer-qr"><img src="{answer_key_qr}" alt="Answer Key QR"><div class="qr-label">উত্তরমালা স্ক্যান</div></div>
+            </div>""")
+        if not include_rough_page:
+            parts.append(render_mini_scorecard_html())
+        parts.append('</div>')
+
+    # Optional Duplex Even-Page Dot-Grid Rough Sheet + 20-Mark Mini Scorecard (Student PDFs when naturally odd)
+    if not is_teacher and include_rough_page:
+        parts.append('<div class="rough-page">')
+        parts.append(render_mini_scorecard_html())
+        parts.append(
+            '<div class="dot-grid">'
+            '<div class="dot-grid-hdr"><span>রাফ খাতা ও নোট (Dot-Grid)</span><span>অধ্যায়ের কঠিন ধাপ, সূত্র বা বাড়তি হিসাব এখানে লিখে রাখো</span></div>'
+            '</div>'
+        )
+        parts.append('</div>')
 
     parts.append('</div>')  # close page-content
     parts.append("""
@@ -775,6 +1185,11 @@ document.addEventListener("DOMContentLoaded", function() {
 """)
     return bn_to_en_digits("\n".join(parts))
 
+def get_pdf_pages(pdf_path: Path) -> int:
+    out = subprocess.check_output(["pdfinfo", str(pdf_path)], text=True)
+    m = re.search(r"^Pages:\s*(\d+)", out, re.MULTILINE)
+    return int(m.group(1)) if m else 0
+
 def build_pdf(html_str: str, pdf_path: Path):
     from playwright.sync_api import sync_playwright
     html_file = pdf_path.with_suffix(".html")
@@ -787,7 +1202,21 @@ def build_pdf(html_str: str, pdf_path: Path):
         page.pdf(path=str(pdf_path), format="A4", print_background=True, prefer_css_page_size=True)
         browser.close()
     html_file.unlink(missing_ok=True)
-    print(f"Built {pdf_path} ({pdf_path.stat().st_size:,} bytes)")
+    pages = get_pdf_pages(pdf_path)
+    parity = "even" if pages % 2 == 0 else "odd"
+    print(f"Built {pdf_path} ({pdf_path.stat().st_size:,} bytes, {pages}p, {parity})")
+    return pages
+
+def build_pdf_student_even(data: dict, variant: str, ch_dir: Path, pdf_path: Path, allow_even_pad: bool = True):
+    html_base = render_edition(data, "student", variant, ch_dir=ch_dir, include_rough_page=False)
+    assert not any(c in "০১২৩৪৫৬৭৮৯" for c in html_base), f"Bengali digit leaked in student_{variant}!"
+    pages = build_pdf(html_base, pdf_path)
+    if allow_even_pad and pages % 2 == 1:
+        html_even = render_edition(data, "student", variant, ch_dir=ch_dir, include_rough_page=True)
+        assert not any(c in "০১২৩৪৫৬৭৮৯" for c in html_even), f"Bengali digit leaked in student_{variant}_rough!"
+        print(f"  [EVEN-PAD] Odd page count ({pages}p) detected — appending Dot-Grid Rough Sheet + 20-mark Scorecard...")
+        pages = build_pdf(html_even, pdf_path)
+    return pages
 
 def build_pdf_filenames(data: dict, ch_dir: Path) -> dict[str, str]:
     rel = str(ch_dir.resolve())
@@ -811,6 +1240,7 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--chapter-dir", default="chapters/class-09/ch-01-real-numbers")
     parser.add_argument("--dry-run-html", action="store_true", help="Render HTML in memory only (write NO PDFs)")
+    parser.add_argument("--no-even-pad", action="store_true", help="Disable auto even-page Dot-Grid Rough Sheet padding")
     args = parser.parse_args()
 
     ch_dir = Path(args.chapter_dir)
@@ -831,28 +1261,34 @@ def main():
     out_dir = ch_dir / "output"
     dec_dir = out_dir / "dec"
 
-    s_norm = render_edition(data, "student", "normal")
-    t_norm = render_edition(data, "teacher", "normal")
-    s_dec = render_edition(data, "student", "dec")
-    t_dec = render_edition(data, "teacher", "dec")
+    s_norm = render_edition(data, "student", "normal", ch_dir=ch_dir, include_rough_page=False)
+    t_norm = render_edition(data, "teacher", "normal", ch_dir=ch_dir)
+    s_dec = render_edition(data, "student", "dec", ch_dir=ch_dir, include_rough_page=False)
+    t_dec = render_edition(data, "teacher", "dec", ch_dir=ch_dir)
+    ak_md = generate_answer_key_md(data)
 
-    for name, html_out in [("student_normal", s_norm), ("teacher_normal", t_norm), ("student_dec", s_dec), ("teacher_dec", t_dec)]:
-        assert not any(c in "০১২৩৪৫৬৭৮৯" for c in html_out), f"Bengali digit leaked in {name}!"
+    for name, txt_out in [("student_normal", s_norm), ("teacher_normal", t_norm), ("student_dec", s_dec), ("teacher_dec", t_dec), ("answer_key_md", ak_md)]:
+        assert not any(c in "০১২৩৪৫৬৭৮৯" for c in txt_out), f"Bengali digit leaked in {name}!"
 
     if args.dry_run_html:
         print(
             f"[DRY-RUN OK] {data['chapter_id']} | "
             f"student={len(s_norm):,}B, teacher={len(t_norm):,}B, "
-            f"dec_s={len(s_dec):,}B, dec_t={len(t_dec):,}B | "
+            f"dec_s={len(s_dec):,}B, dec_t={len(t_dec):,}B, ak_md={len(ak_md):,}B | "
             f"names={fnames['student_normal']}, {fnames['student_dec']} | 0 Bengali digits | 0 PDFs written"
         )
         return
 
     out_dir.mkdir(parents=True, exist_ok=True)
     dec_dir.mkdir(parents=True, exist_ok=True)
-    build_pdf(s_norm, out_dir / fnames["student_normal"])
+    ak_path = out_dir / "answer_key.md"
+    ak_path.write_text(ak_md, encoding="utf-8")
+    print(f"Wrote {ak_path} ({ak_path.stat().st_size:,} bytes)")
+
+    allow_pad = not args.no_even_pad
+    build_pdf_student_even(data, "normal", ch_dir, out_dir / fnames["student_normal"], allow_even_pad=allow_pad)
     build_pdf(t_norm, out_dir / fnames["teacher_normal"])
-    build_pdf(s_dec, dec_dir / fnames["student_dec"])
+    build_pdf_student_even(data, "dec", ch_dir, dec_dir / fnames["student_dec"], allow_even_pad=allow_pad)
     build_pdf(t_dec, dec_dir / fnames["teacher_dec"])
 
 if __name__ == "__main__":
