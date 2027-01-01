@@ -116,7 +116,9 @@
         "question_bn": "$R = \\{x \\in \\mathbb{N} : x$ মৌলিক সংখ্যা এবং $x^2 \\le 50\\}$ সেটটিকে তালিকা পদ্ধতিতে প্রকাশ করো। [যশোর বোর্ড 2023]",
         "starter_bn": "স্বাভাবিক মৌলিক সংখ্যাগুলো: 2, 3, 5, 7, 11, ...। এবার প্রতিটির বর্গ করে দেখো কোনগুলো 50 বা তার ছোট:",
         "workspace_lines": 2,
-        "teacher_solution_bn": "$2^2=4, 3^2=9, 5^2=25, 7^2=49 \\le 50$ কিন্তু $11^2=121 > 50$। অতএব $R = \\{2, 3, 5, 7\\}$।"
+        "teacher_solution_bn": "$2^2=4, 3^2=9, 5^2=25, 7^2=49 \\le 50$ কিন্তু $11^2=121 > 50$। অতএব $R = \\{2, 3, 5, 7\\}$।",
+        "self_explanation_prompt_bn": "$x \\in \\mathbb{N}$ হলে শর্ত $x^2 \\le 50$-এ $x=11$ বা ঋণাত্মক মান বাদ দেওয়া হয় কেন?",
+        "self_explanation_answer_bn": "কারণ $\\mathbb{N}$-এ কেবল ধনাত্মক পূর্ণসংখ্যা থাকে এবং $11^2 = 121 > 50$ শর্ত লঙ্ঘন করে।"
       },
       "trap_alert_bn": "$\\{x \\in \\mathbb{Z} : x^2 \\le 9\\}$ বললে ঋণাত্মক পূর্ণসংখ্যাও ($-3, -2, -1, 0$) নিতে হবে! কিন্তু $x \\in \\mathbb{N}$ বললে কেবল $\\{1, 2, 3\\}$ হবে।",
       "motivation_bn": "প্রতিটি বোর্ড CQ-এর (ক) অংশে 2 নম্বর একদম সহজে তোলার সেরা জায়গা!",
@@ -205,7 +207,8 @@
           "time_target": "2m",
           "question_bn": "$\\{x \\in \\mathbb{N} : x$ মৌলিক সংখ্যা এবং $2 \\le x \\le 7\\}$ কে তালিকা পদ্ধতিতে লেখো। [ঢাকা বোর্ড 2023]",
           "workspace_lines": 1,
-          "teacher_solution_bn": "$\\{2, 3, 5, 7\\}$।"
+          "teacher_solution_bn": "$\\{2, 3, 5, 7\\}$।",
+          "final_answer_bn": "$\\{2, 3, 5, 7\\}$"
         },
         {
           "id": "1.S2",
@@ -213,7 +216,8 @@
           "time_target": "3m",
           "question_bn": "$A = \\{x \\in \\mathbb{N} : x^2 - 3x + 2 = 0\\}$ সেটটিকে তালিকা পদ্ধতিতে প্রকাশ করো। [সিলেট বোর্ড 2023]",
           "workspace_lines": 2,
-          "teacher_solution_bn": "$(x-1)(x-2)=0 \\Rightarrow A = \\{1, 2\\}$।"
+          "teacher_solution_bn": "$(x-1)(x-2)=0 \\Rightarrow A = \\{1, 2\\}$।",
+          "final_answer_bn": "$(x-1)(x-2)=0 \\Rightarrow A = \\{1, 2\\}$"
         },
         {
           "id": "1.S3",
@@ -221,7 +225,8 @@
           "time_target": "3m",
           "question_bn": "28-এর গুণনীয়কসমূহের সেটকে তালিকা পদ্ধতিতে প্রকাশ করো। [NCTB 2.1 Q1গ আদলে]",
           "workspace_lines": 2,
-          "teacher_solution_bn": "$\\{1, 2, 4, 7, 14, 28\\}$।"
+          "teacher_solution_bn": "$\\{1, 2, 4, 7, 14, 28\\}$।",
+          "final_answer_bn": "$\\{1, 2, 4, 7, 14, 28\\}$"
         }
       ],
       "cqs": [
@@ -249,7 +254,8 @@
               "question_bn": "দেখাও যে $B \\subset A$ এবং $B' \\cap A = A \\setminus B$।",
               "teacher_solution_bn": "$B=\\{2,3\\}$-এর সব উপাদান $A=\\{2,3,5,7\\}$-এ আছে এবং $B \\ne A$, তাই $B \\subset A$।<br>$B' = U \\setminus B = \\{1,4,5,6,7\\}$।<br>$B' \\cap A = \\{5,7\\} = A \\setminus B$ (প্রমাণিত)।"
             }
-          ]
+          ],
+          "board_marking_tip_bn": "প্রতিটি প্রমাণে বামপক্ষ ও ডানপক্ষের পূর্ণ উপাদান তালিকা আলাদাভাবে দেখাও।"
         }
       ]
     },
@@ -299,7 +305,9 @@
         "question_bn": "কোনো সেট $A$-এর উপসেট সংখ্যা 32 হলে $A$-এর উপাদান সংখ্যা এবং প্রকৃত উপসেট সংখ্যা কত? [রাজশাহী বোর্ড 2023 MCQ]",
         "starter_bn": "আমরা জানি $2^n = 32 = 2^5$। এবার $n$ এবং প্রকৃত উপসেট $2^n - 1$ বের করো:",
         "workspace_lines": 2,
-        "teacher_solution_bn": "$n = 5$ এবং প্রকৃত উপসেট $= 32 - 1 = 31$।"
+        "teacher_solution_bn": "$n = 5$ এবং প্রকৃত উপসেট $= 32 - 1 = 31$।",
+        "self_explanation_prompt_bn": "প্রকৃত উপসেটের সংখ্যা $2^n - 1$ হয় কেন?",
+        "self_explanation_answer_bn": "কারণ মোট উপসেটগুলোর মধ্যে মূল সেটটি নিজেকে বাদ দিয়েই প্রকৃত উপসেট গোনা হয়।"
       },
       "trap_alert_bn": "প্রশ্ন 'উপসেট' নাকি 'প্রকৃত উপসেট' চেয়েছে লাল দাগ দাও! 4টি উপাদানে উপসেট 16টি, কিন্তু প্রকৃত উপসেট 15টি!",
       "motivation_bn": "সর্বোচ্চ ওয়েট 82 — SSC পরীক্ষায় এই প্রশ্নটি প্রায় প্রতি বছরই সরাসরি 4 নম্বরের জন্য আসে!",
@@ -465,7 +473,8 @@
           "time_target": "2m",
           "question_bn": "$A = \\{x, y\\}$-এর শক্তি সেট $P(A)$ লেখো। [NCTB 2.1]",
           "workspace_lines": 1,
-          "teacher_solution_bn": "$P(A) = \\{\\{x,y\\}, \\{x\\}, \\{y\\}, \\emptyset\\}$।"
+          "teacher_solution_bn": "$P(A) = \\{\\{x,y\\}, \\{x\\}, \\{y\\}, \\emptyset\\}$।",
+          "final_answer_bn": "$P(A) = \\{\\{x,y\\}, \\{x\\}, \\{y\\}, \\emptyset\\}$"
         },
         {
           "id": "2.S2",
@@ -473,7 +482,8 @@
           "time_target": "3m",
           "question_bn": "উপসেট সংখ্যা 128 হলে প্রকৃত উপসেট ও উপাদান সংখ্যা কত? [Board MCQ আদলে]",
           "workspace_lines": 2,
-          "teacher_solution_bn": "$2^n = 128 = 2^7 \\Rightarrow n = 7$; প্রকৃত উপসেট $= 127$।"
+          "teacher_solution_bn": "$2^n = 128 = 2^7 \\Rightarrow n = 7$; প্রকৃত উপসেট $= 127$।",
+          "final_answer_bn": "$2^n = 128 = 2^7 \\Rightarrow n = 7$; প্রকৃত উপসেট $= 127$"
         },
         {
           "id": "2.S3",
@@ -481,7 +491,8 @@
           "time_target": "3m",
           "question_bn": "$B = \\{2, 3, 5, 7\\}$-এর প্রকৃত উপসেট সংখ্যা সূত্র দিয়ে বের করো। [ঢাকা 2023]",
           "workspace_lines": 2,
-          "teacher_solution_bn": "$2^4 - 1 = 16 - 1 = 15$টি।"
+          "teacher_solution_bn": "$2^4 - 1 = 16 - 1 = 15$টি।",
+          "final_answer_bn": "$2^4 - 1 = 16 - 1 = 15$টি"
         },
         {
           "id": "2.S4",
@@ -489,7 +500,8 @@
           "time_target": "4m",
           "question_bn": "$n(P(A)) = 32$ ও $n(P(B)) = 8$ হলে $n(A) + n(B)$ কত? [SSC আদলে]",
           "workspace_lines": 2,
-          "teacher_solution_bn": "$n(A) = 5, n(B) = 3 \\Rightarrow n(A)+n(B) = 8$।"
+          "teacher_solution_bn": "$n(A) = 5, n(B) = 3 \\Rightarrow n(A)+n(B) = 8$।",
+          "final_answer_bn": "$n(A) = 5, n(B) = 3 \\Rightarrow n(A)+n(B) = 8$"
         },
         {
           "id": "2.S5",
@@ -497,7 +509,8 @@
           "time_target": "4m",
           "question_bn": "$A = \\{2, 3\\}$ হলে $P(A \\times A)$-এর উপাদান সংখ্যা কত? [Cadet প্রস্তুতি]",
           "workspace_lines": 2,
-          "teacher_solution_bn": "$n(A \\times A) = 2 \\times 2 = 4 \\Rightarrow n(P(A \\times A)) = 2^4 = 16$।"
+          "teacher_solution_bn": "$n(A \\times A) = 2 \\times 2 = 4 \\Rightarrow n(P(A \\times A)) = 2^4 = 16$।",
+          "final_answer_bn": "$n(A \\times A) = 2 \\times 2 = 4 \\Rightarrow n(P(A \\times A)) = 2^4 = 16$"
         }
       ],
       "cqs": [
@@ -525,7 +538,8 @@
               "question_bn": "$P(A)$-এর উপাদান সংখ্যা ও প্রকৃত উপসেট সংখ্যা নির্ণয় করে $P(A \\setminus B)$ বের করো।",
               "teacher_solution_bn": "$n(A) = 4 \\Rightarrow n(P(A)) = 2^4 = \\mathbf{16}$; প্রকৃত উপসেট $= \\mathbf{15}$।<br>$A \\setminus B = \\{2\\} \\Rightarrow P(A \\setminus B) = \\mathbf{\\{\\{2\\}, \\emptyset\\}}$।"
             }
-          ]
+          ],
+          "board_marking_tip_bn": "শক্তি সেট $P(A)$-এর বাইরের { } বন্ধনী ও $\\emptyset$ বাদ পড়লে বোর্ডে নম্বর কাটা যায়।"
         },
         {
           "id": "2.C2",
@@ -551,9 +565,21 @@
               "question_bn": "দেখাও যে $P(U)$-এর উপাদান সংখ্যা $P(A')$-এর উপাদান সংখ্যার দ্বিগুণ।",
               "teacher_solution_bn": "$n(U) = 4 \\Rightarrow n(P(U)) = 2^4 = 16$।<br>$n(P(A')) = 8$।<br>অনুপাত $= 16 : 8 = 2 : 1$, অর্থাৎ দ্বিগুণ (প্রমাণিত)।"
             }
-          ]
+          ],
+          "board_marking_tip_bn": "শক্তি সেট $P(A)$-এর বাইরের { } বন্ধনী ও $\\emptyset$ বাদ পড়লে বোর্ডে নম্বর কাটা যায়।"
         }
-      ]
+      ],
+      "find_mistake": {
+        "question_bn": "$A = \\{1, 2, 3\\}$ হলে শক্তি সেট $P(A)$-এর উপাদানগুলো লেখো।",
+        "flawed_steps_bn": [
+          "$A$-এর উপাদান সংখ্যা $n = 3$, তাই উপসেট সংখ্যা $2^3 = 8$।",
+          "উপসেটগুলো: $\\emptyset, \\{1\\}, \\{2\\}, \\{3\\}, \\{1,2\\}, \\{1,3\\}, \\{2,3\\}, \\{1,2,3\\}$।",
+          "অতএব $P(A) = \\emptyset, \\{1\\}, \\{2\\}, \\{3\\}, \\{1,2\\}, \\{1,3\\}, \\{2,3\\}, \\{1,2,3\\}$।"
+        ],
+        "prompt_bn": "কোন ধাপে সেট প্রতীকের ভুল রয়েছে? সঠিক রূপটি লেখো।",
+        "mistake_step": 3,
+        "correction_bn": "ধাপ 3 ভুল। শক্তি সেট নিজেও একটি সেট — তাই বাইরের দ্বিতীয় বন্ধনী { ... } দেওয়া আবশ্যক: $P(A) = \\{\\emptyset, \\{1\\}, \\{2\\}, \\{3\\}, \\{1,2\\}, \\{1,3\\}, \\{2,3\\}, \\{1,2,3\\}\\}$।"
+      }
     },
     {
       "type_id": "T3_SetOperationsProofs",
@@ -610,7 +636,9 @@
         "question_bn": "$P = \\{2, 3, 4\\}$ এবং $Q = \\{3, 4, 7\\}$ হলে $Q \\setminus P$ ও $P \\setminus Q$ নির্ণয় করো। [ঢাকা বোর্ড 2023 MCQ]",
         "starter_bn": "কমন উপাদান হলো $\\{3, 4\\}$। এবার $Q$ থেকে কমন বাদ দিয়ে $Q \\setminus P$ লেখো:",
         "workspace_lines": 2,
-        "teacher_solution_bn": "$Q \\setminus P = \\{7\\}$ এবং $P \\setminus Q = \\{2\\}$।"
+        "teacher_solution_bn": "$Q \\setminus P = \\{7\\}$ এবং $P \\setminus Q = \\{2\\}$।",
+        "self_explanation_prompt_bn": "$Q \\setminus P$ ও $P \\setminus Q$ সাধারণত সমান হয় না কেন?",
+        "self_explanation_answer_bn": "কারণ $Q \\setminus P$-এ শুধু $Q$-এর অনন্য উপাদান থাকে, আর $P \\setminus Q$-এ শুধু $P$-এর অনন্য উপাদান।"
       },
       "trap_alert_bn": "Q \\ P মানে P থেকে Q বাদ নয়! আগে যেটি লেখা আছে (Q) তার নিজের অবশিষ্ট উপাদানই উত্তর ({7})।",
       "motivation_bn": "ভেনচিত্রটা মাথায় রাখলে ডি মরগান ও সেট অভেদের প্রমাণ আর কখনো মুখস্থ করতে হবে না!",
@@ -776,7 +804,8 @@
           "time_target": "2m",
           "question_bn": "$M = \\{2,3,5\\}, N = \\{2,4,6\\}$ হলে দেখাও যে এরা নিশ্ছেদ নয়। [রাজশাহী বোর্ড 2023 ক]",
           "workspace_lines": 2,
-          "teacher_solution_bn": "$M \\cap N = \\{2\\} \\ne \\emptyset$, তাই নিশ্ছেদ নয়।"
+          "teacher_solution_bn": "$M \\cap N = \\{2\\} \\ne \\emptyset$, তাই নিশ্ছেদ নয়।",
+          "final_answer_bn": "$M \\cap N = \\{2\\} \\ne \\emptyset$, তাই নিশ্ছেদ নয়"
         },
         {
           "id": "3.S2",
@@ -784,7 +813,8 @@
           "time_target": "3m",
           "question_bn": "$U=\\{1,2,3,4,5,6\\}, A=\\{1,3,5\\}, B=\\{2,3,6\\}$ হলে $(A \\cup B)'$ নির্ণয় করো। [NCTB 2.1]",
           "workspace_lines": 2,
-          "teacher_solution_bn": "$A \\cup B = \\{1,2,3,5,6\\} \\Rightarrow (A \\cup B)' = \\{4\\}$।"
+          "teacher_solution_bn": "$A \\cup B = \\{1,2,3,5,6\\} \\Rightarrow (A \\cup B)' = \\{4\\}$।",
+          "final_answer_bn": "$A \\cup B = \\{1,2,3,5,6\\} \\Rightarrow (A \\cup B)' = \\{4\\}$"
         },
         {
           "id": "3.S3",
@@ -792,7 +822,8 @@
           "time_target": "3m",
           "question_bn": "একই সেটগুলোর জন্য $A' \\cap B'$ নির্ণয় করো। [NCTB 2.1]",
           "workspace_lines": 2,
-          "teacher_solution_bn": "$A'=\\{2,4,6\\}, B'=\\{1,4,5\\} \\Rightarrow A' \\cap B' = \\{4\\}$।"
+          "teacher_solution_bn": "$A'=\\{2,4,6\\}, B'=\\{1,4,5\\} \\Rightarrow A' \\cap B' = \\{4\\}$।",
+          "final_answer_bn": "$A'=\\{2,4,6\\}, B'=\\{1,4,5\\} \\Rightarrow A' \\cap B' = \\{4\\}$"
         },
         {
           "id": "3.S4",
@@ -800,7 +831,8 @@
           "time_target": "4m",
           "question_bn": "$A=\\{1,2,3\\}, B=\\{2,4\\}, C=\\{3,4,5\\}$ হলে $(A \\setminus B) \\cup (C \\setminus B)$ বের করো। [SSC আদলে]",
           "workspace_lines": 2,
-          "teacher_solution_bn": "$\\{1,3\\} \\cup \\{3,5\\} = \\{1,3,5\\}$।"
+          "teacher_solution_bn": "$\\{1,3\\} \\cup \\{3,5\\} = \\{1,3,5\\}$।",
+          "final_answer_bn": "$\\{1,3\\} \\cup \\{3,5\\} = \\{1,3,5\\}$"
         },
         {
           "id": "3.S5",
@@ -808,7 +840,8 @@
           "time_target": "4m",
           "question_bn": "$A = \\{1,2,3\\}, B=\\{2,3,4\\}$ হলে $(A \\cap B)'$ এবং $A' \\cup B'$ ($U=\\{1,2,3,4,5\\}$) মিলিয়ে দেখাও। [NCTB 2.1]",
           "workspace_lines": 3,
-          "teacher_solution_bn": "উভয় পক্ষ $= \\{1, 4, 5\\}$ (সমান)।"
+          "teacher_solution_bn": "উভয় পক্ষ $= \\{1, 4, 5\\}$ (সমান)।",
+          "final_answer_bn": "উভয় পক্ষ $= \\{1, 4, 5\\}$ (সমান)"
         }
       ],
       "cqs": [
@@ -836,7 +869,8 @@
               "question_bn": "যদি সার্বিক সেট $U = \\{1,2,3,4,5,6,7\\}$ হয় তবে প্রমাণ করো $(M \\cup N)' = M' \\cap N'$।",
               "teacher_solution_bn": "বামপক্ষ $= U \\setminus \\{2,3,4,5,6\\} = \\mathbf{\\{1, 7\\}}$।<br>$M' = \\{1,4,6,7\\}$, $N' = \\{1,3,5,7\\}$।<br>ডানপক্ষ $= M' \\cap N' = \\mathbf{\\{1, 7\\}}$।<br>অতএব $(M \\cup N)' = M' \\cap N'$ (প্রমাণিত)।"
             }
-          ]
+          ],
+          "board_marking_tip_bn": "প্রতিটি প্রমাণে বামপক্ষ ও ডানপক্ষের পূর্ণ উপাদান তালিকা আলাদাভাবে দেখাও।"
         },
         {
           "id": "3.C2",
@@ -862,9 +896,21 @@
               "question_bn": "সত্যতা যাচাই করো: $(A \\cap B)' = A' \\cup B'$।",
               "teacher_solution_bn": "$A \\cap B = \\emptyset \\Rightarrow (A \\cap B)' = U = \\mathbf{\\{1,2,3,4,5,6,7\\}}$।<br>$A' = \\{2,4,6,7\\}, B' = \\{1,3,5,7\\} \\Rightarrow A' \\cup B' = \\mathbf{\\{1,2,3,4,5,6,7\\}}$ (প্রমাণিত)।"
             }
-          ]
+          ],
+          "board_marking_tip_bn": "প্রতিটি প্রমাণে বামপক্ষ ও ডানপক্ষের পূর্ণ উপাদান তালিকা আলাদাভাবে দেখাও।"
         }
-      ]
+      ],
+      "find_mistake": {
+        "question_bn": "$U = \\{1,2,3,4,5\\}, A = \\{1,2\\}, B = \\{2,3\\}$ হলে $(A \\cup B)'$ নির্ণয় করো।",
+        "flawed_steps_bn": [
+          "$A \\cup B = \\{1, 2, 3\\}$।",
+          "ডি মরগান বিধি অনুসারে $(A \\cup B)' = A' \\cup B'$।",
+          "তাই $(A \\cup B)' = \\{3,4,5\\} \\cup \\{1,4,5\\} = \\{1,3,4,5\\}$।"
+        ],
+        "prompt_bn": "কোন ধাপে ডি মরগান সূত্র ভুলভাবে প্রয়োগ হয়েছে? সঠিক উত্তর লেখো।",
+        "mistake_step": 2,
+        "correction_bn": "ধাপ 2 ভুল। ডি মরগান বিধি: $(A \\cup B)' = A' \\cap B' = \\{4, 5\\}$।"
+      }
     },
     {
       "type_id": "T4_VennDiagramWord",
@@ -920,7 +966,9 @@
         "question_bn": "একটি শ্রেণিতে 50 জন শিক্ষার্থীর 30 জন ক্রিকেট, 25 জন ফুটবল ও 10 জন উভয় খেলা পছন্দ করে। কতজন কোনো খেলাই পছন্দ করে না? [eNoteShare আদলে]",
         "starter_bn": "$n(C \\cup F) = 30 + 25 - 10 = 45$ জন। এবার মোট 50 জন থেকে বিয়োগ করো:",
         "workspace_lines": 1,
-        "teacher_solution_bn": "$50 - 45 = 5$ জন।"
+        "teacher_solution_bn": "$50 - 45 = 5$ জন।",
+        "self_explanation_prompt_bn": "ভেনচিত্রে সবসময় সবার আগে মাঝের উভয় অংশ $n(A \\cap B)$ বসানো হয় কেন?",
+        "self_explanation_answer_bn": "বাইরে সরাসরি মোট মান বসালে মাঝের সাধারণ অংশটি দুইবার গণনা হয়ে ভুল উত্তর আসে।"
       },
       "trap_alert_bn": "ভেনচিত্রে সবসময় <b>ভেতরের কমন অংশ $n(A \\cap B)$ আগে</b> বসাবে! সরাসরি 65 আর 48 বসালে দুবার গণনা হয়ে মোট 100 পার হয়ে যাবে।",
       "motivation_bn": "ভেনচিত্র এঁকে নিলে এই টাইপের অঙ্ক ভুল হওয়ার সম্ভাবনা শূন্য!",
@@ -1010,7 +1058,8 @@
           "time_target": "2m",
           "question_bn": "$n(A)=12, n(B)=18, n(A \\cup B)=25$ হলে $n(A \\cap B)$ কত? [NCTB 2.1]",
           "workspace_lines": 1,
-          "teacher_solution_bn": "$12 + 18 - 25 = 5$।"
+          "teacher_solution_bn": "$12 + 18 - 25 = 5$।",
+          "final_answer_bn": "$12 + 18 - 25 = 5$"
         },
         {
           "id": "4.S2",
@@ -1018,7 +1067,8 @@
           "time_target": "3m",
           "question_bn": "60 জন ছাত্রের 40 জন চা ও 35 জন কফি পছন্দ করে; প্রত্যেকেই অন্তত একটি পান করলে শুধু চা কতজন? [Guide]",
           "workspace_lines": 2,
-          "teacher_solution_bn": "উভয় $= 75 - 60 = 15$; শুধু চা $= 40 - 15 = 25$ জন।"
+          "teacher_solution_bn": "উভয় $= 75 - 60 = 15$; শুধু চা $= 40 - 15 = 25$ জন।",
+          "final_answer_bn": "উভয় $= 75 - 60 = 15$; শুধু চা $= 40 - 15 = 25$ জন"
         },
         {
           "id": "4.S3",
@@ -1026,7 +1076,8 @@
           "time_target": "3m",
           "question_bn": "80 জনের মধ্যে 50 জন বাংলা, 45 জন ইংরেজি ও 10 জন কোনোটিই নেয়নি। উভয়টি নিয়েছে কতজন? [SSC আদলে]",
           "workspace_lines": 2,
-          "teacher_solution_bn": "$n(B \\cup E) = 70 \\Rightarrow n(B \\cap E) = 95 - 70 = 25$ জন।"
+          "teacher_solution_bn": "$n(B \\cup E) = 70 \\Rightarrow n(B \\cap E) = 95 - 70 = 25$ জন।",
+          "final_answer_bn": "$n(B \\cup E) = 70 \\Rightarrow n(B \\cap E) = 95 - 70 = 25$ জন"
         }
       ],
       "cqs": [
@@ -1054,7 +1105,8 @@
               "question_bn": "শুধু ইংরেজিতে পাস করেছে কতজন এবং ভেনচিত্রের 4টি অঞ্চলের যোগফল 100 যাচাই করো।",
               "teacher_solution_bn": "শুধু ইংরেজি $= 60 - 45 = \\mathbf{15}$ জন।<br>যাচাই: শুধু বাংলা (25) + উভয় (45) + শুধু ইংরেজি (15) + উভয় ফেল (15) $= \\mathbf{100}$ জন।"
             }
-          ]
+          ],
+          "board_marking_tip_bn": "প্রতিটি প্রমাণে বামপক্ষ ও ডানপক্ষের পূর্ণ উপাদান তালিকা আলাদাভাবে দেখাও।"
         }
       ]
     },
@@ -1099,7 +1151,9 @@
         "question_bn": "$(x + y, -1) = (3, x - y)$ হলে $(x, y)$ নির্ণয় করো। [রাজশাহী বোর্ড 2023 MCQ]",
         "starter_bn": "$x + y = 3$ এবং $x - y = -1$। উভয় সমীকরণ যোগ করলে $2x = 2 \\Rightarrow x = 1$। এবার $y$ বের করো:",
         "workspace_lines": 1,
-        "teacher_solution_bn": "$1 + y = 3 \\Rightarrow y = 2$; অতএব $(x, y) = (1, 2)$।"
+        "teacher_solution_bn": "$1 + y = 3 \\Rightarrow y = 2$; অতএব $(x, y) = (1, 2)$।",
+        "self_explanation_prompt_bn": "ক্রমজোড়ে $(x, y) = (y, x)$ সাধারণত সত্য নয় কেন?",
+        "self_explanation_answer_bn": "কারণ ক্রমজোড়ে অবস্থান গুরুত্বপূর্ণ — 1ম উপাদান 1ম উপাদানের সাথেই সমান হতে হয়।"
       },
       "trap_alert_bn": "$(x, y)$ এবং $(y, x)$ এক নয়! (5, 2) অপশন থাকার পাশাপাশি (2, 5) ফাঁদ হিসেবে থাকে — x আগে, y পরে মিলিয়ে দাগাও।",
       "motivation_bn": "ক্রমজোড়ের MCQ অপশন বসিয়ে 5 সেকেন্ডেই যাচাই করা যায়!",
@@ -1219,7 +1273,8 @@
           "time_target": "2m",
           "question_bn": "$A=\\{a,b\\}, B=\\{1,2\\}$ হলে $A \\times B$ লেখো। [NCTB 2.1]",
           "workspace_lines": 1,
-          "teacher_solution_bn": "$\\{(a,1), (a,2), (b,1), (b,2)\\}$।"
+          "teacher_solution_bn": "$\\{(a,1), (a,2), (b,1), (b,2)\\}$।",
+          "final_answer_bn": "$\\{(a,1), (a,2), (b,1), (b,2)\\}$"
         },
         {
           "id": "5.S2",
@@ -1227,7 +1282,8 @@
           "time_target": "3m",
           "question_bn": "$(x-1, y+2) = (y-2, 2x+1)$ হলে $(x, y)$ নির্ণয় করো। [NCTB 2.1 Q7ক]",
           "workspace_lines": 2,
-          "teacher_solution_bn": "$y=x+1$ বসিয়ে $x+3=2x+1 \\Rightarrow x=2, y=3$। উত্তর: $(2, 3)$।"
+          "teacher_solution_bn": "$y=x+1$ বসিয়ে $x+3=2x+1 \\Rightarrow x=2, y=3$। উত্তর: $(2, 3)$।",
+          "final_answer_bn": "$y=x+1$ বসিয়ে $x+3=2x+1 \\Rightarrow x=2, y=3$। উত্তর: $(2, 3)$"
         },
         {
           "id": "5.S3",
@@ -1235,7 +1291,8 @@
           "time_target": "3m",
           "question_bn": "$(6x-y, 13) = (1, 3x+2y)$ হলে $x+y$ কত? [NCTB 2.1 Q7গ]",
           "workspace_lines": 2,
-          "teacher_solution_bn": "$x=1, y=5 \\Rightarrow x+y=6$।"
+          "teacher_solution_bn": "$x=1, y=5 \\Rightarrow x+y=6$।",
+          "final_answer_bn": "$x=1, y=5 \\Rightarrow x+y=6$"
         },
         {
           "id": "5.S4",
@@ -1243,7 +1300,8 @@
           "time_target": "4m",
           "question_bn": "$A=\\{2,3\\}, B=\\{3,4\\}, C=\\{4,5\\}$ হলে $A \\times (B \\cap C)$ নির্ণয় করো। [NCTB 2.1 Q8]",
           "workspace_lines": 2,
-          "teacher_solution_bn": "$B \\cap C = \\{4\\}$; অতএব $A \\times \\{4\\} = \\{(2,4), (3,4)\\}$।"
+          "teacher_solution_bn": "$B \\cap C = \\{4\\}$; অতএব $A \\times \\{4\\} = \\{(2,4), (3,4)\\}$।",
+          "final_answer_bn": "$B \\cap C = \\{4\\}$; অতএব $A \\times \\{4\\} = \\{(2,4), (3,4)\\}$"
         }
       ],
       "cqs": [
@@ -1271,7 +1329,8 @@
               "question_bn": "দেখাও যে $A \\times (B \\cap C) = (A \\times B) \\cap (A \\times C)$।",
               "teacher_solution_bn": "বামপক্ষ $= \\{2,3\\} \\times \\{4\\} = \\mathbf{\\{(2,4), (3,4)\\}}$।<br>$A \\times B = \\{(2,3),(2,4),(3,3),(3,4)\\}$।<br>$A \\times C = \\{(2,4),(2,5),(3,4),(3,5)\\}$।<br>ডানপক্ষ $= \\mathbf{\\{(2,4), (3,4)\\}}$ (প্রমাণিত)।"
             }
-          ]
+          ],
+          "board_marking_tip_bn": "প্রতিটি প্রমাণে বামপক্ষ ও ডানপক্ষের পূর্ণ উপাদান তালিকা আলাদাভাবে দেখাও।"
         },
         {
           "id": "5.C2",
@@ -1297,7 +1356,8 @@
               "question_bn": "$(P \\cap Q) \\times (P \\cup Q)$ নির্ণয় করো।",
               "teacher_solution_bn": "$P \\cap Q = \\{2\\}$, $P \\cup Q = \\{1, 2, 3, 4\\}$।<br>গুণজ $= \\mathbf{\\{(2,1), (2,2), (2,3), (2,4)\\}}$।"
             }
-          ]
+          ],
+          "board_marking_tip_bn": "প্রতিটি প্রমাণে বামপক্ষ ও ডানপক্ষের পূর্ণ উপাদান তালিকা আলাদাভাবে দেখাও।"
         }
       ]
     },
@@ -1371,7 +1431,9 @@
         "question_bn": "$R = \\{(1, 2), (2, 4), (3, 4), (4, 6)\\}$ অন্বয়ের ডোমেন ও রেঞ্জ এবং এটি ফাংশন কি না লেখো। [NCTB 2.2 আদলে]",
         "starter_bn": "1ম উপাদানগুলো: 1, 2, 3, 4 (কোনোটিই দুবার আসেনি!)। এবার ডোমেন ও রেঞ্জ (4 একবার লিখে) বের করো:",
         "workspace_lines": 1,
-        "teacher_solution_bn": "ডোমেন $= \\{1, 2, 3, 4\\}$, রেঞ্জ $= \\{2, 4, 6\\}$। যেহেতু 1ম উপাদান ভিন্ন, তাই এটি ফাংশন।"
+        "teacher_solution_bn": "ডোমেন $= \\{1, 2, 3, 4\\}$, রেঞ্জ $= \\{2, 4, 6\\}$। যেহেতু 1ম উপাদান ভিন্ন, তাই এটি ফাংশন।",
+        "self_explanation_prompt_bn": "অন্বয়টি ফাংশন কি না যাচাই করতে 1ম উপাদানগুলোর পুনরাবৃত্তি দেখা হয় কেন?",
+        "self_explanation_answer_bn": "কারণ ফাংশনে একই ইনপুটের ($x$) জন্য কখনোই দুইটি ভিন্ন আউটপুট ($y$) থাকতে পারে না।"
       },
       "trap_alert_bn": "রেঞ্জ আর কোডোমেন এক নয়! উদাহরণে কোডোমেন $N = \\{2, 4, 6\\}$, কিন্তু 2 কারও সাথে যুক্ত নয় — তাই রেঞ্জ কেবল $\\{4, 6\\}$।",
       "motivation_bn": "তীরচিহ্ন চিত্রটি একবার দেখলেই ডোমেন, রেঞ্জ ও কোডোমেনের পার্থক্য আজীবন মনে থাকবে!",
@@ -1537,7 +1599,8 @@
           "time_target": "2m",
           "question_bn": "$S = \\{(1,3),(2,5),(3,5)\\}$-এর ডোমেন ও রেঞ্জ লেখো। [NCTB 2.2]",
           "workspace_lines": 1,
-          "teacher_solution_bn": "ডোমেন $= \\{1,2,3\\}$, রেঞ্জ $= \\{3,5\\}$।"
+          "teacher_solution_bn": "ডোমেন $= \\{1,2,3\\}$, রেঞ্জ $= \\{3,5\\}$।",
+          "final_answer_bn": "ডোমেন $= \\{1,2,3\\}$, রেঞ্জ $= \\{3,5\\}$"
         },
         {
           "id": "6.S2",
@@ -1545,7 +1608,8 @@
           "time_target": "3m",
           "question_bn": "$M=\\{2,3,5\\}, N=\\{2,4,6\\}, R=\\{(x,y):x\\in M, y\\in N, y=2x\\}$ তালিকা আকারে লেখো। [রাজশাহী 2023]",
           "workspace_lines": 2,
-          "teacher_solution_bn": "$R = \\{(2,4), (3,6)\\}$।"
+          "teacher_solution_bn": "$R = \\{(2,4), (3,6)\\}$।",
+          "final_answer_bn": "$R = \\{(2,4), (3,6)\\}$"
         },
         {
           "id": "6.S3",
@@ -1553,7 +1617,8 @@
           "time_target": "3m",
           "question_bn": "$A=\\{1,2,3,4\\}$ হলে $R=\\{(x,y):x,y\\in A, y=x+1\\}$-এর রেঞ্জ কত? [NCTB 2.2 Q10]",
           "workspace_lines": 2,
-          "teacher_solution_bn": "$R=\\{(1,2),(2,3),(3,4)\\}$; রেঞ্জ $= \\{2,3,4\\}$।"
+          "teacher_solution_bn": "$R=\\{(1,2),(2,3),(3,4)\\}$; রেঞ্জ $= \\{2,3,4\\}$।",
+          "final_answer_bn": "$R=\\{(1,2),(2,3),(3,4)\\}$; রেঞ্জ $= \\{2,3,4\\}$"
         },
         {
           "id": "6.S4",
@@ -1561,7 +1626,8 @@
           "time_target": "4m",
           "question_bn": "$A=\\{-2,-1,0,1,2\\}, R=\\{(x,y): x,y\\in A, y=x^2\\}$ তালিকা আকারে লেখো। [NCTB 2.2]",
           "workspace_lines": 2,
-          "teacher_solution_bn": "$R = \\{(-1,1), (0,0), (1,1)\\}$ (যেহেতু $4 \\notin A$)।"
+          "teacher_solution_bn": "$R = \\{(-1,1), (0,0), (1,1)\\}$ (যেহেতু $4 \\notin A$)।",
+          "final_answer_bn": "$R = \\{(-1,1), (0,0), (1,1)\\}$ (যেহেতু $4 \\notin A$)"
         },
         {
           "id": "6.S5",
@@ -1569,7 +1635,8 @@
           "time_target": "4m",
           "question_bn": "$R = \\{(-1,1), (0,0), (1,1)\\}$ অন্বয়টি ফাংশন কি না কারণসহ লেখো। (বোনাস: এক-এক কি না?) [NCTB 2.2 আদলে]",
           "workspace_lines": 2,
-          "teacher_solution_bn": "ফাংশন (প্রতিটি 1ম উপাদান ভিন্ন), কিন্তু এক-এক নয় (কারণ $-1$ ও $1$ উভয়ের প্রতিচ্ছবি $1$)।"
+          "teacher_solution_bn": "ফাংশন (প্রতিটি 1ম উপাদান ভিন্ন), কিন্তু এক-এক নয় (কারণ $-1$ ও $1$ উভয়ের প্রতিচ্ছবি $1$)।",
+          "final_answer_bn": "ফাংশন (প্রতিটি 1ম উপাদান ভিন্ন), কিন্তু এক-এক নয় (কারণ $-1$ ও $1$ উভয়ের প্রতিচ্ছবি $1$)"
         }
       ],
       "cqs": [
@@ -1597,7 +1664,8 @@
               "question_bn": "$S$-এর ডোমেন ও রেঞ্জ নির্ণয় করে বলো এটি ফাংশন কি না।",
               "teacher_solution_bn": "$\\text{Dom } S = \\mathbf{\\{-3, -2, -1, 0\\}}$।<br>$\\text{Range } S = \\mathbf{\\{-3, -1, 1, 3\\}}$।<br>যেহেতু প্রতিটি 1ম উপাদান ভিন্ন, তাই $S$ একটি <b>ফাংশন</b>।"
             }
-          ]
+          ],
+          "board_marking_tip_bn": "অন্বয়ে প্রতিটি $y \\in B$ যাচাই করে কোন ক্রমজোড়টি বাদ গেল তা কারণসহ লিখলে পূর্ণ 4 নম্বর নিশ্চিত হয়।"
         },
         {
           "id": "6.C2",
@@ -1623,9 +1691,21 @@
               "question_bn": "$P(\\text{Dom } R)$ নির্ণয় করে এর উপাদান সংখ্যা $2^n$ সমর্থন করে দেখাও।",
               "teacher_solution_bn": "$n = 3$।<br>$P(\\text{Dom } R) = \\{\\{-1,0,1\\}, \\{-1,0\\}, \\{-1,1\\}, \\{0,1\\}, \\{-1\\}, \\{0\\}, \\{1\\}, \\emptyset\\}$।<br>উপাদান সংখ্যা $= 8 = 2^3 = 2^n$ (প্রমাণিত)।"
             }
-          ]
+          ],
+          "board_marking_tip_bn": "অন্বয়ে প্রতিটি $y \\in B$ যাচাই করে কোন ক্রমজোড়টি বাদ গেল তা কারণসহ লিখলে পূর্ণ 4 নম্বর নিশ্চিত হয়।"
         }
-      ]
+      ],
+      "find_mistake": {
+        "question_bn": "$M = \\{2, 3, 5\\}, N = \\{2, 4, 6\\}$ এবং $R = \\{(x,y) : x \\in M, y \\in N, y = 2x\\}$ নির্ণয় করো।",
+        "flawed_steps_bn": [
+          "$x=2 \\Rightarrow y=4$; $x=3 \\Rightarrow y=6$; $x=5 \\Rightarrow y=10$।",
+          "তাই $R = \\{(2,4), (3,6), (5,10)\\}$।",
+          "সুতরাং ডোমেন $= \\{2,3,5\\}$, রেঞ্জ $= \\{4,6,10\\}$।"
+        ],
+        "prompt_bn": "কোন ধাপে শর্ত যাচাই বাদ পড়েছে? সঠিক $R$, ডোমেন ও রেঞ্জ লেখো।",
+        "mistake_step": 2,
+        "correction_bn": "ধাপ 2 ভুল। $10 \\notin N$, তাই $(5,10)$ বাদ যাবে। সঠিক: $R = \\{(2,4), (3,6)\\}$, ডোমেন $= \\{2,3\\}$, রেঞ্জ $= \\{4,6\\}$।"
+      }
     },
     {
       "type_id": "T7_FunctionsEvaluation",
@@ -1668,7 +1748,9 @@
         "question_bn": "$f(a) = 2a^3 + ka^2 - 32$ হলে $k$-এর কোন মানের জন্য $f(2) = 0$ হবে? [ঢাকা বোর্ড 2023 ক]",
         "starter_bn": "$f(2) = 2(2)^3 + k(2)^2 - 32 = 16 + 4k - 32 = 0$। এবার $k$-এর মান বের করো:",
         "workspace_lines": 1,
-        "teacher_solution_bn": "$4k - 16 = 0 \\Rightarrow 4k = 16 \\Rightarrow k = 4$।"
+        "teacher_solution_bn": "$4k - 16 = 0 \\Rightarrow 4k = 16 \\Rightarrow k = 4$।",
+        "self_explanation_prompt_bn": "$f(-2)$ নির্ণয়ে ঋণাত্মক মানটি অবশ্যই প্রথম বন্ধনীর ভেতর (-2) বসানো হয় কেন?",
+        "self_explanation_answer_bn": "কারণ $(-2)^2 = +4$, কিন্তু বন্ধনী ছাড়া $-2^2 = -4$ বোঝায় যা চিহ্নের ভুল তৈরি করে।"
       },
       "trap_alert_bn": "ঋণাত্মক সংখ্যা বসাতে গিয়ে বন্ধনী বাদ দিও না! -1^4 মানে -1, কিন্তু (-1)^4 মানে +1!",
       "motivation_bn": "সর্বোচ্চ ওয়েট 84 — SSC গণিতের সবচেয়ে নিশ্চিত 4+2 নম্বর এই টাইপ থেকেই আসে!",
@@ -1834,7 +1916,8 @@
           "time_target": "2m",
           "question_bn": "$f(x) = x^2 + 5x - 3$ হলে $f(-1)$ এবং $f(2)$ নির্ণয় করো। [Rakib Slide 12]",
           "workspace_lines": 2,
-          "teacher_solution_bn": "$f(-1) = 1-5-3 = -7$; $f(2) = 4+10-3 = 11$।"
+          "teacher_solution_bn": "$f(-1) = 1-5-3 = -7$; $f(2) = 4+10-3 = 11$।",
+          "final_answer_bn": "$f(-1) = 1-5-3 = -7$; $f(2) = 4+10-3 = 11$"
         },
         {
           "id": "7.S2",
@@ -1842,7 +1925,8 @@
           "time_target": "3m",
           "question_bn": "$f(a) = \\frac{2a-1}{2a+1}$ হলে $f\\left(-\\frac{1}{3}\\right)$ নির্ণয় করো। [কুমিল্লা 2023 ক]",
           "workspace_lines": 2,
-          "teacher_solution_bn": "$\\frac{-5/3}{1/3} = -5$।"
+          "teacher_solution_bn": "$\\frac{-5/3}{1/3} = -5$।",
+          "final_answer_bn": "$\\frac{-5/3}{1/3} = -5$"
         },
         {
           "id": "7.S3",
@@ -1850,7 +1934,8 @@
           "time_target": "3m",
           "question_bn": "$f(x) = \\frac{3x+1}{3x-1}$ হলে $f\\left(\\frac{1}{3}\\right)$ কি সংজ্ঞায়িত? কারণ লেখো। [NCTB 2.2]",
           "workspace_lines": 2,
-          "teacher_solution_bn": "না, কারণ $x = \\frac{1}{3}$ হলে হর $3(\\frac{1}{3})-1 = 0$ হয়, যা অসংজ্ঞায়িত।"
+          "teacher_solution_bn": "না, কারণ $x = \\frac{1}{3}$ হলে হর $3(\\frac{1}{3})-1 = 0$ হয়, যা অসংজ্ঞায়িত।",
+          "final_answer_bn": "না, কারণ $x = \\frac{1}{3}$ হলে হর $3(\\frac{1}{3})-1 = 0$ হয়, যা অসংজ্ঞায়িত"
         },
         {
           "id": "7.S4",
@@ -1858,7 +1943,8 @@
           "time_target": "4m",
           "question_bn": "$f(a) = 2a^3 + ka^2 - 32$, $f(2) = 0$ হলে $k$-এর মান নির্ণয় করো। [ঢাকা 2023 ক]",
           "workspace_lines": 2,
-          "teacher_solution_bn": "$16 + 4k - 32 = 0 \\Rightarrow k = 4$।"
+          "teacher_solution_bn": "$16 + 4k - 32 = 0 \\Rightarrow k = 4$।",
+          "final_answer_bn": "$16 + 4k - 32 = 0 \\Rightarrow k = 4$"
         },
         {
           "id": "7.S5",
@@ -1866,7 +1952,8 @@
           "time_target": "4m",
           "question_bn": "$f(x) = x^2 - 4x + 3$ হলে $f(x+1)$ সরল করে লেখো। [NCTB 2.2 আদলে]",
           "workspace_lines": 2,
-          "teacher_solution_bn": "$(x+1)^2 - 4(x+1) + 3 = x^2 - 2x$।"
+          "teacher_solution_bn": "$(x+1)^2 - 4(x+1) + 3 = x^2 - 2x$।",
+          "final_answer_bn": "$(x+1)^2 - 4(x+1) + 3 = x^2 - 2x$"
         }
       ],
       "cqs": [
@@ -1894,7 +1981,8 @@
               "question_bn": "$\\frac{f(x^{-1}) + 1}{f(x^{-1}) - 1} = 2$ হলে $x$-এর মান নির্ণয় করো।",
               "teacher_solution_bn": "$\\frac{7 - 7x}{1 - 3x} = 2 \\Rightarrow 7 - 7x = 2 - 6x \\Rightarrow x = \\mathbf{5}$।"
             }
-          ]
+          ],
+          "board_marking_tip_bn": "প্রতিটি প্রমাণে বামপক্ষ ও ডানপক্ষের পূর্ণ উপাদান তালিকা আলাদাভাবে দেখাও।"
         },
         {
           "id": "7.C2",
@@ -1920,9 +2008,21 @@
               "question_bn": "প্রমাণ করো যে $a^4 = 2207 - \\frac{1}{a^4}$।",
               "teacher_solution_bn": "$\\left(a^2 + \\frac{1}{a^2}\\right)^2 = 47^2 = 2209$।<br>$a^4 + 2 + \\frac{1}{a^4} = 2209 \\Rightarrow a^4 + \\frac{1}{a^4} = 2207$।<br>অতএব $a^4 = \\mathbf{2207 - \\frac{1}{a^4}}$ (প্রমাণিত)।"
             }
-          ]
+          ],
+          "board_marking_tip_bn": "প্রতিটি প্রমাণে বামপক্ষ ও ডানপক্ষের পূর্ণ উপাদান তালিকা আলাদাভাবে দেখাও।"
         }
-      ]
+      ],
+      "find_mistake": {
+        "question_bn": "$f(x) = x^2 - 3x + 2$ হলে $f(-1)$-এর মান নির্ণয় করো।",
+        "flawed_steps_bn": [
+          "$x$-এর স্থলে $-1$ বসিয়ে পাই $f(-1) = -1^2 - 3(-1) + 2$।",
+          "হিসাব করে পাই $-1 + 3 + 2$।",
+          "অতএব $f(-1) = 4$।"
+        ],
+        "prompt_bn": "কোন ধাপে বন্ধনী না দেওয়ায় চিহ্ন ভুল হয়েছে? সঠিক মান কত?",
+        "mistake_step": 1,
+        "correction_bn": "ধাপ 1 ভুল। সঠিক: $(-1)^2 - 3(-1) + 2 = 1 + 3 + 2 = 6$।"
+      }
     }
   ],
   "mixed_challenge": {
@@ -2037,7 +2137,8 @@
             "question_bn": "দেখাও যে $f(f(x)) = x$ (যেখানে $x \\ne 1$)।",
             "teacher_solution_bn": "$f(f(x)) = \\frac{\\frac{x+2}{x-1}+2}{\\frac{x+2}{x-1}-1} = \\frac{x+2+2x-2}{x+2-x+1} = \\frac{3x}{3} = \\mathbf{x}$ (প্রমাণিত)।"
           }
-        ]
+        ],
+        "board_marking_tip_bn": "প্রতিটি অংশের শেষে ডোমেন শর্ত ও সেট বন্ধনী { } সঠিকভাবে আছে কি না যাচাই করো।"
       },
       {
         "id": "M.C2",
@@ -2062,7 +2163,34 @@
             "question_bn": "দেখাও যে $(A \\times B)$-এর উপাদান সংখ্যা $n(A) \\cdot n(B)$ এবং $R \\subset (A \\times B)$।",
             "teacher_solution_bn": "$A \\times B = \\{(1,2),(1,4),(1,6),(2,2),(2,4),(2,6),(3,2),(3,4),(3,6)\\}$ (মোট $3 \\times 3 = 9$টি জোড়)।<br>$R = \\{(1,2),(2,4),(3,6)\\}$-এর 3টি জোড়ই $(A\\times B)$-এ বিদ্যমান ও $R \\ne A\\times B$, তাই $R \\subset (A \\times B)$।"
           }
-        ]
+        ],
+        "board_marking_tip_bn": "প্রতিটি অংশের শেষে ডোমেন শর্ত ও সেট বন্ধনী { } সঠিকভাবে আছে কি না যাচাই করো।"
+      }
+    ],
+    "cumulative_review": [
+      {
+        "id": "CR.1",
+        "question_bn": "$0.2\\dot{7}$-কে সাধারণ ভগ্নাংশে প্রকাশ করো।",
+        "source_chapter_bn": "অধ্যায় 1",
+        "workspace_lines": 1,
+        "final_answer_bn": "$\\frac{5}{18}$",
+        "teacher_solution_bn": "$\\frac{27-2}{90} = \\frac{25}{90} = \\frac{5}{18}$।"
+      },
+      {
+        "id": "CR.2",
+        "question_bn": "$\\frac{\\sqrt{12}}{\\sqrt{3}}$ মূলদ না অমূলদ? কারণ লেখো।",
+        "source_chapter_bn": "অধ্যায় 1",
+        "workspace_lines": 1,
+        "final_answer_bn": "মূলদ (2)",
+        "teacher_solution_bn": "$\\sqrt{12/3} = \\sqrt{4} = 2$, যা মূলদ।"
+      },
+      {
+        "id": "CR.3",
+        "question_bn": "0.31 এবং 0.12-এর মাঝে একটি অমূলদ সংখ্যা লেখো।",
+        "source_chapter_bn": "অধ্যায় 1",
+        "workspace_lines": 1,
+        "final_answer_bn": "যেমন $0.2020020002...$",
+        "teacher_solution_bn": "সীমার মধ্যে যেকোনো অসীম অনাবৃত দশমিক গ্রহণযোগ্য।"
       }
     ]
   },
@@ -2108,7 +2236,38 @@
     ],
     "quick_values_bn": [
       "2^0=1 | 2^1=2 | 2^2=4 | 2^3=8 | 2^4=16 | 2^5=32 | 2^6=64 | 2^7=128"
-    ]
+    ],
+    "decision_flowchart": {
+      "title_bn": "প্রশ্ন চেনার ডিসিশন ফ্লোচার্ট (কোন প্রশ্ন দেখলে কোন সূত্র?)",
+      "root_bn": "প্রশ্নটি পড়ে ধরন শনাক্ত করো",
+      "branches": [
+        {
+          "cue_bn": "শর্ত আকারে সেট ($x^2 \\le 50$)",
+          "type_tag": "T1",
+          "action_bn": "আগে $\\mathbb{N}/\\mathbb{Z}$ দেখে তালিকা বানাও"
+        },
+        {
+          "cue_bn": "$P(A)$ ও $2^n$ সমর্থন চায়",
+          "type_tag": "T2",
+          "action_bn": "সব উপসেট লিখে বাইরের { } দাও"
+        },
+        {
+          "cue_bn": "জরিপ/পছন্দ/ফেল-পাস সমস্যা",
+          "type_tag": "T4",
+          "action_bn": "ভেনচিত্রে আগে মাঝের উভয় অংশ বসাও"
+        },
+        {
+          "cue_bn": "অন্বয়ের ডোমেন ও রেঞ্জ চায়",
+          "type_tag": "T6",
+          "action_bn": "$y \\in B$ চেক করে তবেই (x,y) নাও"
+        },
+        {
+          "cue_bn": "$\\frac{f(1/x^2)+1}{f(1/x^2)-1}$ চায়",
+          "type_tag": "T7",
+          "action_bn": "সরাসরি যোজন-বিয়োজন করো"
+        }
+      ]
+    }
   },
   "verification_suite": [
     {
@@ -2802,6 +2961,76 @@
       "expr": "(-1)**4 - 7*(-1)**3 - 5",
       "expected": "3",
       "desc": "Rakib Calc Hack f(-1)=3"
+    }
+  ],
+  "readiness_check": {
+    "title_bn": "2-মিনিটের প্রস্তুতি যাচাই (Readiness Check)",
+    "instruction_bn": "3টির মধ্যে 2টির কম পারলে ডানপাশের QR স্ক্যান করে আগে সেট, উৎপাদক ও ফাংশনের বেসিক ঝালাই করে নাও।",
+    "qr_url": "https://drive.google.com/file/d/1UP0eJFIuQ07sg2nYiE9eLekBbcOm8gxf/view?usp=drivesdk",
+    "items": [
+      {
+        "question_bn": "$\\mathbb{N}$-এর ক্ষুদ্রতম মৌলিক সংখ্যা কোনটি?",
+        "answer_bn": "2 (1 মৌলিক নয়)"
+      },
+      {
+        "question_bn": "$x^2 - 7x + 12 = 0$ সমাধান করলে $x$-এর মান কী?",
+        "answer_bn": "$x = 3, 4$"
+      },
+      {
+        "question_bn": "$f(x) = x^2 - 1$ হলে $f(-2)$ কত?",
+        "answer_bn": "3"
+      }
+    ]
+  },
+  "teacher_class_planner": [
+    {
+      "type_code": "টাইপ 1",
+      "board_examples_bn": "দেখে শেখো + হাত ধরে করো",
+      "cw_bn": "MCQ 1.1–1.3",
+      "hw_bn": "1.4–1.5, 1.S1–1.S3, 1.C1",
+      "common_stick_bn": "1-কে মৌলিক সংখ্যা ধরে নেয় বা $\\mathbb{N}$ ও $\\mathbb{Z}$ গুলিয়ে ফেলে।"
+    },
+    {
+      "type_code": "টাইপ 2",
+      "board_examples_bn": "দেখে শেখো + হাত ধরে করো",
+      "cw_bn": "MCQ 2.1–2.3 + Find Mistake",
+      "hw_bn": "2.4–2.10, 2.S1–2.S5, 2.C1",
+      "common_stick_bn": "$P(A)$-এর বাইরের { } বা ফাঁকা সেট $\\emptyset$ বাদ দেয়।"
+    },
+    {
+      "type_code": "টাইপ 3",
+      "board_examples_bn": "দেখে শেখো + হাত ধরে করো",
+      "cw_bn": "MCQ 3.1–3.3 + Find Mistake",
+      "hw_bn": "3.4–3.10, 3.S1–3.S5, 3.C1",
+      "common_stick_bn": "ডি মরগান বিধিতে $\\cup$ ও $\\cap$ উল্টাতে ভুলে যায়।"
+    },
+    {
+      "type_code": "টাইপ 4",
+      "board_examples_bn": "দেখে শেখো + হাত ধরে করো",
+      "cw_bn": "MCQ 4.1–4.3",
+      "hw_bn": "4.4–4.5, 4.S1–4.S3, 4.C1",
+      "common_stick_bn": "ভেনচিত্রে মাঝের উভয় অংশ বাদ না দিয়ে সরাসরি সংখ্যা বসায়।"
+    },
+    {
+      "type_code": "টাইপ 5",
+      "board_examples_bn": "দেখে শেখো + হাত ধরে করো",
+      "cw_bn": "MCQ 5.1–5.3",
+      "hw_bn": "5.4–5.7, 5.S1–5.S4, 5.C1",
+      "common_stick_bn": "$(x, y)$ ও $(y, x)$ সমান ধরে ফেলে।"
+    },
+    {
+      "type_code": "টাইপ 6",
+      "board_examples_bn": "দেখে শেখো + হাত ধরে করো",
+      "cw_bn": "MCQ 6.1–6.3 + Find Mistake",
+      "hw_bn": "6.4–6.10, 6.S1–6.S5, 6.C1",
+      "common_stick_bn": "$y \\in B$ শর্ত চেক না করেই বাড়তি ক্রমজোড় রাখে।"
+    },
+    {
+      "type_code": "টাইপ 7",
+      "board_examples_bn": "দেখে শেখো + হাত ধরে করো",
+      "cw_bn": "MCQ 7.1–7.3 + Find Mistake",
+      "hw_bn": "7.4–7.10, 7.S1–7.S5, 7.C1",
+      "common_stick_bn": "ঋণাত্মক সংখ্যা বসাতে বন্ধনী বাদ দেয়; যোজন-বিয়োজনে চিহ্ন ভুল।"
     }
   ]
 }

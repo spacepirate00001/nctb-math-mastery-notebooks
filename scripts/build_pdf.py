@@ -645,8 +645,9 @@ h1.doc-title {{ font-size: 13.8pt; font-weight: 800; margin: 1px 0 2.5px; line-h
 .mini-scorecard th, .mini-scorecard td {{ border: 0.85pt solid #000; padding: 4px 5px; text-align: center; }}
 .mini-scorecard th {{ background: #efefef; font-weight: 800; }}
 .rough-page {{ page-break-before: always; break-before: page; display: flex; flex-direction: column; height: 274mm; }}
-.dot-grid {{ flex: 1; margin-top: 6px; border: 1.1pt solid #000; border-radius: 4px; background-image: radial-gradient(#222 0.9px, transparent 0.9px); background-size: 5mm 5mm; position: relative; }}
-.dot-grid-hdr {{ background: #fff; border-bottom: 0.85pt dashed #000; padding: 3px 8px; font-size: 7.8pt; font-weight: 700; color: #000; display: flex; justify-content: space-between; }}
+.dot-grid {{ flex: 1; margin-top: 6px; border: 1.1pt solid #000; border-radius: 4px; display: flex; flex-direction: column; overflow: hidden; }}
+.dot-grid-hdr {{ background: #fff; border-bottom: 0.85pt dashed #000; padding: 3px 8px; font-size: 7.8pt; font-weight: 700; color: #000; display: flex; justify-content: space-between; flex-shrink: 0; }}
+.dot-grid-svg {{ flex: 1; width: 100%; height: 100%; display: block; }}
 """
 
 def generate_answer_key_md(data: dict) -> str:
@@ -1162,11 +1163,18 @@ def render_edition(data: dict, mode: str, variant: str = "normal", ch_dir: Path 
 
     # Optional Duplex Even-Page Dot-Grid Rough Sheet + 20-Mark Mini Scorecard (Student PDFs when naturally odd)
     if not is_teacher and include_rough_page:
+        dot_svg = (
+            '<svg class="dot-grid-svg" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">'
+            '<defs><pattern id="dg5mm" width="14.2" height="14.2" patternUnits="userSpaceOnUse">'
+            '<circle cx="7.1" cy="7.1" r="0.95" fill="#222"/></pattern></defs>'
+            '<rect width="100%" height="100%" fill="url(#dg5mm)"/></svg>'
+        )
         parts.append('<div class="rough-page">')
         parts.append(render_mini_scorecard_html())
         parts.append(
             '<div class="dot-grid">'
             '<div class="dot-grid-hdr"><span>রাফ খাতা ও নোট (Dot-Grid)</span><span>অধ্যায়ের কঠিন ধাপ, সূত্র বা বাড়তি হিসাব এখানে লিখে রাখো</span></div>'
+            f'{dot_svg}'
             '</div>'
         )
         parts.append('</div>')

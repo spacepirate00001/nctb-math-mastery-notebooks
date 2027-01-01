@@ -12,24 +12,22 @@
   - [x] EGM Dual-Goldfish অডিট (Student + Board Examiner) ও সব Critical/Major সংশোধন
   - [x] কালি ও পৃষ্ঠা সাশ্রয়ী ২-কলাম ডুপ্লেক্স B&W Student (৮ পৃ.) ও Teacher (৭ পৃ.) PDF রেন্ডার ও ভিজ্যুয়াল অডিট
 
-## Phase 2: অধ্যায় 1 সিরিজ (ক্লাস 6–10) — 100% সম্পন্ন! *(20টি v1.3 PDF বিল্ড ও Drive আর্কাইভড ✅)*
-- [x] **6ষ্ঠ শ্রেণি — অধ্যায় 1: স্বাভাবিক সংখ্যা ও ভগ্নাংশ** (`36/36` SymPy PASS, Student 8p / Teacher 6p, Normal + DEC)
-- [x] **7ম শ্রেণি — অধ্যায় 1: মূলদ ও অমূলদ সংখ্যা** (`39/39` SymPy PASS, Student 8p / Teacher 6p, Normal + DEC)
-- [x] **8ম শ্রেণি — অধ্যায় 1: প্যাটার্ন** (`38/38` SymPy PASS, Student 10p / Teacher 8p, Normal + DEC)
-- [x] **9ম শ্রেণি — অধ্যায় 1: বাস্তব সংখ্যা (v1.3 আপগ্রেড)** (`66/66` SymPy PASS, Student 13p / Teacher 12p, Normal + DEC ইন-প্লেস আপডেট)
-- [x] **10ম শ্রেণি — অধ্যায় 1: বাস্তব সংখ্যা (SSC ও ক্যাডেট চ্যালেঞ্জার প্যাক)** (`42/42` SymPy PASS, Student 8p / Teacher 6p, Normal + DEC)
-- [x] Cross-Chapter Vertical Attention Matrix (`attention_matrix/ch01_vertical_attention.json`)
-- [x] সব 20টি PDF (`10 Normal` GitHub + Drive `Normal Edition`; `10 DEC` প্রাইভেট Drive `Different Education Center`) ভিজ্যুয়াল অডিটসহ আপলোড সম্পন্ন ✅
+## Phase 2: অধ্যায় 1 সিরিজ (ক্লাস 6–10) — v2.0 আপগ্রেড সম্পন্ন! *(20টি A4 PDF, `0` QA warning ✅)*
+- [x] **6ষ্ঠ শ্রেণি — অধ্যায় 1: স্বাভাবিক সংখ্যা ও ভগ্নাংশ (`MATH`)** (`36/36` SymPy PASS, STU 10p(E) / TCH 7p, Normal + DEC)
+- [x] **7ম শ্রেণি — অধ্যায় 1: মূলদ ও অমূলদ সংখ্যা (`MATH`)** (`39/39` SymPy PASS, STU 10p(E) / TCH 7p, Normal + DEC)
+- [x] **8ম শ্রেণি — অধ্যায় 1: প্যাটার্ন (`MATH`)** (`38/38` SymPy PASS, STU 10p(E) / TCH 8p(E), Normal + DEC)
+- [x] **9ম শ্রেণি — অধ্যায় 1: বাস্তব সংখ্যা (`GM`)** (`66/66` SymPy PASS, STU 14p(E) / TCH 13p, Normal + DEC)
+- [x] **10ম শ্রেণি — অধ্যায় 1: বাস্তব সংখ্যা — SSC চ্যালেঞ্জার প্যাক (`GM`)** (`42/42` SymPy PASS, STU 8p(E) / TCH 7p, Normal + DEC)
+- [x] Cross-Chapter Vertical Attention Matrix (`attention_matrix/ch01_vertical_attention.json`) ও সব 5টি `output/answer_key.md`
 
-## Phase 3: অধ্যায় 2 সিরিজ (ক্লাস 6–10) — 100% সম্পন্ন! *(20টি PDF বিল্ড, অডিট ও Drive আর্কাইভড ✅)*
-- [x] **6ষ্ঠ শ্রেণি — অধ্যায় 2: অনুপাত ও শতকরা (`MATH`)** (6 টাইপ, `48/48` SymPy PASS, Student 9p/DEC 10p, Teacher 8p)
-- [x] **7ম শ্রেণি — অধ্যায় 2: সমানুপাত ও লাভ-ক্ষতি (`MATH`)** (7 টাইপ, `48/48` SymPy PASS, Student 10p, Teacher 8p)
-- [x] **8ম শ্রেণি — অধ্যায় 2: মুনাফা (`MATH`)** (6 টাইপ, `48/48` SymPy PASS, Student 9p, Teacher 7p)
-- [x] **9ম শ্রেণি — অধ্যায় 2: সেট ও ফাংশন (`GM`)** (7 টাইপ, `45/45` SymPy PASS, Student 10p, Teacher 8p)
-- [x] **10ম শ্রেণি — অধ্যায় 2: সেট ও ফাংশন — SSC চ্যালেঞ্জার প্যাক (`GM`)** (6 টাইপ, `40/40` SymPy PASS, Student 8p, Teacher 5p)
-- [x] Cross-Chapter Vertical Attention Matrix (`attention_matrix/ch02_vertical_attention.json`) ও 2টি নতুন প্রাক-প্রস্তুতি PDF (`NCTB-Math-Mastery-Prerequisites`)
-- [x] মোট `143` যাচাইকৃত সোর্স (`+54`), `229/229` SymPy PASS, 10টি EGM Dual-Goldfish অডিট ও ভিজ্যুয়াল PNG অডিট সম্পন্ন ✅
-- [x] সব 20টি PDF (`10 Normal` GitHub + Drive `Normal Edition`; `10 DEC` প্রাইভেট Drive `Different Education Center`) 4-স্তর ফোল্ডারে আপলোড সম্পন্ন ✅
+## Phase 3: অধ্যায় 2 সিরিজ (ক্লাস 6–10) — v2.0 আপগ্রেড সম্পন্ন! *(20টি A4 PDF, `0` QA warning ✅)*
+- [x] **6ষ্ঠ শ্রেণি — অধ্যায় 2: অনুপাত ও শতকরা (`MATH`)** (`48/48` SymPy PASS, STU 10p(E) / TCH 8p(E), Normal + DEC)
+- [x] **7ম শ্রেণি — অধ্যায় 2: সমানুপাত ও লাভ-ক্ষতি (`MATH`)** (`48/48` SymPy PASS, STU 12p(E) / TCH 9p, Normal + DEC)
+- [x] **8ম শ্রেণি — অধ্যায় 2: মুনাফা (`MATH`)** (`48/48` SymPy PASS, STU 10p(E) / TCH 8p(E), Normal + DEC)
+- [x] **9ম শ্রেণি — অধ্যায় 2: সেট ও ফাংশন (`GM`)** (`45/45` SymPy PASS, STU 12p(E) / TCH 9p, Normal + DEC)
+- [x] **10ম শ্রেণি — অধ্যায় 2: সেট ও ফাংশন — SSC চ্যালেঞ্জার প্যাক (`GM`)** (`40/40` SymPy PASS, STU 10p(E)/DEC 8p(E) / TCH 6p(E))
+- [x] Cross-Chapter Vertical Attention Matrix (`attention_matrix/ch02_vertical_attention.json`) ও সব 5টি `output/answer_key.md`
+- [x] মোট `143` যাচাইকৃত সোর্স, `450/450` SymPy PASS, `qa_check.py --all --strict-katex --check-pdfs`: **`0` error, `0` warning**, সব 40টি PDF Drive-এ ইন-প্লেস আপডেটেড ✅
 
 ## Phase 4: পরবর্তী অধ্যায়সমূহ ও ফুল-বুক মিক্সড
 - [ ] অধ্যায় ৩, ৪, ... ক্রমান্বয়ে ক্লাস ৬–১০

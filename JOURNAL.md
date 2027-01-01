@@ -183,6 +183,16 @@
   - সব 10টি পুরনো অধ্যায়ে (Ch 1–2) চালিয়ে **`0` error** পাওয়া গেছে (Ch 1-এ 5টি অধ্যায়ে MCQ অপশন-কী অসমতা warning হিসেবে চিহ্নিত: `খ`/`গ` বেশি)।
 - **স্কিল আপডেট ও ভিজ্যুয়াল ডেমো অডিট:** `practice-notebook-author` ও `print-design-and-layout` স্কিল v2.0-এ আপডেটেড; `/tmp/v2_showcase`-এ সব 11টি ফিচার রেন্ডার ও PNG ভিজ্যুয়াল অডিটে 100% উত্তীর্ণ (DEC কভার 1-লাইন ফিক্স ও Dot-Grid ডট গাঢ়করণসহ)।
 
+## Retroactive v2.0 Upgrade (সব 10টি অধ্যায়: Ch 1 ও Ch 2, Class 6–10) — 2027-01-01
+- **সব 10টি পুরনো অধ্যায়ে v2.0 যুক্ত:** `Readiness Check` (QR সহ), Teacher `ক্লাস প্ল্যানার`, `Tier A` টাইপগুলোতে ইংরেজি **`Find Mistake`**, সব `হাত ধরে করো`-তে প্রফেশনাল **`যৌক্তিক ব্যাখ্যা`**, `Class 6–7`-এ `bar_model`, `Class 9–10` CQ-তে `board_marking_tip_bn`, `Ch 2` মিক্সড চ্যালেঞ্জে 3টি করে **`Cumulative Review`** (হিন্ট ছাড়া), চিট-শিটে **`Decision Flowchart`**, 10টি **`output/answer_key.md`** (শুধু Normal QR; DEC-এ নেই), এবং সব 20টি Student PDF-এ অটো জোড়-পৃষ্ঠা (`E`)।
+- **MCQ ব্যালেন্সিং ও ত্রুটি সংশোধন:** `Ch 1`-এর 5টি অধ্যায়ে MCQ কী সিডেড র্যান্ডম ব্যালেন্সিং (স্ব-রেফারেন্সিং অপশন সুরক্ষিত ও `teacher_solution_bn`/`elimination_trick_bn` অটো-রিম্যাপড), `C7 Ch 2` KaTeX `\text{...}` ফিক্স, `C9/C10 Ch 2` ব্যাকটিক পরিষ্কার।
+- **ভিজ্যুয়াল অডিট ফিক্স:** `build_pdf.py`-এ `.dot-grid` এর CSS `radial-gradient` বাদ দিয়ে **vector SVG `<pattern>` (`5mm` ডট)** বসানো হয়েছে, যাতে প্রতিটি প্রিন্টার ও পেজে ডট-গ্রিড 100% গাঢ় ও নিখুঁতভাবে ছাপা হয়।
+- **যাচাইয়ের ফলাফল:**
+  - `SymPy`: **`450/450 PASSED, 0 FAILED`** (Ch 1: `221/221`, Ch 2: `229/229`)।
+  - `scripts/qa_check.py --all --strict-katex --check-pdfs`: **`10/10 PASS | 0 error(s) | 0 warning(s)`**; সব 40টি PDF A4 (`594.96 x 841.92 pts`); সব 20টি Student PDF জোড় পৃষ্ঠা (`E`)।
+- **Google Drive ইন-প্লেস সিঙ্ক:** `scripts/sync_drive.py` দিয়ে 10টি অধ্যায়ের 40টি PDF বিদ্যমান 4-স্তর ফোল্ডারে ইন-প্লেস আপডেট।
+
+
 
 
 
