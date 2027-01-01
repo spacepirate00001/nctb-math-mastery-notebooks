@@ -440,16 +440,21 @@ def render_decision_flowchart_html(df: dict) -> str:
         f'</div>'
     )
 
-def make_css(is_dec: bool, author_name: str, author_phone: str, footer_chapter_label: str) -> str:
+def make_css(is_dec: bool, author_name: str, author_phone: str, footer_chapter_label: str, compact: bool = False) -> str:
     if is_dec:
         bottom_left = f'{DEC_NAME_EN} • ঠিকানা: {DEC_ADDRESS_BN} • {author_phone}'
     else:
         bottom_left = f'{author_name} • {author_phone} • {footer_chapter_label}'
 
+    m_top = "7.5mm" if compact else "8.5mm"
+    m_bot = "8.5mm" if compact else "9.5mm"
+    m_out = "7.5mm" if compact else "8mm"
+    m_in = "9.5mm" if compact else "10.5mm"
+
     return f"""
 @page {{
   size: A4 portrait;
-  margin: 8.5mm 8mm 9.5mm 8mm;
+  margin: {m_top} {m_out} {m_bot} {m_out};
   @bottom-left {{
     content: "{bottom_left}";
     font-family: 'Noto Sans Bengali', sans-serif;
@@ -465,8 +470,8 @@ def make_css(is_dec: bool, author_name: str, author_phone: str, footer_chapter_l
     color: #000;
   }}
 }}
-@page :left {{ margin-left: 8mm; margin-right: 10.5mm; }}
-@page :right {{ margin-left: 10.5mm; margin-right: 8mm; }}
+@page :left {{ margin-left: {m_out}; margin-right: {m_in}; }}
+@page :right {{ margin-left: {m_in}; margin-right: {m_out}; }}
 * {{ box-sizing: border-box; }}
 body {{
   font-family: 'Noto Sans Bengali', 'Hind Siliguri', sans-serif;
@@ -498,7 +503,7 @@ h1.doc-title {{ font-size: 13.8pt; font-weight: 800; margin: 1px 0 2.5px; line-h
 .author-name {{ font-size: 8.6pt; font-weight: 800; color: #000; }}
 .author-phone {{ font-size: 7.8pt; font-weight: 700; color: #000; }}
 .meta-strip {{ display: flex; gap: 6px; flex-wrap: wrap; border: 0.9pt dashed #000; border-radius: 4px; padding: 3.5px 8px; margin-bottom: 5px; font-size: 7.5pt; color: #000; justify-content: space-between; align-items: center; }}
-.two-col {{ column-count: 2; column-gap: 5.5mm; column-rule: 0.85pt solid #222; column-fill: auto; }}
+.two-col {{ column-count: 2; column-gap: 5.5mm; column-rule: 0.85pt solid #222; column-fill: balance; }}
 .type-header {{ border: 1.35pt solid #000; border-radius: 4px; padding: 4.5px 6.5px; margin: 7px 0 4.5px; break-inside: avoid; break-after: avoid; display: flex; justify-content: space-between; align-items: center; gap: 6px; background: #fff; }}
 .type-header h2 {{ font-size: 9.4pt; font-weight: 800; margin: 0; line-height: 1.26; color: #000; }}
 .type-meta {{ font-size: 7.0pt; font-weight: 600; color: #111; display: flex; align-items: center; gap: 4px; flex-wrap: wrap; margin-top: 2px; }}
@@ -631,23 +636,44 @@ h1.doc-title {{ font-size: 13.8pt; font-weight: 800; margin: 1px 0 2.5px; line-h
 .df-arrow {{ font-size: 8.5pt; font-weight: 800; line-height: 1.1; color: #000; margin: 1px 0; }}
 .df-act {{ font-size: 7.2pt; font-weight: 600; color: #000; line-height: 1.32; }}
 .df-tag {{ font-size: 6.8pt; padding: 0 3.5px; margin-right: 2px; }}
-/* 1-Page Quick Revision Cheat Sheet */
-.cheat-page {{ page-break-before: always; break-before: page; }}
-.cheat-banner {{ border: 1.4pt solid #000; border-radius: 5px; padding: 5.5px 10px; margin-bottom: 5.5px; display: flex; justify-content: space-between; align-items: center; }}
-.cheat-banner h2 {{ font-size: 11.6pt; font-weight: 800; margin: 0; color: #000; }}
-.cheat-grid {{ column-count: 2; column-gap: 5.5mm; column-rule: 0.8pt dashed #222; }}
-.cheat-card {{ border: 0.9pt solid #000; border-radius: 4px; padding: 4px 6px; margin-bottom: 4.5px; break-inside: avoid; font-size: 7.6pt; line-height: 1.45; color: #000; }}
-.cheat-card h3 {{ font-size: 8.0pt; font-weight: 800; margin: 0 0 2px; border-bottom: 0.7pt dotted #333; padding-bottom: 1.5px; color: #000; }}
-.cheat-trap {{ font-size: 7.2pt; color: #111; margin-top: 2px; border-left: 1.8pt solid #000; padding-left: 4px; }}
+/* Smart Quick Revision Cheat Sheet (v2.1: auto-merges onto trailing page when it fits!) */
+.cheat-page {{ break-inside: avoid; margin-top: 7px; padding-top: 6px; border-top: 1.5pt solid #000; }}
+.cheat-page.force-break {{ page-break-before: always; break-before: page; border-top: none; padding-top: 0; margin-top: 0; }}
+.cheat-banner {{ border: 1.4pt solid #000; border-radius: 5px; padding: 5px 9px; margin-bottom: 5px; display: flex; justify-content: space-between; align-items: center; }}
+.cheat-banner h2 {{ font-size: 11.2pt; font-weight: 800; margin: 0; color: #000; }}
+.cheat-grid {{ column-count: 2; column-gap: 5.5mm; column-rule: 0.8pt dashed #222; column-fill: balance; }}
+.cheat-card {{ border: 0.9pt solid #000; border-radius: 4px; padding: 3.8px 6px; margin-bottom: 4px; break-inside: avoid; font-size: 7.6pt; line-height: 1.42; color: #000; }}
+.cheat-card h3 {{ font-size: 8.0pt; font-weight: 800; margin: 0 0 1.8px; border-bottom: 0.7pt dotted #333; padding-bottom: 1.2px; color: #000; }}
+.cheat-trap {{ font-size: 7.2pt; color: #111; margin-top: 1.8px; border-left: 1.8pt solid #000; padding-left: 4px; }}
+/* Full-width compact end-strip outside .two-col (v2.1) */
+.end-strip {{ display: grid; grid-template-columns: 61% 39%; gap: 6px; align-items: stretch; margin-top: 6px; break-inside: avoid; }}
+.end-strip-right {{ display: flex; flex-direction: column; justify-content: space-between; gap: 4px; }}
+.end-strip .gh-footer-box, .end-strip .ans-qr-box {{ margin-top: 0; }}
+.end-strip .diag-table th, .end-strip .diag-table td {{ padding: 2px 2.5px; }}
 /* Mini 20-Mark Class Test Scorecard & Duplex Rough Dot-Grid Page (v2.0) */
-.mini-scorecard {{ border: 1.2pt solid #000; border-radius: 4px; padding: 4.5px 7px; margin-top: 6px; break-inside: avoid; }}
-.mini-scorecard table {{ width: 100%; border-collapse: collapse; font-size: 7.6pt; margin-top: 2.5px; color: #000; }}
-.mini-scorecard th, .mini-scorecard td {{ border: 0.85pt solid #000; padding: 4px 5px; text-align: center; }}
+.mini-scorecard {{ border: 1.2pt solid #000; border-radius: 4px; padding: 4px 7px; margin-top: 5px; break-inside: avoid; }}
+.mini-scorecard table {{ width: 100%; border-collapse: collapse; font-size: 7.6pt; margin-top: 2px; color: #000; }}
+.mini-scorecard th, .mini-scorecard td {{ border: 0.85pt solid #000; padding: 3.5px 5px; text-align: center; }}
 .mini-scorecard th {{ background: #efefef; font-weight: 800; }}
 .rough-page {{ page-break-before: always; break-before: page; display: flex; flex-direction: column; height: 274mm; }}
 .dot-grid {{ flex: 1; margin-top: 6px; border: 1.1pt solid #000; border-radius: 4px; display: flex; flex-direction: column; overflow: hidden; }}
 .dot-grid-hdr {{ background: #fff; border-bottom: 0.85pt dashed #000; padding: 3px 8px; font-size: 7.8pt; font-weight: 700; color: #000; display: flex; justify-content: space-between; flex-shrink: 0; }}
 .dot-grid-svg {{ flex: 1; width: 100%; height: 100%; display: block; }}
+{"""
+.two-col { column-gap: 5mm; }
+.type-header { margin: 5px 0 3.5px; padding: 3.8px 6px; }
+.box, .find-mistake-box { padding: 3.8px 5.5px; margin-bottom: 3.5px; }
+.cq-box { padding: 3.8px 5.5px; margin-bottom: 3.5px; }
+.q-item { margin-bottom: 2.8px; padding-bottom: 2px; }
+.wline { height: 11.5px; }
+.cheat-card { padding: 3.2px 5.5px; margin-bottom: 3.5px; }
+.motive { margin: 3.5px 0; padding: 2px 6px; }
+.readiness-box, .planner-box { padding: 3.5px 6px; margin-bottom: 4px; }
+.cover-banner { padding: 5.5px 9px; margin-bottom: 4px; }
+.meta-strip { padding: 2.5px 7px; margin-bottom: 4px; }
+.tutor-box { margin-bottom: 4px; }
+.rough-page { height: 278mm; }
+""" if compact else ""}
 """
 
 def generate_answer_key_md(data: dict) -> str:
@@ -725,7 +751,7 @@ def render_mini_scorecard_html() -> str:
     </div>
     """
 
-def render_edition(data: dict, mode: str, variant: str = "normal", ch_dir: Path | None = None, include_rough_page: bool = False) -> str:
+def render_edition(data: dict, mode: str, variant: str = "normal", ch_dir: Path | None = None, include_rough_page: bool = False, compact: bool = False) -> str:
     is_teacher = (mode == "teacher")
     is_dec = (variant == "dec")
     author_name = data.get("author_name_bn", "আব্দুল্লাহ আল মাহমুদ")
@@ -756,7 +782,7 @@ def render_edition(data: dict, mode: str, variant: str = "normal", ch_dir: Path 
         else "নিজে নিজে বুঝে নেওয়ার ও হাতে-কলমে চর্চার অনুশীলন খাতা"
     )
 
-    css = make_css(is_dec, author_name, author_phone, footer_ch)
+    css = make_css(is_dec, author_name, author_phone, footer_ch, compact=compact)
     watermark_html = f'<div class="dec-watermark">{DEC_NAME_EN}</div>' if is_dec else ""
     dec_cover_bar = (
         f'<div class="dec-brand-bar">'
@@ -1090,49 +1116,62 @@ def render_edition(data: dict, mode: str, variant: str = "normal", ch_dir: Path 
                 parts.append('</div>')
             parts.append('</div>')
 
-    if not is_teacher:
-        parts.append("""
-        <div class="box" style="margin-top:6px;">
-          <div class="box-title"><span>আমার দুর্বলতা ট্র্যাকার (নিজেকে যাচাই করো)</span>""" + DOODLE_BULB + """</div>
-          <table class="diag-table">
-            <thead>
-              <tr><th>টাইপ</th><th>✓ নিজেই</th><th>~ হিন্টে</th><th>✗ আটকেছি</th><th>ভুলের কারণ</th><th>রিভিশন 1</th><th>রিভিশন 2</th></tr>
-            </thead>
-            <tbody>
-        """)
-        for t in data["types"]:
-            parts.append(f'<tr><td><b>{esc(t["code"])}</b></td><td>☐</td><td>☐</td><td>☐</td><td style="font-size:6.8pt;">সূত্র / চিহ্ন / প্রশ্ন / সময়</td><td>___/___</td><td>___/___</td></tr>')
-        parts.append("""
-            </tbody>
-          </table>
-          <div style="font-size:7.1pt;margin-top:3px;color:#000;"><b>ভুলের কোড:</b> (ক) সূত্র মনে ছিল না &nbsp; (খ) চিহ্ন/হিসাব ভুল &nbsp; (গ) প্রশ্ন বুঝতে ভুল &nbsp; (ঘ) সময় কম</div>
-          <div style="font-size:7.3pt;margin-top:4.5px;border-top:0.75pt dashed #111;padding-top:3px;color:#000;"><b>শিক্ষকের মন্তব্য:</b> ___________________________________________ &nbsp; <b>স্বাক্ষর:</b> ___________</div>
-        </div>
-        """)
+    parts.append('</div>')  # close two-col
 
     dec_footer_line = f'<b>{DEC_NAME_EN}</b> • ঠিকানা: {DEC_ADDRESS_BN}<br>' if is_dec else ""
-    inline_ak_qr = ""
-    if not is_teacher and not is_dec and not data.get("cheat_sheet") and answer_key_qr:
-        inline_ak_qr = f'<div class="gh-footer-qr"><img src="{answer_key_qr}" alt="Answer Key QR"><div class="qr-label">উত্তরমালা QR</div></div>'
-    parts.append(f"""
+    gh_footer_html = f"""
     <div class="gh-footer-box">
       <div style="flex:1;">
         {dec_footer_line}
         <b>প্রস্তুতকারক:</b> {esc(author_name)} ({esc(author_phone)}) &nbsp;•&nbsp; <b>লাইসেন্স:</b> MIT Open Education Resource<br>
         <b>নতুন উৎস বা নতুন নিয়ম সংযোজন করে সহযোগিতা করুন।</b>
       </div>
-      {inline_ak_qr}
       {'<div class="gh-footer-qr"><img src="' + gh_qr + '" alt="GitHub QR"><div class="qr-label">GitHub স্ক্যান</div></div>' if gh_qr else ''}
     </div>
-    """)
+    """
 
-    parts.append('</div>')  # close two-col
+    if not is_teacher:
+        diag_rows = "".join(
+            f'<tr><td><b>{esc(t["code"])}</b></td><td>☐</td><td>☐</td><td>☐</td><td style="font-size:6.8pt;">সূত্র / চিহ্ন / প্রশ্ন / সময়</td><td>___/___</td><td>___/___</td></tr>'
+            for t in data["types"]
+        )
+        ans_qr_html = ""
+        if not is_dec and answer_key_qr:
+            ans_qr_html = f"""
+            <div class="ans-qr-box">
+              <div>
+                <b>স্ব-যাচাই উত্তরপত্র (শুধু উত্তর):</b> অনুশীলনী শেষে QR স্ক্যান করে চূড়ান্ত উত্তর মিলিয়ে নাও।<br>
+                <span style="font-size:6.8pt;color:#111;">(শুধু চূড়ান্ত উত্তর — সমাধান নয়।)</span>
+              </div>
+              <div class="gh-footer-qr"><img src="{answer_key_qr}" alt="Answer Key QR"><div class="qr-label">উত্তরমালা</div></div>
+            </div>"""
+        parts.append(f"""
+        <div class="end-strip">
+          <div class="box" style="margin-bottom:0;">
+            <div class="box-title"><span>আমার দুর্বলতা ট্র্যাকার (নিজেকে যাচাই করো)</span>{DOODLE_BULB}</div>
+            <table class="diag-table">
+              <thead>
+                <tr><th>টাইপ</th><th>✓ নিজেই</th><th>~ হিন্টে</th><th>✗ আটকেছি</th><th>ভুলের কারণ</th><th>রিভিশন 1</th><th>রিভিশন 2</th></tr>
+              </thead>
+              <tbody>{diag_rows}</tbody>
+            </table>
+            <div style="font-size:6.9pt;margin-top:2px;color:#000;"><b>ভুলের কোড:</b> (ক) সূত্র মনে ছিল না &nbsp; (খ) চিহ্ন/হিসাব ভুল &nbsp; (গ) প্রশ্ন বুঝতে ভুল &nbsp; (ঘ) সময় কম</div>
+            <div style="font-size:7.1pt;margin-top:3px;border-top:0.75pt dashed #111;padding-top:2px;color:#000;"><b>শিক্ষকের মন্তব্য:</b> __________________________ &nbsp; <b>স্বাক্ষর:</b> _________</div>
+          </div>
+          <div class="end-strip-right">
+            {gh_footer_html}
+            {ans_qr_html}
+          </div>
+        </div>
+        """)
+    else:
+        parts.append(gh_footer_html)
 
-    # 1-Page Quick-Revision Cheat Sheet at the end of Student Edition
+    # Smart Quick-Revision Cheat Sheet at the end of Student Edition (auto-merges onto trailing page when it fits!)
     cs = data.get("cheat_sheet")
     if not is_teacher and cs:
         parts.append('<div class="cheat-page">')
-        parts.append(f'<div class="cheat-banner"><div><h2>{esc(cs["title_bn"])}</h2><div style="font-size:7.6pt;color:#111;font-weight:600;">{esc(cs.get("subtitle_bn", "পরীক্ষার আগে 5 মিনিটে দ্রুত রিভিশন"))}</div></div>{DOODLE_STAR}</div>')
+        parts.append(f'<div class="cheat-banner"><div><h2>{esc(cs["title_bn"])}</h2><div style="font-size:7.5pt;color:#111;font-weight:600;">{esc(cs.get("subtitle_bn", "পরীক্ষার আগে 5 মিনিটে দ্রুত রিভিশন"))}</div></div>{DOODLE_STAR}</div>')
         parts.append('<div class="cheat-grid">')
         for item in cs.get("items", []):
             trap = f'<div class="cheat-trap"><b>সতর্কতা:</b> {safe_rich(item["trap_bn"])}</div>' if item.get("trap_bn") else ""
@@ -1147,16 +1186,7 @@ def render_edition(data: dict, mode: str, variant: str = "normal", ch_dir: Path 
         parts.append('</div>')
         if cs.get("decision_flowchart"):
             df_title = esc(cs["decision_flowchart"].get("title_bn", "প্রশ্ন চেনার ডিসিশন ফ্লোচার্ট (কোন প্রশ্ন দেখলে কোন সূত্র?)"))
-            parts.append(f'<div class="box" style="margin-top:6px;"><div class="box-title"><span>{df_title}</span>{DOODLE_COMPASS}</div>{render_decision_flowchart_html(cs["decision_flowchart"])}</div>')
-        if not is_dec and answer_key_qr:
-            parts.append(f"""
-            <div class="ans-qr-box">
-              <div>
-                <b>স্ব-যাচাই উত্তরপত্র (শুধু উত্তর):</b> অনুশীলনী শেষ করার পর এই QR স্ক্যান করে চূড়ান্ত উত্তর মিলিয়ে নাও।<br>
-                <span style="font-size:6.9pt;color:#111;">(এখানে শুধু চূড়ান্ত উত্তর রয়েছে — ধাপে ধাপে সমাধান নয়।)</span>
-              </div>
-              <div class="gh-footer-qr"><img src="{answer_key_qr}" alt="Answer Key QR"><div class="qr-label">উত্তরমালা স্ক্যান</div></div>
-            </div>""")
+            parts.append(f'<div class="box" style="margin-top:4.5px;"><div class="box-title"><span>{df_title}</span>{DOODLE_COMPASS}</div>{render_decision_flowchart_html(cs["decision_flowchart"])}</div>')
         if not include_rough_page:
             parts.append(render_mini_scorecard_html())
         parts.append('</div>')
@@ -1198,7 +1228,37 @@ def get_pdf_pages(pdf_path: Path) -> int:
     m = re.search(r"^Pages:\s*(\d+)", out, re.MULTILINE)
     return int(m.group(1)) if m else 0
 
-def build_pdf(html_str: str, pdf_path: Path):
+def inspect_pdf_layout(pdf_path: Path) -> tuple[int, list[tuple[int, float, float, float]]]:
+    """Return (page_count, [(page_num, max_y_pct, left_pct, right_pct), ...]) ignoring watermark & footer."""
+    import tempfile
+    from PIL import Image
+    with tempfile.TemporaryDirectory() as tmp:
+        pfx = str(Path(tmp) / "p")
+        subprocess.run(["pdftoppm", "-png", "-r", "60", str(pdf_path), pfx], check=True)
+        imgs = sorted(Path(tmp).glob("p*.png"))
+        stats = []
+        for idx, img_p in enumerate(imgs, 1):
+            im = Image.open(img_p).convert("L")
+            w, h = im.size
+            crop = im.crop((0, int(h * 0.03), w, int(h * 0.93)))
+            cw, ch = crop.size
+            px = crop.load()
+            max_y = 0
+            l_rows = 0
+            r_rows = 0
+            for y in range(ch):
+                l_cnt = sum(1 for x in range(0, cw // 2 - 6, 3) if px[x, y] < 140)
+                r_cnt = sum(1 for x in range(cw // 2 + 6, cw, 3) if px[x, y] < 140)
+                if l_cnt >= 3:
+                    l_rows += 1
+                if r_cnt >= 3:
+                    r_rows += 1
+                if (l_cnt + r_cnt) >= 4:
+                    max_y = y
+            stats.append((idx, round(max_y / ch * 100.0, 1), round(l_rows / ch * 100.0, 1), round(r_rows / ch * 100.0, 1)))
+        return len(imgs), stats
+
+def build_pdf(html_str: str, pdf_path: Path, quiet: bool = False):
     from playwright.sync_api import sync_playwright
     html_file = pdf_path.with_suffix(".html")
     html_file.write_text(html_str, encoding="utf-8")
@@ -1211,20 +1271,112 @@ def build_pdf(html_str: str, pdf_path: Path):
         browser.close()
     html_file.unlink(missing_ok=True)
     pages = get_pdf_pages(pdf_path)
-    parity = "even" if pages % 2 == 0 else "odd"
-    print(f"Built {pdf_path} ({pdf_path.stat().st_size:,} bytes, {pages}p, {parity})")
+    if not quiet:
+        parity = "even" if pages % 2 == 0 else "odd"
+        print(f"Built {pdf_path} ({pdf_path.stat().st_size:,} bytes, {pages}p, {parity})")
     return pages
 
-def build_pdf_student_even(data: dict, variant: str, ch_dir: Path, pdf_path: Path, allow_even_pad: bool = True):
-    html_base = render_edition(data, "student", variant, ch_dir=ch_dir, include_rough_page=False)
-    assert not any(c in "০১২৩৪৫৬৭৮৯" for c in html_base), f"Bengali digit leaked in student_{variant}!"
-    pages = build_pdf(html_base, pdf_path)
-    if allow_even_pad and pages % 2 == 1:
-        html_even = render_edition(data, "student", variant, ch_dir=ch_dir, include_rough_page=True)
-        assert not any(c in "০১২৩৪৫৬৭৮৯" for c in html_even), f"Bengali digit leaked in student_{variant}_rough!"
-        print(f"  [EVEN-PAD] Odd page count ({pages}p) detected — appending Dot-Grid Rough Sheet + 20-mark Scorecard...")
-        pages = build_pdf(html_even, pdf_path)
-    return pages
+def _tail_str(stats: list[tuple[int, float, float, float]]) -> str:
+    return " | ".join(f"p{p}:y={y}%/L{int(l)}/R{int(r)}" for p, y, l, r in stats[-2:])
+
+def build_pdf_student_smart(data: dict, variant: str, ch_dir: Path, pdf_path: Path, allow_even_pad: bool = True):
+    import shutil, tempfile
+    with tempfile.TemporaryDirectory() as tmp:
+        cand_norm = Path(tmp) / "norm.pdf"
+        html_norm = render_edition(data, "student", variant, ch_dir=ch_dir, include_rough_page=False, compact=False)
+        assert not any(c in "০১২৩৪৫৬৭৮৯" for c in html_norm), f"Bengali digit leaked in student_{variant}!"
+        build_pdf(html_norm, cand_norm, quiet=True)
+        p_norm, st_norm = inspect_pdf_layout(cand_norm)
+
+        chosen_compact = False
+        chosen_pdf = cand_norm
+        p_win, st_win = p_norm, st_norm
+
+        need_try_compact = (
+            (p_norm % 2 == 1)
+            or (st_norm and st_norm[-1][1] < 55.0)
+            or (len(st_norm) >= 2 and st_norm[-2][1] < 58.0)
+        )
+        if need_try_compact:
+            cand_comp = Path(tmp) / "comp.pdf"
+            html_comp = render_edition(data, "student", variant, ch_dir=ch_dir, include_rough_page=False, compact=True)
+            assert not any(c in "০১২৩৪৫৬৭৮৯" for c in html_comp), f"Bengali digit leaked in student_{variant}_compact!"
+            build_pdf(html_comp, cand_comp, quiet=True)
+            p_comp, st_comp = inspect_pdf_layout(cand_comp)
+            if (p_comp < p_norm) or (p_comp == p_norm and p_comp % 2 == 0 and p_norm % 2 == 1):
+                chosen_compact = True
+                chosen_pdf = cand_comp
+                p_win, st_win = p_comp, st_comp
+
+        padded = False
+        if allow_even_pad and p_win % 2 == 1:
+            cand_even = Path(tmp) / "even.pdf"
+            html_even = render_edition(data, "student", variant, ch_dir=ch_dir, include_rough_page=True, compact=chosen_compact)
+            assert not any(c in "০১২৩৪৫৬৭৮৯" for c in html_even), f"Bengali digit leaked in student_{variant}_rough!"
+            build_pdf(html_even, cand_even, quiet=True)
+            p_even, st_even = inspect_pdf_layout(cand_even)
+            if p_even % 2 == 0:
+                chosen_pdf = cand_even
+                p_win, st_win = p_even, st_even
+                padded = True
+            else:
+                # Edge case: removing .mini-scorecard from .cheat-page let it pull onto the previous page!
+                # First try compact=True without rough page (often yields clean EVEN with zero extra page).
+                cand_nr = Path(tmp) / "nr_comp.pdf"
+                html_nr = render_edition(data, "student", variant, ch_dir=ch_dir, include_rough_page=False, compact=True)
+                build_pdf(html_nr, cand_nr, quiet=True)
+                p_nr, st_nr = inspect_pdf_layout(cand_nr)
+                if p_nr % 2 == 0:
+                    chosen_compact = True
+                    chosen_pdf = cand_nr
+                    p_win, st_win = p_nr, st_nr
+                else:
+                    # Fallback: force .cheat-page onto fresh page? No, keep original odd + rough -> guaranteed even
+                    html_fb = render_edition(data, "student", variant, ch_dir=ch_dir, include_rough_page=True, compact=True)
+                    html_fb = html_fb.replace('<div class="cheat-page">', '<div class="cheat-page force-break">', 1)
+                    build_pdf(html_fb, cand_even, quiet=True)
+                    p_fb, st_fb = inspect_pdf_layout(cand_even)
+                    chosen_compact = True
+                    chosen_pdf = cand_even
+                    p_win, st_win = p_fb, st_fb
+                    padded = True
+
+        shutil.copy2(chosen_pdf, pdf_path)
+    tag = "compact" if chosen_compact else "normal"
+    if padded:
+        tag += "+EVEN-PAD"
+    print(f"Built {pdf_path} ({pdf_path.stat().st_size:,} bytes, {p_win}p, {'even' if p_win%2==0 else 'odd'}, {tag}) [{_tail_str(st_win)}]")
+    return p_win
+
+def build_pdf_teacher_smart(data: dict, variant: str, ch_dir: Path, pdf_path: Path):
+    import shutil, tempfile
+    with tempfile.TemporaryDirectory() as tmp:
+        cand_norm = Path(tmp) / "norm.pdf"
+        html_norm = render_edition(data, "teacher", variant, ch_dir=ch_dir, compact=False)
+        assert not any(c in "০১২৩৪৫৬৭৮৯" for c in html_norm), f"Bengali digit leaked in teacher_{variant}!"
+        build_pdf(html_norm, cand_norm, quiet=True)
+        p_norm, st_norm = inspect_pdf_layout(cand_norm)
+
+        chosen_compact = False
+        chosen_pdf = cand_norm
+        p_win, st_win = p_norm, st_norm
+
+        last = st_norm[-1] if st_norm else (1, 100.0, 50.0, 50.0)
+        if last[1] < 50.0 or (last[3] < 10.0 and last[2] < 48.0):
+            cand_comp = Path(tmp) / "comp.pdf"
+            html_comp = render_edition(data, "teacher", variant, ch_dir=ch_dir, compact=True)
+            assert not any(c in "০১২৩৪৫৬৭৮৯" for c in html_comp), f"Bengali digit leaked in teacher_{variant}_compact!"
+            build_pdf(html_comp, cand_comp, quiet=True)
+            p_comp, st_comp = inspect_pdf_layout(cand_comp)
+            if p_comp < p_norm:
+                chosen_compact = True
+                chosen_pdf = cand_comp
+                p_win, st_win = p_comp, st_comp
+
+        shutil.copy2(chosen_pdf, pdf_path)
+    tag = "compact" if chosen_compact else "normal"
+    print(f"Built {pdf_path} ({pdf_path.stat().st_size:,} bytes, {p_win}p, {'even' if p_win%2==0 else 'odd'}, {tag}) [{_tail_str(st_win)}]")
+    return p_win
 
 def build_pdf_filenames(data: dict, ch_dir: Path) -> dict[str, str]:
     rel = str(ch_dir.resolve())
@@ -1294,10 +1446,10 @@ def main():
     print(f"Wrote {ak_path} ({ak_path.stat().st_size:,} bytes)")
 
     allow_pad = not args.no_even_pad
-    build_pdf_student_even(data, "normal", ch_dir, out_dir / fnames["student_normal"], allow_even_pad=allow_pad)
-    build_pdf(t_norm, out_dir / fnames["teacher_normal"])
-    build_pdf_student_even(data, "dec", ch_dir, dec_dir / fnames["student_dec"], allow_even_pad=allow_pad)
-    build_pdf(t_dec, dec_dir / fnames["teacher_dec"])
+    build_pdf_student_smart(data, "normal", ch_dir, out_dir / fnames["student_normal"], allow_even_pad=allow_pad)
+    build_pdf_teacher_smart(data, "normal", ch_dir, out_dir / fnames["teacher_normal"])
+    build_pdf_student_smart(data, "dec", ch_dir, dec_dir / fnames["student_dec"], allow_even_pad=allow_pad)
+    build_pdf_teacher_smart(data, "dec", ch_dir, dec_dir / fnames["teacher_dec"])
 
 if __name__ == "__main__":
     main()

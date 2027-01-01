@@ -192,8 +192,22 @@
   - `scripts/qa_check.py --all --strict-katex --check-pdfs`: **`10/10 PASS | 0 error(s) | 0 warning(s)`**; সব 40টি PDF A4 (`594.96 x 841.92 pts`); সব 20টি Student PDF জোড় পৃষ্ঠা (`E`)।
 - **Google Drive ইন-প্লেস সিঙ্ক:** `scripts/sync_drive.py` দিয়ে 10টি অধ্যায়ের 40টি PDF বিদ্যমান 4-স্তর ফোল্ডারে ইন-প্লেস আপডেট।
 
-
-
-
-
-
+## System Upgrade v2.1 (Smart Page-Packing ও Zero-Waste Duplex Layout) — 2027-01-01
+- **সমস্যা শনাক্তকরণ (সব 40টি v2.0 PDF অডিট):**
+  - `pdftoppm` + Pillow এবং `pdftotext` অডিটে দেখা গেছে, বাধ্যতামূলক `.cheat-page { page-break-before: always; }`, `.two-col { column-fill: auto; }` এবং শেষ পাতায় একা থাকা `দুর্বলতা ট্র্যাকার` স্টাবের কারণে একাধিক Student PDF-এ ডান কলাম ফাঁকা (`R=0%`) থাকছিল এবং 2 পৃষ্ঠার কন্টেন্ট অনায়াসে 1 পৃষ্ঠায় আঁটানো যেত।
+- **`scripts/build_pdf.py` (v2.1 — কোনো ফন্ট ছোট বা কালি হালকা করা হয়নি; `8.4pt` বডি / `#000` অক্ষুণ্ণ):**
+  - `.two-col` পরিবর্তন করে `column-fill: balance;` করা হয়েছে।
+  - `.cheat-page`-এর বাধ্যতামূলক `page-break-before: always` তুলে দিয়ে `break-inside: avoid` সহ অটো-মার্জ লেআউট চালু করা হয়েছে (প্রয়োজনে `.cheat-page.force-break` ফলব্যাক)।
+  - `আমার দুর্বলতা ট্র্যাকার` + `GitHub QR` (+ কেবল Normal-এ `উত্তরমালা QR`; DEC-এ নিষিদ্ধ) `.two-col`-এর বাইরে একটি কমপ্যাক্ট ফুল-উইডথ 2-কলাম `.end-strip` (61% / 39%)-এ স্থানান্তর করা হয়েছে।
+  - `make_css()` ও `render_edition()`-এ অ্যাডাপটিভ `compact=True` মোড (`7.5/8.5/7.5/9.5mm` মার্জিন ও সামান্য কম গ্যাপ — কেবল তখনই সক্রিয় হয় যখন পুরো 1টি পৃষ্ঠা সাশ্রয় বা বিজোড়→জোড় হয়)।
+  - `inspect_pdf_layout()`, `build_pdf_student_smart()` ও `build_pdf_teacher_smart()` যুক্ত করা হয়েছে (EVEN-PAD রিমুভাল এজ-কেস গার্ডসহ)।
+- **`scripts/qa_check.py` (স্পার্স-পেজ অডিট সংযোজন):**
+  - `--check-pdfs`-এ `pdftoppm` + Pillow ভিত্তিক অটো-অডিট যুক্ত: বিজোড় Student PDF, 1-কলাম স্টাব (`L<55%/R<10%`), এবং একত্রযোগ্য শেষ 2 পৃষ্ঠা (`y1+y2 <= 90%`) শনাক্ত করে।
+- **ফলাফল (সব 40টি PDF রিবিল্ড ও যাচাই):**
+  - **Student PDF পৃষ্ঠা সাশ্রয়:** `210p → 190p` (**মোট 20টি পূর্ণ পৃষ্ঠা সাশ্রয়**: Normal `106p → 94p` [-12p], DEC `104p → 96p` [-8p])।
+    - Normal-এ `-2p`: C06 Ch 01 (`10→8`), C07 Ch 01 (`10→8`), C07 Ch 02 (`12→10`), C09 Ch 01 (`14→12`), C09 Ch 02 (`12→10`), C10 Ch 02 (`10→8`)।
+    - DEC-এ `-2p`: C06 Ch 01 (`10→8`), C07 Ch 01 (`10→8`), C07 Ch 02 (`12→10`), C09 Ch 02 (`12→10`)।
+    - Teacher PDF অপরিবর্তিত (`82p` Normal + `82p` DEC = `164p`); সব 40টি PDF মোট `374p → 354p`।
+  - `scripts/qa_check.py --all --strict-katex --check-pdfs`: **`10/10 PASS | 0 error(s) | 0 warning(s)`**।
+  - **ভিজ্যুয়াল PNG অডিট:** `C06 Ch 01`, `C07 Ch 01`, `C07 Ch 02`, `C09 Ch 02` (Normal+DEC), `C10 Ch 02` (Normal+DEC+TCH) রেন্ডারড PNG-তে গাঢ় `#000` কালি, পরিষ্কার মার্জ, এবং DEC-এ ওয়াটারমার্ক ও Answer-Key QR অনুপস্থিতি যাচাই সম্পন্ন।
+  - **Google Drive ইন-প্লেস সিঙ্ক:** `scripts/sync_drive.py` দিয়ে সব 10টি অধ্যায়ের 40টি PDF বিদ্যমান 4-স্তর ফোল্ডারে ইন-প্লেস আপডেট।

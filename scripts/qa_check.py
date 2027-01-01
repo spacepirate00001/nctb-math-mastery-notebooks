@@ -311,6 +311,51 @@ def check_chapter(ch_dir: Path, check_pdfs: bool = False, strict_katex: bool = F
             if "594.96 x 841.92" not in psize:
                 errors.append(f"Non-A4 PDF {path.name}: {psize}")
             pdf_summary.append(f"{label}={pages}p({'E' if pages%2==0 else 'O'})")
+            is_student = label.startswith("STU")
+            if is_student and pages % 2 == 1:
+                warnings.append(f"Odd Student PDF page count: {path.name} ({pages}p)")
+            # Fast sparse/mergeable page audit (non-final 1-col stubs & mergeable trailing pages)
+            try:
+                import tempfile
+                from PIL import Image
+                with tempfile.TemporaryDirectory() as tmp:
+                    pfx = str(Path(tmp) / "p")
+                    subprocess.run(["pdftoppm", "-png", "-r", "60", str(path), pfx], check=True)
+                    imgs = sorted(Path(tmp).glob("p*.png"))
+                    stats = []
+                    for idx, img_p in enumerate(imgs, 1):
+                        im = Image.open(img_p).convert("L")
+                        w, h = im.size
+                        crop = im.crop((0, int(h * 0.03), w, int(h * 0.93)))
+                        cw, ch = crop.size
+                        px = crop.load()
+                        l_max = 0
+                        r_max = 0
+                        max_y = 0
+                        for y in range(ch):
+                            lc = sum(1 for x in range(0, cw // 2 - 6, 3) if px[x, y] < 140)
+                            rc = sum(1 for x in range(cw // 2 + 6, cw, 3) if px[x, y] < 140)
+                            if lc >= 3:
+                                l_max = y
+                            if rc >= 3:
+                                r_max = y
+                            if lc + rc >= 4:
+                                max_y = y
+                        stats.append((idx, max_y / ch * 100.0, l_max / ch * 100.0, r_max / ch * 100.0))
+                    # Non-final 1-column stubs
+                    for pnum, _, lf, rf in stats[:-1]:
+                        if lf < 55.0 and rf < 10.0:
+                            warnings.append(f"Sparse 1-col stub in {path.name} p{pnum} (L={lf:.0f}%, R={rf:.0f}%)")
+                    # Mergeable trailing pair (skip if last page is a Dot-Grid Rough Sheet)
+                    if len(stats) >= 2:
+                        last_txt = subprocess.check_output(["pdftotext", "-f", str(pages), "-l", str(pages), str(path), "-"], text=True)
+                        if "Dot-Grid" not in last_txt:
+                            p1, y1, _, _ = stats[-2]
+                            p2, y2, _, _ = stats[-1]
+                            if (y1 + y2) <= 90.0:
+                                warnings.append(f"Mergeable trailing pages in {path.name}: p{p1}({y1:.0f}%)+p{p2}({y2:.0f}%)")
+            except Exception as exc:
+                warnings.append(f"Could not run sparsity check on {path.name}: {exc}")
         info["pdfs"] = " ".join(pdf_summary)
 
         # Ensure output/dec/ is gitignored if inside REPO
